@@ -5,16 +5,33 @@ export interface Row {
   id: number;
   name?: string;
   heading?: string;
+  title_label?: string;
+  title_label_kind?: "continuation" | "candidate";
+  title_label_start?: number;
+  title_label_end?: number;
+  reading_status?: "source_only" | "editorial" | "vocalized";
+  uncertain_words?: number;
+  review_stage?: "automatic_candidates" | "agent_audited_pending_human" | "in_human_review" | "human_reviewed";
   canonical_name?: string;
+  display_name?: string;
   text_original?: string;
   full_text?: string;
   source_id?: number;
+  source_sha256?: string;
   biography_id?: number;
+  biography_heading?: string;
+  biography_ordinal?: number;
+  evidence_biography_id?: number;
+  evidence_biography_heading?: string;
+  evidence_biography_ordinal?: number;
   section_id?: number;
   segment_id?: number;
   source_char_start?: number;
   source_char_end?: number;
   page_marker?: string;
+  raw_marker?: string;
+  source_line?: number;
+  is_placeholder?: number;
   first_page_marker?: string;
   last_page_marker?: string;
   page_marker_crossed?: boolean;
@@ -49,13 +66,21 @@ export interface Row {
   entity_id?: number;
   reviewer?: string;
   source?: Source;
-  candidates?: { id: number; canonical_name: string }[];
+  candidates?: {
+    id: number;
+    canonical_name: string;
+    display_name?: string;
+    biography_id?: number;
+    biography_heading?: string;
+    biography_ordinal?: number;
+  }[];
   reading_view?: ReadingView;
   context_reading_view?: ReadingView;
   context_char_start?: number;
   context_char_end?: number;
   context_text?: string;
   reader_url?: string;
+  highlight_url?: string;
   explanation?: string;
   reason?: string;
   retrieval_methods?: string[];
@@ -87,7 +112,7 @@ export interface ReadingView {
   source_char_start: number;
   source_char_end: number;
   blocks: ReadingBlock[];
-  plain_text: string;
+  plain_text?: string;
   coverage?: {
     source_chars: number;
     accounted_chars: number;
@@ -129,48 +154,48 @@ export interface Stats {
   pending_people?: number;
   pending_topics?: number;
   pending_mentions?: number;
+  editorial_biographies?: number;
   source_missing: boolean;
   source_file_exists: boolean;
   warning?: string;
   source?: Source;
   [key: string]: unknown;
 }
+export async function fetchApi<T>(url: string, signal?: AbortSignal): Promise<T> {
+  const response = await fetch(url, { signal });
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({}));
+    throw new Error(typeof body.detail === "string" ? body.detail : "تعذر تحميل البيانات.");
+  }
+  return response.json() as Promise<T>;
+}
+
 export function useApi<T>(url: string | null, refresh = 0) {
   const [state, setState] = useState<{
+    url: string;
+    refresh: number;
     data?: T;
     error?: string;
-    loading: boolean;
-  }>({ loading: !!url });
+  }>();
   useEffect(() => {
-    if (!url) {
-      setState({ loading: false });
-      return;
-    }
+    if (!url) return;
     const controller = new AbortController();
-    setState({ loading: true });
-    fetch(url, { signal: controller.signal })
-      .then(async (r) => {
-        if (!r.ok) {
-          const body = await r.json().catch(() => ({}));
-          throw new Error(
-            typeof body.detail === "string"
-              ? body.detail
-              : "تعذر تحميل البيانات.",
-          );
-        }
-        return r.json() as Promise<T>;
+    fetchApi<T>(url, controller.signal)
+      .then((data) => {
+        if (!controller.signal.aborted) setState({ url, refresh, data });
       })
-      .then((data) => setState({ data, loading: false }))
       .catch((e: Error) => {
-        if (e.name !== "AbortError")
+        if (!controller.signal.aborted)
           setState({
+            url, refresh,
             error: e.message || "تعذر الاتصال بالخادم المحلي.",
-            loading: false,
           });
       });
     return () => controller.abort();
   }, [url, refresh]);
-  return state;
+  if (state?.url === url && state.refresh === refresh)
+    return { loading: false, data: state.data, error: state.error };
+  return { loading: !!url };
 }
 
 // The topic catalog can grow beyond the CSV's 81 entries. Fetch every page

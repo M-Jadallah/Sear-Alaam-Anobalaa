@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "34c96e760c5090444cb81af0555574dab14421e08a34f3a45005f3ec28c33328",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الستة والعشرون والثلاث عشرة مجموعة فقرات والثلاثمئة والأربع والثلاثون كلمة لترجمة أبي دجانة سماك بن خرشة: ضُبط المبني للمجهول («دُخِلَ»)، والممنوعات من الصرف («خَرَشَةَ»، «لَوْذَانَ»، «غَزْوَانَ»، «جِبْرِيلَ»، «طَلْحَةَ»)، وبيتا الرجز وحدودهما، وسياق نقد «حرز أبي دجانة» بأنه لم يصح، ونُقلت الإشارات التسع مع إبقاء أقواس الأقوال النبوية المتداخلة وعبارة «تقاتل به...» ظاهرة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

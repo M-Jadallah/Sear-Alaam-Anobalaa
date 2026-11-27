@@ -171,10 +171,18 @@ function ReviewForm({
                 )}
               {(people.data?.items ?? item.candidates ?? []).map((p) => (
                 <option value={p.id} key={p.id}>
-                  {p.canonical_name} — هوية {number(p.id)}
+                  {p.display_name ?? p.canonical_name}{p.biography_ordinal ? ` (ترجمة ${number(p.biography_ordinal)})` : ""} — هوية {number(p.id)}
                 </option>
               ))}
             </select>
+            {(() => {
+              const chosen = (people.data?.items ?? item.candidates ?? []).find((p) => p.id === person);
+              return chosen ? (
+                <span className="small muted">
+                  الاسم الكامل: {chosen.canonical_name}{chosen.biography_heading ? ` · ${chosen.biography_heading}` : ""}
+                </span>
+              ) : null;
+            })()}
             <span className="small muted">
               تحقق من السياق قبل مطابقة الاسم. لا تُدمج هويتان بهذا الإجراء.
             </span>
@@ -262,6 +270,10 @@ function HistoryEntry({ row }: { row: Row }) {
     topic_hit: "وسم موضوع",
     person_mention: "مطابقة عَلَم",
     segment: "حدود مقطع",
+    person_identity_link: "صلة هوية",
+    person_alias: "صيغة اسم",
+    pilot_topic: "شاهد موضوع تحريري",
+    pilot_coverage: "مراجعة تغطية مقطع",
   };
   return (
     <div className="log-entry">

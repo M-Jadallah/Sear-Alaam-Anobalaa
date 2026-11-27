@@ -1,0 +1,878 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 39,
+  "source_char_start": 1676569,
+  "source_char_end": 1678393,
+  "reviewer": "سرب تحرير الدفعة ٣٦–٤٠",
+  "segments": [
+    {
+      "segment_id": 9251,
+      "assessment": "supported",
+      "note": "يكمل نسب أبي دجانة الساعدي بعد اسمه الوارد في عنوان الترجمة.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الساعدي",
+            "ابن عبد ود"
+          ],
+          "rationale": "يتمم عمود نسبه إلى عبد ود بن زيد الساعدي.",
+          "evidence_start": 1676625,
+          "evidence_end": 1676650,
+          "context_start": 1676569,
+          "context_end": 1676652,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9252,
+      "assessment": "supported",
+      "note": "يذكر شارة أبي دجانة يوم غزوة أحد وهي العصابة الحمراء.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم أحد",
+            "عصابة حمراء"
+          ],
+          "rationale": "يثبت حضوره يوم أحد ومعروف علامته بالعصابة الحمراء.",
+          "evidence_start": 1676654,
+          "evidence_end": 1676682,
+          "context_start": 1676652,
+          "context_end": 1676684,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9253,
+      "assessment": "supported",
+      "note": "ينقل بصيغة «يقال» خبر المؤاخاة بينه وبين عتبة بن غزوان.",
+      "topics": [
+        {
+          "topic": "المؤاخاة بين الصحابة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "آخى بينه وبين عتبة بن غزوان"
+          ],
+          "rationale": "يروي مؤاخاة النبي صلى الله عليه وسلم بين أبي دجانة وعتبة بن غزوان بصيغة التمريض.",
+          "evidence_start": 1676686,
+          "evidence_end": 1676746,
+          "context_start": 1676684,
+          "context_end": 1676748,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9254,
+      "assessment": "supported",
+      "note": "قول الواقدي في ثبات أبي دجانة يوم أحد مع النبي صلى الله عليه وسلم ومبايعته على الموت.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "ثبت يوم أحد"
+          ],
+          "rationale": "يثبت ثباته مع النبي صلى الله عليه وسلم في غزوة أحد.",
+          "evidence_start": 1676763,
+          "evidence_end": 1676833,
+          "context_start": 1676748,
+          "context_end": 1676894,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "وبايعه على الموت"
+          ],
+          "rationale": "يجسد شجاعته وإقدامه في مبايعة النبي صلى الله عليه وسلم على الموت يوم أحد.",
+          "evidence_start": 1676763,
+          "evidence_end": 1676833,
+          "context_start": 1676748,
+          "context_end": 1676894,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "المبايعة على الموت"
+          ],
+          "rationale": "بيان بلائه ومبايعته على الموت في الجهاد مع النبي صلى الله عليه وسلم.",
+          "evidence_start": 1676763,
+          "evidence_end": 1676833,
+          "context_start": 1676748,
+          "context_end": 1676894,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9255,
+      "assessment": "supported",
+      "note": "يفيد مشاركته في قتل مسيلمة الكذاب واستشهاده يوم اليمامة.",
+      "topics": [
+        {
+          "topic": "يوم اليمامة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قتل مسيلمة الكذاب",
+            "استشهد يومئذ"
+          ],
+          "rationale": "يثبت مشاركته في قتل مسيلمة الكذاب يوم اليمامة واستشهاده فيه.",
+          "evidence_start": 1676845,
+          "evidence_end": 1676887,
+          "context_start": 1676748,
+          "context_end": 1676894,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "استشهد يومئذ"
+          ],
+          "rationale": "يؤرخ استشهاده يوم اليمامة عند قتل مسيلمة الكذاب.",
+          "evidence_start": 1676872,
+          "evidence_end": 1676887,
+          "context_start": 1676748,
+          "context_end": 1676894,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9256,
+      "assessment": "no_clear_topic",
+      "note": "إخبار محمد بن سعد عن بقاء عقب لأبي دجانة بالمدينة وببغداد، وهي فائدة نسبية جغرافية عابرة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9257,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح رواية زيد بن أسلم عن تهلل وجه أبي دجانة في مرضه؛ يتوقف تمام معناها على السؤال والجواب في المقطعين التاليين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9258,
+      "assessment": "no_clear_topic",
+      "note": "سؤال الزائرين لأبي دجانة عن سبب تهلل وجهه؛ حلقة حوارية تمهد لبيان خلتيه في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9259,
+      "assessment": "supported",
+      "note": "جواب أبي دجانة عن أوثق عملين عنده: ترك ما لا يعنيه وسلامة قلبه للمسلمين.",
+      "topics": [
+        {
+          "topic": "الورع",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "ترك ما لا يعني",
+            "كف اللسان"
+          ],
+          "rationale": "اعتماده في أوثق أعماله على كف اللسان عما لا يعنيه.",
+          "evidence_start": 1677091,
+          "evidence_end": 1677118,
+          "context_start": 1676956,
+          "context_end": 1677173,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "حسن الخلق",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "سلامة الصدر",
+            "قلبي للمسلمين سليما"
+          ],
+          "rationale": "تصريحه بسلامة قلبه للمسلمين بوصفه أوثق عمل يرجوه.",
+          "evidence_start": 1677130,
+          "evidence_end": 1677154,
+          "context_start": 1676956,
+          "context_end": 1677173,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9260,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية أنس بن مالك الممهدة لقصة اقتحام الحديقة يوم اليمامة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9261,
+      "assessment": "supported",
+      "note": "رواية أنس بن مالك في اقتحام أبي دجانة حديقة الموت يوم اليمامة وكسر رجله وقتاله حتى قُتل.",
+      "topics": [
+        {
+          "topic": "يوم اليمامة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "داخل الحديقة",
+            "مكسور الرجل"
+          ],
+          "rationale": "يفصل اقتحامه الحديقة يوم اليمامة وثباته في القتال رغم كسر رجله.",
+          "evidence_start": 1677199,
+          "evidence_end": 1677294,
+          "context_start": 1677173,
+          "context_end": 1677316,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "قاتل وهو مكسور الرجل"
+          ],
+          "rationale": "يبين شدة إقدامه إذ رمى بنفسه إلى الحديقة وقاتل مكسور الرجل حتى استشهد.",
+          "evidence_start": 1677249,
+          "evidence_end": 1677294,
+          "context_start": 1677173,
+          "context_end": 1677316,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قتل يوم اليمامة"
+          ],
+          "rationale": "يذكر مقتله شهيدًا يوم اليمامة.",
+          "evidence_start": 1677287,
+          "evidence_end": 1677308,
+          "context_start": 1677173,
+          "context_end": 1677316,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9262,
+      "assessment": "supported",
+      "note": "قول مغاير بصيغة «وقيل» في اسم أبيه: سماك بن أوس بن خرشة بدل سماك بن خرشة.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سماك بن أوس بن خرشة"
+          ],
+          "rationale": "إيراد رواية أخرى في نسبه بصيغة «وقيل».",
+          "evidence_start": 1677318,
+          "evidence_end": 1677346,
+          "context_start": 1677316,
+          "context_end": 1677348,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9263,
+      "assessment": "no_clear_topic",
+      "note": "إسناد صالح بن موسى عن أبي هريرة؛ يمهد للحديث التالي ويفصل بين شطريه علامة ms1017.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9264,
+      "assessment": "supported",
+      "note": "مقارنة افتخار الصحابة بأيامهم بسكوت طلحة وأبي دجانة تواضعًا بعد الحرب.",
+      "topics": [
+        {
+          "topic": "التواضع",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "ساكت لا ينطق"
+          ],
+          "rationale": "يمتنع أبو دجانة وطلحة عن التفاخر بأيامهما حين افتخر الناس بعد وضع الحرب أوزارها.",
+          "evidence_start": 1677500,
+          "evidence_end": 1677556,
+          "context_start": 1677348,
+          "context_end": 1677706,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9265,
+      "assessment": "supported",
+      "note": "ثناء النبي صلى الله عليه وسلم يوم أحد؛ وفي النص الظاهر ذكر جبريل وطلحة عن يمينه ويساره.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم أحد"
+          ],
+          "rationale": "يصف موضع القتال يوم أحد وحفظ النبي صلى الله عليه وسلم.",
+          "evidence_start": 1677619,
+          "evidence_end": 1677698,
+          "context_start": 1677348,
+          "context_end": 1677706,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ثبات طلحة يوم أحد"
+          ],
+          "rationale": "شهادة نبوية في منقبة طلحة بن عبيد الله يوم أحد ضمن سياق سكوت طلحة وأبي دجانة.",
+          "evidence_start": 1677664,
+          "evidence_end": 1677698,
+          "context_start": 1677348,
+          "context_end": 1677706,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9266,
+      "assessment": "supported",
+      "note": "تقديم خبر السيف ووصف بلاء أبي دجانة به بقوله «غير ذميم».",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "سيف أبي دجانة",
+            "غير ذميم"
+          ],
+          "rationale": "يثني على قيام أبي دجانة بحق السيف في القتال.",
+          "evidence_start": 1677708,
+          "evidence_end": 1677735,
+          "context_start": 1677706,
+          "context_end": 1677967,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9267,
+      "assessment": "supported",
+      "note": "عرض النبي صلى الله عليه وسلم السيف يوم أحد وطلب من يأخذه بحقه.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "أخذ السيف بحقه"
+          ],
+          "rationale": "تحريض النبي صلى الله عليه وسلم على القتال بعرض السيف بشرط أخذ حقه.",
+          "evidence_start": 1677774,
+          "evidence_end": 1677824,
+          "context_start": 1677706,
+          "context_end": 1677967,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9268,
+      "assessment": "no_clear_topic",
+      "note": "جملة سردية تفيد إحجام الناس عن التقدم لأخذ السيف قبل سؤال أبي دجانة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9269,
+      "assessment": "no_clear_topic",
+      "note": "استفهام أبي دجانة عن حق السيف؛ تمهيد حواري لجواب النبي صلى الله عليه وسلم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9270,
+      "assessment": "supported",
+      "note": "جواب النبي صلى الله عليه وسلم ببيان حق السيف: القتال به في سبيل الله حتى الفتح أو القتل.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "تقاتل به في سبيل الله"
+          ],
+          "rationale": "بيان شرط القتال في سبيل الله حتى الفتح أو الشهادة.",
+          "evidence_start": 1677894,
+          "evidence_end": 1677943,
+          "context_start": 1677737,
+          "context_end": 1677967,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9271,
+      "assessment": "no_clear_topic",
+      "note": "جملة انتقالية تثبت أخذ أبي دجانة السيف بالشرط المذكور، وتفتح مشهد القتال التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9272,
+      "assessment": "supported",
+      "note": "خروج أبي دجانة يوم أحد بسيفه متبخترًا بعمامته الحمراء وهو يرتجز قبل الهزيمة.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قبل الهزيمة يوم أحد"
+          ],
+          "rationale": "يحدد وقوع الخروج في غزوة أحد قبل انكشاف المسلمين.",
+          "evidence_start": 1677978,
+          "evidence_end": 1678014,
+          "context_start": 1677967,
+          "context_end": 1678331,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "بسيفه مصلتا",
+            "يرتجز"
+          ],
+          "rationale": "يصور إقدامه وخروجه شاهرًا سيفه مرتجزًا بين الصفين.",
+          "evidence_start": 1677999,
+          "evidence_end": 1678095,
+          "context_start": 1677967,
+          "context_end": 1678331,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9273,
+      "assessment": "supported",
+      "note": "البيت الأول من رجز أبي دجانة يوم أحد في العهد والثبات بالسفح لدى النخيل.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز أبي دجانة"
+          ],
+          "rationale": "بيت رجز لأبي دجانة في معاهدة خليله والقتال يوم أحد.",
+          "evidence_start": 1678110,
+          "evidence_end": 1678160,
+          "context_start": 1677967,
+          "context_end": 1678331,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9274,
+      "assessment": "supported",
+      "note": "البيت الثاني من رجز أبي دجانة: إباء القيد والضرب بسيف الله والرسول.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "الرجز"
+          ],
+          "rationale": "تتمة رجز أبي دجانة الموزون في الميدان.",
+          "evidence_start": 1678163,
+          "evidence_end": 1678216,
+          "context_start": 1677967,
+          "context_end": 1678331,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "بسيف الله والرسول"
+          ],
+          "rationale": "تصريحه بالضرب بسيف الله والرسول ورفض الذل والأسر.",
+          "evidence_start": 1678194,
+          "evidence_end": 1678216,
+          "context_start": 1677967,
+          "context_end": 1678331,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9275,
+      "assessment": "supported",
+      "note": "تعليق النبي صلى الله عليه وسلم على مشية أبي دجانة واستثناء هذا الموطن الحربي من البغض.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "مشية يبغضها الله إلا في مثل هذا الموطن"
+          ],
+          "rationale": "إقرار شرعي لاستثناء التبختر والخيلاء في موطن القتال وإظهار القوة للعدو.",
+          "evidence_start": 1678262,
+          "evidence_end": 1678328,
+          "context_start": 1677967,
+          "context_end": 1678331,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9276,
+      "assessment": "supported",
+      "note": "نقد الذهبي الصريح لـ«حرز أبي دجانة» بالحكم عليه بأنه لم يصح وأنه موضوع.",
+      "topics": [
+        {
+          "topic": "الوضع والكذب",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حرز أبي دجانة",
+            "لم يصح",
+            "وضعه"
+          ],
+          "rationale": "تصريح الذهبي ببطلان «حرز أبي دجانة» وكونه موضوعًا مجهول الواضع.",
+          "evidence_start": 1678333,
+          "evidence_end": 1678374,
+          "context_start": 1678331,
+          "context_end": 1678393,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1676748,
+        "label": "ثَبَاتُهُ وَجِهَادُهُ يَوْمَ أُحُدٍ وَالْيَمَامَةِ"
+      },
+      {
+        "at": 1676956,
+        "label": "تَهَلُّلُ وَجْهِهِ وَسَلَامَةُ صَدْرِهِ"
+      },
+      {
+        "at": 1677348,
+        "label": "قِصَّةُ السَّيْفِ وَفَضْلُهُ يَوْمَ أُحُدٍ"
+      },
+      {
+        "at": 1678331,
+        "label": "نَقْدُ حِرْزِ أَبِي دُجَانَةَ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1677056,
+        "end": 1677160
+      },
+      {
+        "start": 1677618,
+        "end": 1677705
+      },
+      {
+        "start": 1677797,
+        "end": 1677826
+      },
+      {
+        "start": 1677893,
+        "end": 1677946
+      },
+      {
+        "start": 1678261,
+        "end": 1678330
+      }
+    ],
+    "poetry": [
+      {
+        "start": 1678108,
+        "end": 1678217
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1676763,
+        "end": 1676833
+      },
+      {
+        "start": 1677056,
+        "end": 1677154
+      },
+      {
+        "start": 1678262,
+        "end": 1678323
+      },
+      {
+        "start": 1678333,
+        "end": 1678374
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1676671,
+        "end": 1676682
+      },
+      {
+        "start": 1676817,
+        "end": 1676833
+      },
+      {
+        "start": 1677219,
+        "end": 1677230
+      },
+      {
+        "start": 1677135,
+        "end": 1677154
+      },
+      {
+        "start": 1677713,
+        "end": 1677726
+      },
+      {
+        "start": 1678334,
+        "end": 1678347
+      }
+    ],
+    "names": [
+      {
+        "start": 1676580,
+        "end": 1676620
+      },
+      {
+        "start": 1676629,
+        "end": 1676650
+      },
+      {
+        "start": 1676696,
+        "end": 1676701
+      },
+      {
+        "start": 1676733,
+        "end": 1676746
+      },
+      {
+        "start": 1676754,
+        "end": 1676761
+      },
+      {
+        "start": 1676767,
+        "end": 1676776
+      },
+      {
+        "start": 1676788,
+        "end": 1676793
+      },
+      {
+        "start": 1676857,
+        "end": 1676870
+      },
+      {
+        "start": 1676900,
+        "end": 1676911
+      },
+      {
+        "start": 1676914,
+        "end": 1676923
+      },
+      {
+        "start": 1676963,
+        "end": 1676974
+      },
+      {
+        "start": 1676984,
+        "end": 1676993
+      },
+      {
+        "start": 1677179,
+        "end": 1677190
+      },
+      {
+        "start": 1677203,
+        "end": 1677212
+      },
+      {
+        "start": 1677327,
+        "end": 1677346
+      },
+      {
+        "start": 1677350,
+        "end": 1677362
+      },
+      {
+        "start": 1677367,
+        "end": 1677383
+      },
+      {
+        "start": 1677397,
+        "end": 1677406
+      },
+      {
+        "start": 1677458,
+        "end": 1677467
+      },
+      {
+        "start": 1677501,
+        "end": 1677505
+      },
+      {
+        "start": 1677521,
+        "end": 1677543
+      },
+      {
+        "start": 1677570,
+        "end": 1677579
+      },
+      {
+        "start": 1677668,
+        "end": 1677673
+      },
+      {
+        "start": 1677685,
+        "end": 1677689
+      },
+      {
+        "start": 1677717,
+        "end": 1677726
+      },
+      {
+        "start": 1677747,
+        "end": 1677752
+      },
+      {
+        "start": 1677853,
+        "end": 1677862
+      },
+      {
+        "start": 1677875,
+        "end": 1677884
+      },
+      {
+        "start": 1678229,
+        "end": 1678238
+      },
+      {
+        "start": 1678338,
+        "end": 1678347
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1676888,
+        "end": 1676891
+      },
+      {
+        "start": 1677155,
+        "end": 1677158
+      },
+      {
+        "start": 1677309,
+        "end": 1677312
+      },
+      {
+        "start": 1677557,
+        "end": 1677560
+      },
+      {
+        "start": 1677699,
+        "end": 1677702
+      },
+      {
+        "start": 1678273,
+        "end": 1678276
+      },
+      {
+        "start": 1678309,
+        "end": 1678312
+      },
+      {
+        "start": 1678324,
+        "end": 1678327
+      },
+      {
+        "start": 1678375,
+        "end": 1678378
+      }
+    ],
+    "footnote_notice": "نُقلت الإشارات الرقمية التسع المثبتة بالقرائن النصية إلى الملحق مع إبقاء أقواس الأقوال النبوية المحيطة بها وبغيرها ظاهرةً في المتن، ومنها عبارة (تقاتل به في سبيل الله حتى يفتح الله عليك، أو تقتل). لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

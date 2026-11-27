@@ -1,5 +1,24 @@
 import { Fragment, memo, useState } from "react";
-import type { ReadingRun, ReadingView } from "./api";
+import type { ReadingRun, ReadingView, Row } from "./api";
+
+export function PageReference({ run, start, end }: { run: ReadingRun; start?: number; end?: number }) {
+  const [open, setOpen] = useState(false);
+  const selected = start !== undefined && end !== undefined && start >= run.source_char_start && end <= run.source_char_end;
+  const Container = selected ? "mark" : "span";
+  return (
+    <Container className="page-anchor" data-source-start={run.source_char_start} data-source-end={run.source_char_end}>
+      <button type="button" className="page-reference-button" aria-label={`إحالة ${run.text}`}
+        aria-expanded={open} onClick={() => setOpen(value => !value)} onKeyDown={event => { if (event.key === "Escape") setOpen(false); }}>
+        <bdi>{run.is_unknown ? "صفحة غير محددة" : run.text}</bdi>
+      </button>
+      {open && <span className="page-popover" role="note">
+        <bdi>{run.raw_marker ?? run.text}</bdi>
+        <br />
+        {run.is_unknown ? "علامة صفرية؛ لا تعيّن صفحة." : "علامة OpenITI خام، غير محققة طباعيًا."}
+      </span>}
+    </Container>
+  );
+}
 
 function Run({
   run,
@@ -10,27 +29,8 @@ function Run({
   start?: number;
   end?: number;
 }) {
-  const [pageOpen, setPageOpen] = useState(false);
   if (run.type === "annotation") return null;
-  if (run.type === "page")
-    return (
-      <span
-        className="page-anchor"
-        data-source-start={run.source_char_start}
-        data-source-end={run.source_char_end}
-      >
-          <button type="button" className="page-reference-button" aria-label={`إحالة ${run.text}`} aria-expanded={pageOpen} onClick={()=>setPageOpen(value=>!value)} onKeyDown={event=>{if(event.key==='Escape')setPageOpen(false);}}>
-            <bdi>{run.is_unknown ? "صفحة غير محددة" : run.text}</bdi>
-          </button>
-          {pageOpen && <span className="page-popover" role="note">
-            <bdi>{run.raw_marker ?? run.text}</bdi>
-            <br />
-            {run.is_unknown
-              ? "علامة صفرية؛ لا تعيّن صفحة."
-              : "علامة OpenITI خام، غير محققة طباعيًا."}
-          </span>}
-      </span>
-    );
+  if (run.type === "page") return <PageReference run={run} start={start} end={end} />;
   if (run.type === "virtual_space") return <Fragment>{run.text}</Fragment>;
   const a = run.source_char_start;
   const b = run.source_char_end;
@@ -62,7 +62,7 @@ export const FormattedText = memo(function FormattedText({
   end,
   className = "",
 }: {
-  view: ReadingView;
+  view: Pick<ReadingView, "blocks">;
   start?: number;
   end?: number;
   className?: string;
@@ -100,11 +100,17 @@ export const FormattedText = memo(function FormattedText({
   );
 });
 
-export function citationFor(
-  sourceId?: number,
-  start?: number,
-  end?: number,
-  page?: string,
-) {
-  return `المصدر ${sourceId ?? "غير محدد"} · النطاق [${start ?? "?"}, ${end ?? "?"})${page ? ` · ${page} (غير محققة طباعيًا)` : ""}`;
+export function citationFor(reference: Partial<Row> = {}) {
+  const first = reference.first_page_marker ?? reference.page_marker;
+  const last = reference.last_page_marker;
+  const sha = reference.source_sha256 ?? reference.source?.sha256;
+  return [
+    `المصدر ${reference.source_id ?? "غير محدد"}`,
+    sha && `SHA-256 ${sha}`,
+    reference.source_ordinal && `ترتيب الترجمة ${reference.source_ordinal}`,
+    `النطاق [${reference.source_char_start ?? "?"}, ${reference.source_char_end ?? "?"})`,
+    first && last && (reference.page_marker_crossed || first !== last)
+      ? `${first} إلى ${last} (علامتا OpenITI غير محققتين طباعيًا)`
+      : (first ?? last) && `${first ?? last} (علامة OpenITI غير محققة طباعيًا)`,
+  ].filter(Boolean).join(" · ");
 }

@@ -1,0 +1,2390 @@
+{
+  "batch_id": "7ae7f691ffe2-36-40",
+  "revision": "6a1949c9eac0436a614c07f7352a5ee9a719303da7deb4829aeb14f621d95736",
+  "gold_frozen_sha256": "b2c2374228afc952ac8a2f8d94a205b779ca5ba25d2d980b55890453c75caa29",
+  "database": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-36-40\\preview.sqlite3",
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "metric": "Top 10, same source and biography; overlap >= min(40, ceil(25% of anchor length))",
+  "development_gold_not_human_adjudicated": true,
+  "unavailable": [],
+  "suites": [
+    {
+      "scope": "global",
+      "questions": 14,
+      "hits_at_10": 14,
+      "hit_rate_percent": 100.0,
+      "p95_wall_ms": 23084.178649999998,
+      "mean_wall_ms": 20298.43392857143,
+      "results": [
+        {
+          "question": "كيف انتقل زيد بن حارثة إلى خديجة رضي الله عنها ثم إلى رسول الله صلى الله عليه وسلم وفق روايتي جبلة بن حارثة وأبي فزارة؟",
+          "biography_id": 36,
+          "anchor_start": 1662260,
+          "anchor_end": 1662699,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 10197.739,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 755151,
+              "source_char_end": 755990,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 99397,
+              "source_char_end": 100250,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 69,
+              "source_char_start": 1747707,
+              "source_char_end": 1748534,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 346250,
+              "source_char_end": 346818,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 621981,
+              "source_char_end": 622797,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 950149,
+              "source_char_end": 951023,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 745343,
+              "source_char_end": 746241,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا كانت تسمية الصحابة لزيد بن حارثة قبل نزول آية سورة الأحزاب في التبني، وبماذا اختار زيد حين قدم أخوه جبلة ليرده؟",
+          "biography_id": 36,
+          "anchor_start": 1662764,
+          "anchor_end": 1663211,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 24046.49,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1659243,
+              "source_char_end": 1660111,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 754415,
+              "source_char_end": 755184,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 99397,
+              "source_char_end": 100250,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1602927,
+              "source_char_end": 1603829,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 755151,
+              "source_char_end": 755990,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 271504,
+              "source_char_end": 272378,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 87,
+              "source_char_start": 1888413,
+              "source_char_end": 1889338,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "متى كانت غزوة مؤتة التي استشهد فيها زيد بن حارثة، وكم كان عمره يومئذ وفق رواية الواقدي؟",
+          "biography_id": 36,
+          "anchor_start": 1665581,
+          "anchor_end": 1665975,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 22268.557,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665160,
+              "source_char_end": 1666040,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 525830,
+              "source_char_end": 526837,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1243285,
+              "source_char_end": 1244241,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 110,
+              "source_char_start": 2090289,
+              "source_char_end": 2091083,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1289709,
+              "source_char_end": 1290477,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 623174,
+              "source_char_end": 623291,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 191,
+              "source_char_start": 2344404,
+              "source_char_end": 2345178,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 742894,
+              "source_char_end": 743278,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 755151,
+              "source_char_end": 755990,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف تعامل عبد الله بن رواحة مع أهل خيبر حين بعثه النبي خارصًا وعرضوا عليه حلي نسائهم؟",
+          "biography_id": 37,
+          "anchor_start": 1671789,
+          "anchor_end": 1672069,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 21796.412,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 688953,
+              "source_char_end": 689886,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1671431,
+              "source_char_end": 1672213,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 629101,
+              "source_char_end": 630060,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 555660,
+              "source_char_end": 556354,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 689673,
+              "source_char_end": 690122,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 622763,
+              "source_char_end": 623656,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1666784,
+              "source_char_end": 1667736,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 22,
+              "source_char_start": 1636705,
+              "source_char_end": 1637690,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1417257,
+              "source_char_end": 1418038,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 684123,
+              "source_char_end": 684861,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما وجه مخالفة الذهبي للترمذي في نسبة رجز عمرة القضاء وزمن استشهاد ابن رواحة بمؤتة؟",
+          "biography_id": 37,
+          "anchor_start": 1670914,
+          "anchor_end": 1671187,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 22081.456,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1670666,
+              "source_char_end": 1671614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1669836,
+              "source_char_end": 1670812,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 740406,
+              "source_char_end": 741335,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 262,
+              "source_char_start": 2662247,
+              "source_char_end": 2663185,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 5422,
+              "source_char_start": 11958555,
+              "source_char_end": 11959194,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 726321,
+              "source_char_end": 727172,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 988,
+              "source_char_start": 4421921,
+              "source_char_end": 4422886,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 744390,
+              "source_char_end": 744428,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 262,
+              "source_char_start": 2640651,
+              "source_char_end": 2641636,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1174,
+              "source_char_start": 4959134,
+              "source_char_end": 4959812,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بم أشار عبد الله بن رواحة على زيد بن حارثة حين استشار أصحابه بناحية معان بعد سماعهم بجمع الروم؟",
+          "biography_id": 37,
+          "anchor_start": 1674193,
+          "anchor_end": 1674297,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 22566.011,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 745343,
+              "source_char_end": 746241,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 758159,
+              "source_char_end": 759049,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 950149,
+              "source_char_end": 951023,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 742894,
+              "source_char_end": 743278,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 5844,
+              "source_char_start": 12552381,
+              "source_char_end": 12553313,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 740406,
+              "source_char_end": 741335,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 4671,
+              "source_char_start": 10899984,
+              "source_char_end": 10900858,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 341210,
+              "source_char_end": 342008,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "أين نزل النبي صلى الله عليه وسلم أول ما قدم المدينة، وما حال كلثوم بن الهدم حينئذ؟",
+          "biography_id": 38,
+          "anchor_start": 1675852,
+          "anchor_end": 1675932,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 21398.027,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 38,
+              "source_char_start": 1675685,
+              "source_char_end": 1676568,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 299644,
+              "source_char_end": 300589,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 318651,
+              "source_char_end": 319667,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 302220,
+              "source_char_end": 302980,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 303440,
+              "source_char_end": 304405,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 175,
+              "source_char_start": 2290677,
+              "source_char_end": 2291484,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 275144,
+              "source_char_end": 276101,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 304408,
+              "source_char_end": 305464,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 309649,
+              "source_char_end": 310381,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 58,
+              "source_char_start": 1724822,
+              "source_char_end": 1725784,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما رواية الواقدي في نزول النبي صلى الله عليه وسلم والمهاجرين، ومتى توفي كلثوم بن الهدم؟",
+          "biography_id": 38,
+          "anchor_start": 1676397,
+          "anchor_end": 1676545,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 20087.632,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 38,
+              "source_char_start": 1675685,
+              "source_char_end": 1676568,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 80,
+              "source_char_start": 1792196,
+              "source_char_end": 1792751,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 121,
+              "source_char_start": 2172418,
+              "source_char_end": 2173262,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 198,
+              "source_char_start": 2375035,
+              "source_char_end": 2375958,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1161413,
+              "source_char_end": 1162086,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 290,
+              "source_char_start": 2837850,
+              "source_char_end": 2837935,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 916960,
+              "source_char_end": 917783,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 115,
+              "source_char_start": 2154536,
+              "source_char_end": 2154650,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1253239,
+              "source_char_end": 1253488,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 6,
+              "source_char_start": 1592255,
+              "source_char_end": 1592511,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما العملان اللذان عدّهما أبو دجانة أوثق أعماله عند مرضه؟",
+          "biography_id": 39,
+          "anchor_start": 1677056,
+          "anchor_end": 1677154,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 20001.342,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1060,
+              "source_char_start": 4625296,
+              "source_char_end": 4626059,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678333,
+              "source_char_end": 1678380,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 3222,
+              "source_char_start": 9018774,
+              "source_char_end": 9018868,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1198967,
+              "source_char_end": 1199548,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 5392,
+              "source_char_start": 11926555,
+              "source_char_end": 11926691,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1,
+              "source_char_start": 1498260,
+              "source_char_end": 1499074,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 5327,
+              "source_char_start": 11803928,
+              "source_char_end": 11804887,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1962,
+              "source_char_start": 6990753,
+              "source_char_end": 6991632,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بأي شرط أخذ أبو دجانة سيف النبي صلى الله عليه وسلم يوم أحد، وماذا قال في رجزه؟",
+          "biography_id": 39,
+          "anchor_start": 1677894,
+          "anchor_end": 1678216,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 20996.527,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 440037,
+              "source_char_end": 440883,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 439288,
+              "source_char_end": 440034,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 456692,
+              "source_char_end": 457428,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 444080,
+              "source_char_end": 445025,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 379645,
+              "source_char_end": 379917,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 441937,
+              "source_char_end": 442804,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 441325,
+              "source_char_end": 442064,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 973578,
+              "source_char_end": 974130,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما موقف الذهبي من «حرز أبي دجانة»؟",
+          "biography_id": 39,
+          "anchor_start": 1678333,
+          "anchor_end": 1678374,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 15340.737,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 284390,
+              "source_char_end": 285334,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678219,
+              "source_char_end": 1678380,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 441325,
+              "source_char_end": 442064,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1722422,
+              "source_char_end": 1722474,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1246726,
+              "source_char_end": 1247650,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 440037,
+              "source_char_end": 440883,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 26,
+              "source_char_start": 1640995,
+              "source_char_end": 1641058,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 26,
+              "source_char_start": 1642414,
+              "source_char_end": 1642508,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا طلب خبيب بن عدي قبل صلبه بالتنعيم، وما الذي سُنّ بعد فعله؟",
+          "biography_id": 40,
+          "anchor_start": 1679323,
+          "anchor_end": 1679483,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 20989.422,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679860,
+              "source_char_end": 1680498,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 499214,
+              "source_char_end": 500103,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 498630,
+              "source_char_end": 499350,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 790,
+              "source_char_start": 3939679,
+              "source_char_end": 3940525,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 377740,
+              "source_char_end": 377907,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 193,
+              "source_char_start": 2348400,
+              "source_char_end": 2349303,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 501052,
+              "source_char_end": 501120,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 499988,
+              "source_char_end": 500832,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما المطالب الثلاثة التي طلبها خبيب بن عدي من موهب في أسره؟",
+          "biography_id": 40,
+          "anchor_start": 1680131,
+          "anchor_end": 1680235,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 21175.353,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679860,
+              "source_char_end": 1680498,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 498630,
+              "source_char_end": 499350,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 602545,
+              "source_char_end": 603008,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 289847,
+              "source_char_end": 290725,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 488403,
+              "source_char_end": 489358,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 499214,
+              "source_char_end": 500103,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 290537,
+              "source_char_end": 291322,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 500835,
+              "source_char_end": 501209,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1674622,
+              "source_char_end": 1675055,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 699,
+              "source_char_start": 3733076,
+              "source_char_end": 3733137,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الكرامة التي شاهدتها ماوية مولاة حجير عند خبيب وهو محبوس في بيتها؟",
+          "biography_id": 40,
+          "anchor_start": 1680355,
+          "anchor_end": 1680467,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 21232.37,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679860,
+              "source_char_end": 1680498,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 498630,
+              "source_char_end": 499350,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 263,
+              "source_char_start": 2670551,
+              "source_char_end": 2671376,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 499214,
+              "source_char_end": 500103,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 345428,
+              "source_char_end": 346379,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 264,
+              "source_char_start": 2678760,
+              "source_char_end": 2679710,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 89,
+              "source_char_start": 1900524,
+              "source_char_end": 1901380,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 508598,
+              "source_char_end": 509260,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "batch",
+      "questions": 14,
+      "hits_at_10": 14,
+      "hit_rate_percent": 100.0,
+      "p95_wall_ms": 572497.5720999994,
+      "mean_wall_ms": 124446.75721428571,
+      "results": [
+        {
+          "question": "كيف انتقل زيد بن حارثة إلى خديجة رضي الله عنها ثم إلى رسول الله صلى الله عليه وسلم وفق روايتي جبلة بن حارثة وأبي فزارة؟",
+          "biography_id": 36,
+          "anchor_start": 1662260,
+          "anchor_end": 1662699,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 18615.818,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661998,
+              "source_char_end": 1662373,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1664377,
+              "source_char_end": 1665291,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1660685,
+              "source_char_end": 1661562,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665160,
+              "source_char_end": 1666040,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا كانت تسمية الصحابة لزيد بن حارثة قبل نزول آية سورة الأحزاب في التبني، وبماذا اختار زيد حين قدم أخوه جبلة ليرده؟",
+          "biography_id": 36,
+          "anchor_start": 1662764,
+          "anchor_end": 1663211,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 19746.686,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1659243,
+              "source_char_end": 1660111,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1666711,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 38,
+              "source_char_start": 1675685,
+              "source_char_end": 1676568,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661998,
+              "source_char_end": 1662373,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "متى كانت غزوة مؤتة التي استشهد فيها زيد بن حارثة، وكم كان عمره يومئذ وفق رواية الواقدي؟",
+          "biography_id": 36,
+          "anchor_start": 1665581,
+          "anchor_end": 1665975,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 19190.786,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665160,
+              "source_char_end": 1666040,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 38,
+              "source_char_start": 1675685,
+              "source_char_end": 1676568,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1670666,
+              "source_char_end": 1671614,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف تعامل عبد الله بن رواحة مع أهل خيبر حين بعثه النبي خارصًا وعرضوا عليه حلي نسائهم؟",
+          "biography_id": 37,
+          "anchor_start": 1671789,
+          "anchor_end": 1672069,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 17313.294,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1671431,
+              "source_char_end": 1672213,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1666784,
+              "source_char_end": 1667736,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1667595,
+              "source_char_end": 1668443,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1668279,
+              "source_char_end": 1669199,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672031,
+              "source_char_end": 1672972,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1674505,
+              "source_char_end": 1674614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1669836,
+              "source_char_end": 1670812,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما وجه مخالفة الذهبي للترمذي في نسبة رجز عمرة القضاء وزمن استشهاد ابن رواحة بمؤتة؟",
+          "biography_id": 37,
+          "anchor_start": 1670914,
+          "anchor_end": 1671187,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 17952.932,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1670666,
+              "source_char_end": 1671614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1669836,
+              "source_char_end": 1670812,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1666784,
+              "source_char_end": 1667736,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1674505,
+              "source_char_end": 1674614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1671431,
+              "source_char_end": 1672213,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672031,
+              "source_char_end": 1672972,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بم أشار عبد الله بن رواحة على زيد بن حارثة حين استشار أصحابه بناحية معان بعد سماعهم بجمع الروم؟",
+          "biography_id": 37,
+          "anchor_start": 1674193,
+          "anchor_end": 1674297,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 1599034.932,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1667595,
+              "source_char_end": 1668443,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1674402,
+              "source_char_end": 1674614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672031,
+              "source_char_end": 1672972,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "أين نزل النبي صلى الله عليه وسلم أول ما قدم المدينة، وما حال كلثوم بن الهدم حينئذ؟",
+          "biography_id": 38,
+          "anchor_start": 1675852,
+          "anchor_end": 1675932,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 8053.155,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 38,
+              "source_char_start": 1675685,
+              "source_char_end": 1676568,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662143,
+              "source_char_end": 1662989,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1674402,
+              "source_char_end": 1674614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1660685,
+              "source_char_end": 1661562,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1671431,
+              "source_char_end": 1672213,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672031,
+              "source_char_end": 1672972,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما رواية الواقدي في نزول النبي صلى الله عليه وسلم والمهاجرين، ومتى توفي كلثوم بن الهدم؟",
+          "biography_id": 38,
+          "anchor_start": 1676397,
+          "anchor_end": 1676545,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5181.797,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 38,
+              "source_char_start": 1675685,
+              "source_char_end": 1676568,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1670666,
+              "source_char_end": 1671614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1660685,
+              "source_char_end": 1661562,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما العملان اللذان عدّهما أبو دجانة أوثق أعماله عند مرضه؟",
+          "biography_id": 39,
+          "anchor_start": 1677056,
+          "anchor_end": 1677154,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5791.974,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678219,
+              "source_char_end": 1678380,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665258,
+              "source_char_end": 1665291,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1664479,
+              "source_char_end": 1664545,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677967,
+              "source_char_end": 1678331,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1668279,
+              "source_char_end": 1669199,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1674297,
+              "source_char_end": 1674615,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678476,
+              "source_char_end": 1678751,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بأي شرط أخذ أبو دجانة سيف النبي صلى الله عليه وسلم يوم أحد، وماذا قال في رجزه؟",
+          "biography_id": 39,
+          "anchor_start": 1677894,
+          "anchor_end": 1678216,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4723.89,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1668279,
+              "source_char_end": 1669199,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678219,
+              "source_char_end": 1678380,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677967,
+              "source_char_end": 1678331,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1670666,
+              "source_char_end": 1671614,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1659964,
+              "source_char_end": 1660868,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما موقف الذهبي من «حرز أبي دجانة»؟",
+          "biography_id": 39,
+          "anchor_start": 1678333,
+          "anchor_end": 1678374,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 8126.53,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678219,
+              "source_char_end": 1678380,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677967,
+              "source_char_end": 1678331,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1661365,
+              "source_char_end": 1662259,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1669893,
+              "source_char_end": 1670276,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا طلب خبيب بن عدي قبل صلبه بالتنعيم، وما الذي سُنّ بعد فعله؟",
+          "biography_id": 40,
+          "anchor_start": 1679323,
+          "anchor_end": 1679483,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5215.734,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679860,
+              "source_char_end": 1680498,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677967,
+              "source_char_end": 1678331,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1663673,
+              "source_char_end": 1664545,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1669836,
+              "source_char_end": 1670812,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1672813,
+              "source_char_end": 1673765,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1662913,
+              "source_char_end": 1663846,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما المطالب الثلاثة التي طلبها خبيب بن عدي من موهب في أسره؟",
+          "biography_id": 40,
+          "anchor_start": 1680131,
+          "anchor_end": 1680235,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5860.273,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679860,
+              "source_char_end": 1680498,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1659964,
+              "source_char_end": 1660868,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1674297,
+              "source_char_end": 1674615,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1665908,
+              "source_char_end": 1666777,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1669893,
+              "source_char_end": 1670276,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1660685,
+              "source_char_end": 1661562,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1673605,
+              "source_char_end": 1674502,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678219,
+              "source_char_end": 1678380,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الكرامة التي شاهدتها ماوية مولاة حجير عند خبيب وهو محبوس في بيتها؟",
+          "biography_id": 40,
+          "anchor_start": 1680355,
+          "anchor_end": 1680467,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 7446.8,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679860,
+              "source_char_end": 1680498,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1678399,
+              "source_char_end": 1679242,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 40,
+              "source_char_start": 1679158,
+              "source_char_end": 1680005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677318,
+              "source_char_end": 1678216,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1677967,
+              "source_char_end": 1678331,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1659964,
+              "source_char_end": 1660868,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1676575,
+              "source_char_end": 1677419,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 37,
+              "source_char_start": 1666784,
+              "source_char_end": 1667736,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 36,
+              "source_char_start": 1664377,
+              "source_char_end": 1665291,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 39,
+              "source_char_start": 1678219,
+              "source_char_end": 1678380,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warmup": {
+    "wall_ms": 26639.813,
+    "mode": "hybrid",
+    "warning": null
+  },
+  "status": "measured"
+}

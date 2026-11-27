@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "a21e33dd3db2a41d1f2876b3ce3b9ed7aa1ec8b2a673ed77860991ff1039c6fa",
+  "reviewer": "مدقق مستقل للدفعتين ٤١–٥٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الستة والـ128 كلمة (125 مكتملة و3 أرقام غير منطبقة) لترجمة عبيدة بن الحارث (45): صحّ ضبط النسب والمبني للمجهول «تُوُفِّيَ» و«عُقِدَ» وأواخر الكلمات والعنوانين التنظيميين، ووُصلت رواية أول لواء بعزو ابن إسحاق في مجموعة فقرة واحدة مع إبقاء المقطع 6 على no_clear_topic، ونُقلت الحاشيتان (1) و(2).",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "biography_id": 30,
+  "source_ordinal": 30,
+  "heading": "30 - عبد الله بن عبد الله بن الحارث بن نوفل الهاشمي * (خ، م)",
+  "source_char_start": 1644564,
+  "source_char_end": 1644977,
+  "full_text": "### $ 30 - عبد الله بن عبد الله بن الحارث بن نوفل الهاشمي * (خ، م)\n# أبو يحيى (3) الهاشمي، أخو إسحاق ومحمد.\n# حدث عن: أبيه، وابن عباس، وعبد الله بن خباب بن الأرت، وعبد الله بن\n~~شداد. PageV01P201\n# حدث عنه: أخوه عون، والزهري، وعاصم بن عبيد الله، وعبد الحميد الخطابي.\n# وكان من صحابة سليمان الخليفة.\n# قال ابن سعد: ثقة، قليل الحديث، قتلته السموم بالأبواء (1) في سنة سبع\n~~وتسعين، وهو مع الخليفة سليمان، فصلى عليه.\n",
+  "segments": [
+    {
+      "id": 8778,
+      "source_id": 1,
+      "section_id": 310,
+      "biography_id": 30,
+      "segment_ordinal": 1,
+      "text_original": "# أبو يحيى (3) الهاشمي، أخو إسحاق ومحمد.\n",
+      "normalized_search_text": "ابو يحيي 3 الهاشمي اخو اسحاق ومحمد",
+      "source_char_start": 1644631,
+      "source_char_end": 1644672,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P201"
+    },
+    {
+      "id": 8779,
+      "source_id": 1,
+      "section_id": 310,
+      "biography_id": 30,
+      "segment_ordinal": 2,
+      "text_original": "# حدث عن: أبيه، وابن عباس، وعبد الله بن خباب بن الأرت، وعبد الله بن\n~~شداد. PageV01P201\n",
+      "normalized_search_text": "حدث عن ابيه وابن عباس وعبد الله بن خباب بن الارت وعبد الله بن شداد pagev01p201",
+      "source_char_start": 1644672,
+      "source_char_end": 1644760,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P201"
+    },
+    {
+      "id": 8780,
+      "source_id": 1,
+      "section_id": 310,
+      "biography_id": 30,
+      "segment_ordinal": 3,
+      "text_original": "# حدث عنه: أخوه عون، والزهري، وعاصم بن عبيد الله، وعبد الحميد الخطابي.\n",
+      "normalized_search_text": "حدث عنه اخوه عون والزهري وعاصم بن عبيد الله وعبد الحميد الخطابي",
+      "source_char_start": 1644760,
+      "source_char_end": 1644831,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    },
+    {
+      "id": 8781,
+      "source_id": 1,
+      "section_id": 310,
+      "biography_id": 30,
+      "segment_ordinal": 4,
+      "text_original": "# وكان من صحابة سليمان الخليفة.\n",
+      "normalized_search_text": "وكان من صحابة سليمان الخليفة",
+      "source_char_start": 1644831,
+      "source_char_end": 1644863,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    },
+    {
+      "id": 8782,
+      "source_id": 1,
+      "section_id": 310,
+      "biography_id": 30,
+      "segment_ordinal": 5,
+      "text_original": "# قال ابن سعد: ثقة، قليل الحديث، قتلته السموم بالأبواء (1) في سنة سبع\n~~وتسعين، وهو مع الخليفة سليمان، فصلى عليه.\n",
+      "normalized_search_text": "قال ابن سعد ثقة قليل الحديث قتلته السموم بالابواء 1 في سنة سبع وتسعين وهو مع الخليفة سليمان فصلي عليه",
+      "source_char_start": 1644863,
+      "source_char_end": 1644977,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 825,
+      "topic_id": 42,
+      "segment_id": 8779,
+      "evidence_text": "حدث عن",
+      "source_char_start": 1644674,
+      "source_char_end": 1644680,
+      "matched_phrase": "حدث عن",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    },
+    {
+      "id": 826,
+      "topic_id": 77,
+      "segment_id": 8781,
+      "evidence_text": "الخليفة",
+      "source_char_start": 1644854,
+      "source_char_end": 1644861,
+      "matched_phrase": "الخليفة",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    },
+    {
+      "id": 827,
+      "topic_id": 77,
+      "segment_id": 8782,
+      "evidence_text": "الخليفة",
+      "source_char_start": 1644950,
+      "source_char_end": 1644957,
+      "matched_phrase": "الخليفة",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": [
+    {
+      "start": 1644624,
+      "end": 1644630,
+      "raw": "(خ، م)"
+    },
+    {
+      "start": 1644642,
+      "end": 1644645,
+      "raw": "(3)"
+    },
+    {
+      "start": 1644918,
+      "end": 1644921,
+      "raw": "(1)"
+    }
+  ]
+}

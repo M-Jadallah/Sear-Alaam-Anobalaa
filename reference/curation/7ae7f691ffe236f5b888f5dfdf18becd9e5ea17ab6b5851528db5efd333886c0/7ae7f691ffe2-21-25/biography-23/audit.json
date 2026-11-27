@@ -1,0 +1,25 @@
+{
+  "authoring_sha256": "35d92f5d347dc4e95e2e522e0dab914095020b1e64b1e433a832447b396609fa",
+  "reviewer": "مدقق مستقل للتراجم ٢٣–٢٥ — Sol 6.2",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "تثبت المقابلة اتصال «ابْنِ عَبْدِ شَمْسِ بْنِ عَبْدِ وُدِّ» بنسب عمرو المتقدم، مع حفظ سطر المصدر وحروفه. بقي «العاص» في موضعيه بضبط المصدر مع تعليل الاحتمال في سجل الكلمات.",
+      "resolved": true
+    },
+    {
+      "note": "تتصل أقوال المجلس والردّ بواقعة الحديبية، وتجمع الفقرة اللاحقة الخلاص والجهاد وخبر الوفاة عبر علامة الصفحة. إشارة الصحيح مثبتة، والقوس الحاوي لاسم الكتاب باقٍ، وذكر الصحيح إحالة إلى كتاب.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true
+  }
+}

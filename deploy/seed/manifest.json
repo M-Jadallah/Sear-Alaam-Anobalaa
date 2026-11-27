@@ -1,8 +1,8 @@
 {
   "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
   "format": "siyar-seed-v1",
-  "database_sha256": "0e6ab65b31319201ccd3bbb8c98fbb88017923e1246730899a7876de0086c9c9",
-  "database_bytes": 276590592,
+  "database_sha256": "2ca69dd7b3ab4439deb5b1bf237c6d70c62ff5af54c07b522bc48219d3c1c6f3",
+  "database_bytes": 319201280,
   "tables": {
     "sources": {
       "rows": 1,
@@ -29,16 +29,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "curation_batches": {
-      "rows": 4,
-      "sha256": "318666c11ebed76e29cf832d9fa0ed1c93b785428359f15f0548a351b2d6f44a"
+      "rows": 10,
+      "sha256": "1526c118c7faf377646911889a3cea9a3c872e26c06d9d659fa65bcbd6ef09ca"
     },
     "curation_batch_members": {
-      "rows": 20,
-      "sha256": "fecc096c4e1a10083c3721f009de42bec91131cf1523c7a4d3783d6e1f33acce"
+      "rows": 50,
+      "sha256": "86593836e67809ab26ef10f0c6580a2135fc45fe3593c6f0cf46829254f4547e"
     },
     "curation_diacritics": {
-      "rows": 20,
-      "sha256": "31a56ad27c331b201dfc7d2e2fb5937a8694248d58b487da5a58e1596490ee4a"
+      "rows": 50,
+      "sha256": "dc530dffb09075cdff3cfd4bf47ec2b13b0188c1e39566a57a17ba73a2625288"
     },
     "reading_revision_batches": {
       "rows": 5,
@@ -49,42 +49,161 @@
       "sha256": "ddf8426766a6b323ef997ad44cb659a2cff984a414e70fac2fbb2b708be1ee7d"
     },
     "pilot_documents": {
-      "rows": 20,
-      "sha256": "66c2a81bb6ac213543c2f9ddc2b6a1b94f8ead8516e7400d1260562c994b9338"
+      "rows": 50,
+      "sha256": "732e22f011115c6b9f7d779b5f820198f3a9a86786ec074b903efa84eab0673f"
     },
     "pilot_evidence": {
-      "rows": 426,
-      "sha256": "87714f98d47ed2ae09a5688bd2fe3352c1175ece7685a749d22c759c3149ab3d"
+      "rows": 1099,
+      "sha256": "06328d6a23e4383274177448e1125ce3ac3c178992ceef4c6718daf80955e3e5"
     },
     "pilot_events": {
       "rows": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "pilot_reading_overlays": {
-      "rows": 20,
-      "sha256": "69e28987ee33051c4a107b91f8e86a1eb82cde0c85eb16ef501b3840e614b3c0"
+      "rows": 50,
+      "sha256": "15cf4eb2db85bc68241ea7931f85a02108d343865a7dbb800fc1d9df59f860ff"
+    }
+  },
+  "table_inventory": {
+    "biographies": {
+      "rows": 5943,
+      "sha256": "4373c314c00dd826a25a6389f3a4faae30a641a65db16819edd626e97d3e8880"
+    },
+    "biography_title_annotations": {
+      "rows": 15,
+      "sha256": "51f5dee3d0fc8d27e8621a254752cabe975eac1959a818d1f73b433977a6c5ff"
+    },
+    "curation_batch_members": {
+      "rows": 50,
+      "sha256": "86593836e67809ab26ef10f0c6580a2135fc45fe3593c6f0cf46829254f4547e"
+    },
+    "curation_batches": {
+      "rows": 10,
+      "sha256": "1526c118c7faf377646911889a3cea9a3c872e26c06d9d659fa65bcbd6ef09ca"
+    },
+    "curation_diacritics": {
+      "rows": 50,
+      "sha256": "dc530dffb09075cdff3cfd4bf47ec2b13b0188c1e39566a57a17ba73a2625288"
+    },
+    "curation_footnote_links": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lexical_index_versions": {
+      "rows": 1,
+      "sha256": "844e4038ed5999677dba42a4e2ecdf77861755ad3e266836906963960bfe1b75"
+    },
+    "mention_candidates": {
+      "rows": 636006,
+      "sha256": "3ff152410317babcbe525b06b6a17b76df22170fc2aca83e16d1d98cefd2c96e"
+    },
+    "page_markers": {
+      "rows": 14045,
+      "sha256": "d1df877a36d60c347160fa9bd9ec3cb48b6c00bf83dbd331196c53220a1462fe"
+    },
+    "people": {
+      "rows": 5933,
+      "sha256": "e8ba562e2de3d6faed1d8e9903864b440b64520eda45e608e73ed270e2c239ad"
+    },
+    "person_aliases": {
+      "rows": 12272,
+      "sha256": "f6fe3dee51789337b099d4b631733b187f3e1beab31fdbf4a2f6ceb77842bb60"
+    },
+    "person_identity_links": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "person_mentions": {
+      "rows": 46642,
+      "sha256": "a355eb2184e742f1cea4bb1a1afd376e3ed237b29ef41bc57e4750fea5b8fa71"
+    },
+    "pilot_coverage": {
+      "rows": 2636,
+      "sha256": "06cfa2e7bd76269d0bbde87baf279fffd3dd4a3bf60912c6096c303d38534908"
+    },
+    "pilot_documents": {
+      "rows": 50,
+      "sha256": "732e22f011115c6b9f7d779b5f820198f3a9a86786ec074b903efa84eab0673f"
+    },
+    "pilot_events": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pilot_evidence": {
+      "rows": 1099,
+      "sha256": "06328d6a23e4383274177448e1125ce3ac3c178992ceef4c6718daf80955e3e5"
+    },
+    "pilot_reading_overlays": {
+      "rows": 50,
+      "sha256": "15cf4eb2db85bc68241ea7931f85a02108d343865a7dbb800fc1d9df59f860ff"
+    },
+    "pilot_topic_aliases": {
+      "rows": 1038,
+      "sha256": "d8406156644f172d918ac9279b589050ba4506904ac97195f277c882fc2195cb"
+    },
+    "reading_revision_batches": {
+      "rows": 5,
+      "sha256": "77f634092d6519cf204516a2b5c74ca34317432918d2b998008780b1b646ee17"
+    },
+    "reading_revision_history": {
+      "rows": 10,
+      "sha256": "ddf8426766a6b323ef997ad44cb659a2cff984a414e70fac2fbb2b708be1ee7d"
+    },
+    "review_log": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "schema_versions": {
+      "rows": 1,
+      "sha256": "6dd8568f54566e405c88af253bdaf9aede50a29001eb0c862411eac2a0bf0107"
+    },
+    "segments": {
+      "rows": 129006,
+      "sha256": "c17e939b1edcf87d79b6827a7100ede994578366813c8701d12ce6115f78b13c"
+    },
+    "source_sections": {
+      "rows": 6290,
+      "sha256": "85e2647d6ba4297f544b88253fa374cd6cd82c3cdbc2e14afb149bd5fc75c6c5"
+    },
+    "sources": {
+      "rows": 1,
+      "sha256": "1028d73a5978b46abec8c1db8537cc2c3ef51c8037edd471228f92be49059f0e"
+    },
+    "topic_hits": {
+      "rows": 19869,
+      "sha256": "2e78562d6bdc1f58b419ddc4f4ae19693d1bcfe520dbe96208ea130935af826d"
+    },
+    "topics": {
+      "rows": 175,
+      "sha256": "523cfaf3b053860a3f82244bb21585436609aceb03e1215a22d167767ba27cd0"
     }
   },
   "parts": [
     {
       "name": "library.sqlite3.gz.part000",
       "size": 20971520,
-      "sha256": "fd11f283217fc7f892c1296b086106776f51ee8f37e94c17080f8575281ea468"
+      "sha256": "c54be10526a5e61c494636674165550d9ba7a6befb29515cd3090b25b2dcacb6"
     },
     {
       "name": "library.sqlite3.gz.part001",
       "size": 20971520,
-      "sha256": "ad9ed5648768af168b62a2c80d5a0ef2ccdb8b3695593ec7babd714ffe20af5b"
+      "sha256": "1994192d206f7abd6f2180748412cc9e8a8415deb1f71ac55adb90154ba6ff46"
     },
     {
       "name": "library.sqlite3.gz.part002",
       "size": 20971520,
-      "sha256": "5b5400546a7d6f7456a202cb768c5620385b7665d00514740f69c3cc40b721b3"
+      "sha256": "41b0fe577ae4e266aa7c33d5f78c0d529701eeb05264b30166da0d85215ff743"
     },
     {
       "name": "library.sqlite3.gz.part003",
-      "size": 13940350,
-      "sha256": "3708d641e965dd8ecd327ebbb6d15ceff500f520685b08df46622351b6dde838"
+      "size": 20971520,
+      "sha256": "09f1297b4da2868f925750bf801b6a2f72e8803d114903febfd89c0c4d962d2a"
+    },
+    {
+      "name": "library.sqlite3.gz.part004",
+      "size": 9192562,
+      "sha256": "36261362a8f144a018e04a7ca892ba6f6250481f3cf04fe8d69003c54feaf4f3"
     }
   ]
 }

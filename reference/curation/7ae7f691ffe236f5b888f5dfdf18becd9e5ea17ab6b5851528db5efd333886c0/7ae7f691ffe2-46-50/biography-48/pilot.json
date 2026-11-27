@@ -1,0 +1,577 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 48,
+  "source_char_start": 1689159,
+  "source_char_end": 1690206,
+  "reviewer": "سرب تحرير الدفعة ٤٦–٥٠",
+  "segments": [
+    {
+      "segment_id": 9411,
+      "assessment": "supported",
+      "note": "يتمم عمود نسب خالد بن سعيد إلى قصي.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "نسب خالد بن سعيد"
+          ],
+          "rationale": "يكمل نسبه إلى عبد شمس بن عبد مناف بن قصي.",
+          "evidence_start": 1689212,
+          "evidence_end": 1689242,
+          "context_start": 1689159,
+          "context_end": 1689256,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9412,
+      "assessment": "supported",
+      "note": "يذكر ثناءه ولقبه وكنيته ونسبته وأنه أحد السابقين الأولين.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو سعيد القرشي الأموي"
+          ],
+          "rationale": "يثبت كنيته «أبو سعيد» ونسبته القرشية الأموية.",
+          "evidence_start": 1689272,
+          "evidence_end": 1689295,
+          "context_start": 1689256,
+          "context_end": 1689319,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السابقين الأولين"
+          ],
+          "rationale": "يصفه بأنه «أحد السابقين الأولين».",
+          "evidence_start": 1689297,
+          "evidence_end": 1689318,
+          "context_start": 1689256,
+          "context_end": 1689319,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الثناء والنقد",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السيد الكبير"
+          ],
+          "rationale": "يوثق نعت الذهبي له بـ«السيد الكبير».",
+          "evidence_start": 1689258,
+          "evidence_end": 1689270,
+          "context_start": 1689256,
+          "context_end": 1689319,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9413,
+      "assessment": "supported",
+      "note": "إسناد رواية ابنته أم خالد بنت خالد عنه؛ يعدّل المرشح السابق ليشمل اسم الراوية كاملة.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "أم خالد بنت خالد"
+          ],
+          "rationale": "يثبت رواية ابنته أم خالد بنت خالد في سياق التعريف بسبقه وهجرته.",
+          "evidence_start": 1689321,
+          "evidence_end": 1689351,
+          "context_start": 1689319,
+          "context_end": 1689448,
+          "relation_type": "description",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 855,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «روي عن»؛ يُعدّل ليشمل إسناد أم خالد بنت خالد كاملًا في سياقه مع المقطع التالي."
+        }
+      ]
+    },
+    {
+      "segment_id": 9414,
+      "assessment": "supported",
+      "note": "شهادة أم خالد بأن أباها كان خامسًا في الإسلام، وهاجر إلى الحبشة وأقام بها بضع عشرة سنة، وولدت هي فيها.",
+      "topics": [
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "خامسا في الإسلام"
+          ],
+          "rationale": "ينقل عن أم خالد أن أباها كان خامسًا في الإسلام.",
+          "evidence_start": 1689354,
+          "evidence_end": 1689378,
+          "context_start": 1689319,
+          "context_end": 1689448,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أرض الحبشة"
+          ],
+          "rationale": "يذكر هجرة خالد بن سعيد إلى أرض الحبشة وإقامته بها بضع عشرة سنة وولادة ابنته أم خالد هناك.",
+          "evidence_start": 1689380,
+          "evidence_end": 1689447,
+          "context_start": 1689319,
+          "context_end": 1689448,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9415,
+      "assessment": "supported",
+      "note": "إسناد رواية إبراهيم بن عقبة عن أم خالد بنت خالد.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "إبراهيم بن عقبة",
+            "أم خالد"
+          ],
+          "rationale": "يورد إسناد إبراهيم بن عقبة عن أم خالد في أولية كتابة البسملة.",
+          "evidence_start": 1689450,
+          "evidence_end": 1689490,
+          "context_start": 1689448,
+          "context_end": 1689540,
+          "relation_type": "description",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9416,
+      "assessment": "supported",
+      "note": "أولية خالد بن سعيد في كتابة «بسم الله الرحمن الرحيم».",
+      "topics": [
+        {
+          "topic": "الكتابة",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "أول من كتب",
+            "بسم الله الرحمن الرحيم"
+          ],
+          "rationale": "ينقل قول أم خالد إن أباها أول من كتب «بسم الله الرحمن الرحيم».",
+          "evidence_start": 1689504,
+          "evidence_end": 1689539,
+          "context_start": 1689448,
+          "context_end": 1689540,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9417,
+      "assessment": "supported",
+      "note": "ولاية خالد بن سعيد على صنعاء في عهد النبي صلى الله عليه وسلم، وإمرته على بعض الجيش في غزو الشام في خلافة أبي بكر.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "استعمله على صنعاء",
+            "أمره على بعض الجيش"
+          ],
+          "rationale": "يذكر تولية النبي صلى الله عليه وسلم إياه على صنعاء، وتأمير أبي بكر له على بعض الجيش بالشام.",
+          "evidence_start": 1689581,
+          "evidence_end": 1689646,
+          "context_start": 1689540,
+          "context_end": 1689647,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "غزو الشام"
+          ],
+          "rationale": "يشير إلى مشاركته أميرًا في غزو الشام في عهد أبي بكر الصديق.",
+          "evidence_start": 1689614,
+          "evidence_end": 1689646,
+          "context_start": 1689540,
+          "context_end": 1689647,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9418,
+      "assessment": "no_clear_topic",
+      "note": "مطلع إسناد موسى بن عقبة عن أشياخه لخبر سلب خالد بن سعيد في المقطعين التاليين ٩٤١٩–٩٤٢٠.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9419,
+      "assessment": "supported",
+      "note": "قتل خالد بن سعيد لمشرك ولبسه سلبه من الديباج أو الحرير بحضرة عمرو.",
+      "topics": [
+        {
+          "topic": "السلب والغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "لبس سلبه",
+            "ديباجا أو حريرا"
+          ],
+          "rationale": "يروي أخذ خالد بن سعيد سلب القتيل المشرك ولبسه إياه ديباجًا أو حريرًا.",
+          "evidence_start": 1689685,
+          "evidence_end": 1689732,
+          "context_start": 1689647,
+          "context_end": 1689831,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9420,
+      "assessment": "supported",
+      "note": "قول عمرو في إقرار خالد على لبس سلب القتيل المشرك ودعوة الناس إلى مثل عمله.",
+      "topics": [
+        {
+          "topic": "السلب والغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "من شاء فليفعل مثل عمل خالد"
+          ],
+          "rationale": "ينقل قول عمرو في تسويغ لبس سلب القتيل في القتال بعد استحقاقه بالبلاء.",
+          "evidence_start": 1689767,
+          "evidence_end": 1689830,
+          "context_start": 1689647,
+          "context_end": 1689831,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9421,
+      "assessment": "supported",
+      "note": "خبر استشهاد خالد بن سعيد وسؤال قاتله بعد أن أسلم.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "استشهد"
+          ],
+          "rationale": "يروي استشهاد خالد بن سعيد في القتال.",
+          "evidence_start": 1689833,
+          "evidence_end": 1689869,
+          "context_start": 1689831,
+          "context_end": 1689951,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9422,
+      "assessment": "supported",
+      "note": "شهادة قاتل خالد بن سعيد بعد إسلامه برؤية نور ساطع له إلى السماء.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "كرامة الشهيد",
+            "نورا له ساطعا"
+          ],
+          "rationale": "يورد شهادة قاتله بعد إسلامه برؤيته نورًا ساطعًا إلى السماء عند مقتل خالد.",
+          "evidence_start": 1689901,
+          "evidence_end": 1689950,
+          "context_start": 1689831,
+          "context_end": 1689951,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9423,
+      "assessment": "supported",
+      "note": "يجمع صفته الخلقية، ومقتله يوم أجنادين، وهجرته إلى المدينة مع جعفر بن أبي طالب زمن خيبر، وتعمير ابنته أم خالد إلى قريب عام تسعين.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "وسيم جميل"
+          ],
+          "rationale": "يصف خلقة خالد بن سعيد بأنه كان وسيمًا جميلًا.",
+          "evidence_start": 1689959,
+          "evidence_end": 1689988,
+          "context_start": 1689951,
+          "context_end": 1690107,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "يوم أجنادين"
+          ],
+          "rationale": "يذكر استشهاد خالد بن سعيد يوم أجنادين.",
+          "evidence_start": 1689990,
+          "evidence_end": 1690005,
+          "context_start": 1689951,
+          "context_end": 1690107,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "زمن خيبر",
+            "جعفر بن أبي طالب"
+          ],
+          "rationale": "يؤرخ هجرة خالد بن سعيد من الحبشة إلى المدينة مع جعفر بن أبي طالب زمن خيبر.",
+          "evidence_start": 1690007,
+          "evidence_end": 1690055,
+          "context_start": 1689951,
+          "context_end": 1690107,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "تأخرت إلى قريب عام تسعين"
+          ],
+          "rationale": "يؤرخ تعمير ابنته أم خالد وامتداد حياتها إلى قريب سنة تسعين، وهو عن ابنته لا عن صاحب الترجمة.",
+          "evidence_start": 1690057,
+          "evidence_end": 1690106,
+          "context_start": 1689951,
+          "context_end": 1690107,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9424,
+      "assessment": "supported",
+      "note": "التعريف بأبيه أبي أحيحة سعيد بن العاص وأنه كان من كبراء الجاهلية ومات مشركًا قبل غزوة بدر.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو أحيحة",
+            "قبل غزوة بدر"
+          ],
+          "rationale": "يذكر حال أبيه أبي أحيحة وموته مشركًا قبل غزوة بدر؛ والخبر عن الأب المذكور.",
+          "evidence_start": 1690109,
+          "evidence_end": 1690171,
+          "context_start": 1690107,
+          "context_end": 1690172,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9425,
+      "assessment": "no_clear_topic",
+      "note": "عبارة مبتورة في ختام الترجمة عند علامة الصفحة PageV01P260 («وله عدة أولاد منهم:») دون سرد الأسماء.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1689319,
+        "label": "سَبْقُهُ وَهِجْرَتُهُ وَوِلَايَتُهُ"
+      },
+      {
+        "at": 1689647,
+        "label": "مَشَاهِدُهُ وَاسْتِشْهَادُهُ وَنَسَبُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1689354,
+        "end": 1689447
+      },
+      {
+        "start": 1689493,
+        "end": 1689539
+      },
+      {
+        "start": 1689773,
+        "end": 1689830
+      },
+      {
+        "start": 1689901,
+        "end": 1689950
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1689297,
+        "end": 1689317
+      },
+      {
+        "start": 1689504,
+        "end": 1689538
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1689362,
+        "end": 1689378
+      },
+      {
+        "start": 1689412,
+        "end": 1689426
+      },
+      {
+        "start": 1689581,
+        "end": 1689598
+      },
+      {
+        "start": 1689708,
+        "end": 1689716
+      },
+      {
+        "start": 1689994,
+        "end": 1690005
+      }
+    ],
+    "names": [
+      {
+        "start": 1689170,
+        "end": 1689206
+      },
+      {
+        "start": 1689216,
+        "end": 1689242
+      },
+      {
+        "start": 1689272,
+        "end": 1689295
+      },
+      {
+        "start": 1689328,
+        "end": 1689344
+      },
+      {
+        "start": 1689456,
+        "end": 1689471
+      },
+      {
+        "start": 1689476,
+        "end": 1689483
+      },
+      {
+        "start": 1689550,
+        "end": 1689559
+      },
+      {
+        "start": 1689604,
+        "end": 1689611
+      },
+      {
+        "start": 1689653,
+        "end": 1689665
+      },
+      {
+        "start": 1689688,
+        "end": 1689693
+      },
+      {
+        "start": 1689759,
+        "end": 1689763
+      },
+      {
+        "start": 1689810,
+        "end": 1689814
+      },
+      {
+        "start": 1689842,
+        "end": 1689847
+      },
+      {
+        "start": 1689963,
+        "end": 1689975
+      },
+      {
+        "start": 1690016,
+        "end": 1690034
+      },
+      {
+        "start": 1690119,
+        "end": 1690128
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1689442,
+        "end": 1689445
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية الرقمية المثبتة (1) إلى الملحق. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

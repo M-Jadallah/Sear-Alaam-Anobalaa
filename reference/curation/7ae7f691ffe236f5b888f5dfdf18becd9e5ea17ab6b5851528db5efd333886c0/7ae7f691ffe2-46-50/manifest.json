@@ -1,0 +1,61 @@
+{
+  "version": "curation-batch-v2",
+  "batch_id": "7ae7f691ffe2-46-50",
+  "source_id": 1,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "start_ordinal": 46,
+  "end_ordinal": 50,
+  "curator": "سرب تحرير الدفعة ٤٦–٥٠",
+  "biographies": [
+    {
+      "id": 46,
+      "source_ordinal": 46,
+      "heading": "46 - ربيعة بن الحارث بن عبد المطلب بن هاشم الهاشمي *",
+      "source_char_start": 1687340,
+      "source_char_end": 1688757,
+      "status": "pending",
+      "directory": "biography-46",
+      "baseline_sha256": "47ea76df6a01d4f968b8eacddba12ab42869ecb05b7a69d116b6b46e4b1c85f2"
+    },
+    {
+      "id": 47,
+      "source_ordinal": 47,
+      "heading": "47 - عبد الله بن الحارث بن عبد المطلب الهاشمي *",
+      "source_char_start": 1688757,
+      "source_char_end": 1689159,
+      "status": "pending",
+      "directory": "biography-47",
+      "baseline_sha256": "05610225f7e6ee47c4c26704b358e12bac70221f3a1edd5859c3eafe96870a57"
+    },
+    {
+      "id": 48,
+      "source_ordinal": 48,
+      "heading": "48 - خالد بن سعيد بن العاص بن أمية الأموي **",
+      "source_char_start": 1689159,
+      "source_char_end": 1690206,
+      "status": "pending",
+      "directory": "biography-48",
+      "baseline_sha256": "afea9206e797c333c49b9d0d97454d356812ed7f0bd6f31541f798c095bcaf81"
+    },
+    {
+      "id": 49,
+      "source_ordinal": 49,
+      "heading": "49 - أبان بن سعيد الأموي *",
+      "source_char_start": 1690206,
+      "source_char_end": 1690830,
+      "status": "pending",
+      "directory": "biography-49",
+      "baseline_sha256": "4657b1cd8339f1b876e784d0fbf72632d34ac76b63892c2e2758ce18c6005400"
+    },
+    {
+      "id": 50,
+      "source_ordinal": 50,
+      "heading": "50 - عمرو بن سعيد بن العاص الأموي **",
+      "source_char_start": 1690830,
+      "source_char_end": 1691318,
+      "status": "pending",
+      "directory": "biography-50",
+      "baseline_sha256": "d3e1d873fcf1ed49437c5e68d770dad77d093d4838a70b63754fe6c30150ff4c"
+    }
+  ]
+}

@@ -94,6 +94,19 @@ test('Formatted reader is default, hides only known technical markers, and raw p
   expect(errors).toEqual([]);
 });
 
+test('Searching raw OpenITI markers opens the exact marker occurrence in the reader', async ({ page }) => {
+  await page.goto('/search');
+  await page.getByLabel('نطاق البحث').selectOption('pages');
+  await page.getByLabel('عبارة البحث').fill('PageV01P001');
+  await page.getByRole('button', { name: 'بحث', exact: true }).click();
+  await page.getByRole('link', { name: /PageV01P001/ }).click();
+  await expect(page).toHaveURL(/\/reader\/1\?start=\d+&end=\d+$/);
+  const marker = page.locator('.reader-content mark').getByRole('button', { name: 'إحالة PageV01P001' });
+  await expect(marker).toBeVisible();
+  await marker.click();
+  await expect(page.locator('.page-popover')).toContainText('غير محققة طباعيًا');
+});
+
 test('Formatted highlight after emoji maps to exact source and both copy actions use their advertised form', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   const original = await (await fetch(`${isolatedUrl}/api/biographies/1`)).json();
@@ -111,7 +124,7 @@ test('Formatted highlight after emoji maps to exact source and both copy actions
   expect(cleanCopy).toContain(`النطاق [${original.source_char_start}, ${original.source_char_end})`);
   expect(cleanCopy).not.toContain('ms1234');
   await page.getByRole('button', { name: 'نسخ الأصل الحرفي', exact: true }).click();
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(original.full_text);
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe(original.full_text);
   await page.getByRole('group', { name: 'وضع القراءة' }).getByRole('button', { name: 'النص الأصلي', exact: true }).click();
   expect(await page.getByTestId('original-text').locator('mark').textContent()).toBe('الإِخْلَاصُ');
 });
@@ -156,6 +169,46 @@ test('Description requires explicit meaning selection and execution before any s
   await page.getByRole('group', { name: 'وضع القراءة' }).getByRole('button', { name: 'النص الأصلي', exact: true }).click();
   expect(await page.getByTestId('original-text').locator('mark').textContent()).toBe(first.text_original);
   expect(errors).toEqual([]);
+});
+
+test('Lexical preview appears before hybrid results and remains available when inference fails', async ({ page }) => {
+  await page.route('**/api/semantic/status', route => route.fulfill({ json: { ready: true, status: 'ready' } }));
+  const row = { id: 1, biography_id: 1, source_id: 1, source_char_start: 0, source_char_end: 9, review_status: 'candidate' };
+  await page.route('**/api/search/lexical-preview', route => route.fulfill({ json: {
+    mode: 'lexical_only', total: 1, page: 1, page_size: 10,
+    items: [{ ...row, heading: 'شاهد لفظي مصطنع', text_original: 'شاهد أولي' }],
+  } }));
+  let release = () => {};
+  let fail = false;
+  await page.route('**/api/search/smart', async route => {
+    await new Promise<void>(resolve => { release = resolve; });
+    if (fail) {
+      await route.fulfill({ status: 503, json: { detail: 'تعذر الاستدلال في العينة' } });
+      return;
+    }
+    await route.fulfill({ json: {
+      mode: 'hybrid', total: 1, page: 1, page_size: 10,
+      items: [{ ...row, heading: 'شاهد هجين مصطنع', text_original: 'شاهد نهائي' }],
+    } });
+  });
+  await page.goto('/search?kind=description');
+  await expect(page.getByText('الفهرس الدلالي المحلي جاهز')).toBeVisible();
+  await page.getByRole('textbox', { name: 'صف ما تبحث عنه' }).fill('الإخلاص');
+  await page.getByRole('button', { name: 'اقترح المعاني', exact: true }).click();
+  await page.getByRole('button', { name: 'اختيار هذا المعنى', exact: true }).first().click();
+  const submit = page.getByRole('button', { name: 'ابحث بهذا المعنى', exact: true });
+  await submit.click();
+  await expect(page.getByText('نتائج لفظية أولية', { exact: true })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'شاهد لفظي مصطنع', exact: true })).toBeVisible();
+  release();
+  await expect(page.getByRole('link', { name: 'شاهد هجين مصطنع', exact: true })).toBeVisible();
+  await expect(page.getByText('نتائج لفظية أولية', { exact: true })).toHaveCount(0);
+  fail = true;
+  await submit.click();
+  await expect(page.getByRole('link', { name: 'شاهد لفظي مصطنع', exact: true })).toBeVisible();
+  release();
+  await expect(page.getByText('تعذر إكمال البحث الدلالي.', { exact: false })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'شاهد لفظي مصطنع', exact: true })).toBeVisible();
 });
 
 test('Formatted and smart surfaces fit mobile without horizontal overflow', async ({ page }) => {

@@ -48,6 +48,15 @@ def test_real_api_shape_has_independent_original_runs_and_shaped_copy(library):
     assert all(row["vocalization_valid"] for row in preserved["presentations"])
 
 
+def test_curation_audit_accepts_baseline_before_identity_links_migration(library):
+    published = publish_vocalized(library)
+    with closing(connect(published["backup"])) as db, db:
+        db.execute("DROP TABLE person_identity_links")
+    preserved = audit(library["db"], published["backup"], [6, 7], library["source"])
+    assert preserved["passed"]
+    assert preserved["canonical_tables"]["person_identity_links"]["after"]["rows"] == 0
+
+
 def test_stale_corrupt_and_failed_reading_never_apply_editorial_marks(library):
     published = publish_vocalized(library)
     original = presentation(library["db"], 6)

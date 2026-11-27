@@ -1,0 +1,28 @@
+{
+  "authoring_sha256": "09cdd8ed82924fe223839c0e460b6152105b6ccc6f90c7a7cfaeed86c3c089fa",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "عُثر في المراجعة الأولى على اقتطاع «لنبي» [1658360, 1658364) داخل «للنبي» في `presentation.names` وعلى زيادة لفظ «القائد» في ملاحظة المقطع 8986 غير المصرح به في الأصل («فنفله أباه»)؛ أصلح المؤلف الموضعين والتحقت المراجعة بصحة السلاسل والعبارات بعد التعديل.",
+      "resolved": true
+    },
+    {
+      "note": "قوبلت المقاطع الثمانية عشر وعشر مجموعات الفقرات والمئتان والعشرون كلمة لترجمة عقيل بن أبي طالب: ضُبطت الأفعال المبنية للمجهول («أُخْرِجَ»، «أُسِرَ»، «رُوِيَ»، «قُتِلَ»، «يُسْمَعْ») و«بِخَيْبَرَ» و«يُقِلُّ الْغَرْبَ» وأواخر الوصل، ونُقلت الإشارات الثماني دون مساس بقوسي الحديث عند (4)، وعُدّل المرشح 841 في الكنية.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

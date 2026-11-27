@@ -8,8 +8,10 @@ import re
 import time
 
 from .db import DEFAULT_DB, DEFAULT_SOURCE, DEFAULT_DICTIONARY, connect, initialize
+from .lexical_search import index_source
 from .normalization import normalize_arabic, normalize_with_map
 from .parser import parse_source, paragraph_ranges
+from .person_names import aliases_from_name, name_lookup, name_token
 
 SOURCE_URL = "https://github.com/OpenITI/0750AH/blob/master/data/0748Dhahabi/0748Dhahabi.SiyarAclamNubala/0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1.mARkdown"
 PARSER_VERSION = "openiti-conservative-1"
@@ -20,13 +22,6 @@ def canonical_from_heading(title):
     cleaned = re.sub(r"\bms\d+\b", "", title)
     cleaned = re.sub(r"^[\s*]*\d+[\s*]*(?:[-–—][\s*]*)?", "", cleaned)
     return cleaned.strip(" *\t\r\n")
-
-
-def aliases_from_name(name):
-    aliases = {name}
-    for match in re.finditer(r"[\u0621-\u064a]+ بن [\u0621-\u064a]+(?: بن [\u0621-\u064a]+){0,3}", name):
-        aliases.add(match.group())
-    return [alias for alias in aliases if len(normalize_arabic(alias).split()) >= 2]
 
 
 def _trie_add(trie, phrase, person_id):
@@ -43,7 +38,7 @@ def _mention_matches(trie, normalized):
         node = trie
         for next_index in range(index, min(index + 18, len(tokens))):
             next_token = tokens[next_index]
-            node = node.get(next_token.group())
+            node = node.get(name_token(next_token.group()))
             if node is None:
                 break
             if "_ids" in node:
@@ -105,7 +100,7 @@ def import_book(source_path=DEFAULT_SOURCE, db_path=DEFAULT_DB, dictionary_path=
                     for alias in aliases_from_name(name):
                         normalized = normalize_arabic(alias)
                         db.execute("INSERT OR IGNORE INTO person_aliases(person_id,alias,normalized_alias,evidence_biography_id) VALUES (?,?,?,?)", (person_id, alias, normalized, biography_id))
-                        _trie_add(trie, normalized, person_id)
+                        _trie_add(trie, name_lookup(alias), person_id)
             section_rows.append((section, section_id, biography_id, person_id))
         topics = []
         for topic in db.execute("SELECT id,name,search_terms_csv FROM topics WHERE parent_id IS NOT NULL"):
@@ -145,6 +140,7 @@ def import_book(source_path=DEFAULT_SOURCE, db_path=DEFAULT_DB, dictionary_path=
                             (source_id, biography_id, section_id, segment_id, literal, literal, mention_start, mention_end, alias)).lastrowid
                     db.executemany("INSERT INTO mention_candidates(mention_id,person_id) VALUES (?,?)", [(mention_id, pid) for pid in candidates])
                     mention_count += 1
+        index_source(db, source_id)
         return {"source_id": source_id, "sha256": sha, "unchanged": False, "biographies": biography_count,
                 "sections": len(parsed.sections), "segments": segment_count, "topic_hits": hit_count, "mentions": mention_count,
                 "page_markers": len(parsed.pages), "source_chars": len(text), "covered_chars": sum(s.end-s.start for s in parsed.sections),

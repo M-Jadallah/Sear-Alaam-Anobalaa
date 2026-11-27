@@ -1,0 +1,270 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 30,
+  "source_char_start": 1644564,
+  "source_char_end": 1644977,
+  "reviewer": "سرب تحرير الدفعة ٢٦–٣٠",
+  "segments": [
+    {
+      "segment_id": 8778,
+      "assessment": "supported",
+      "note": "يعرّف بكنيته «أبو يحيى» ونسبه الهاشمي وأخويه إسحاق ومحمد، وفيه إشارة الحاشية (3).",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو يحيى",
+            "الهاشمي"
+          ],
+          "rationale": "يثبت كنيته «أبو يحيى» ونسبته الهاشمية وأخوته لإسحاق ومحمد.",
+          "evidence_start": 1644633,
+          "evidence_end": 1644671,
+          "context_start": 1644631,
+          "context_end": 1644672,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8779,
+      "assessment": "supported",
+      "note": "يسرد شيوخه الأربعة الذين حدث عنهم: أبيه وابن عباس وعبد الله بن خباب بن الأرت وعبد الله بن شداد.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "الشيوخ",
+            "حدث عن"
+          ],
+          "rationale": "يسرد شيوخه الذين روى عنهم الحديث، بدل اقتصار المرشح السابق على لفظ «حدث عن».",
+          "evidence_start": 1644674,
+          "evidence_end": 1644747,
+          "context_start": 1644672,
+          "context_end": 1644760,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 825,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على «حدث عن» المفردة؛ يُعدّل ليشمل عبارة الشيوخ كاملة في المقطع."
+        }
+      ]
+    },
+    {
+      "segment_id": 8780,
+      "assessment": "supported",
+      "note": "يسرد الرواة الذين حدثوا عنه: أخوه عون والزهري وعاصم بن عبيد الله وعبد الحميد الخطابي.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "حدث عنه",
+            "الرواية والسماع"
+          ],
+          "rationale": "يعدد التلاميذ والرواة الذين رووا عن عبد الله بن عبد الله بن الحارث.",
+          "evidence_start": 1644762,
+          "evidence_end": 1644830,
+          "context_start": 1644760,
+          "context_end": 1644831,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8781,
+      "assessment": "supported",
+      "note": "يفيد أنه كان من صحابة الخليفة سليمان بن عبد الملك، وهو موضع صريح في صلته ببلاط الخلافة.",
+      "topics": [
+        {
+          "topic": "الخلافة والسياسة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "صحابة سليمان الخليفة"
+          ],
+          "rationale": "يبيّن انتماءه إلى صحابة الخليفة سليمان بن عبد الملك وملازمته له، لا مجرد ورود لفظ «الخليفة».",
+          "evidence_start": 1644833,
+          "evidence_end": 1644862,
+          "context_start": 1644831,
+          "context_end": 1644863,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 826,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الخليفة»؛ يُعدّل ليشمل العبارة الكاملة «وكان من صحابة سليمان الخليفة.» الدالة على صحبته للخليفة سليمان."
+        }
+      ]
+    },
+    {
+      "segment_id": 8782,
+      "assessment": "supported",
+      "note": "ينقل عن ابن سعد تعديله («ثقة، قليل الحديث») ثم خبر وفاته بالأبواء سنة 97 هـ؛ وذكر الخليفة سليمان هنا ظرفي لوفاته والصلاة عليه.",
+      "topics": [
+        {
+          "topic": "الجرح والتعديل",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ثقة، قليل الحديث"
+          ],
+          "rationale": "ينقل قول ابن سعد في توثيق صاحب الترجمة وبيان قلة حديثه.",
+          "evidence_start": 1644865,
+          "evidence_end": 1644894,
+          "context_start": 1644863,
+          "context_end": 1644977,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الأبواء",
+            "سنة سبع وتسعين"
+          ],
+          "rationale": "يؤرخ وفاته بالأبواء في سنة سبع وتسعين وصلاة الخليفة سليمان عليه.",
+          "evidence_start": 1644896,
+          "evidence_end": 1644976,
+          "context_start": 1644863,
+          "context_end": 1644977,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 827,
+          "decision": "exclude",
+          "reason": "ذكر «الخليفة» في جملة «وهو مع الخليفة سليمان، فصلى عليه» مجرد سياق ظرفي لمكان الوفاة بالأبواء وصلاة الجنازة عليه، وليس موضوعًا في الخلافة والسياسة."
+        }
+      ]
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1644672,
+        "label": "شُيُوخُهُ وَتَلَامِيذُهُ"
+      },
+      {
+        "at": 1644831,
+        "label": "صُحْبَتُهُ لِسُلَيْمَانَ وَتَوْثِيقُهُ وَوَفَاتُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1644878,
+        "end": 1644976
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1644878,
+        "end": 1644894
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1644878,
+        "end": 1644894
+      },
+      {
+        "start": 1644909,
+        "end": 1644917
+      },
+      {
+        "start": 1644925,
+        "end": 1644941
+      }
+    ],
+    "names": [
+      {
+        "start": 1644575,
+        "end": 1644621
+      },
+      {
+        "start": 1644633,
+        "end": 1644641
+      },
+      {
+        "start": 1644659,
+        "end": 1644664
+      },
+      {
+        "start": 1644666,
+        "end": 1644670
+      },
+      {
+        "start": 1644689,
+        "end": 1644697
+      },
+      {
+        "start": 1644700,
+        "end": 1644725
+      },
+      {
+        "start": 1644728,
+        "end": 1644746
+      },
+      {
+        "start": 1644776,
+        "end": 1644779
+      },
+      {
+        "start": 1644782,
+        "end": 1644788
+      },
+      {
+        "start": 1644791,
+        "end": 1644808
+      },
+      {
+        "start": 1644811,
+        "end": 1644829
+      },
+      {
+        "start": 1644847,
+        "end": 1644853
+      },
+      {
+        "start": 1644869,
+        "end": 1644876
+      },
+      {
+        "start": 1644958,
+        "end": 1644964
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1644642,
+        "end": 1644645
+      },
+      {
+        "start": 1644918,
+        "end": 1644921
+      }
+    ],
+    "footnote_notice": "نُقلت إشارتا الحواشي الرقميتان المثبتتان بالقرائن النصية إلى الملحق، وأُبقي رمز التخريج (خ، م) ظاهرًا في العنوان. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

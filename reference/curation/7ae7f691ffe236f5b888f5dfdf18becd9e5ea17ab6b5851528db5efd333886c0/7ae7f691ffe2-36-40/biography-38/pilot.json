@@ -1,0 +1,367 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 38,
+  "source_char_start": 1675679,
+  "source_char_end": 1676569,
+  "reviewer": "سرب تحرير الدفعة ٣٦–٤٠",
+  "segments": [
+    {
+      "segment_id": 9243,
+      "assessment": "supported",
+      "note": "يكمل نسب كلثوم بن الهدم الأوسي العوفي ويذكر شيخوخته ونزول النبي صلى الله عليه وسلم عليه بقباء أول قدومه المدينة.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الأوسي",
+            "العوفي",
+            "نسب كلثوم"
+          ],
+          "rationale": "يسرد بقية عمود نسبه إلى الأوس وينسبه الأنصاري العوفي.",
+          "evidence_start": 1675753,
+          "evidence_end": 1675837,
+          "context_start": 1675740,
+          "context_end": 1675933,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "مقدم النبي المدينة",
+            "قباء"
+          ],
+          "rationale": "يثبت نزول النبي صلى الله عليه وسلم عليه بقباء أول قدومه المدينة مهاجرًا.",
+          "evidence_start": 1675852,
+          "evidence_end": 1675918,
+          "context_start": 1675740,
+          "context_end": 1675933,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شيخ الأنصار",
+            "نزول النبي عليه"
+          ],
+          "rationale": "ينعته بشيخ الأنصار وبمن نزل عليه النبي صلى الله عليه وسلم أول قدومه المدينة.",
+          "evidence_start": 1675839,
+          "evidence_end": 1675918,
+          "context_start": 1675740,
+          "context_end": 1675933,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9244,
+      "assessment": "no_clear_topic",
+      "note": "الإسناد الأول لرواية صاحب الطبقات المنتهي برمز التحويل (ح)، ويتصل بالسند الثاني فالمتن التالي ولا يستقل بموضوع.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9245,
+      "assessment": "no_clear_topic",
+      "note": "الإسناد الثاني المعطوف بالتحويل المنتهي بقوله «قالا:»، ويكتمل سياقه بالمتن اللاحق.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9246,
+      "assessment": "supported",
+      "note": "متن رواية ابن سعد: شرف كلثوم وسنه، وإسلامه قبل الهجرة، ونزول النبي صلى الله عليه وسلم عليه عند قدومه.",
+      "topics": [
+        {
+          "topic": "الثناء والنقد",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "رجلا شريفا",
+            "مسنا"
+          ],
+          "rationale": "يصف كلثوم بن الهدم بالشرف وتقدم السن في قومه.",
+          "evidence_start": 1676181,
+          "evidence_end": 1676221,
+          "context_start": 1675933,
+          "context_end": 1676296,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أسلم قبل مقدم النبي"
+          ],
+          "rationale": "يثبت إسلامه المتقدم بالمدينة قبل مقدم النبي صلى الله عليه وسلم.",
+          "evidence_start": 1676223,
+          "evidence_end": 1676273,
+          "context_start": 1675933,
+          "context_end": 1676296,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هاجر",
+            "نزل عليه"
+          ],
+          "rationale": "يذكر نزول النبي صلى الله عليه وسلم عليه لما هاجر إلى المدينة.",
+          "evidence_start": 1676275,
+          "evidence_end": 1676294,
+          "context_start": 1675933,
+          "context_end": 1676296,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9247,
+      "assessment": "no_clear_topic",
+      "note": "يذكر حديث النبي صلى الله عليه وسلم في منزل سعد بن خيثمة المسمى بمنزل العزاب، مع إشارة الحاشية (2)؛ معلومة سياقية للخبر السابق واللاحق.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9248,
+      "assessment": "no_clear_topic",
+      "note": "جملة انتقالية تسند التعقيب الآتي إلى الواقدي «فلذلك قال الواقدي:».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9249,
+      "assessment": "supported",
+      "note": "قول آخر أورده الواقدي بصيغة التمريض «قيل» في نزول النبي على سعد بن خيثمة ونزول جماعة من المهاجرين على كلثوم بن الهدم.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "نزل على كلثوم جماعة من المهاجرين"
+          ],
+          "rationale": "ينقل اختلاف الرواية في محل نزول النبي صلى الله عليه وسلم ونزول جماعة من المهاجرين على كلثوم بن الهدم.",
+          "evidence_start": 1676402,
+          "evidence_end": 1676495,
+          "context_start": 1676374,
+          "context_end": 1676497,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9250,
+      "assessment": "supported",
+      "note": "يؤرخ وفاته قبل غزوة بدر ويصفه بالصلاح مع إشارة الحاشية (1).",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "توفي قبل بدر"
+          ],
+          "rationale": "يحدد زمن وفاته بكونها قبل غزوة بدر بعد مقدم النبي صلى الله عليه وسلم.",
+          "evidence_start": 1676513,
+          "evidence_end": 1676545,
+          "context_start": 1676374,
+          "context_end": 1676569,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الثناء والنقد",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "رجلا صالحا"
+          ],
+          "rationale": "يختم الترجمة بالثناء على صلاحه.",
+          "evidence_start": 1676547,
+          "evidence_end": 1676562,
+          "context_start": 1676497,
+          "context_end": 1676569,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1675933,
+        "label": "رِوَايَةُ ابْنِ سَعْدٍ فِي إِسْلَامِهِ وَمَنْزِلِهِ"
+      },
+      {
+        "at": 1676374,
+        "label": "قَوْلُ الْوَاقِدِيِّ وَوَفَاةُ كُلْثُومٍ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1676181,
+        "end": 1676295
+      },
+      {
+        "start": 1676402,
+        "end": 1676496
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1675852,
+        "end": 1675918
+      },
+      {
+        "start": 1676223,
+        "end": 1676294
+      },
+      {
+        "start": 1676513,
+        "end": 1676545
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1675839,
+        "end": 1675850
+      },
+      {
+        "start": 1675913,
+        "end": 1675918
+      },
+      {
+        "start": 1676342,
+        "end": 1676353
+      },
+      {
+        "start": 1676477,
+        "end": 1676495
+      },
+      {
+        "start": 1676513,
+        "end": 1676517
+      },
+      {
+        "start": 1676538,
+        "end": 1676545
+      }
+    ],
+    "names": [
+      {
+        "start": 1675690,
+        "end": 1675737
+      },
+      {
+        "start": 1675753,
+        "end": 1675818
+      },
+      {
+        "start": 1675865,
+        "end": 1675870
+      },
+      {
+        "start": 1675963,
+        "end": 1675974
+      },
+      {
+        "start": 1675982,
+        "end": 1675995
+      },
+      {
+        "start": 1676000,
+        "end": 1676028
+      },
+      {
+        "start": 1676033,
+        "end": 1676060
+      },
+      {
+        "start": 1676069,
+        "end": 1676073
+      },
+      {
+        "start": 1676093,
+        "end": 1676104
+      },
+      {
+        "start": 1676112,
+        "end": 1676124
+      },
+      {
+        "start": 1676129,
+        "end": 1676142
+      },
+      {
+        "start": 1676147,
+        "end": 1676158
+      },
+      {
+        "start": 1676163,
+        "end": 1676171
+      },
+      {
+        "start": 1676185,
+        "end": 1676199
+      },
+      {
+        "start": 1676237,
+        "end": 1676242
+      },
+      {
+        "start": 1676317,
+        "end": 1676329
+      },
+      {
+        "start": 1676386,
+        "end": 1676393
+      },
+      {
+        "start": 1676406,
+        "end": 1676411
+      },
+      {
+        "start": 1676437,
+        "end": 1676449
+      },
+      {
+        "start": 1676460,
+        "end": 1676476
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1676354,
+        "end": 1676357
+      },
+      {
+        "start": 1676563,
+        "end": 1676566
+      }
+    ],
+    "footnote_notice": "نُقلت إشارتا الحواشي الرقميتان المثبتتان بالقرائن النصية إلى الملحق، وأُبقي اسم الكتاب (الطبقات) ورمز تحويل الإسناد (ح) ظاهرين في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

@@ -45,8 +45,9 @@ async function mock(page: Page, status: 'ready' | 'partial' | 'stale' | 'invalid
     let json: unknown = { items: [], total: 0, page: 1, page_size: 10 };
     if (url.pathname === '/api/stats') json = { sources: 1, biographies: 1, people: 1, topics: 0, categories: 0, source: { is_synthetic: true } };
     else if (url.pathname === '/api/biographies/88') json = { id: 88, heading: 'شَخصية مصطنعة 🧪', full_text: raw, source_id: 1, source_char_start: offset, source_char_end: end, extraction_status: 'candidate' };
-    else if (url.pathname.endsWith('/presentation')) json = { ...base, diacritics: status === 'absent' ? undefined : { ...base.diacritics, status } };
-    else if (url.pathname.endsWith('/reading-view')) json = view;
+    else if (url.pathname.endsWith('/reading-view')) json = url.searchParams.get('mode') === 'raw'
+      ? { text_original: raw, source_char_start: offset, source_char_end: end }
+      : { presentation: { ...base, diacritics: status === 'absent' ? undefined : { ...base.diacritics, status } } };
     else if (url.pathname.endsWith('/topics')) json = { pilot: false, items: [] };
     await route.fulfill({ json });
   });
@@ -56,10 +57,10 @@ test('Added marks preserve ordered-list items and poetry boundaries without chan
   await mock(page);
   const listRange = span('قال: حَسنٌ ونَص (1).');
   const verseRange = span('يروى عن عَلَم.');
-  await page.route('**/api/biographies/88/presentation', route => route.fulfill({ json: {
+  await page.route('**/api/biographies/88/reading-view?window=true&mode=formatted*', route => route.fulfill({ json: { presentation: {
     ...base,
     annotations: { ...base.annotations, lists: [{ ...listRange, ordered: true, items: [listRange] }], poetry: [verseRange] },
-  } }));
+  } } }));
   await page.goto('/reader/88');
   const reader = page.getByTestId('pilot-reader');
   await expect(reader.locator('ol.pilot-list')).toHaveCount(1);
@@ -112,7 +113,7 @@ test('Formatted copy follows the toggle and includes the source appendix; raw co
   const unvocalized = (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n');
   expect(unvocalized).toContain(plain); expect(unvocalized).not.toContain(notice);
   await page.getByRole('button', { name: 'نسخ الأصل الحرفي', exact: true }).click();
-  expect((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(raw.replace(/\r\n/g, '\n'));
+  await expect.poll(async () => (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(raw.replace(/\r\n/g, '\n'));
   await page.getByRole('button', { name: 'النص الأصلي', exact: true }).click();
   expect(await page.getByTestId('original-text').textContent()).toBe(raw);
 });

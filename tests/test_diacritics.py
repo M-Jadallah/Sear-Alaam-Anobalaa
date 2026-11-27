@@ -27,6 +27,26 @@ def validate(bio, doc):
     return validate_document(doc, bio, {}, "source-sha", "مراجع مصطنع")
 
 
+def test_new_drafts_cannot_skip_arabic_words_under_the_book_code_exception():
+    raw = "### $ عَلَمٌ (خ، ق)\n# (خ) كِتَابٌ\n"
+    bio = {"id": 8, "full_text": raw, "source_char_start": OFFSET, "source_char_end": OFFSET + len(raw)}
+    doc = export_document(bio, "source-sha", "مراجع مصطنع")
+    for word in doc["words"]:
+        literal = raw[word["start"] - OFFSET:word["end"] - OFFSET]
+        word["status"] = "not_applicable" if literal in ("خ", "ق") else "complete"
+        if word["status"] == "not_applicable":
+            word["reason"] = "مُوسوم رمزًا لغرض الاختبار."
+    with pytest.raises(ValueError, match="يلزم ضبط الكلمة العربية"):
+        validate(bio, doc)
+    assert validate_document(doc, bio, {}, "source-sha", "مراجع مصطنع", legacy=True)["not_applicable"] == 3
+    body_code = doc["words"][3]
+    body_code.update(status="uncertain", reason="مثال مصطنع لالتباس حرف داخل المتن.")
+    assert validate(bio, doc)["not_applicable"] == 2
+    doc["words"][-1].update(status="not_applicable", reason="محاولة تجاوز قاعدة الكلمات.")
+    with pytest.raises(ValueError, match="يلزم ضبط الكلمة العربية"):
+        validate(bio, doc)
+
+
 def test_roundtrip_preserves_original_diacritics_unicode_crlf_and_technical_markers():
     bio, doc = fixture()
     shaped = apply_insertions(RAW, doc["insertions"], OFFSET)
@@ -122,9 +142,32 @@ def test_copy_formatter_preserves_offset_slices_and_literal_appendix_contexts():
 
 
 def test_editorial_headings_are_checked_word_by_word():
-    validate_editorial_headings([{"label": "خَبَرُ الرِّوَايَةِ"}])
-    with pytest.raises(ValueError, match="عنوان تنظيمي"):
-        validate_editorial_headings([{"label": "خَبَرُ الرواية"}])
+    validate_editorial_headings([
+        {"label": "خَبَرُ الرِّوَايَةِ"},
+        {"label": "أَبُو جَنْدَلٍ يَوْمَ الْحُدَيْبِيَةِ"},
+        {"label": "مِنْ أَخْبَارِ عَبْدِ اللَّهِ"},
+        {"label": "عِبَادَتُهُ وَخُرُوجُهُ إِلَى الشَّامِ"},
+    ])
+    for bad in (
+        "خَبَرُ الرواية",
+        "بِدايَة خَبر طَويل",
+        "أَخبارُ الرَّجل",
+        "الْخِلاف فِي وَفاتِه",
+    ):
+        with pytest.raises(ValueError, match="عنوان تنظيمي"):
+            validate_editorial_headings([{"label": bad}])
+
+
+def test_published_curation_headings_pass_strict_diacritics_check():
+    from pathlib import Path
+    import json
+
+    root = Path(__file__).resolve().parents[1] / "reference" / "curation"
+    for path in sorted(root.glob("*/*/biography-*/pilot.json")):
+        if "-6-10" in str(path):
+            continue
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        validate_editorial_headings(doc["presentation"]["headings"])
 
 
 def test_a_fully_unvocalized_word_cannot_be_declared_complete():

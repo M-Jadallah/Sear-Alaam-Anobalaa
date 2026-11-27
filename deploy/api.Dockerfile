@@ -1,5 +1,4 @@
 FROM python:3.12-slim-bookworm
-LABEL org.opencontainers.image.source="https://github.com/M-Jadallah/Sear-Alaam-Anobalaa"
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 SIYAR_MODE=production SIYAR_MODEL_PROFILE=arabic-retrieval-v1
 WORKDIR /app
 COPY requirements-production.txt /app/requirements-production.txt
@@ -14,6 +13,7 @@ COPY fixtures/semantic_evaluation.jsonl /app/fixtures/semantic_evaluation.jsonl
 COPY deploy/seed /app/deploy/seed
 COPY deploy/artifacts/models /opt/siyar/models
 COPY deploy/artifacts/semantic /opt/siyar/semantic
+RUN rm -f /opt/siyar/models/.gitkeep /opt/siyar/semantic/.gitkeep
 COPY docs/MODEL_NOTICES.md /opt/siyar/MODEL_NOTICES.md
 COPY docs/licenses /opt/siyar/licenses
 USER 10001:10001

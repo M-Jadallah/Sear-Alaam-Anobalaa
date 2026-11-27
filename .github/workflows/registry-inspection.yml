@@ -11,14 +11,95 @@ jobs:
     steps:
       - name: Read package privacy metadata
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GHCR_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
-          python - <<'PY'
-          import urllib.request,json,os
-          for kind in ('api','web'):
-              for version in ('2022-11-28','2026-03-10'):
-                  request=urllib.request.Request('https://api.github.com/users/M-Jadallah/packages/container/sear-alaam-anobalaa-'+kind,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':version,'User-Agent':'siyar-registry-inspection'})
-                  with urllib.request.urlopen(request,timeout=30) as response:
-                      data=json.load(response)
-                  print(json.dumps({'package':kind,'api_version':version,'keys':list(data),'visibility':data.get('visibility'),'name':data.get('name'),'repository':(data.get('repository') or {}).get('full_name')}))
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          OWNER = "M-Jadallah"
+          OWNER_LOWER = OWNER.lower()
+          ACCEPT = ", ".join([
+              "application/vnd.oci.image.index.v1+json",
+              "application/vnd.docker.distribution.manifest.list.v2+json",
+              "application/vnd.oci.image.manifest.v1+json",
+              "application/vnd.docker.distribution.manifest.v2+json",
+          ])
+
+          def anonymous_pull_status(package):
+              scope = urllib.parse.quote(f"repository:{OWNER_LOWER}/{package}:pull", safe=":")
+              token_req = urllib.request.Request(
+                  f"https://ghcr.io/token?service=ghcr.io&scope={scope}",
+                  headers={"User-Agent": "siyar-registry-inspection"},
+              )
+              try:
+                  with urllib.request.urlopen(token_req, timeout=30) as response:
+                      token = json.load(response).get("token")
+              except urllib.error.HTTPError as error:
+                  return error.code
+              manifest_req = urllib.request.Request(
+                  f"https://ghcr.io/v2/{OWNER_LOWER}/{package}/manifests/latest",
+                  method="HEAD",
+                  headers={
+                      "Authorization": "Bearer " + (token or ""),
+                      "Accept": ACCEPT,
+                      "User-Agent": "siyar-registry-inspection",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(manifest_req, timeout=30) as response:
+                      return response.status
+              except urllib.error.HTTPError as error:
+                  return error.code
+
+          for kind in ("api", "web"):
+              package = "sear-alaam-anobalaa-" + kind
+              anon = anonymous_pull_status(package)
+              for version in ("2022-11-28", "2026-03-10"):
+                  request = urllib.request.Request(
+                      f"https://api.github.com/users/{OWNER}/packages/container/" + package,
+                      headers={
+                          "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                          "Accept": "application/vnd.github+json",
+                          "X-GitHub-Api-Version": version,
+                          "User-Agent": "siyar-registry-inspection",
+                      },
+                  )
+                  try:
+                      with urllib.request.urlopen(request, timeout=30) as response:
+                          data = json.load(response)
+                      print(json.dumps({
+                          "package": package,
+                          "api_version": version,
+                          "exists": True,
+                          "visibility": data.get("visibility"),
+                          "name": data.get("name"),
+                          "owner": (data.get("owner") or {}).get("login"),
+                          "repository": (data.get("repository") or {}).get("full_name"),
+                          "version_count": data.get("version_count"),
+                          "anonymous_pull_status": anon,
+                      }))
+                  except urllib.error.HTTPError as error:
+                      if error.code == 404:
+                          print(json.dumps({
+                              "package": package,
+                              "api_version": version,
+                              "exists": False,
+                              "status": 404,
+                              "anonymous_pull_status": anon,
+                          }))
+                      else:
+                          body = error.read().decode("utf-8", "replace")[:500]
+                          print(json.dumps({
+                              "package": package,
+                              "api_version": version,
+                              "exists": None,
+                              "status": error.code,
+                              "error": body,
+                              "anonymous_pull_status": anon,
+                          }))
+                          raise
           PY

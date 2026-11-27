@@ -1,0 +1,526 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 25,
+  "source_char_start": 1639451,
+  "source_char_end": 1640338,
+  "reviewer": "مؤلف الدفعة ٢١–٢٥ — Codex",
+  "segments": [
+    {
+      "segment_id": 8696,
+      "assessment": "supported",
+      "note": "يصرح بكُنيته، والرقم بعد الاسم في وفاق ترقيم الإشارات في الصفحة نفسها.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو يزيد"
+          ],
+          "rationale": "يثبت اللفظ كنية صاحب الترجمة بكاملها.",
+          "evidence_start": 1639487,
+          "evidence_end": 1639501,
+          "context_start": 1639451,
+          "context_end": 1639548,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 819,
+          "decision": "modify",
+          "reason": "يعين «يكنى» الوظيفة، وتسمية الكنية تكتمل بإدراج «أبا يزيد» في الشاهد."
+        }
+      ]
+    },
+    {
+      "segment_id": 8697,
+      "assessment": "supported",
+      "note": "يصف منزلته في قريش من جهة الخطابة والفصاحة والشرف.",
+      "topics": [
+        {
+          "topic": "الخطابة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الفصاحة"
+          ],
+          "rationale": "يصف سهيلًا بالخطابة والفصاحة في قريش قبل نقل شيء من خطبه.",
+          "evidence_start": 1639510,
+          "evidence_end": 1639546,
+          "context_start": 1639485,
+          "context_end": 1639548,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8698,
+      "assessment": "no_clear_topic",
+      "note": "صدر خبر إقباله للصلح، والجواب النبوي يتم بنيته في المقطع اللاحق.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8699,
+      "assessment": "supported",
+      "note": "يورد قول النبي عند إقباله للصلح، مع رقم مرجعي داخل قوس القول بعد اكتماله.",
+      "topics": [
+        {
+          "topic": "الصلح",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شأن الصلح"
+          ],
+          "rationale": "القول النبوي جواب مرتبط بإقبال سهيل لشأن الصلح، كما يظهر من «لما» في المقطع السابق.",
+          "evidence_start": 1639575,
+          "evidence_end": 1639617,
+          "context_start": 1639548,
+          "context_end": 1639625,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8700,
+      "assessment": "no_clear_topic",
+      "note": "يؤرخ لإسلامه بالفتح ويصف ما بعده بحسن الإسلام. لفظ حسن هنا وصف لإسلام شخص.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8701,
+      "assessment": "supported",
+      "note": "يعود إلى أسره ببدر وتخلصه في خبر وجيز بلا تفصيل للأسر.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غزوة بدر"
+          ],
+          "rationale": "يذكر وقوع سهيل في الأسر يوم بدر ثم خلاصه، دون أن يعيّن هنا من أسره.",
+          "evidence_start": 1639671,
+          "evidence_end": 1639697,
+          "context_start": 1639625,
+          "context_end": 1639699,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8702,
+      "assessment": "no_clear_topic",
+      "note": "يسوق كلامه المحرّض على النفير في سياق عير قريش، ويذكر المال والقوة في كلامه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8703,
+      "assessment": "supported",
+      "note": "يصف صاحب الترجمة بالسماحة والجود والفصاحة في قول عام بلا خبر معين عن بذل مال.",
+      "topics": [
+        {
+          "topic": "الكرم",
+          "category": "الأخلاق والآداب",
+          "aliases": [],
+          "rationale": "الجود وصف صريح لصاحب الترجمة، والموضع لا يعين واقعة بذل بعينها.",
+          "evidence_start": 1639838,
+          "evidence_end": 1639861,
+          "context_start": 1639836,
+          "context_end": 1639863,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8704,
+      "assessment": "supported",
+      "note": "يذكر خطبته بمكة عند وفاة النبي ويشبهها بخطبة الصديق بالمدينة، ويذكر أثرها على من خاطبهم.",
+      "topics": [
+        {
+          "topic": "الخطابة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "خطبة سهيل بمكة"
+          ],
+          "rationale": "خبر الخطبة متصل بوفاة النبي في رواية المصدر، ويحدد المكان والأثر ولا يروي جميع ألفاظ الخطبة.",
+          "evidence_start": 1639865,
+          "evidence_end": 1639976,
+          "context_start": 1639863,
+          "context_end": 1639990,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8705,
+      "assessment": "supported",
+      "note": "ينقل عن الزبير بن بكار وصف عبادته وخبر خروجه بجماعته إلى الشام.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الصلاة والصوم"
+          ],
+          "rationale": "وصف صريح في قول الزبير بن بكار، يقرن الصلاة بالصوم والصدقة.",
+          "evidence_start": 1640012,
+          "evidence_end": 1640051,
+          "context_start": 1639990,
+          "context_end": 1640163,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الزكاة والصدقة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "كثرة الصدقة"
+          ],
+          "rationale": "يثبت الوصف كثرة الصدقة في النقل ولا يحدد أن الصدقة زكاة مفروضة.",
+          "evidence_start": 1640012,
+          "evidence_end": 1640051,
+          "context_start": 1639990,
+          "context_end": 1640163,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 820,
+          "decision": "modify",
+          "reason": "الصلاة جزء من وصف الزبير للعبادة، وفيه معها الصوم والصدقة؛ تُحفظ نسبة الوصف وتمامه."
+        }
+      ]
+    },
+    {
+      "segment_id": 8706,
+      "assessment": "supported",
+      "note": "ينقل بصيغة «ويقال» وصف صيامه وتهجده وبكائه عند سماع القرآن، من غير تعيين القائل.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "التهجد"
+          ],
+          "rationale": "يثبت وصف الصوم والتهجد بصيغة «ويقال»، مع إبقاء جهة النقل غير مسماة.",
+          "evidence_start": 1640087,
+          "evidence_end": 1640126,
+          "context_start": 1639990,
+          "context_end": 1640163,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "البكاء عند سماع القرآن",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "سماع القرآن"
+          ],
+          "rationale": "تعلق البكاء بسماع القرآن صريح في الخبر المصدّر بـ«ويقال»، ولا يصف تلاوته الشخصية.",
+          "evidence_start": 1640128,
+          "evidence_end": 1640161,
+          "context_start": 1640085,
+          "context_end": 1640163,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8707,
+      "assessment": "supported",
+      "note": "يذكر إمرته على كردوس يوم اليرموك، وهذه قرينة سياقية لقول من جعله يوم استشهاده.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "اليرموك"
+          ],
+          "rationale": "يصف دوره يوم اليرموك، وتأتي بعده أقوال الوفاة المتعارضة.",
+          "evidence_start": 1640165,
+          "evidence_end": 1640201,
+          "context_start": 1640163,
+          "context_end": 1640297,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8708,
+      "assessment": "supported",
+      "note": "قول المدائني وغيره في استشهاده يوم اليرموك يقابله القول الآخر عن سبب الوفاة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [],
+          "rationale": "القول للمدائني وغيره، وتقابله نسبة الوفاة إلى الطاعون في المقطع التالي.",
+          "evidence_start": 1640205,
+          "evidence_end": 1640244,
+          "context_start": 1640163,
+          "context_end": 1640297,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8709,
+      "assessment": "supported",
+      "note": "يعرض قول الشافعي والواقدي في وفاته بالطاعون، بدون ترجيح صريح في النص.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [],
+          "rationale": "ينقل قولًا مقابلًا لاستشهاده يوم اليرموك، مع تسمية الشافعي والواقدي.",
+          "evidence_start": 1640253,
+          "evidence_end": 1640295,
+          "context_start": 1640163,
+          "context_end": 1640297,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        },
+        {
+          "topic": "الوباء والمجاعة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "طاعون عمواس"
+          ],
+          "rationale": "اسم الطاعون وارد في أحد قولي الوفاة فقط، والسياق يعرض القولين.",
+          "evidence_start": 1640277,
+          "evidence_end": 1640295,
+          "context_start": 1640163,
+          "context_end": 1640297,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8710,
+      "assessment": "supported",
+      "note": "يذكر يزيد بن عميرة الزبيدي فيمن حدث عن سهيل، ويشير إلى غيره بلا تسمية.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حدث عنه"
+          ],
+          "rationale": "يسمي يزيد فيمن حدث عن صاحب الترجمة ويدل بـ«غيره» على رواة لم يسموا هنا.",
+          "evidence_start": 1640299,
+          "evidence_end": 1640336,
+          "context_start": 1640297,
+          "context_end": 1640338,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1639548,
+        "label": "مِنْ أَخْبَارِ سُهَيْلٍ"
+      },
+      {
+        "at": 1639863,
+        "label": "خُطْبَتُهُ عِنْدَ الْوَفَاةِ النَّبَوِيَّةِ"
+      },
+      {
+        "at": 1639990,
+        "label": "عِبَادَتُهُ وَخُرُوجُهُ إِلَى الشَّامِ"
+      },
+      {
+        "at": 1640163,
+        "label": "الْيَرْمُوكُ وَالْخِلَافُ فِي وَفَاتِهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1639608,
+        "end": 1639617
+      },
+      {
+        "start": 1639733,
+        "end": 1639834
+      },
+      {
+        "start": 1640226,
+        "end": 1640244
+      },
+      {
+        "start": 1640277,
+        "end": 1640295
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1639515,
+        "end": 1639524
+      },
+      {
+        "start": 1639878,
+        "end": 1639883
+      },
+      {
+        "start": 1640025,
+        "end": 1640051
+      },
+      {
+        "start": 1640170,
+        "end": 1640185
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1639566,
+        "end": 1639571
+      },
+      {
+        "start": 1639647,
+        "end": 1639652
+      },
+      {
+        "start": 1639719,
+        "end": 1639725
+      },
+      {
+        "start": 1640045,
+        "end": 1640051
+      },
+      {
+        "start": 1640155,
+        "end": 1640161
+      },
+      {
+        "start": 1640194,
+        "end": 1640201
+      },
+      {
+        "start": 1640237,
+        "end": 1640244
+      },
+      {
+        "start": 1640284,
+        "end": 1640295
+      }
+    ],
+    "names": [
+      {
+        "start": 1639462,
+        "end": 1639474
+      },
+      {
+        "start": 1639493,
+        "end": 1639501
+      },
+      {
+        "start": 1639579,
+        "end": 1639584
+      },
+      {
+        "start": 1639737,
+        "end": 1639741
+      },
+      {
+        "start": 1639756,
+        "end": 1639761
+      },
+      {
+        "start": 1639893,
+        "end": 1639902
+      },
+      {
+        "start": 1639939,
+        "end": 1639945
+      },
+      {
+        "start": 1639996,
+        "end": 1640010
+      },
+      {
+        "start": 1640016,
+        "end": 1640020
+      },
+      {
+        "start": 1640209,
+        "end": 1640217
+      },
+      {
+        "start": 1640258,
+        "end": 1640265
+      },
+      {
+        "start": 1640268,
+        "end": 1640275
+      },
+      {
+        "start": 1640308,
+        "end": 1640329
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1639502,
+        "end": 1639505
+      },
+      {
+        "start": 1639618,
+        "end": 1639621
+      },
+      {
+        "start": 1639772,
+        "end": 1639775
+      },
+      {
+        "start": 1640186,
+        "end": 1640189
+      },
+      {
+        "start": 1640245,
+        "end": 1640248
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي المثبتة بالقرائن النصية إلى الملحق. لم تظهر متون الحواشي داخل الترجمة."
+  }
+}

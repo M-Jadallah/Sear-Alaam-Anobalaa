@@ -1,9 +1,12 @@
 proxy_pass $api$request_uri;
-proxy_set_header Host sear-alaam-anobalaa.jadallah.work;
-proxy_set_header X-Forwarded-Host sear-alaam-anobalaa.jadallah.work;
-proxy_set_header X-Forwarded-Proto https;
+proxy_set_header Host $http_host;
+proxy_set_header X-Forwarded-Host $http_host;
+proxy_set_header X-Forwarded-Proto $proxy_x_forwarded_proto;
 proxy_set_header X-Forwarded-For $remote_addr;
 proxy_connect_timeout 5s;
 proxy_read_timeout 65s;
 proxy_send_timeout 65s;
-proxy_buffering off;
+proxy_buffering on;
+proxy_buffer_size 16k;
+proxy_buffers 8 32k;
+proxy_busy_buffers_size 64k;

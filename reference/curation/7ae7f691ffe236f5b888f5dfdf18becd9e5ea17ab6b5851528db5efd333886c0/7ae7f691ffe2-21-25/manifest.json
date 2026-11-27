@@ -1,0 +1,61 @@
+{
+  "version": "curation-batch-v2",
+  "batch_id": "7ae7f691ffe2-21-25",
+  "source_id": 1,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "start_ordinal": 21,
+  "end_ordinal": 25,
+  "curator": "مؤلف الدفعة ٢١–٢٥ — Codex",
+  "biographies": [
+    {
+      "id": 21,
+      "source_ordinal": 21,
+      "heading": "21 - أبو عبس بن جبر بن عمرو الأوسي * (خ، ت، س)",
+      "source_char_start": 1636137,
+      "source_char_end": 1636699,
+      "status": "pending",
+      "directory": "biography-21",
+      "baseline_sha256": "d929096de7c3040840dc5a8bbc411dcc713186420bdd0c4b9b9a88db69edab8b"
+    },
+    {
+      "id": 22,
+      "source_ordinal": 22,
+      "heading": "22 - ابن التيهان أبو الهيثم مالك بن التيهان الأنصاري *",
+      "source_char_start": 1636699,
+      "source_char_end": 1638188,
+      "status": "pending",
+      "directory": "biography-22",
+      "baseline_sha256": "e662d0aaf3c506fdc24db78c15bed300e2cfc0cda5ff3970a593b6aaefcf6fc6"
+    },
+    {
+      "id": 23,
+      "source_ordinal": 23,
+      "heading": "23 - أبو جندل العاص بن سهيل بن عمرو العامري *",
+      "source_char_start": 1638188,
+      "source_char_end": 1638805,
+      "status": "pending",
+      "directory": "biography-23",
+      "baseline_sha256": "4388c4fcaff1209c32996d87002a7733d269d76ee6e28d5559053672fe875d34"
+    },
+    {
+      "id": 24,
+      "source_ordinal": 24,
+      "heading": "24 - عبد الله بن سهيل بن عمرو",
+      "source_char_start": 1638805,
+      "source_char_end": 1639451,
+      "status": "pending",
+      "directory": "biography-24",
+      "baseline_sha256": "c41ba43ead0682cdde637c579747b50f340be32a0dc8be34d3109bb5ee75cf72"
+    },
+    {
+      "id": 25,
+      "source_ordinal": 25,
+      "heading": "25 - سهيل بن عمرو: أبوهما *",
+      "source_char_start": 1639451,
+      "source_char_end": 1640338,
+      "status": "pending",
+      "directory": "biography-25",
+      "baseline_sha256": "e035d53c3666a4ff3d89f2a7924cd612d9038f54141df45069b216e2bed0a70c"
+    }
+  ]
+}

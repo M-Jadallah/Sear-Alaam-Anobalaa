@@ -1,0 +1,41 @@
+{
+  "revision": "6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de",
+  "gold_frozen_sha256": "91e0d64c1956b3190cebc187a1a1e4f29b8d03cf6355daea654f15e2e9a076e9",
+  "reviewer": "سرب ضمان الجودة والنشر — فحص واجهة Chromium محلي",
+  "checks": {
+    "desktop": true,
+    "mobile": true,
+    "keyboard": true,
+    "copy_raw": true,
+    "copy_formatted": true,
+    "highlight": true,
+    "footnotes": true,
+    "no_horizontal_overflow": true,
+    "no_console_errors": true,
+    "unchanged_outside_batch": true,
+    "diacritics_toggle": true
+  },
+  "screenshots": [
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-41-footnote.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-41-desktop.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-41-mobile.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-42-desktop.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-42-mobile.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-43-desktop.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-43-mobile.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-44-footnote.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-44-desktop.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-44-mobile.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-45-footnote.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-45-desktop.png",
+    "qa-preview-images/6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de/biography-45-mobile.png"
+  ],
+  "notes": [
+    "فُحص القارئ المرئي للتراجم 41–45 في متصفح Chromium على قاعدة المعاينة المعزولة عبر الخادم 127.0.0.1:8001 والواجهة 127.0.0.1:5174، ومقارنة كل نص مرئي ببنية AST الموثقة وإضافات التشكيل.",
+    "اختُبر عرض الحاسوب (1440×1000) والجوال المحاكى (390×844) مع تكبير الخط 6 درجات، وتحقق غياب التجاوز الأفقي (scrollWidth <= innerWidth + 1) وغياب أخطاء Console وPageError في جميع الصفحات.",
+    "اختُبر حفظ خيار «إظهار الحركات المضافة» محليًا وتبديله بلوحة المفاتيح (Space) في الاتجاهين وإعادة التحميل، واختُبر النسخ الخام الحرفي (مطابقًا لـ full_text) والنسخ المنسق مع التشكيل ودونه واستقلال زري الإبراز وتظليل حرف أساس مشكول مع إضافته.",
+    "تفاصيل التراجم: الترجمة 41: حواشٍ منقولة=4، أقواس متن محفوظة=4، إضافات تشكيل=1321؛ الترجمة 42: حواشٍ منقولة=0، أقواس متن محفوظة=0، إضافات تشكيل=68؛ الترجمة 43: حواشٍ منقولة=0، أقواس متن محفوظة=0، إضافات تشكيل=43؛ الترجمة 44: حواشٍ منقولة=9، أقواس متن محفوظة=4، إضافات تشكيل=1695؛ الترجمة 45: حواشٍ منقولة=2، أقواس متن محفوظة=0، إضافات تشكيل=414.",
+    "فُحصت التراجم خارج الدفعة للتأكد من بقائها دون تغيير: الترجمة 40 (غير منشورة، النص الأصلي الحرفي)، الترجمة 46 (غير منشورة، النص الأصلي الحرفي).",
+    "نطاق القياس: الفحص البصري جرى بمحاكاة Chromium على سطح المكتب والجوال؛ لا يشمل أجهزة جوال فعلية أو متصفحات أخرى."
+  ]
+}

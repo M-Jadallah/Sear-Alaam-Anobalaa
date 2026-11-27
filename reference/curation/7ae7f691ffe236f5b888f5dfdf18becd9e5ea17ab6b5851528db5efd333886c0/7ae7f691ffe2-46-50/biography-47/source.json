@@ -1,0 +1,116 @@
+{
+  "biography_id": 47,
+  "source_ordinal": 47,
+  "heading": "47 - عبد الله بن الحارث بن عبد المطلب الهاشمي *",
+  "source_char_start": 1688757,
+  "source_char_end": 1689159,
+  "full_text": "### $ 47 - عبد الله بن الحارث بن عبد المطلب الهاشمي *\n# أخو ربيعة ونوفل.\n# وكان اسمه: عبد شمس، فغير، فرووا أنه هاجر قبيل الفتح، فسماه النبي -صلى\n~~الله عليه وسلم- عبد الله.\n# وخرج مع النبي -صلى الله عليه وسلم- في بعض مغازيه، فمات بالصفراء، فكفنه\n~~في قميصه -يعني: قميص النبي صلى الله عليه وسلم-.\n# وقد قيل: إنه قال فيه: (هو سعيد، أدركته السعادة (2)) .\n# كذا أورد ابن سعد هذا بلا إسناد.\n# ولا نسل لهذا.\n",
+  "segments": [
+    {
+      "id": 9405,
+      "source_id": 1,
+      "section_id": 330,
+      "biography_id": 47,
+      "segment_ordinal": 1,
+      "text_original": "# أخو ربيعة ونوفل.\n",
+      "normalized_search_text": "اخو ربيعة ونوفل",
+      "source_char_start": 1688811,
+      "source_char_end": 1688830,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P259"
+    },
+    {
+      "id": 9406,
+      "source_id": 1,
+      "section_id": 330,
+      "biography_id": 47,
+      "segment_ordinal": 2,
+      "text_original": "# وكان اسمه: عبد شمس، فغير، فرووا أنه هاجر قبيل الفتح، فسماه النبي -صلى\n~~الله عليه وسلم- عبد الله.\n",
+      "normalized_search_text": "وكان اسمه عبد شمس فغير فرووا انه هاجر قبيل الفتح فسماه النبي صلي الله عليه وسلم عبد الله",
+      "source_char_start": 1688830,
+      "source_char_end": 1688930,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P259"
+    },
+    {
+      "id": 9407,
+      "source_id": 1,
+      "section_id": 330,
+      "biography_id": 47,
+      "segment_ordinal": 3,
+      "text_original": "# وخرج مع النبي -صلى الله عليه وسلم- في بعض مغازيه، فمات بالصفراء، فكفنه\n~~في قميصه -يعني: قميص النبي صلى الله عليه وسلم-.\n",
+      "normalized_search_text": "وخرج مع النبي صلي الله عليه وسلم في بعض مغازيه فمات بالصفراء فكفنه في قميصه يعني قميص النبي صلي الله عليه وسلم",
+      "source_char_start": 1688930,
+      "source_char_end": 1689053,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P259"
+    },
+    {
+      "id": 9408,
+      "source_id": 1,
+      "section_id": 330,
+      "biography_id": 47,
+      "segment_ordinal": 4,
+      "text_original": "# وقد قيل: إنه قال فيه: (هو سعيد، أدركته السعادة (2)) .\n",
+      "normalized_search_text": "وقد قيل انه قال فيه هو سعيد ادركته السعادة 2",
+      "source_char_start": 1689053,
+      "source_char_end": 1689109,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P259"
+    },
+    {
+      "id": 9409,
+      "source_id": 1,
+      "section_id": 330,
+      "biography_id": 47,
+      "segment_ordinal": 5,
+      "text_original": "# كذا أورد ابن سعد هذا بلا إسناد.\n",
+      "normalized_search_text": "كذا اورد ابن سعد هذا بلا اسناد",
+      "source_char_start": 1689109,
+      "source_char_end": 1689143,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P259"
+    },
+    {
+      "id": 9410,
+      "source_id": 1,
+      "section_id": 330,
+      "biography_id": 47,
+      "segment_ordinal": 6,
+      "text_original": "# ولا نسل لهذا.\n",
+      "normalized_search_text": "ولا نسل لهذا",
+      "source_char_start": 1689143,
+      "source_char_end": 1689159,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P259"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 854,
+      "topic_id": 73,
+      "segment_id": 9408,
+      "evidence_text": "قال فيه",
+      "source_char_start": 1689068,
+      "source_char_end": 1689075,
+      "matched_phrase": "قال فيه",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": [
+    {
+      "start": 1689102,
+      "end": 1689105,
+      "raw": "(2)"
+    }
+  ]
+}

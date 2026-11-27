@@ -1,0 +1,32 @@
+{
+  "authoring_sha256": "e34f4a44e83ab1d90d04dada4487fd829d58ee56fd1900744fb81acbd3abaf80",
+  "reviewer": "مدقق مستقل للدفعة ٢٦–٣٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع التسعة عشر والكلمات السبع بعد المئتين لترجمة عبد الله بن الحارث (ببة): وُصل شطرا قائمة التلاميذ حول «ابن / PageV01P200 / شهاب» في فقرة واحدة، وفُصلت أبيات الرجز في نطاق `poetry` المستقل مع إخراج `(1)` إلى فقرة الحاشية التالية، وبقيت «خدبه» معلّمة `uncertain` بلا إضافات لتعدد وجهي القافية والضبط.",
+      "resolved": true
+    },
+    {
+      "note": "تحققت علامات الإعراب على الوصل في الأسماء المركبة والممنوعات من الصرف («بَبَّةُ»، «أَبُو التَّيَّاحِ يَزِيدُ بْنُ حُمَيْدٍ»، «إِلَى عُمَانَ»، «صَفْوَانَ بْنِ أُمَيَّةَ»، «فَتَفَلَ فِي فِيهِ»)، وحُفظت تعليقات النقد الأربعة (الإرسال، وتوثيق ابن سعد، والخلاف بين ٨٤ و٨٣ هـ بوضع `contested`، وتعقيب «قلت»).",
+      "resolved": true
+    },
+    {
+      "note": "أُبقي رمز التخريج `(ع)` في العنوان حرفيًا (`body_literal`)، ونُقلت الإشارات الثلاث `(1),(1),(2)` إلى الملحق، وأُبقي `# وابنه:` دون موضوع، وطابقت أسئلة `gold.json` الثلاثة شواهدها الحرفية.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "version": "curation-diacritics-v1",
+  "biography_id": 33,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "source_char_start": 1647874,
+  "source_char_end": 1648004,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "insertions": [
+    {
+      "at": 1647891,
+      "base_start": 1647890,
+      "marks": "َ"
+    },
+    {
+      "at": 1647892,
+      "base_start": 1647891,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647893,
+      "base_start": 1647892,
+      "marks": "َ"
+    },
+    {
+      "at": 1647894,
+      "base_start": 1647893,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647896,
+      "base_start": 1647895,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647897,
+      "base_start": 1647896,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647899,
+      "base_start": 1647898,
+      "marks": "َ"
+    },
+    {
+      "at": 1647900,
+      "base_start": 1647899,
+      "marks": "ِ"
+    },
+    {
+      "at": 1647903,
+      "base_start": 1647902,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647904,
+      "base_start": 1647903,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647905,
+      "base_start": 1647904,
+      "marks": "َ"
+    },
+    {
+      "at": 1647907,
+      "base_start": 1647906,
+      "marks": "َ"
+    },
+    {
+      "at": 1647913,
+      "base_start": 1647912,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647914,
+      "base_start": 1647913,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647915,
+      "base_start": 1647914,
+      "marks": "َ"
+    },
+    {
+      "at": 1647916,
+      "base_start": 1647915,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1647919,
+      "base_start": 1647918,
+      "marks": "َ"
+    },
+    {
+      "at": 1647920,
+      "base_start": 1647919,
+      "marks": "َ"
+    },
+    {
+      "at": 1647921,
+      "base_start": 1647920,
+      "marks": "َ"
+    },
+    {
+      "at": 1647922,
+      "base_start": 1647921,
+      "marks": "َ"
+    },
+    {
+      "at": 1647924,
+      "base_start": 1647923,
+      "marks": "َ"
+    },
+    {
+      "at": 1647925,
+      "base_start": 1647924,
+      "marks": "َ"
+    },
+    {
+      "at": 1647926,
+      "base_start": 1647925,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647928,
+      "base_start": 1647927,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647929,
+      "base_start": 1647928,
+      "marks": "َ"
+    },
+    {
+      "at": 1647931,
+      "base_start": 1647930,
+      "marks": "َ"
+    },
+    {
+      "at": 1647932,
+      "base_start": 1647931,
+      "marks": "َ"
+    },
+    {
+      "at": 1647933,
+      "base_start": 1647932,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647935,
+      "base_start": 1647934,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647937,
+      "base_start": 1647936,
+      "marks": "َ"
+    },
+    {
+      "at": 1647938,
+      "base_start": 1647937,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647939,
+      "base_start": 1647938,
+      "marks": "َ"
+    },
+    {
+      "at": 1647941,
+      "base_start": 1647940,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647942,
+      "base_start": 1647941,
+      "marks": "َ"
+    },
+    {
+      "at": 1647943,
+      "base_start": 1647942,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647944,
+      "base_start": 1647943,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1647949,
+      "base_start": 1647948,
+      "marks": "َ"
+    },
+    {
+      "at": 1647950,
+      "base_start": 1647949,
+      "marks": "َ"
+    },
+    {
+      "at": 1647952,
+      "base_start": 1647951,
+      "marks": "َ"
+    },
+    {
+      "at": 1647954,
+      "base_start": 1647953,
+      "marks": "ِ"
+    },
+    {
+      "at": 1647955,
+      "base_start": 1647954,
+      "marks": "َ"
+    },
+    {
+      "at": 1647958,
+      "base_start": 1647957,
+      "marks": "َ"
+    },
+    {
+      "at": 1647959,
+      "base_start": 1647958,
+      "marks": "َ"
+    },
+    {
+      "at": 1647960,
+      "base_start": 1647959,
+      "marks": "ِ"
+    },
+    {
+      "at": 1647962,
+      "base_start": 1647961,
+      "marks": "ِ"
+    },
+    {
+      "at": 1647963,
+      "base_start": 1647962,
+      "marks": "َ"
+    },
+    {
+      "at": 1647965,
+      "base_start": 1647964,
+      "marks": "َ"
+    },
+    {
+      "at": 1647966,
+      "base_start": 1647965,
+      "marks": "ِ"
+    },
+    {
+      "at": 1647968,
+      "base_start": 1647967,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647969,
+      "base_start": 1647968,
+      "marks": "َ"
+    },
+    {
+      "at": 1647971,
+      "base_start": 1647970,
+      "marks": "ِ"
+    },
+    {
+      "at": 1647972,
+      "base_start": 1647971,
+      "marks": "َ"
+    },
+    {
+      "at": 1647973,
+      "base_start": 1647972,
+      "marks": "َ"
+    },
+    {
+      "at": 1647978,
+      "base_start": 1647977,
+      "marks": "َ"
+    },
+    {
+      "at": 1647980,
+      "base_start": 1647979,
+      "marks": "َ"
+    },
+    {
+      "at": 1647981,
+      "base_start": 1647980,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647985,
+      "base_start": 1647984,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647986,
+      "base_start": 1647985,
+      "marks": "ُ"
+    },
+    {
+      "at": 1647988,
+      "base_start": 1647987,
+      "marks": "َ"
+    },
+    {
+      "at": 1647989,
+      "base_start": 1647988,
+      "marks": "ْ"
+    },
+    {
+      "at": 1647990,
+      "base_start": 1647989,
+      "marks": "ٍ"
+    }
+  ],
+  "words": [
+    {
+      "start": 1647880,
+      "end": 1647882,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1647885,
+      "end": 1647887,
+      "status": "uncertain",
+      "reason": "مقطع أو اختصار منقسم في عنوان المصدر الأصلي («ول :» يرجح أنه اختصار أو بقية من «ولد أبي سفيان» أو رمز ترتيبي)، فيبقى حرفيًا على وضع المصدر دون إضافات تحريرية."
+    },
+    {
+      "start": 1647890,
+      "end": 1647894,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647895,
+      "end": 1647897,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647898,
+      "end": 1647901,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647902,
+      "end": 1647907,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647912,
+      "end": 1647916,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647918,
+      "end": 1647922,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647923,
+      "end": 1647926,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647927,
+      "end": 1647929,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647930,
+      "end": 1647935,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647936,
+      "end": 1647939,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647940,
+      "end": 1647944,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647948,
+      "end": 1647952,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647953,
+      "end": 1647956,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647957,
+      "end": 1647960,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647961,
+      "end": 1647966,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647967,
+      "end": 1647973,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647977,
+      "end": 1647981,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647983,
+      "end": 1647986,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1647987,
+      "end": 1647990,
+      "status": "complete",
+      "reason": ""
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 35,
+  "source_char_start": 1658036,
+  "source_char_end": 1659237,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "segments": [
+    {
+      "segment_id": 8978,
+      "assessment": "no_clear_topic",
+      "note": "يعرّف بترتيب عقيل بين إخوته وأنه أكبرهم وآخرهم موتًا وجد المحدث عبد الله بن محمد بن عقيل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8979,
+      "assessment": "supported",
+      "note": "يعدد أولاده الثمانية ويثبت أن كنيته أبو يزيد من ابنه يزيد، مع بقاء علامة ms1006 متصلة.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو يزيد",
+            "به كان يكنى"
+          ],
+          "rationale": "يثبت كنية عقيل بن أبي طالب بابنه يزيد.",
+          "evidence_start": 1658176,
+          "evidence_end": 1658188,
+          "context_start": 1658144,
+          "context_end": 1658255,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 841,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «يكنى»؛ يُعدّل ليشمل عبارة «وبه كان يكنى» العائدة إلى ابنه يزيد."
+        }
+      ]
+    },
+    {
+      "segment_id": 8980,
+      "assessment": "supported",
+      "note": "يروي شهوده بدرًا مع المشركين مكرهًا وأسره وفداء عمه العباس إياه إذ لم يكن له مال.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد بدرا مشركا",
+            "أسر يوم بدر",
+            "فداه العباس"
+          ],
+          "rationale": "يذكر حضوره غزوة بدر مكرهًا وأسره وفداء عمه العباس له.",
+          "evidence_start": 1658257,
+          "evidence_end": 1658332,
+          "context_start": 1658255,
+          "context_end": 1658339,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8981,
+      "assessment": "supported",
+      "note": "مطلع حوار عقيل مع النبي صلى الله عليه وسلم يوم أُسر في بدر وسؤاله عن قتلى أشرافهم.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم أسر",
+            "أشراف قريش"
+          ],
+          "rationale": "حوار عقيل يوم أسر في غزوة بدر حول من قُتل من أشراف قريش.",
+          "evidence_start": 1658355,
+          "evidence_end": 1658416,
+          "context_start": 1658339,
+          "context_end": 1658469,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8982,
+      "assessment": "supported",
+      "note": "جواب النبي صلى الله عليه وسلم لعقيل يوم أسره بأن أبا جهل قُتل.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قتل أبو جهل"
+          ],
+          "rationale": "إخبار النبي صلى الله عليه وسلم بمقتل أبي جهل في بدر.",
+          "evidence_start": 1658424,
+          "evidence_end": 1658435,
+          "context_start": 1658339,
+          "context_end": 1658469,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8983,
+      "assessment": "no_clear_topic",
+      "note": "جواب عقيل على نبأ مقتل أبي جهل: «الآن صفا لك الرادي»، تكملةً للحوار دون موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8984,
+      "assessment": "supported",
+      "note": "ينقل عن ابن سعد هجرته أول سنة ثمان وشهوده مؤتة ثم مرضه وتخلفه عن فتح مكة وحنين والطائف.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "خرج مهاجرا في أول سنة ثمان"
+          ],
+          "rationale": "يؤرخ هجرة عقيل بن أبي طالب في أول سنة ثمان للهجرة.",
+          "evidence_start": 1658484,
+          "evidence_end": 1658515,
+          "context_start": 1658469,
+          "context_end": 1658600,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "شهد مؤتة"
+          ],
+          "rationale": "يثبت شهوده غزوة مؤتة وتخلفه بعد ذلك لمرضه.",
+          "evidence_start": 1658517,
+          "evidence_end": 1658526,
+          "context_start": 1658469,
+          "context_end": 1658600,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8985,
+      "assessment": "supported",
+      "note": "يذكر إطعام رسول الله صلى الله عليه وسلم إياه بخيبر مائة وأربعين وسقًا كل سنة.",
+      "topics": [
+        {
+          "topic": "الغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "أطعمه بخيبر",
+            "مائة وأربعين وسقا"
+          ],
+          "rationale": "يذكر ما خصصه النبي صلى الله عليه وسلم له من غلة خيبر كل سنة.",
+          "evidence_start": 1658606,
+          "evidence_end": 1658675,
+          "context_start": 1658600,
+          "context_end": 1658689,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8986,
+      "assessment": "supported",
+      "note": "يروي عن عبد الله بن محمد بن عقيل أن جده أصاب يوم مؤتة خاتمًا فيه تماثيل فنفله أباه.",
+      "topics": [
+        {
+          "topic": "الغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "فنفله أباه",
+            "يوم مؤتة"
+          ],
+          "rationale": "يذكر حصوله في غنائم مؤتة على خاتم وتنفيله إياه.",
+          "evidence_start": 1658728,
+          "evidence_end": 1658772,
+          "context_start": 1658689,
+          "context_end": 1658779,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8987,
+      "assessment": "no_clear_topic",
+      "note": "إسناد معمر عن زيد بن أسلم الممهد لقصة المخيط والنهي عن الغلول.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8988,
+      "assessment": "supported",
+      "note": "بداية قصة المخيط: مجيء عقيل بمخيط إلى امرأته وقوله لها: خيطي بهذا ثيابك.",
+      "topics": [
+        {
+          "topic": "الغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "جاء بمخيط"
+          ],
+          "rationale": "موضع من قصة الغنائم والغلول حين أتى عقيل بمخيط قبل سماعه النداء.",
+          "evidence_start": 1658810,
+          "evidence_end": 1658855,
+          "context_start": 1658779,
+          "context_end": 1658958,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8989,
+      "assessment": "supported",
+      "note": "سماع النداء بالنهي عن الغلول ولو في إبرة فما فوقها.",
+      "topics": [
+        {
+          "topic": "الغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "النهي عن الغلول",
+            "لا يغلن"
+          ],
+          "rationale": "تحريم الغلول من الغنائم ولو في الشيء اليسير كالإبرة.",
+          "evidence_start": 1658873,
+          "evidence_end": 1658907,
+          "context_start": 1658779,
+          "context_end": 1658958,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "الأمانة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "ترك الغلول",
+            "رد الإبرة"
+          ],
+          "rationale": "ترسيخ الأمانة في أموال الغنائم بالنهي عن غلول الإبرة فما فوقها.",
+          "evidence_start": 1658873,
+          "evidence_end": 1658907,
+          "context_start": 1658779,
+          "context_end": 1658958,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8990,
+      "assessment": "supported",
+      "note": "امتثال عقيل الفوري للنداء وإخباره امرأته بأن إبرتها قد فاتتها تورعًا وأمانة.",
+      "topics": [
+        {
+          "topic": "الأمانة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "ما أرى إبرتك إلا قد فاتتك"
+          ],
+          "rationale": "امتثال عقيل للنهي عن الغلول وردّ الإبرة ورعًا وأمانة.",
+          "evidence_start": 1658926,
+          "evidence_end": 1658951,
+          "context_start": 1658779,
+          "context_end": 1658958,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8991,
+      "assessment": "no_clear_topic",
+      "note": "إسناد عيسى بن عبد الرحمن عن أبي إسحاق للحديث النبوي التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8992,
+      "assessment": "supported",
+      "note": "قول النبي صلى الله عليه وسلم لعقيل: «إني أحبك حبين: لقرابتك، ولحب عمي لك».",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "محبة النبي لعقيل"
+          ],
+          "rationale": "منقبة صريحة في محبة النبي صلى الله عليه وسلم لعقيل بن أبي طالب.",
+          "evidence_start": 1659055,
+          "evidence_end": 1659092,
+          "context_start": 1658958,
+          "context_end": 1659100,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "صلة الرحم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لقرابتك",
+            "لحب عمي لك"
+          ],
+          "rationale": "تعليل النبي صلى الله عليه وسلم محبته لعقيل بالقرابة وصلة الرحم وبمحبة عمه أبي طالب له.",
+          "evidence_start": 1659072,
+          "evidence_end": 1659092,
+          "context_start": 1658958,
+          "context_end": 1659100,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8993,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ابن جريج عن عطاء لرؤية عقيل شيخًا كبيرًا.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8994,
+      "assessment": "no_clear_topic",
+      "note": "شهادة عطاء برؤيته عقيلًا شيخًا كبيرًا يقلّ الغَرب (دلو الماء الكبير)، وهو وصف لشيخوخته وقوته بلا موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8995,
+      "assessment": "supported",
+      "note": "تأريخ وفاته في زمن معاوية والإحالة على بقية أخباره لاحقًا في الكتاب.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "توفي زمن معاوية"
+          ],
+          "rationale": "يؤرخ وفاة عقيل بن أبي طالب في خلافة معاوية.",
+          "evidence_start": 1659181,
+          "evidence_end": 1659196,
+          "context_start": 1659172,
+          "context_end": 1659237,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1658255,
+        "label": "أَسْرُهُ يَوْمَ بَدْرٍ وَهِجْرَتُهُ"
+      },
+      {
+        "at": 1658689,
+        "label": "خَبَرُهُ فِي الْغَنَائِمِ وَمَحَبَّةُ النَّبِيِّ لَهُ"
+      },
+      {
+        "at": 1659100,
+        "label": "صِفَتُهُ فِي كِبَرِهِ وَوَفَاتُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1658395,
+        "end": 1658416
+      },
+      {
+        "start": 1658424,
+        "end": 1658436
+      },
+      {
+        "start": 1658444,
+        "end": 1658468
+      },
+      {
+        "start": 1658840,
+        "end": 1658856
+      },
+      {
+        "start": 1658873,
+        "end": 1658908
+      },
+      {
+        "start": 1658926,
+        "end": 1658957
+      },
+      {
+        "start": 1659042,
+        "end": 1659096
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1659042,
+        "end": 1659096
+      },
+      {
+        "start": 1658873,
+        "end": 1658907
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1658341,
+        "end": 1658345
+      },
+      {
+        "start": 1658484,
+        "end": 1658515
+      },
+      {
+        "start": 1658873,
+        "end": 1658884
+      },
+      {
+        "start": 1659156,
+        "end": 1659165
+      }
+    ],
+    "names": [
+      {
+        "start": 1658047,
+        "end": 1658071
+      },
+      {
+        "start": 1658111,
+        "end": 1658135
+      },
+      {
+        "start": 1658157,
+        "end": 1658161
+      },
+      {
+        "start": 1658164,
+        "end": 1658168
+      },
+      {
+        "start": 1658191,
+        "end": 1658195
+      },
+      {
+        "start": 1658198,
+        "end": 1658202
+      },
+      {
+        "start": 1658205,
+        "end": 1658220
+      },
+      {
+        "start": 1658225,
+        "end": 1658229
+      },
+      {
+        "start": 1658232,
+        "end": 1658242
+      },
+      {
+        "start": 1658245,
+        "end": 1658253
+      },
+      {
+        "start": 1658326,
+        "end": 1658332
+      },
+      {
+        "start": 1658349,
+        "end": 1658354
+      },
+      {
+        "start": 1658359,
+        "end": 1658364
+      },
+      {
+        "start": 1658428,
+        "end": 1658435
+      },
+      {
+        "start": 1658475,
+        "end": 1658482
+      },
+      {
+        "start": 1658488,
+        "end": 1658492
+      },
+      {
+        "start": 1658612,
+        "end": 1658621
+      },
+      {
+        "start": 1658695,
+        "end": 1658719
+      },
+      {
+        "start": 1658781,
+        "end": 1658785
+      },
+      {
+        "start": 1658790,
+        "end": 1658801
+      },
+      {
+        "start": 1658814,
+        "end": 1658818
+      },
+      {
+        "start": 1658916,
+        "end": 1658920
+      },
+      {
+        "start": 1658960,
+        "end": 1658978
+      },
+      {
+        "start": 1658983,
+        "end": 1658992
+      },
+      {
+        "start": 1658999,
+        "end": 1659008
+      },
+      {
+        "start": 1659035,
+        "end": 1659039
+      },
+      {
+        "start": 1659045,
+        "end": 1659053
+      },
+      {
+        "start": 1659102,
+        "end": 1659110
+      },
+      {
+        "start": 1659115,
+        "end": 1659119
+      },
+      {
+        "start": 1659128,
+        "end": 1659144
+      },
+      {
+        "start": 1659190,
+        "end": 1659196
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1658333,
+        "end": 1658336
+      },
+      {
+        "start": 1658463,
+        "end": 1658466
+      },
+      {
+        "start": 1658773,
+        "end": 1658776
+      },
+      {
+        "start": 1658885,
+        "end": 1658888
+      },
+      {
+        "start": 1658952,
+        "end": 1658955
+      },
+      {
+        "start": 1659093,
+        "end": 1659096
+      },
+      {
+        "start": 1659166,
+        "end": 1659169
+      },
+      {
+        "start": 1659219,
+        "end": 1659222
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية الثماني المثبتة بالقرائن النصية إلى الملحق، وأُبقي قوسا الحديث النبوي المحيطان بالإشارة (4) ظاهرين في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

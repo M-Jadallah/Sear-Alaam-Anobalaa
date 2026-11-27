@@ -1,0 +1,25 @@
+{
+  "authoring_sha256": "34b1e540d40bbc6a59ce7204556b5d72a392e8ffdbd1d014ab53619b410e9f3b",
+  "reviewer": "مدقق مستقل للتراجم ٢٣–٢٥ — Sol 6.2",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "صُحح ضبط «يَزِيدُ بْنُ عَمِيرَةَ الزُّبَيْدِيُّ» بعد مقابلته بنص ابن حجر على فتح العين، وجرى التحقق من كسر الميم في نسخة مشكولة من الترجمة.",
+      "resolved": true
+    },
+    {
+      "note": "شمل وسم اختلاف خبر الوفاة القولين وقائليهما في سياق ذكر اليرموك، وحفظت الموضوعات نسبتهما بلا ترجيح. جرى فحص المرشحين اللفظيين وتتابع الإشارات الخمس بما فيه إعادة الترقيم عند الصفحة، وحُفظ وصف حسن الإسلام في سياقه.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true
+  }
+}

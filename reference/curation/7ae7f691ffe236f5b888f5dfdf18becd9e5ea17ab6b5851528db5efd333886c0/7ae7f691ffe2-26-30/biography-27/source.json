@@ -1,0 +1,171 @@
+{
+  "biography_id": 27,
+  "source_ordinal": 27,
+  "heading": "27 - نوفل بن الحارث بن عبد المطلب الهاشمي *",
+  "source_char_start": 1642554,
+  "source_char_end": 1643161,
+  "full_text": "### $ 27 - نوفل بن الحارث بن عبد المطلب الهاشمي *\n# ابن عم رسول الله -صلى الله عليه وسلم- الحارث بن عبد المطلب الهاشمي،\n~~أبو الحارث، أخو أبي (1) سفيان بن الحارث.\n# كان نوفل أسن من عمه العباس.\n# حضر بدرا مع المشركين، فأسر، ففداه عمه العباس، ثم أسلم، وهاجر عام\n~~الخندق.\n# وقيل: آخى النبي -صلى الله عليه وسلم- بينه وبين العباس، وقد كانا شريكين\n~~في الجاهلية، متصافيين.\n# شهد نوفل بيعة الرضوان، وأعان رسول الله -صلى الله عليه وسلم- يوم حنين\n~~بثلاثة آلاف رمح، وثبت معه يومئذ، وما علمت له رواية ولا ذكرا بأكثر مما\n~~أوردت.\n# قيل: مات سنة عشرين.\n# وقيل: مات سنة خمس عشرة.\n# وكان أسن بني هاشم في زمانه.\n# وابنه:\n",
+  "segments": [
+    {
+      "id": 8745,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 1,
+      "text_original": "# ابن عم رسول الله -صلى الله عليه وسلم- الحارث بن عبد المطلب الهاشمي،\n~~أبو الحارث، أخو أبي (1) سفيان بن الحارث.\n",
+      "normalized_search_text": "ابن عم رسول الله صلي الله عليه وسلم الحارث بن عبد المطلب الهاشمي ابو الحارث اخو ابي 1 سفيان بن الحارث",
+      "source_char_start": 1642604,
+      "source_char_end": 1642717,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8746,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 2,
+      "text_original": "# كان نوفل أسن من عمه العباس.\n",
+      "normalized_search_text": "كان نوفل اسن من عمه العباس",
+      "source_char_start": 1642717,
+      "source_char_end": 1642747,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8747,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 3,
+      "text_original": "# حضر بدرا مع المشركين، فأسر، ففداه عمه العباس، ثم أسلم، وهاجر عام\n~~الخندق.\n",
+      "normalized_search_text": "حضر بدرا مع المشركين فاسر ففداه عمه العباس ثم اسلم وهاجر عام الخندق",
+      "source_char_start": 1642747,
+      "source_char_end": 1642824,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8748,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 4,
+      "text_original": "# وقيل: آخى النبي -صلى الله عليه وسلم- بينه وبين العباس، وقد كانا شريكين\n~~في الجاهلية، متصافيين.\n",
+      "normalized_search_text": "وقيل اخي النبي صلي الله عليه وسلم بينه وبين العباس وقد كانا شريكين في الجاهلية متصافيين",
+      "source_char_start": 1642824,
+      "source_char_end": 1642922,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8749,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 5,
+      "text_original": "# شهد نوفل بيعة الرضوان، وأعان رسول الله -صلى الله عليه وسلم- يوم حنين\n~~بثلاثة آلاف رمح، وثبت معه يومئذ، وما علمت له رواية ولا ذكرا بأكثر مما\n~~أوردت.\n",
+      "normalized_search_text": "شهد نوفل بيعة الرضوان واعان رسول الله صلي الله عليه وسلم يوم حنين بثلاثة الاف رمح وثبت معه يومئذ وما علمت له رواية ولا ذكرا باكثر مما اوردت",
+      "source_char_start": 1642922,
+      "source_char_end": 1643074,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8750,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 6,
+      "text_original": "# قيل: مات سنة عشرين.\n",
+      "normalized_search_text": "قيل مات سنة عشرين",
+      "source_char_start": 1643074,
+      "source_char_end": 1643096,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8751,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 7,
+      "text_original": "# وقيل: مات سنة خمس عشرة.\n",
+      "normalized_search_text": "وقيل مات سنة خمس عشرة",
+      "source_char_start": 1643096,
+      "source_char_end": 1643122,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8752,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 8,
+      "text_original": "# وكان أسن بني هاشم في زمانه.\n",
+      "normalized_search_text": "وكان اسن بني هاشم في زمانه",
+      "source_char_start": 1643122,
+      "source_char_end": 1643152,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8753,
+      "source_id": 1,
+      "section_id": 307,
+      "biography_id": 27,
+      "segment_ordinal": 9,
+      "text_original": "# وابنه:\n",
+      "normalized_search_text": "وابنه",
+      "source_char_start": 1643152,
+      "source_char_end": 1643161,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 821,
+      "topic_id": 68,
+      "segment_id": 8750,
+      "evidence_text": "مات سنة",
+      "source_char_start": 1643081,
+      "source_char_end": 1643088,
+      "matched_phrase": "مات سنة",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    },
+    {
+      "id": 822,
+      "topic_id": 68,
+      "segment_id": 8751,
+      "evidence_text": "مات سنة",
+      "source_char_start": 1643104,
+      "source_char_end": 1643111,
+      "matched_phrase": "مات سنة",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": [
+    {
+      "start": 1642696,
+      "end": 1642699,
+      "raw": "(1)"
+    }
+  ]
+}

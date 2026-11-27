@@ -1,0 +1,41 @@
+{
+  "footnotes": [
+    {
+      "id": 21,
+      "moved": 2,
+      "other_candidates": 1,
+      "linked": 0
+    },
+    {
+      "id": 22,
+      "moved": 4,
+      "other_candidates": 1,
+      "linked": 0
+    },
+    {
+      "id": 23,
+      "moved": 1,
+      "other_candidates": 0,
+      "linked": 0
+    },
+    {
+      "id": 24,
+      "moved": 1,
+      "other_candidates": 0,
+      "linked": 0
+    },
+    {
+      "id": 25,
+      "moved": 5,
+      "other_candidates": 0,
+      "linked": 0
+    }
+  ],
+  "pending": 43,
+  "evidence_link": "/reader/21?start=1636280&end=1636304",
+  "adjacent": [
+    20,
+    26
+  ],
+  "errors": []
+}

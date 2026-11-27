@@ -1,0 +1,319 @@
+{
+  "biography_id": 35,
+  "source_ordinal": 35,
+  "heading": "35 - عقيل بن أبي طالب الهاشمي *",
+  "source_char_start": 1658036,
+  "source_char_end": 1659237,
+  "full_text": "### $ 35 - عقيل بن أبي طالب الهاشمي *\n# هو أكبر إخوته، وآخرهم موتا، وهو جد عبد الله بن محمد بن عقيل المحدث.\n# وله أولاد: مسلم، ويزيد ms1006 وبه كان يكنى، وسعيد، وجعفر، وأبو سعيد الأحول،\n~~ومحمد، وعبد الرحمن، وعبد الله.\n# شهد بدرا مشركا، وأخرج إليها مكرها، فأسر، ولم يكن له مال، ففداه عمه\n~~العباس (1) .\n# وروي أن عقيلا قال للنبي -صلى الله عليه وسلم- يوم أسر: من قتلت من\n~~أشرافهم؟\n# قال: قتل أبو جهل.\n# قال: الآن صفا لك الرادي (2) .\n# قال ابن سعد: خرج عقيل مهاجرا في أول سنة ثمان، وشهد مؤتة، ثم رجع، فتمرض\n~~مدة، فلم يسمع له بذكر في فتح مكة، ولا حنين، ولا الطائف.\n# وقد أطعمه رسول الله -صلى الله عليه وسلم- بخيبر مائة وأربعين وسقا كل\n~~سنة. PageV01P218\n# وعن عبد الله بن محمد بن عقيل: أن جده أصاب يوم مؤتة خاتما فيه تماثيل،\n~~فنفله أباه (1) .\n# معمر: عن زيد بن أسلم، قال:\n# جاء عقيل بمخيط، فقال لامرأته: خيطي بهذا ثيابك.\n# فسمع المنادي: ألا لا يغلن (2) رجل إبرة فما فوقها.\n# فقال عقيل لها: ما أرى إبرتك إلا قد فاتتك (3) .\n# عيسى بن عبد الرحمن، عن أبي إسحاق:\n# أن رسول الله -صلى الله عليه وسلم- قال لعقيل: (يا أبا يزيد! إني أحبك\n~~حبين: لقرابتك، ولحب عمي لك (4)) .\n# ابن جريج، عن عطاء:\n# رأيت عقيل بن أبي طالب شيخا كبيرا يقل الغرب (5) .\n# قالوا: توفي زمن معاوية، وسيأتي من أخباره بعد (6) . PageV01P219\n",
+  "segments": [
+    {
+      "id": 8978,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 1,
+      "text_original": "# هو أكبر إخوته، وآخرهم موتا، وهو جد عبد الله بن محمد بن عقيل المحدث.\n",
+      "normalized_search_text": "هو اكبر اخوته واخرهم موتا وهو جد عبد الله بن محمد بن عقيل المحدث",
+      "source_char_start": 1658074,
+      "source_char_end": 1658144,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8979,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 2,
+      "text_original": "# وله أولاد: مسلم، ويزيد ms1006 وبه كان يكنى، وسعيد، وجعفر، وأبو سعيد الأحول،\n~~ومحمد، وعبد الرحمن، وعبد الله.\n",
+      "normalized_search_text": "وله اولاد مسلم ويزيد ms1006 وبه كان يكني وسعيد وجعفر وابو سعيد الاحول ومحمد وعبد الرحمن وعبد الله",
+      "source_char_start": 1658144,
+      "source_char_end": 1658255,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8980,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 3,
+      "text_original": "# شهد بدرا مشركا، وأخرج إليها مكرها، فأسر، ولم يكن له مال، ففداه عمه\n~~العباس (1) .\n",
+      "normalized_search_text": "شهد بدرا مشركا واخرج اليها مكرها فاسر ولم يكن له مال ففداه عمه العباس 1",
+      "source_char_start": 1658255,
+      "source_char_end": 1658339,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8981,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 4,
+      "text_original": "# وروي أن عقيلا قال للنبي -صلى الله عليه وسلم- يوم أسر: من قتلت من\n~~أشرافهم؟\n",
+      "normalized_search_text": "وروي ان عقيلا قال للنبي صلي الله عليه وسلم يوم اسر من قتلت من اشرافهم",
+      "source_char_start": 1658339,
+      "source_char_end": 1658417,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8982,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 5,
+      "text_original": "# قال: قتل أبو جهل.\n",
+      "normalized_search_text": "قال قتل ابو جهل",
+      "source_char_start": 1658417,
+      "source_char_end": 1658437,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8983,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 6,
+      "text_original": "# قال: الآن صفا لك الرادي (2) .\n",
+      "normalized_search_text": "قال الان صفا لك الرادي 2",
+      "source_char_start": 1658437,
+      "source_char_end": 1658469,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8984,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 7,
+      "text_original": "# قال ابن سعد: خرج عقيل مهاجرا في أول سنة ثمان، وشهد مؤتة، ثم رجع، فتمرض\n~~مدة، فلم يسمع له بذكر في فتح مكة، ولا حنين، ولا الطائف.\n",
+      "normalized_search_text": "قال ابن سعد خرج عقيل مهاجرا في اول سنة ثمان وشهد مؤتة ثم رجع فتمرض مدة فلم يسمع له بذكر في فتح مكة ولا حنين ولا الطائف",
+      "source_char_start": 1658469,
+      "source_char_end": 1658600,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8985,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 8,
+      "text_original": "# وقد أطعمه رسول الله -صلى الله عليه وسلم- بخيبر مائة وأربعين وسقا كل\n~~سنة. PageV01P218\n",
+      "normalized_search_text": "وقد اطعمه رسول الله صلي الله عليه وسلم بخيبر مائة واربعين وسقا كل سنة pagev01p218",
+      "source_char_start": 1658600,
+      "source_char_end": 1658689,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P218"
+    },
+    {
+      "id": 8986,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 9,
+      "text_original": "# وعن عبد الله بن محمد بن عقيل: أن جده أصاب يوم مؤتة خاتما فيه تماثيل،\n~~فنفله أباه (1) .\n",
+      "normalized_search_text": "وعن عبد الله بن محمد بن عقيل ان جده اصاب يوم مؤتة خاتما فيه تماثيل فنفله اباه 1",
+      "source_char_start": 1658689,
+      "source_char_end": 1658779,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8987,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 10,
+      "text_original": "# معمر: عن زيد بن أسلم، قال:\n",
+      "normalized_search_text": "معمر عن زيد بن اسلم قال",
+      "source_char_start": 1658779,
+      "source_char_end": 1658808,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8988,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 11,
+      "text_original": "# جاء عقيل بمخيط، فقال لامرأته: خيطي بهذا ثيابك.\n",
+      "normalized_search_text": "جاء عقيل بمخيط فقال لامراته خيطي بهذا ثيابك",
+      "source_char_start": 1658808,
+      "source_char_end": 1658857,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8989,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 12,
+      "text_original": "# فسمع المنادي: ألا لا يغلن (2) رجل إبرة فما فوقها.\n",
+      "normalized_search_text": "فسمع المنادي الا لا يغلن 2 رجل ابرة فما فوقها",
+      "source_char_start": 1658857,
+      "source_char_end": 1658909,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8990,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 13,
+      "text_original": "# فقال عقيل لها: ما أرى إبرتك إلا قد فاتتك (3) .\n",
+      "normalized_search_text": "فقال عقيل لها ما اري ابرتك الا قد فاتتك 3",
+      "source_char_start": 1658909,
+      "source_char_end": 1658958,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8991,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 14,
+      "text_original": "# عيسى بن عبد الرحمن، عن أبي إسحاق:\n",
+      "normalized_search_text": "عيسي بن عبد الرحمن عن ابي اسحاق",
+      "source_char_start": 1658958,
+      "source_char_end": 1658994,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8992,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 15,
+      "text_original": "# أن رسول الله -صلى الله عليه وسلم- قال لعقيل: (يا أبا يزيد! إني أحبك\n~~حبين: لقرابتك، ولحب عمي لك (4)) .\n",
+      "normalized_search_text": "ان رسول الله صلي الله عليه وسلم قال لعقيل يا ابا يزيد اني احبك حبين لقرابتك ولحب عمي لك 4",
+      "source_char_start": 1658994,
+      "source_char_end": 1659100,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8993,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 16,
+      "text_original": "# ابن جريج، عن عطاء:\n",
+      "normalized_search_text": "ابن جريج عن عطاء",
+      "source_char_start": 1659100,
+      "source_char_end": 1659121,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8994,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 17,
+      "text_original": "# رأيت عقيل بن أبي طالب شيخا كبيرا يقل الغرب (5) .\n",
+      "normalized_search_text": "رايت عقيل بن ابي طالب شيخا كبيرا يقل الغرب 5",
+      "source_char_start": 1659121,
+      "source_char_end": 1659172,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    },
+    {
+      "id": 8995,
+      "source_id": 1,
+      "section_id": 315,
+      "biography_id": 35,
+      "segment_ordinal": 18,
+      "text_original": "# قالوا: توفي زمن معاوية، وسيأتي من أخباره بعد (6) . PageV01P219\n",
+      "normalized_search_text": "قالوا توفي زمن معاوية وسياتي من اخباره بعد 6 pagev01p219",
+      "source_char_start": 1659172,
+      "source_char_end": 1659237,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P219"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 841,
+      "topic_id": 74,
+      "segment_id": 8979,
+      "evidence_text": "يكنى",
+      "source_char_start": 1658184,
+      "source_char_end": 1658188,
+      "matched_phrase": "يكني",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": [
+    {
+      "start": 1658333,
+      "end": 1658336,
+      "raw": "(1)"
+    },
+    {
+      "start": 1658463,
+      "end": 1658466,
+      "raw": "(2)"
+    },
+    {
+      "start": 1658773,
+      "end": 1658776,
+      "raw": "(1)"
+    },
+    {
+      "start": 1658885,
+      "end": 1658888,
+      "raw": "(2)"
+    },
+    {
+      "start": 1658952,
+      "end": 1658955,
+      "raw": "(3)"
+    },
+    {
+      "start": 1659093,
+      "end": 1659096,
+      "raw": "(4)"
+    },
+    {
+      "start": 1659166,
+      "end": 1659169,
+      "raw": "(5)"
+    },
+    {
+      "start": 1659219,
+      "end": 1659222,
+      "raw": "(6)"
+    }
+  ]
+}

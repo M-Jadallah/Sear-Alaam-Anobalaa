@@ -60,8 +60,14 @@ test('HTTPS visitor -> admin login -> protected review -> logout, desktop and mo
   expect(publicResponse.status()).toBe(200);
   const publicEvidence = await publicResponse.json();
   expect(publicEvidence.items.length).toBe(1);
-  await page.goto(url + '/topics/' + publicEvidence.items[0].topic_id);
-  await expect(page.getByLabel('شواهد الموضوع من العينة')).toBeVisible();
+  const topicCatalog = await (await request.get(url + '/api/topics?page_size=100')).json();
+  const proposed = topicCatalog.items.find((topic: { dictionary_status: string; hit_count: number }) =>
+    topic.dictionary_status === 'proposed_from_text' && topic.hit_count > 0);
+  expect(proposed).toBeTruthy();
+  await page.goto(url + '/topics/' + proposed.id);
+  const editorial = page.locator('article[data-topic-audit-id]').first();
+  await expect(editorial).toBeVisible();
+  await expect(editorial).toContainText('شاهد موضوعي مفحوص نصيًا');
   expect(errors).toEqual([]);
   expect((await request.get(url + '/api/reviews')).status()).toBe(401);
 });

@@ -1,0 +1,26 @@
+{
+  "biography_id": 42,
+  "source_ordinal": 42,
+  "heading": "42 - معوذ بن عمرو بن الجموح الأنصاري السلمي *",
+  "source_char_start": 1682830,
+  "source_char_end": 1682950,
+  "full_text": "### $ 42 - معوذ بن عمرو بن الجموح الأنصاري السلمي *\n# شهد مع أخويه معاذ وخلاد بدرا، لكن لم يذكره ابن إسحاق، فالله أعلم.\n",
+  "segments": [
+    {
+      "id": 9335,
+      "source_id": 1,
+      "section_id": 324,
+      "biography_id": 42,
+      "segment_ordinal": 1,
+      "text_original": "# شهد مع أخويه معاذ وخلاد بدرا، لكن لم يذكره ابن إسحاق، فالله أعلم.\n",
+      "normalized_search_text": "شهد مع اخويه معاذ وخلاد بدرا لكن لم يذكره ابن اسحاق فالله اعلم",
+      "source_char_start": 1682882,
+      "source_char_end": 1682950,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P252"
+    }
+  ],
+  "existing_hits": [],
+  "footnote_candidates": []
+}

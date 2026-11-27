@@ -58,7 +58,8 @@ function AuditReview({ item, topics, batchId, saved }: { item: TopicAudit; topic
     } catch (e) { setError((e as Error).message); }
     finally { setBusy(false); }
   };
-  const valid = item.human_status === 'pending' && reviewer.trim().length > 0 && Number.isInteger(Number(start)) && Number.isInteger(Number(end)) && Number(end) > Number(start);
+  const valid = item.human_status === 'pending' && item.scope_active !== 0 && (item.human_decision ?? 'pending') === 'pending' &&
+    reviewer.trim().length > 0 && Number.isInteger(Number(start)) && Number.isInteger(Number(end)) && Number(end) > Number(start);
   return <article className="panel pilot-review-card">
     <h2>{item.topic_name} <span className="muted small">· ترجمة {number(item.biography_id)} · مقطع {number(item.segment_id)}</span></h2>
     <AuditEvidence item={item} />

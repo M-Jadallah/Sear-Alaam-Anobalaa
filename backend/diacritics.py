@@ -3,6 +3,7 @@ from collections import Counter
 from bisect import bisect_left, bisect_right
 from copy import deepcopy
 import json
+import re
 import unicodedata
 
 from .reading import build_reading_view
@@ -10,6 +11,8 @@ from .reading import build_reading_view
 VERSION = "curation-diacritics-v1"
 MARKS = frozenset(chr(value) for value in range(0x064B, 0x0653))
 VOWELS = MARKS - {"ّ"}
+_BOOK_CODE = r"(?:خت|ع|خ|م|د|ت|س|ق|ح|ه|[0-9]+)"
+_BOOK_CODES = re.compile(r"\(" + _BOOK_CODE + r"(?:[،, \t]+" + _BOOK_CODE + r")*\)")
 NOTICE = "تشكيل تحريري أضافه الوكيل، وليس ضبطًا من النسخة الأصلية أو اعتمادًا بشريًا."
 SCHEMA = """CREATE TABLE IF NOT EXISTS curation_diacritics (
     biography_id INTEGER PRIMARY KEY REFERENCES biographies(id),
@@ -165,7 +168,7 @@ def remove_insertions(vocalized, insertions, offset=0):
     return "".join(chunks)
 
 
-def validate_document(document, bio, reading, source_sha256, reviewer):
+def validate_document(document, bio, reading, source_sha256, reviewer, *, legacy=False):
     bio = dict(bio)
     if not isinstance(document, dict) or document.get("version") != VERSION:
         raise ValueError("إصدار التشكيل غير صالح")
@@ -178,6 +181,8 @@ def validate_document(document, bio, reading, source_sha256, reviewer):
     if not isinstance(words, list) or len(words) != len(expected):
         raise ValueError("يلزم فحص كل كلمات النص مرة واحدة")
     counts = Counter()
+    heading = text.split("\n", 1)[0]
+    bibliography_codes = [(match.start(), match.end()) for match in _BOOK_CODES.finditer(heading)] if heading.startswith("###") else []
     insertion_bases = [row["base_start"] for row in document["insertions"]]
     for actual, span in zip(words, expected):
         if not isinstance(actual, dict) or any(type(actual.get(key)) is not int for key in ("start", "end")) or (actual.get("start"), actual.get("end")) != (span["start"], span["end"]):
@@ -191,6 +196,10 @@ def validate_document(document, bio, reading, source_sha256, reviewer):
         if status in ("uncertain", "not_applicable") and additions:
             raise ValueError("الموضع الملتبس أو غير المنطبق يجب أن يبقى على ضبط المصدر")
         original_word = text[span["start"]-offset:span["end"]-offset]
+        if not legacy and span["kind"] == "arabic" and status == "not_applicable" and not any(
+            start < span["start"] - offset < span["end"] - offset < end for start, end in bibliography_codes
+        ):
+            raise ValueError("يلزم ضبط الكلمة العربية أو تعليل التباسها؛ غير منطبق يقتصر على رموز التخريج في العنوان")
         if span["kind"] == "arabic" and status == "complete" and not additions and not any(char in MARKS for char in original_word):
             raise ValueError("كلمة معلنة مكتملة الضبط بلا أي حركة أصلية أو مضافة")
         if span["kind"] == "other" and status != "not_applicable":
@@ -203,12 +212,45 @@ def validate_document(document, bio, reading, source_sha256, reviewer):
             "uncertain_words": counts["uncertain"], "not_applicable": counts["not_applicable"]}
 
 
+_MATRES = frozenset("اآىوي")
+
+
+def _clusters(token):
+    clusters = []
+    for char in token:
+        if _mark(char):
+            if clusters:
+                clusters[-1][1].append(char)
+        else:
+            clusters.append([char, []])
+    return clusters
+
+
 def validate_editorial_headings(headings):
     for heading in headings:
         label = heading["label"]
         for word in word_spans(label):
-            if word["kind"] == "arabic" and not any(char in MARKS for char in label[word["start"]:word["end"]]):
+            if word["kind"] != "arabic":
+                continue
+            token = label[word["start"]:word["end"]]
+            clusters = _clusters(token)
+            if not clusters or not any(mark in MARKS for _, marks in clusters for mark in marks):
                 raise ValueError("عنوان تنظيمي لم يكتمل فحص تشكيل كلماته")
+            for idx, (base, marks) in enumerate(clusters):
+                if any(mark in MARKS for mark in marks) or base in _MATRES:
+                    continue
+                if base == "ل" and idx > 0 and clusters[idx - 1][0] in ("ا", "ل") and idx + 1 < len(clusters) and "ّ" in clusters[idx + 1][1]:
+                    continue
+                raise ValueError("عنوان تنظيمي لم يكتمل ضبط حروفه")
+            last_base, last_marks = clusters[-1]
+            if not any(mark in MARKS for mark in last_marks):
+                valid_long = (
+                    last_base in ("ا", "آ", "ى")
+                    or (last_base == "و" and len(clusters) >= 2 and "ُ" in clusters[-2][1])
+                    or (last_base == "ي" and len(clusters) >= 2 and "ِ" in clusters[-2][1])
+                )
+                if not valid_long:
+                    raise ValueError("عنوان تنظيمي لم يكتمل ضبط آخر كلمته")
 
 
 def install_document(db, document, revision):
@@ -230,7 +272,7 @@ def apply_overlay(db, presentation):
             raise ValueError("تغيرت بصمة المصدر أو نسخة القراءة المرتبطة بالتشكيل")
         document = json.loads(row["payload"])
         reading = json.loads(reading_row["payload"])
-        coverage = validate_document(document, bio, reading, bio["sha256"], reading["reviewer"])
+        coverage = validate_document(document, bio, reading, bio["sha256"], reading["reviewer"], legacy=True)
         from .pilot import _literal
         if _literal(db, bio["source_id"], bio["source_char_start"], bio["source_char_end"]) != bio["full_text"]:
             raise ValueError("الأصل لا يطابق مخزن النصوص")

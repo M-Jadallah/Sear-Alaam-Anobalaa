@@ -1,0 +1,60 @@
+{
+  "revision": "e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4",
+  "gold_frozen_sha256": "7bc2af2e8ea738d1ed742b8ece4b16002e98409b4334648d9e2860f9eb4e088a",
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "url": "http://127.0.0.1:5174",
+  "results": [
+    {
+      "id": 21,
+      "witness": {
+        "question": "من أخبر النص أنه كان يكسر الأصنام مع أبي عبس بن جبر؟",
+        "start": 1636328,
+        "end": 1636376
+      },
+      "desktop": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-21-desktop.png",
+      "mobile": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-21-mobile.png"
+    },
+    {
+      "id": 22,
+      "witness": {
+        "question": "من قرن الواقدي بأبي الهيثم في القول بالتوحيد؟",
+        "start": 1637073,
+        "end": 1637159
+      },
+      "desktop": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-22-desktop.png",
+      "mobile": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-22-mobile.png"
+    },
+    {
+      "id": 23,
+      "witness": {
+        "question": "كيف وصل أبو جندل إلى مجلس صلح الحديبية بعد أن حبسه أبوه؟",
+        "start": 1638366,
+        "end": 1638438
+      },
+      "desktop": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-23-desktop.png",
+      "mobile": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-23-mobile.png"
+    },
+    {
+      "id": 24,
+      "witness": {
+        "question": "كيف انضم عبد الله بن سهيل إلى المسلمين يوم بدر؟",
+        "start": 1638862,
+        "end": 1638959
+      },
+      "desktop": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-24-desktop.png",
+      "mobile": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-24-mobile.png"
+    },
+    {
+      "id": 25,
+      "witness": {
+        "question": "ماذا فعل سهيل بن عمرو بمكة عندما توفي رسول الله؟",
+        "start": 1639865,
+        "end": 1639976
+      },
+      "desktop": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-25-desktop.png",
+      "mobile": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-21-25\\qa-preview-images\\e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4\\biography-25-mobile.png"
+    }
+  ],
+  "errors": [],
+  "limitation": "فحص آلي مساعد فقط؛ لا يغني عن مراجعة بصرية مستقلة أو فحص جميع بوابات QA."
+}

@@ -1,0 +1,872 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 29,
+  "source_char_start": 1643404,
+  "source_char_end": 1644564,
+  "reviewer": "سرب تحرير الدفعة ٢٦–٣٠",
+  "segments": [
+    {
+      "segment_id": 8759,
+      "assessment": "supported",
+      "note": "يثبت لقب صاحب الترجمة الصريح (ببة).",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "لقبه ببة",
+            "اللقب"
+          ],
+          "rationale": "ينص المقطع على لقب عبد الله بن الحارث المشهور به: ببة.",
+          "evidence_start": 1643458,
+          "evidence_end": 1643468,
+          "context_start": 1643456,
+          "context_end": 1643470,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8760,
+      "assessment": "supported",
+      "note": "يبين زمن ولادته في حياة النبي صلى الله عليه وسلم دون تعيين سنة محددة.",
+      "topics": [
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ولد في حياة النبي"
+          ],
+          "rationale": "يدل المقطع على مولد صاحب الترجمة في العهد النبوي.",
+          "evidence_start": 1643472,
+          "evidence_end": 1643510,
+          "context_start": 1643470,
+          "context_end": 1643512,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8761,
+      "assessment": "supported",
+      "note": "يذكر إجماع أهل البصرة على تأمير عبد الله بن الحارث عند موت يزيد بن معاوية.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "تأمير",
+            "أمير البصرة"
+          ],
+          "rationale": "يثبت تولية أهل البصرة إياه الإمرة عليهم بعد موت يزيد.",
+          "evidence_start": 1643514,
+          "evidence_end": 1643560,
+          "context_start": 1643512,
+          "context_end": 1643562,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الخلافة والسياسة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "موت يزيد",
+            "بيعة البصرة"
+          ],
+          "rationale": "يربط تأميره بالتحول السياسي في البصرة عند موت الخليفة يزيد.",
+          "evidence_start": 1643514,
+          "evidence_end": 1643560,
+          "context_start": 1643512,
+          "context_end": 1643831,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8762,
+      "assessment": "supported",
+      "note": "رواية الزبير بن بكار في نسبة قرابته بأمه هند بنت أبي سفيان وأخت معاوية.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ابن أخت معاوية",
+            "نسب أمه"
+          ],
+          "rationale": "ينسب الزبير بن بكار صاحب الترجمة من جهة أمه هند أخت معاوية بن أبي سفيان.",
+          "evidence_start": 1643584,
+          "evidence_end": 1643627,
+          "context_start": 1643562,
+          "context_end": 1643720,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8763,
+      "assessment": "no_clear_topic",
+      "note": "جملة تمهيدية تسند القول إلى أمه هند وتفتح سياق ترقيصها له بالرجز الآتي، ولا تستقل بموضوع.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8764,
+      "assessment": "supported",
+      "note": "البيت الأول من رجز هند في ترقيص ابنها وتسميته بببة.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "الرجز",
+            "ترقيص ببة"
+          ],
+          "rationale": "شاهد شعري من الرجز قالته أمه هند في مداعبته وتلقبه بببة.",
+          "evidence_start": 1643654,
+          "evidence_end": 1643682,
+          "context_start": 1643562,
+          "context_end": 1643720,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8765,
+      "assessment": "supported",
+      "note": "البيت الثاني من رجز هند، وتقف دلالة الشعر قبل إشارة الحاشية (1).",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "الرجز",
+            "أبيات هند"
+          ],
+          "rationale": "تكملة الرجز المنسوب إلى أمه هند دون إدخال رقم الحاشية في الشاهد الشعري.",
+          "evidence_start": 1643685,
+          "evidence_end": 1643715,
+          "context_start": 1643562,
+          "context_end": 1643720,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8766,
+      "assessment": "supported",
+      "note": "تفصيل اصطلح أهل البصرة على تأميره إثر هروب عبيد الله بن زياد ومكاتبتهم ابن الزبير بالبيعة.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فأمروه",
+            "تأميره"
+          ],
+          "rationale": "يفصل كيفية تأمير أهل البصرة له بعد هروب عبيد الله بن زياد.",
+          "evidence_start": 1643722,
+          "evidence_end": 1643773,
+          "context_start": 1643720,
+          "context_end": 1643831,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الخلافة والسياسة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "البيعة",
+            "ابن الزبير"
+          ],
+          "rationale": "يذكر البيعة الموجهة إلى عبد الله بن الزبير وكتابة أهل البصرة إليه بشأن الإمرة.",
+          "evidence_start": 1643775,
+          "evidence_end": 1643809,
+          "context_start": 1643720,
+          "context_end": 1643831,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8767,
+      "assessment": "supported",
+      "note": "جواب ابن الزبير بإقراره على إمارة البصرة؛ والضمير المستتر يعود إلى ابن الزبير في المقطع السابق.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "إقراره على الإمارة"
+          ],
+          "rationale": "إقرار عبد الله بن الزبير ولاية صاحب الترجمة على أهل البصرة كما يتبين من السياق المتصل.",
+          "evidence_start": 1643818,
+          "evidence_end": 1643829,
+          "context_start": 1643720,
+          "context_end": 1643831,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8768,
+      "assessment": "supported",
+      "note": "يسرد جملة من كبار شيوخه من الصحابة وغيرهم، ويقيد روايته بذكر الإرسال.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حدث عن",
+            "الرواية"
+          ],
+          "rationale": "يجمع أسماء المروي عنهم مع الإشارة إلى الإرسال في روايته؛ استبدالًا بالوسم الناقص للمرشح 823.",
+          "evidence_start": 1643833,
+          "evidence_end": 1643917,
+          "context_start": 1643831,
+          "context_end": 1643919,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشيوخ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شيوخه",
+            "المشايخ"
+          ],
+          "rationale": "يسمي ستة من شيوخه مع الإشارة إلى طائفة غيرهم.",
+          "evidence_start": 1643841,
+          "evidence_end": 1643902,
+          "context_start": 1643831,
+          "context_end": 1643919,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "الإرسال",
+            "مرسل"
+          ],
+          "rationale": "ينص في آخر السرد على أنه أرسل حديثًا، وهو قيد إسنادي في روايته.",
+          "evidence_start": 1643906,
+          "evidence_end": 1643917,
+          "context_start": 1643831,
+          "context_end": 1643919,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 823,
+          "decision": "modify",
+          "reason": "الوسم الآلي اقتصر على عبارة «حدث عن»، والتمثيل الصحيح يتطلب استيعاب قائمة الشيوخ كاملة مع قيد الإرسال في ختام المقطع."
+        }
+      ]
+    },
+    {
+      "segment_id": 8769,
+      "assessment": "no_clear_topic",
+      "note": "إخبار وجيز بشهوده الجابية مع عمر بن الخطاب من غير تفصيل لدوره أو واقعة مستقلة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8770,
+      "assessment": "supported",
+      "note": "صدر قائمة الرواة عنه، وينتهي بكلمة «وابن» التي يتصل تمامها («شهاب») بعد علامة الصفحة.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الراوون عنه"
+          ],
+          "rationale": "يسمي ابنيه إسحاق وعبد الله وأبا التياح يزيد بن حميد في جملة من روى عنه، ويمتد الاسم الأخير إلى المقطع التالي.",
+          "evidence_start": 1643952,
+          "evidence_end": 1644001,
+          "context_start": 1643941,
+          "context_end": 1644125,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حدث عنه"
+          ],
+          "rationale": "يدل على طبقة الرواية عنه ويتصل سياقه بالمقطع اللاحق لإتمام «ابن شهاب».",
+          "evidence_start": 1643943,
+          "evidence_end": 1644007,
+          "context_start": 1643941,
+          "context_end": 1644125,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8771,
+      "assessment": "supported",
+      "note": "تتمة قائمة التلاميذ بعد علامة PageV01P200 ابتداءً من «شهاب» تتمة «ابن شهاب».",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الراوون عنه"
+          ],
+          "rationale": "يكمل بقية تلاميذه: ابن شهاب وعبد الملك بن عمير ويزيد بن أبي زياد وأبو إسحاق السبيعي وعمر بن عبد العزيز.",
+          "evidence_start": 1644024,
+          "evidence_end": 1644123,
+          "context_start": 1643941,
+          "context_end": 1644125,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حدث عنه"
+          ],
+          "rationale": "تتمة الرواة الذين حدثوا عن عبد الله بن الحارث.",
+          "evidence_start": 1644024,
+          "evidence_end": 1644123,
+          "context_start": 1643941,
+          "context_end": 1644125,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8772,
+      "assessment": "supported",
+      "note": "توثيق ابن سعد له بقوله «هو ثقة تابعي» مع خبر تحنيك النبي صلى الله عليه وسلم له ودعائه له.",
+      "topics": [
+        {
+          "topic": "الجرح والتعديل",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ثقة تابعي",
+            "توثيق ابن سعد"
+          ],
+          "rationale": "نقل صريح عن ابن سعد بتوثيقه وبيان طبقته التابعية.",
+          "evidence_start": 1644127,
+          "evidence_end": 1644152,
+          "context_start": 1644125,
+          "context_end": 1644246,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "بركة النبي",
+            "تحنيك"
+          ],
+          "rationale": "منقبة نبوية لعبد الله بن الحارث إذ أتت به أمه إلى النبي صلى الله عليه وسلم فتفل في فيه ودعا له.",
+          "evidence_start": 1644154,
+          "evidence_end": 1644232,
+          "context_start": 1644125,
+          "context_end": 1644246,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "دعاء النبي له"
+          ],
+          "rationale": "يثبت دعاء النبي صلى الله عليه وسلم لعبد الله بن الحارث في طفولته.",
+          "evidence_start": 1644212,
+          "evidence_end": 1644232,
+          "context_start": 1644125,
+          "context_end": 1644246,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8773,
+      "assessment": "supported",
+      "note": "مواصلة نقل ابن سعد: خروجه هاربًا من البصرة إلى عمان خوف الحجاج في فتنة ابن الأشعث ووفاته سنة 84 هـ.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فتنة ابن الأشعث"
+          ],
+          "rationale": "يؤرخ وقوع الخروج والهرب بزمن فتنة عبد الرحمن بن محمد بن الأشعث.",
+          "evidence_start": 1644298,
+          "evidence_end": 1644337,
+          "context_start": 1644125,
+          "context_end": 1644415,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "المحن والسجون",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الفرار من الحجاج",
+            "الهرب"
+          ],
+          "rationale": "يصف خروجه هاربًا من البصرة إلى عمان خوفًا من بطش الحجاج دون ذكر سجن فعلي.",
+          "evidence_start": 1644254,
+          "evidence_end": 1644297,
+          "context_start": 1644125,
+          "context_end": 1644415,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مات بعمان",
+            "سنة أربع وثمانين"
+          ],
+          "rationale": "رواية وفاته بعمان سنة أربع وثمانين، ويقابلها قول أبي عبيد في المقطع التالي بسنة ثلاث وثمانين.",
+          "evidence_start": 1644344,
+          "evidence_end": 1644374,
+          "context_start": 1644125,
+          "context_end": 1644415,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8774,
+      "assessment": "supported",
+      "note": "قول أبي عبيد في وفاته سنة ثلاث وثمانين مقابلًا للقول السابق بسنة أربع وثمانين.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مات سنة ثلاث وثمانين"
+          ],
+          "rationale": "رواية أبي عبيد في تاريخ الوفاة وهي معارضة لرواية سنة أربع وثمانين؛ وتعدل الوسم السابق 824.",
+          "evidence_start": 1644378,
+          "evidence_end": 1644413,
+          "context_start": 1644246,
+          "context_end": 1644415,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 824,
+          "decision": "modify",
+          "reason": "الوسم السابق اقتصر على عبارة «مات سنة» دون نسبة القول إلى أبي عبيد ودون إثبات الخلاف مع رواية سنة أربع وثمانين؛ يُعدّل بوضع خلافي (contested)."
+        }
+      ]
+    },
+    {
+      "segment_id": 8775,
+      "assessment": "supported",
+      "note": "تعقيب الذهبي («قلت:») على عمره ومكانته في الكتب الستة وكثرة حديثه.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "الكتب الستة",
+            "كثير الحديث"
+          ],
+          "rationale": "ينص الذهبي على تخريج حديثه في الكتب الستة وكثرة روايته.",
+          "evidence_start": 1644445,
+          "evidence_end": 1644484,
+          "context_start": 1644415,
+          "context_end": 1644486,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجرح والتعديل",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "قلت",
+            "أبناء الثمانين"
+          ],
+          "rationale": "تقييم إجمالي من الذهبي لعمره ومرتبته الروائية في دواوين السنة الستة.",
+          "evidence_start": 1644417,
+          "evidence_end": 1644484,
+          "context_start": 1644415,
+          "context_end": 1644486,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8776,
+      "assessment": "supported",
+      "note": "استدراك ثلاثة من شيوخه لم يذكروا في القائمة الأولى.",
+      "topics": [
+        {
+          "topic": "الشيوخ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "يحدث أيضا عن"
+          ],
+          "rationale": "يضيف صفوان بن أمية وأم هانئ بنت أبي طالب وحكيم بن حزام إلى شيوخه.",
+          "evidence_start": 1644502,
+          "evidence_end": 1644553,
+          "context_start": 1644486,
+          "context_end": 1644555,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "يحدث أيضا عن"
+          ],
+          "rationale": "إفادة روايته عن هؤلاء الصحابة الثلاثة إضافة إلى من سبق.",
+          "evidence_start": 1644488,
+          "evidence_end": 1644553,
+          "context_start": 1644486,
+          "context_end": 1644555,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8777,
+      "assessment": "no_clear_topic",
+      "note": "عبارة انتقالية ختامية («وابنه:») تحيل إلى الترجمة التالية لابنه عبد الله بن عبد الله بن الحارث ولا تتضمن موضوعًا مستقلًا.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1643512,
+        "label": "إِمْرَتُهُ بِالْبَصْرَةِ وَقِصَّةُ تَلْقِيبِهِ"
+      },
+      {
+        "at": 1643831,
+        "label": "رِوَايَتُهُ وَشُيُوخُهُ وَتَلَامِيذُهُ"
+      },
+      {
+        "at": 1644125,
+        "label": "تَوْثِيقُهُ وَفِرَارُهُ وَوَفَاتُهُ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [
+      {
+        "start": 1643652,
+        "end": 1643715
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1643465,
+        "end": 1643468
+      },
+      {
+        "start": 1643514,
+        "end": 1643560
+      },
+      {
+        "start": 1643818,
+        "end": 1643829
+      },
+      {
+        "start": 1644212,
+        "end": 1644232
+      },
+      {
+        "start": 1644344,
+        "end": 1644374
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1643458,
+        "end": 1643463
+      },
+      {
+        "start": 1643548,
+        "end": 1643554
+      },
+      {
+        "start": 1643639,
+        "end": 1643644
+      },
+      {
+        "start": 1643740,
+        "end": 1643746
+      },
+      {
+        "start": 1643799,
+        "end": 1643809
+      },
+      {
+        "start": 1643833,
+        "end": 1643839
+      },
+      {
+        "start": 1643906,
+        "end": 1643917
+      },
+      {
+        "start": 1643943,
+        "end": 1643950
+      },
+      {
+        "start": 1644143,
+        "end": 1644152
+      },
+      {
+        "start": 1644212,
+        "end": 1644223
+      },
+      {
+        "start": 1644258,
+        "end": 1644263
+      },
+      {
+        "start": 1644302,
+        "end": 1644306
+      },
+      {
+        "start": 1644393,
+        "end": 1644400
+      },
+      {
+        "start": 1644455,
+        "end": 1644466
+      },
+      {
+        "start": 1644473,
+        "end": 1644484
+      }
+    ],
+    "names": [
+      {
+        "start": 1643415,
+        "end": 1643441
+      },
+      {
+        "start": 1643465,
+        "end": 1643468
+      },
+      {
+        "start": 1643484,
+        "end": 1643489
+      },
+      {
+        "start": 1643539,
+        "end": 1643543
+      },
+      {
+        "start": 1643568,
+        "end": 1643582
+      },
+      {
+        "start": 1643595,
+        "end": 1643614
+      },
+      {
+        "start": 1643624,
+        "end": 1643627
+      },
+      {
+        "start": 1643657,
+        "end": 1643660
+      },
+      {
+        "start": 1643664,
+        "end": 1643667
+      },
+      {
+        "start": 1643679,
+        "end": 1643682
+      },
+      {
+        "start": 1643756,
+        "end": 1643773
+      },
+      {
+        "start": 1643786,
+        "end": 1643798
+      },
+      {
+        "start": 1643841,
+        "end": 1643844
+      },
+      {
+        "start": 1643847,
+        "end": 1643852
+      },
+      {
+        "start": 1643855,
+        "end": 1643865
+      },
+      {
+        "start": 1643868,
+        "end": 1643871
+      },
+      {
+        "start": 1643874,
+        "end": 1643880
+      },
+      {
+        "start": 1643883,
+        "end": 1643894
+      },
+      {
+        "start": 1643936,
+        "end": 1643939
+      },
+      {
+        "start": 1643959,
+        "end": 1643964
+      },
+      {
+        "start": 1643967,
+        "end": 1643975
+      },
+      {
+        "start": 1643978,
+        "end": 1644001
+      },
+      {
+        "start": 1644004,
+        "end": 1644028
+      },
+      {
+        "start": 1644031,
+        "end": 1644048
+      },
+      {
+        "start": 1644057,
+        "end": 1644073
+      },
+      {
+        "start": 1644076,
+        "end": 1644093
+      },
+      {
+        "start": 1644098,
+        "end": 1644115
+      },
+      {
+        "start": 1644131,
+        "end": 1644138
+      },
+      {
+        "start": 1644169,
+        "end": 1644174
+      },
+      {
+        "start": 1644291,
+        "end": 1644297
+      },
+      {
+        "start": 1644307,
+        "end": 1644337
+      },
+      {
+        "start": 1644383,
+        "end": 1644391
+      },
+      {
+        "start": 1644502,
+        "end": 1644515
+      },
+      {
+        "start": 1644518,
+        "end": 1644538
+      },
+      {
+        "start": 1644541,
+        "end": 1644553
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1643716,
+        "end": 1643719
+      },
+      {
+        "start": 1644240,
+        "end": 1644243
+      },
+      {
+        "start": 1644338,
+        "end": 1644341
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية المثبتة بالقرائن النصية إلى الملحق، وأُبقي رمز التخريج (ع) في العنوان حرفيًا لكونه من أصل الترجمة، ولم تظهر متون الحواشي داخل الترجمة."
+  }
+}

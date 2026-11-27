@@ -1,0 +1,174 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 31,
+  "source_char_start": 1644977,
+  "source_char_end": 1645222,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "segments": [
+    {
+      "segment_id": 8783,
+      "assessment": "no_clear_topic",
+      "note": "يعرّف بنسب صاحب الترجمة وأنه ابن عم رسول الله صلى الله عليه وسلم، وهو تعريف نسبي تمهيدي بلا موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8784,
+      "assessment": "supported",
+      "note": "يثبت قلة روايته بحديث واحد فيمن لقي الله مؤمنا دخل الجنة؛ ولفظ «الجنة» هنا مختصر متن الحديث لا بحثًا مستقلًا في وصف الجنة والنار.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حديث واحد",
+            "مرويات الصحابي"
+          ],
+          "rationale": "يبيّن أن له حديثًا واحدًا فقط في الرواية مع تلخيص موضوعه.",
+          "evidence_start": 1645062,
+          "evidence_end": 1645074,
+          "context_start": 1645060,
+          "context_end": 1645161,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 828,
+          "decision": "exclude",
+          "reason": "لفظ «الجنة» ورد عرضًا ضمن اختصار متن حديثه الوحيد، والمقطع مسوق لبيان عدد مروياته وسندها لا لتفصيل أوصاف الجنة والنار."
+        }
+      ]
+    },
+    {
+      "segment_id": 8785,
+      "assessment": "supported",
+      "note": "يسمي الراوي عنه سلمان الأغر ويستدرك بتعليل الإسناد بوجود ابن لهيعة.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "رواه عنه",
+            "سلمان الأغر"
+          ],
+          "rationale": "يحدد الراوي الوحيد المذكور عنه في هذا الحديث وهو سلمان الأغر.",
+          "evidence_start": 1645113,
+          "evidence_end": 1645134,
+          "context_start": 1645060,
+          "context_end": 1645161,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "في إسناده ابن لهيعة",
+            "تضعيف الإسناد"
+          ],
+          "rationale": "يعلل إسناد حديثه بوجود ابن لهيعة فيه.",
+          "evidence_start": 1645136,
+          "evidence_end": 1645159,
+          "context_start": 1645060,
+          "context_end": 1645161,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8786,
+      "assessment": "supported",
+      "note": "ينقل ذكر الحاكم له في الصحابة من صحيحه مع استدراك المؤلف بانفراد الحاكم بذلك.",
+      "topics": [
+        {
+          "topic": "الصحبة النبوية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ذكره الحاكم في الصحابة",
+            "انفراد الحاكم"
+          ],
+          "rationale": "يثبت ذكر الحاكم له في الصحابة ويعقب الذهبي بعدم رؤية غيره ذكره.",
+          "evidence_start": 1645163,
+          "evidence_end": 1645220,
+          "context_start": 1645161,
+          "context_end": 1645222,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1645060,
+        "label": "رِوَايَتُهُ وَذِكْرُهُ فِي الصَّحَابَةِ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1645136,
+        "end": 1645159
+      },
+      {
+        "start": 1645199,
+        "end": 1645220
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1645062,
+        "end": 1645074
+      },
+      {
+        "start": 1645140,
+        "end": 1645159
+      },
+      {
+        "start": 1645199,
+        "end": 1645220
+      }
+    ],
+    "names": [
+      {
+        "start": 1644988,
+        "end": 1645016
+      },
+      {
+        "start": 1645028,
+        "end": 1645037
+      },
+      {
+        "start": 1645123,
+        "end": 1645134
+      },
+      {
+        "start": 1645150,
+        "end": 1645159
+      },
+      {
+        "start": 1645168,
+        "end": 1645174
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1645105,
+        "end": 1645108
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية الرقمية (2) المثبتة بالقرائن النصية إلى الملحق، وأُبقي اسم الكتاب (صحيحه) ظاهرًا في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

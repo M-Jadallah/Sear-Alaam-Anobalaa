@@ -190,6 +190,7 @@ def test_topic_channel_keeps_context_qualifications_after_overlap_deduplication(
     assert item["context_reading_view"]["source_char_start"] == selected["context_char_start"]
     assert item["context_reading_view"]["source_char_end"] == selected["context_char_end"]
     assert f"start={selected['context_char_start']}&end={selected['context_char_end']}" in item["reader_url"]
+    assert f"start={selected['source_char_start']}&end={selected['source_char_end']}" in item["highlight_url"]
     assert item["stance"] == "contested"
     assert item["review_status"] == "candidate"
     # Different ranges do not create an additional RRF vote for this witness.

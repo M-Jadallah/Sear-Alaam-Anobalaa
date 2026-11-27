@@ -1,0 +1,2699 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 36,
+  "source_char_start": 1659237,
+  "source_char_end": 1666778,
+  "reviewer": "سرب تحرير الدفعة ٣٦–٤٠",
+  "segments": [
+    {
+      "segment_id": 8996,
+      "assessment": "supported",
+      "note": "يسرد عمود نسب زيد بن حارثة الكلبي مع الاختلاف بين «شراحيل» و«شرحبيل».",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شراحيل",
+            "شرحبيل",
+            "النسب"
+          ],
+          "rationale": "يثبت نسب زيد بن حارثة إلى كعب بن عبد العزى وعامر بن النعمان.",
+          "evidence_start": 1659272,
+          "evidence_end": 1659360,
+          "context_start": 1659270,
+          "context_end": 1659563,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8997,
+      "assessment": "supported",
+      "note": "يذكر كنية زيد («أبو أسامة») ونسبته («الكلبي ثم المحمدي») وألقابه ومكانته في السبق إلى الإسلام ومحبة النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو أسامة",
+            "الكلبي",
+            "المحمدي"
+          ],
+          "rationale": "يثبت كنيته بأبي أسامة ونسبته الكلبية ثم المحمدية.",
+          "evidence_start": 1659411,
+          "evidence_end": 1659441,
+          "context_start": 1659270,
+          "context_end": 1659563,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سيد الموالي",
+            "حب رسول الله"
+          ],
+          "rationale": "يبين فضائله: «الأمير، الشهيد... سيد الموالي، وأسبقهم إلى الإسلام، وحب رسول الله».",
+          "evidence_start": 1659363,
+          "evidence_end": 1659409,
+          "context_start": 1659361,
+          "context_end": 1659563,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أسبقهم إلى الإسلام"
+          ],
+          "rationale": "يصفه بأنه أسبق الموالي إلى الإسلام.",
+          "evidence_start": 1659456,
+          "evidence_end": 1659475,
+          "context_start": 1659361,
+          "context_end": 1659563,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8998,
+      "assessment": "supported",
+      "note": "ينوه الذهبي بتسمية زيد بن حارثة في القرآن، ويستطرد بذكر عيسى بن مريم ونزوله آخر الزمان وطلوع الشمس من مغربها.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "المسمى في القرآن"
+          ],
+          "rationale": "ينص على اختصاص زيد من بين الصحابة بتسميته باسمه في القرآن الكريم.",
+          "evidence_start": 1659565,
+          "evidence_end": 1659624,
+          "context_start": 1659563,
+          "context_end": 1659962,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الدجال والفتن",
+          "category": "العقيدة",
+          "aliases": [
+            "نزول عيسى",
+            "أشراط الساعة",
+            "طلوع الشمس من مغربها"
+          ],
+          "rationale": "يورد استطراد الذهبي في نزول عيسى بن مريم حكمًا مقسطًا وطلوع الشمس من مغربها ودنو الساعة.",
+          "evidence_start": 1659626,
+          "evidence_end": 1659676,
+          "context_start": 1659563,
+          "context_end": 1659962,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8999,
+      "assessment": "no_clear_topic",
+      "note": "صدر إسناد أبي الفضل بن عساكر إلى أبي يعلى الموصلي وبندار في خبر لقاء زيد بن عمرو بن نفيل، وينقطع عبر PageV01P220 إلى المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9000,
+      "assessment": "no_clear_topic",
+      "note": "تتمة إسناد الخبر عن محمد بن عمرو عن أبي سلمة ويحيى بن عبد الرحمن عن أسامة بن زيد عن أبيه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9001,
+      "assessment": "no_clear_topic",
+      "note": "مطلع قصة خروج زيد بن حارثة مع النبي صلى الله عليه وسلم بمكة ولقياهما زيد بن عمرو بن نفيل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9002,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النبي صلى الله عليه وسلم لزيد بن عمرو بن نفيل عن سبب جفوة قومه له.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9003,
+      "assessment": "supported",
+      "note": "يحكي زيد بن عمرو بن نفيل رحلته في طلب الدين الحق عند أحبار فدك وخيبر والشام وإنكاره إشراكهم بالله.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "طلب الدين",
+            "الشرك"
+          ],
+          "rationale": "يبين اعتزال زيد بن عمرو للشرك وبحثه عن دين التوحيد عند أهل الكتاب بالشام وخيبر وفدك.",
+          "evidence_start": 1660523,
+          "evidence_end": 1660551,
+          "context_start": 1660237,
+          "context_end": 1661091,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9004,
+      "assessment": "no_clear_topic",
+      "note": "استمرار حوار زيد بن عمرو بن نفيل في رفضه ما وجده عند الأحبار من الشرك.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9005,
+      "assessment": "no_clear_topic",
+      "note": "إشارة أحد الأحبار على زيد بن عمرو بن نفيل بالتوجه إلى شيخ بالحيرة يطلب ذلك الدين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9006,
+      "assessment": "no_clear_topic",
+      "note": "رحيل زيد بن عمرو إلى شيخ الحيرة ومبادءة السؤال عن بلده.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9007,
+      "assessment": "no_clear_topic",
+      "note": "جواب زيد بن عمرو بن نفيل لشيخ الحيرة بأنه من أهل بيت الله بمكة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9008,
+      "assessment": "supported",
+      "note": "تبشير شيخ الحيرة لزيد بن عمرو بن نفيل بظهور النبي ببلاده وطلوع نجمه وضلال من لقيه قبل ذلك.",
+      "topics": [
+        {
+          "topic": "الرحلات",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شيخ الحيرة",
+            "التبشير بالنبي"
+          ],
+          "rationale": "ينقل إخبار شيخ الحيرة في رحلة زيد بن عمرو بظهور النبي في مكة.",
+          "evidence_start": 1660871,
+          "evidence_end": 1660951,
+          "context_start": 1660469,
+          "context_end": 1661091,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9009,
+      "assessment": "no_clear_topic",
+      "note": "تعقيب الراوي في القصة: «قال: فلم أحس بشيء» قبل تقريب السفرة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9010,
+      "assessment": "no_clear_topic",
+      "note": "تقريب السفرة إلى زيد بن عمرو بن نفيل وسؤاله النبي صلى الله عليه وسلم عنها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9011,
+      "assessment": "no_clear_topic",
+      "note": "جواب النبي صلى الله عليه وسلم قبل البعثة بأنها شاة ذبحت لنصب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9012,
+      "assessment": "supported",
+      "note": "امتناع زيد بن عمرو بن نفيل عن أكل ما ذُبح لغير الله، مظهرًا براءته من ذبائح الأوثان.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "ما لم يذكر اسم الله عليه",
+            "ذبائح الأنصاب"
+          ],
+          "rationale": "يصرح زيد بن عمرو برفضه الأكل مما ذُبح للنصب ولم يذكر اسم الله عليه.",
+          "evidence_start": 1661052,
+          "evidence_end": 1661090,
+          "context_start": 1660973,
+          "context_end": 1661091,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9013,
+      "assessment": "no_clear_topic",
+      "note": "وصف طواف النبي صلى الله عليه وسلم وزيد بن حارثة بالبيت والصفا والمروة ووجود الصنمين إساف ونائلة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9014,
+      "assessment": "no_clear_topic",
+      "note": "بيان عادة المشركين في التمسح بإساف ونائلة أثناء الطواف.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9015,
+      "assessment": "supported",
+      "note": "نهي النبي صلى الله عليه وسلم عن التمسح بالصنمين إساف ونائلة وبيان نجاستهما بقوله: «فإنهما رجس».",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "النهي عن التمسح بالأصنام",
+            "رجس"
+          ],
+          "rationale": "ينهى النبي صلى الله عليه وسلم زيدًا عن التمسح بإساف ونائلة ويصفهما بالرجس.",
+          "evidence_start": 1661256,
+          "evidence_end": 1661278,
+          "context_start": 1661091,
+          "context_end": 1661363,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9016,
+      "assessment": "no_clear_topic",
+      "note": "حديث نفس زيد بن حارثة في اختباره نهي النبي صلى الله عليه وسلم بمس الصنمين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9017,
+      "assessment": "no_clear_topic",
+      "note": "إخبار زيد بمسه الصنمين وعتاب النبي صلى الله عليه وسلم له: «يا زيد! ألم تنه».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9018,
+      "assessment": "no_clear_topic",
+      "note": "وفاة زيد بن عمرو بن نفيل ونزول الوحي على النبي صلى الله عليه وسلم قبل قوله في شأنه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9019,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة قول النبي صلى الله عليه وسلم لزيد بن حارثة في شأن زيد بن عمرو عبر علامة الصفحة PageV01P221.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9020,
+      "assessment": "supported",
+      "note": "شهادة النبي صلى الله عليه وسلم لزيد بن عمرو بن نفيل أنه يبعث أمة وحده، وتقييد الرواية بنقد الذهبي اللاحق في المقطع 26.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "يبعث أمة وحده"
+          ],
+          "rationale": "ينسب لزيد بن عمرو بن نفيل قوله صلى الله عليه وسلم «إنه يبعث أمة وحده» مع تقييده بنقد الإسناد اللاحق.",
+          "evidence_start": 1661483,
+          "evidence_end": 1661500,
+          "context_start": 1661363,
+          "context_end": 1661563,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9021,
+      "assessment": "supported",
+      "note": "نقد الذهبي الصريح لإسناد القصة السابقة ومتنها: «في إسناده: محمد لا يحتج به، وفي بعضه نكارة بينة».",
+      "topics": [
+        {
+          "topic": "الجرح والتعديل",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "لا يحتج به"
+          ],
+          "rationale": "تضعيف صريح من الذهبي لراوٍ في الإسناد («محمد لا يحتج به»).",
+          "evidence_start": 1661521,
+          "evidence_end": 1661540,
+          "context_start": 1661426,
+          "context_end": 1661563,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        },
+        {
+          "topic": "الأحاديث الضعيفة",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "نكارة بينة"
+          ],
+          "rationale": "تصريح الذهبي بوجود نكارة بينة في بعض متن حديث لقاء زيد بن عمرو بن نفيل.",
+          "evidence_start": 1661542,
+          "evidence_end": 1661561,
+          "context_start": 1661426,
+          "context_end": 1661563,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9022,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الحسن بن أسامة بن زيد في ذكر سن زيد بن حارثة وصفته الخلقية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9023,
+      "assessment": "supported",
+      "note": "بيان الفارق العمري بين النبي صلى الله عليه وسلم وزيد بن حارثة بعشر سنين.",
+      "topics": [
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السن",
+            "عشر سنين"
+          ],
+          "rationale": "يفيد أن النبي صلى الله عليه وسلم كان أكبر من زيد بعشر سنين.",
+          "evidence_start": 1661598,
+          "evidence_end": 1661658,
+          "context_start": 1661563,
+          "context_end": 1661702,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9024,
+      "assessment": "supported",
+      "note": "وصف خلقة زيد بن حارثة في رواية الحسن بن أسامة بأنه كان قصيرًا شديد الأدمة أفطس.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قصيرا",
+            "شديد الأدمة",
+            "أفطس"
+          ],
+          "rationale": "يصف طول زيد ولون بشرته وهيئة أنفه في هذه الرواية، ويأتي ما يخالفه في المقطع 31.",
+          "evidence_start": 1661666,
+          "evidence_end": 1661695,
+          "context_start": 1661563,
+          "context_end": 1661998,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9025,
+      "assessment": "supported",
+      "note": "عزو الرواية السابقة إلى ابن سعد عن الواقدي وتقييده لها بأنها خاصة بهذا الوجه.",
+      "topics": [
+        {
+          "topic": "التثبت في الأخبار",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "كذا صفته في هذه الرواية"
+          ],
+          "rationale": "تقييد ابن سعد نسبة الصفة الخلقية المذكورة بهذه الرواية وحدها تمهيدًا لاختلاف الروايات.",
+          "evidence_start": 1661770,
+          "evidence_end": 1661812,
+          "context_start": 1661563,
+          "context_end": 1661998,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9026,
+      "assessment": "supported",
+      "note": "رواية مخالفة تصف زيدًا بشديد البياض مع سواد ابنه أسامة وإعجاب النبي صلى الله عليه وسلم بقول مجزز القائف.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شديد البياض",
+            "أسود"
+          ],
+          "rationale": "يورد القول المخالف في لون بشرة زيد وبشرة ابنه أسامة.",
+          "evidence_start": 1661833,
+          "evidence_end": 1661874,
+          "context_start": 1661659,
+          "context_end": 1661998,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مجزز القائف",
+            "إن هذه الأقدام بعضها من بعض"
+          ],
+          "rationale": "ينقل إعجاب النبي صلى الله عليه وسلم بقول مجزز القائف في ثبوت نسب أسامة من أبيه زيد.",
+          "evidence_start": 1661876,
+          "evidence_end": 1661936,
+          "context_start": 1661813,
+          "context_end": 1661998,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9027,
+      "assessment": "no_clear_topic",
+      "note": "إسناد لوين عن حديج عن أبي إسحاق في خبر سبي زيد بن حارثة في صغره.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9028,
+      "assessment": "no_clear_topic",
+      "note": "مطلع سؤال الناس في الحي لجبلة بن حارثة عن أيهما أكبر سنًا هو أم زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9029,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة جواب جبلة بن حارثة المفارِق: «زيد أكبر مني، وأنا ولدت قبله» تمهيدًا لقصة سبي زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9030,
+      "assessment": "supported",
+      "note": "تحديد نسب أم زيد وجبلة إلى طيئ ووفاتها وكفالة جدهما لهما ومنازعة عميهما فيهما.",
+      "topics": [
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "طيئ",
+            "كفالة الجد"
+          ],
+          "rationale": "يذكر نشأة زيد وأخيه جبلة بعد وفاة أمهما من طيئ وفي كفالة جدهما.",
+          "evidence_start": 1662143,
+          "evidence_end": 1662230,
+          "context_start": 1661998,
+          "context_end": 1662373,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9031,
+      "assessment": "no_clear_topic",
+      "note": "تخيير الجد للعمين بأن يأخذا جبلة ويدعا زيدًا عنده.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9032,
+      "assessment": "supported",
+      "note": "أغارة خيل من تهامة وأسر زيد بن حارثة ووقوعه إلى خديجة رضي الله عنها وهبتها إياه للنبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سبي زيد",
+            "خديجة"
+          ],
+          "rationale": "يحكي سبي زيد في طفولته ثم انتقاله إلى خديجة وهبتها له لرسول الله صلى الله عليه وسلم.",
+          "evidence_start": 1662283,
+          "evidence_end": 1662350,
+          "context_start": 1662141,
+          "context_end": 1662373,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9033,
+      "assessment": "no_clear_topic",
+      "note": "إسناد عبد الملك بن أبي سليمان عن أبي فزارة في قصة شراء زيد وعتقه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9034,
+      "assessment": "supported",
+      "note": "عرض قوم زيد له غلامًا ذا ذؤابة بالبطحاء للبيع وإبصار النبي صلى الله عليه وسلم إياه ومجيئه خديجة.",
+      "topics": [
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "غلاما ذا ذؤابة",
+            "البطحاء"
+          ],
+          "rationale": "يصف حال زيد صبيًا حين أوقف للبيع بالبطحاء ورؤية النبي صلى الله عليه وسلم له.",
+          "evidence_start": 1662429,
+          "evidence_end": 1662536,
+          "context_start": 1662373,
+          "context_end": 1662699,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9035,
+      "assessment": "no_clear_topic",
+      "note": "سؤال خديجة رضي الله عنها عن ثمن زيد بن حارثة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9036,
+      "assessment": "supported",
+      "note": "ذكر ثمن زيد بن حارثة بسبع مائة (مع إبقاء القوسين غير الرقميين ظاهرين في المتن).",
+      "topics": [
+        {
+          "topic": "المعاملات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "ثمنه",
+            "سبع مائة"
+          ],
+          "rationale": "ينقل تقدير ثمن زيد عند بيعه بسبع مائة.",
+          "evidence_start": 1662557,
+          "evidence_end": 1662574,
+          "context_start": 1662427,
+          "context_end": 1662699,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9037,
+      "assessment": "no_clear_topic",
+      "note": "دفع خديجة رضي الله عنها سبع مائة ثمنًا لشراء زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9038,
+      "assessment": "supported",
+      "note": "شراء النبي صلى الله عليه وسلم لزيد وتمنيه عتقه لو كان ملكًا له.",
+      "topics": [
+        {
+          "topic": "العتق",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "لأعتقته"
+          ],
+          "rationale": "يظهر عزم النبي صلى الله عليه وسلم على عتق زيد فور امتلاكه.",
+          "evidence_start": 1662598,
+          "evidence_end": 1662657,
+          "context_start": 1662427,
+          "context_end": 1662699,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9039,
+      "assessment": "supported",
+      "note": "هبة خديجة زيدًا للنبي صلى الله عليه وسلم وإعتاقه إياه.",
+      "topics": [
+        {
+          "topic": "العتق",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "فأعتقه"
+          ],
+          "rationale": "يثبت هبة خديجة زيدًا للنبي صلى الله عليه وسلم ومبادرته إلى إعتاقه.",
+          "evidence_start": 1662660,
+          "evidence_end": 1662680,
+          "context_start": 1662575,
+          "context_end": 1662699,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9040,
+      "assessment": "no_clear_topic",
+      "note": "إسناد سليمان بن يسار وغيره في أسبقية زيد بن حارثة إلى الإسلام.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9041,
+      "assessment": "supported",
+      "note": "تصريح سليمان بن يسار وغيره بأن زيد بن حارثة أول من أسلم.",
+      "topics": [
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أول من أسلم"
+          ],
+          "rationale": "ينص على أن زيد بن حارثة كان أول من أسلم في رواية سليمان بن يسار.",
+          "evidence_start": 1662737,
+          "evidence_end": 1662763,
+          "context_start": 1662699,
+          "context_end": 1662764,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9042,
+      "assessment": "no_clear_topic",
+      "note": "إسناد موسى بن عقبة عن سالم بن عبد الله بن عمر عن أبيه في خبر التبني.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9043,
+      "assessment": "supported",
+      "note": "تسمية الصحابة زيدًا بزيد بن محمد قبل نزول آية سورة الأحزاب بإبطال التبني وإلحاق الأبناء بآبائهم.",
+      "topics": [
+        {
+          "topic": "التفسير",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "سورة الأحزاب",
+            "ادعوهم لآبائهم"
+          ],
+          "rationale": "يبين سبب نزول قوله تعالى {ادعوهم لآبائهم هو أقسط عند الله} في شأن زيد بن حارثة.",
+          "evidence_start": 1662847,
+          "evidence_end": 1662908,
+          "context_start": 1662764,
+          "context_end": 1662911,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "تغيير الاسم",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "زيد بن محمد"
+          ],
+          "rationale": "يوثق تحول مناداة زيد من «زيد بن محمد» إلى نسبته لأبيه حارثة بعد نزول الآية.",
+          "evidence_start": 1662805,
+          "evidence_end": 1662845,
+          "context_start": 1662764,
+          "context_end": 1662911,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9044,
+      "assessment": "no_clear_topic",
+      "note": "صدر إسناد إسماعيل بن أبي خالد عن أبي عمرو الشيباني في مجيء جبلة بن حارثة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9045,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد رواية جبلة بن حارثة في قدومه لطلب أخيه زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9046,
+      "assessment": "no_clear_topic",
+      "note": "بدء طلب جبلة بن حارثة من النبي صلى الله عليه وسلم أن يبعث معه أخاه، وينقطع على PageV01P224 قبل تمام المفعول.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9047,
+      "assessment": "no_clear_topic",
+      "note": "تتمة طلب جبلة بن حارثة بلفظ «زيدا.» في مطلع صفحة PageV01P225.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9048,
+      "assessment": "no_clear_topic",
+      "note": "تخيير النبي صلى الله عليه وسلم لزيد بين البقاء معه أو الذهاب مع أخيه جبلة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9049,
+      "assessment": "supported",
+      "note": "إيثار زيد بن حارثة البقاء مع النبي صلى الله عليه وسلم على العودة مع أخيه وأهله بقوله: «لا والله لا أختار عليك أحدا أبدا».",
+      "topics": [
+        {
+          "topic": "الصحبة النبوية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "لا أختار عليك أحدا أبدا"
+          ],
+          "rationale": "يوثق تفضيل زيد صحبة النبي صلى الله عليه وسلم والبقاء معه على أهله وعشيرته.",
+          "evidence_start": 1663137,
+          "evidence_end": 1663170,
+          "context_start": 1662961,
+          "context_end": 1663211,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "محبة النبي"
+          ],
+          "rationale": "يدل على صدق محبة زيد لرسول الله صلى الله عليه وسلم وإيثاره إياه.",
+          "evidence_start": 1663137,
+          "evidence_end": 1663170,
+          "context_start": 1662961,
+          "context_end": 1663211,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9050,
+      "assessment": "no_clear_topic",
+      "note": "إقرار جبلة بن حارثة بعد ذلك بأن رأي أخيه زيد في اختيار النبي صلى الله عليه وسلم كان أفضل من رأيه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9051,
+      "assessment": "no_clear_topic",
+      "note": "قيد السماع والتحمل في نهاية الخبر: «سمعه: علي بن مسهر منه».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9052,
+      "assessment": "supported",
+      "note": "تثبيت شهود زيد بن حارثة غزوة بدر نقلًا عن ابن إسحاق وغيره.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد بدرا"
+          ],
+          "rationale": "يثبت مشاركة زيد بن حارثة في غزوة بدر.",
+          "evidence_start": 1663238,
+          "evidence_end": 1663275,
+          "context_start": 1663236,
+          "context_end": 1663276,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9053,
+      "assessment": "supported",
+      "note": "شهادة سلمة بن الأكوع بغزوه مع زيد بن حارثة وتأمير النبي صلى الله عليه وسلم إياه عليهم.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "كان يؤمره علينا"
+          ],
+          "rationale": "يثبت تولية النبي صلى الله عليه وسلم زيد بن حارثة إمارة السرايا والجيوش.",
+          "evidence_start": 1663338,
+          "evidence_end": 1663386,
+          "context_start": 1663276,
+          "context_end": 1663399,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "غزوت مع زيد"
+          ],
+          "rationale": "يبين مشاركة زيد وقيادته في الغزوات.",
+          "evidence_start": 1663299,
+          "evidence_end": 1663368,
+          "context_start": 1663276,
+          "context_end": 1663399,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9054,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الواقدي عن محمد بن الحسن بن أسامة عن أبي الحويرث في عدد سرايا زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9055,
+      "assessment": "supported",
+      "note": "إحصاء خروج زيد بن حارثة أميرًا على سبع سرايا.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أميرا سبع سرايا"
+          ],
+          "rationale": "يوثق قيادة زيد بن حارثة لسبع سرايا في عهد النبي صلى الله عليه وسلم.",
+          "evidence_start": 1663463,
+          "evidence_end": 1663501,
+          "context_start": 1663399,
+          "context_end": 1663502,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9056,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الواقدي عن ابن أخي الزهري عن الزهري عن عروة عن عائشة في قدوم زيد من سرية أم قرفة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9057,
+      "assessment": "supported",
+      "note": "قدوم زيد بن حارثة من سرية أم قرفة إلى بيت النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "سرية أم قرفة"
+          ],
+          "rationale": "يؤرخ قدوم زيد بن حارثة من سرية أم قرفة إلى المدينة.",
+          "evidence_start": 1663573,
+          "evidence_end": 1663670,
+          "context_start": 1663502,
+          "context_end": 1663847,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9058,
+      "assessment": "supported",
+      "note": "حفاوة النبي صلى الله عليه وسلم بزيد عند قدومه من سرية أم قرفة ومعانقته وتقبيله إياه.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "اعتنقه وقبله"
+          ],
+          "rationale": "يظهر شدة محبة النبي صلى الله عليه وسلم لزيد وتكريمه له عند قدومه ظافرًا من السرية.",
+          "evidence_start": 1663693,
+          "evidence_end": 1663807,
+          "context_start": 1663502,
+          "context_end": 1663847,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9059,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ابن إسحاق عن يزيد بن عبد الله بن قسيط عن محمد بن أسامة عن أبيه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9060,
+      "assessment": "supported",
+      "note": "قول النبي صلى الله عليه وسلم لزيد: «أنت مولاي، ومني، وإلي، وأحب القوم إلي».",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أنت مولاي",
+            "أحب القوم إلي"
+          ],
+          "rationale": "يثبت منزلة زيد الرفيعة وولاءه ومحبته الخاصة عند النبي صلى الله عليه وسلم.",
+          "evidence_start": 1663976,
+          "evidence_end": 1664023,
+          "context_start": 1663847,
+          "context_end": 1664070,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9061,
+      "assessment": "no_clear_topic",
+      "note": "عزو الحديث السابق إلى مسند الإمام أحمد في ختام صفحة PageV01P226.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9062,
+      "assessment": "no_clear_topic",
+      "note": "إسناد إسماعيل بن جعفر وابن عيينة عن عبد الله بن دينار عن ابن عمر في إمارة أسامة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9063,
+      "assessment": "supported",
+      "note": "تأمير النبي صلى الله عليه وسلم أسامة بن زيد على قوم وطعن بعض الناس في إمارته.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أمر أسامة",
+            "طعن الناس في إمارته"
+          ],
+          "rationale": "يذكر تأمير أسامة بن زيد وما أثير من طعن بعض الناس في إمارته، تمهيدًا لرد النبي صلى الله عليه وسلم.",
+          "evidence_start": 1664138,
+          "evidence_end": 1664214,
+          "context_start": 1664070,
+          "context_end": 1664375,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9064,
+      "assessment": "supported",
+      "note": "رد النبي صلى الله عليه وسلم على الطاعنين في إمارة أسامة بتزكيته إمارة أبيه زيد وأحقيته بها ومحبته لهما.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "لخليقا للإمارة",
+            "لمن أحب الناس إلي"
+          ],
+          "rationale": "شهادة النبي صلى الله عليه وسلم بأهلية زيد للإمارة ومحبته البالغة له ولابنه أسامة.",
+          "evidence_start": 1664224,
+          "evidence_end": 1664367,
+          "context_start": 1664070,
+          "context_end": 1664411,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "خليقا للإمارة"
+          ],
+          "rationale": "يثبت كفاءة زيد بن حارثة وأهليته لقيادة الجيوش والإمارة بنص نبوي.",
+          "evidence_start": 1664281,
+          "evidence_end": 1664304,
+          "context_start": 1664070,
+          "context_end": 1664411,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9065,
+      "assessment": "no_clear_topic",
+      "note": "بيان فروق لفظ إسماعيل بن جعفر في خاتمة الحديث السابق: «وإن ابنه لمن أحب».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9066,
+      "assessment": "no_clear_topic",
+      "note": "إحالة طريق إبراهيم بن طهمان عن موسى بن عقبة عن سالم عن أبيه إلى المتن السابق.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9067,
+      "assessment": "supported",
+      "note": "ورود لفظ «لأحب الناس كلهم إلي» في رواية إبراهيم بن طهمان في حق زيد بن حارثة.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أحب الناس كلهم إلي"
+          ],
+          "rationale": "ينقل الرواية المؤكدة لمحبة النبي صلى الله عليه وسلم لزيد وإمارته في طريق موسى بن عقبة.",
+          "evidence_start": 1664479,
+          "evidence_end": 1664545,
+          "context_start": 1664411,
+          "context_end": 1664628,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9068,
+      "assessment": "supported",
+      "note": "استدراك عبد الله بن عمر في رواية ابنه سالم باستثناء فاطمة رضي الله عنها من عموم «أحب الناس».",
+      "topics": [
+        {
+          "topic": "التثبت في الأخبار",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ما حاشا فاطمة"
+          ],
+          "rationale": "ينقل تقييد ابن عمر لحديث محبة زيد باستثناء فاطمة رضي الله عنها كلما حدث به.",
+          "evidence_start": 1664600,
+          "evidence_end": 1664621,
+          "context_start": 1664411,
+          "context_end": 1664628,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9069,
+      "assessment": "no_clear_topic",
+      "note": "إسناد إبراهيم بن يحيى بن هانئ الشجري عن أبيه عن ابن إسحاق عن الزهري عن عروة عن عائشة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9070,
+      "assessment": "no_clear_topic",
+      "note": "مطلع خبر قدوم زيد بن حارثة وقيام النبي صلى الله عليه وسلم إليه، وينقطع عبر PageV01P227.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9071,
+      "assessment": "no_clear_topic",
+      "note": "تتمة استقبال النبي صلى الله عليه وسلم لزيد وتقبيل وجهه بعد قدومه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9072,
+      "assessment": "supported",
+      "note": "تفصيل غزوة سرية أم قرفة وإفشال جيشها المجهز لقتال النبي صلى الله عليه وسلم وقتلهم وإرسال درعها إلى المدينة.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "سرية أم قرفة",
+            "ليقاتلوه"
+          ],
+          "rationale": "يفصل سبب سرية أم قرفة وإحباط زيد لتجهيزها أربعين راكبًا لقتال النبي صلى الله عليه وسلم.",
+          "evidence_start": 1664830,
+          "evidence_end": 1665040,
+          "context_start": 1664628,
+          "context_end": 1665158,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أربعين راكبا",
+            "فقتلهم"
+          ],
+          "rationale": "يوثق الوقعة العسكرية مع قوم أم قرفة ونصب درعها بالمدينة.",
+          "evidence_start": 1664830,
+          "evidence_end": 1665040,
+          "context_start": 1664628,
+          "context_end": 1665158,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9073,
+      "assessment": "no_clear_topic",
+      "note": "تخريج المحاملي للحديث السابق عن عبد الله بن شبيب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9074,
+      "assessment": "supported",
+      "note": "عزو بعض الحديث إلى الترمذي عن البخاري عن إبراهيم الشجري وتصريحه بتحسينه.",
+      "topics": [
+        {
+          "topic": "الجرح والتعديل",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وحسنه",
+            "الترمذي"
+          ],
+          "rationale": "ينقل تحسين الترمذي للحديث المروي عن البخاري عن إبراهيم بن يحيى الشجري.",
+          "evidence_start": 1665092,
+          "evidence_end": 1665157,
+          "context_start": 1664628,
+          "context_end": 1665158,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9075,
+      "assessment": "no_clear_topic",
+      "note": "إسناد مجالد عن الشعبي عن عائشة رضي الله عنها في استخلاف زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9076,
+      "assessment": "supported",
+      "note": "تصريح عائشة رضي الله عنها بأن النبي صلى الله عليه وسلم كان ليستخلف زيدًا لو كان حيًا.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "لاستخلفه رسول الله"
+          ],
+          "rationale": "شهادة أم المؤمنين عائشة بأهلية زيد للخلافة ومنزلته لو بقي حيًا.",
+          "evidence_start": 1665196,
+          "evidence_end": 1665255,
+          "context_start": 1665158,
+          "context_end": 1665256,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الخلافة والسياسة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "لاستخلفه"
+          ],
+          "rationale": "يتناول مسألة الاستخلاف بعد النبي صلى الله عليه وسلم في سياق تزكية عائشة لزيد.",
+          "evidence_start": 1665196,
+          "evidence_end": 1665255,
+          "context_start": 1665158,
+          "context_end": 1665256,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9077,
+      "assessment": "no_clear_topic",
+      "note": "إسناد وائل بن داود عن البهي عن عائشة رضي الله عنها في قيادة زيد واستخلافه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9078,
+      "assessment": "supported",
+      "note": "تأكيد عائشة أن النبي صلى الله عليه وسلم لم يبعث زيدًا في جيش قط إلا أمّره عليهم وأنه كان ليستخلفه لو بقي بعده.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "إلا أمره عليهم"
+          ],
+          "rationale": "شهادة عامة لعائشة باطراد تأمير النبي صلى الله عليه وسلم لزيد في كل جيش بعثه فيه.",
+          "evidence_start": 1665294,
+          "evidence_end": 1665340,
+          "context_start": 1665256,
+          "context_end": 1665389,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الخلافة والسياسة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "لو بقي بعده استخلفه"
+          ],
+          "rationale": "رواية ثانية لعائشة في احتمال استخلافه لو عاش بعد النبي صلى الله عليه وسلم.",
+          "evidence_start": 1665342,
+          "evidence_end": 1665362,
+          "context_start": 1665256,
+          "context_end": 1665389,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9079,
+      "assessment": "no_clear_topic",
+      "note": "تخريج الحديث السابق لدى النسائي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9080,
+      "assessment": "no_clear_topic",
+      "note": "مطلع خبر ابن عمر ومراجعته عمر رضي الله عنهما في تفضيل عطاء أسامة بن زيد، وينقطع عبر PageV01P228.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9081,
+      "assessment": "no_clear_topic",
+      "note": "تتمة مراجعة ابن عمر لعمر رضي الله عنهما قبل إيراد تعليل عمر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9082,
+      "assessment": "supported",
+      "note": "تعليل عمر بن الخطاب لتفضيل أسامة في العطاء بأن أسامة وأباه زيدًا كانا أحب إلى رسول الله صلى الله عليه وسلم من ابن عمر وأبيه.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أحب إلى رسول الله"
+          ],
+          "rationale": "شهادة عمر بن الخطاب بتقديم محبة النبي صلى الله عليه وسلم لزيد وابنه أسامة على نفسه وابنه.",
+          "evidence_start": 1665482,
+          "evidence_end": 1665580,
+          "context_start": 1665389,
+          "context_end": 1665581,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فرض عمر",
+            "المفاضلة في العطاء"
+          ],
+          "rationale": "يوضح معيار عمر بن الخطاب في المفاضلة في الديوان بناءً على المنزلة عند النبي صلى الله عليه وسلم.",
+          "evidence_start": 1665482,
+          "evidence_end": 1665580,
+          "context_start": 1665389,
+          "context_end": 1665581,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9083,
+      "assessment": "supported",
+      "note": "عقد النبي صلى الله عليه وسلم لزيد بن حارثة على الجيش في غزوة مؤتة وتقديمه على الأمراء.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "عقد لزيد",
+            "قدمه على الأمراء"
+          ],
+          "rationale": "تولية زيد بن حارثة القيادة الأولى للجيش في غزوة مؤتة.",
+          "evidence_start": 1665583,
+          "evidence_end": 1665680,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9084,
+      "assessment": "supported",
+      "note": "وصف قتال زيد بن حارثة باللواء في غزوة مؤتة واستشهاده طعنًا بالرماح.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أخذ زيد اللواء، فقاتل"
+          ],
+          "rationale": "يبين ثبات زيد بن حارثة باللواء في الصفوف الأمامية حتى قُتل.",
+          "evidence_start": 1665683,
+          "evidence_end": 1665813,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قتل طعنا بالرماح",
+            "غزوة مؤتة"
+          ],
+          "rationale": "يوثق وقائع القتال واستشهاد زيد في غزوة مؤتة.",
+          "evidence_start": 1665683,
+          "evidence_end": 1665813,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "اللواء",
+            "قتل طعنا"
+          ],
+          "rationale": "يوثق جهاد زيد بن حارثة واستشهاده حاملًا للواء في سبيل الله.",
+          "evidence_start": 1665683,
+          "evidence_end": 1665813,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9085,
+      "assessment": "supported",
+      "note": "دعاء النبي صلى الله عليه وسلم لزيد وأمره بالاستغفار له وبشارته بدخوله الجنة يسعى.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "قد دخل الجنة وهو يسعى"
+          ],
+          "rationale": "تعديل للمرشح السابق (842): يشمل كامل البشارة النبوية بدخول زيد بن حارثة الجنة بعد استشهاده، لا مجرد لفظ «الجنة» منفردًا.",
+          "evidence_start": 1665862,
+          "evidence_end": 1665902,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "فصلى عليه",
+            "استغفروا لأخيكم"
+          ],
+          "rationale": "ينقل صلاة النبي صلى الله عليه وسلم عليه بمعنى الدعاء وأمره بالاستغفار له.",
+          "evidence_start": 1665821,
+          "evidence_end": 1665877,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 842,
+          "decision": "modify",
+          "reason": "اقتصر المرشح الآلي السابق على لفظ «الجنة» المفرد؛ يُعدّل ليشمل البشارة النبوية كاملة «استغفروا لأخيكم، قد دخل الجنة وهو يسعى» مع سياقها في مقتل زيد بمؤتة."
+        }
+      ]
+    },
+    {
+      "segment_id": 9086,
+      "assessment": "supported",
+      "note": "تأريخ غزوة مؤتة واستشهاد زيد في جمادى الأولى سنة ثمان للهجرة وهو ابن خمس وخمسين سنة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "جمادى الأولى، سنة ثمان",
+            "خمس وخمسين سنة"
+          ],
+          "rationale": "يؤرخ تاريخ استشهاد زيد بن حارثة بمؤتة في جمادى الأولى سنة 8 هـ وعمره يومئذ.",
+          "evidence_start": 1665908,
+          "evidence_end": 1665974,
+          "context_start": 1665581,
+          "context_end": 1665975,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9087,
+      "assessment": "no_clear_topic",
+      "note": "إسناد جماعة عن إسماعيل بن أبي خالد عن أبي إسحاق عن أبي ميسرة في نعي أمراء مؤتة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9088,
+      "assessment": "supported",
+      "note": "نعي النبي صلى الله عليه وسلم مقتل زيد وجعفر وابن رواحة وبدءه بالدعاء والمغفرة لزيد ثلاثًا.",
+      "topics": [
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اللهم اغفر لزيد"
+          ],
+          "rationale": "ينقل دعاء النبي صلى الله عليه وسلم لزيد بالمغفرة ثلاث مرات قبل جعفر وعبد الله بن رواحة.",
+          "evidence_start": 1666149,
+          "evidence_end": 1666246,
+          "context_start": 1665975,
+          "context_end": 1666253,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فبدأ بزيد"
+          ],
+          "rationale": "يبين تقديم النبي صلى الله عليه وسلم لزيد في الذكر والدعاء عند نعي قادة مؤتة.",
+          "evidence_start": 1666149,
+          "evidence_end": 1666182,
+          "context_start": 1665975,
+          "context_end": 1666253,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9089,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حماد بن زيد عن خالد بن سلمة المخزومي في زيارة بيت زيد بعد استشهاده.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9090,
+      "assessment": "no_clear_topic",
+      "note": "مجيء النبي صلى الله عليه وسلم إلى منزل زيد بعد مصابه واستقبال ابنة زيد له بالبكاء.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9091,
+      "assessment": "no_clear_topic",
+      "note": "بكاء النبي صلى الله عليه وسلم حتى انتحب عند رؤيته بنت زيد، وسؤال الحاضرين قبل تمام الجملة على PageV01P229.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9092,
+      "assessment": "no_clear_topic",
+      "note": "تتمة سؤال الحاضرين في مطلع صفحة PageV01P230: «هذا يا رسول الله؟».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9093,
+      "assessment": "supported",
+      "note": "تفسير النبي صلى الله عليه وسلم بكاءه على زيد بأنه «شوق الحبيب إلى الحبيب».",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شوق الحبيب إلى الحبيب"
+          ],
+          "rationale": "يشهد لعظم منزلة زيد ومحبته في قلب النبي صلى الله عليه وسلم ورثائه له.",
+          "evidence_start": 1666528,
+          "evidence_end": 1666549,
+          "context_start": 1666253,
+          "context_end": 1666591,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9094,
+      "assessment": "no_clear_topic",
+      "note": "تخريج الحديث السابق من رواية مسدد وسليمان بن حرب عن حماد بن زيد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9095,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حسين بن واقد عن ابن بريدة عن أبيه في حديث الجارية في الجنة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9096,
+      "assessment": "supported",
+      "note": "رواية النبي صلى الله عليه وسلم دخوله الجنة واستقبال جارية شابة له.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "دخلت الجنة",
+            "جارية شابة"
+          ],
+          "rationale": "تعديل للمرشح السابق (843): يشمل صدر القول النبوي «دخلت الجنة، فاستقبلتني جارية شابة» المرتبط ببشارة زيد في المقطع 103 وتصحيح الإسناد في 104.",
+          "evidence_start": 1666672,
+          "evidence_end": 1666708,
+          "context_start": 1666591,
+          "context_end": 1666778,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 843,
+          "decision": "modify",
+          "reason": "اقتصر المرشح الآلي السابق على لفظ «الجنة» المفرد؛ يُعدّل ليشمل القول النبوي المتصل في مطلع حديث الرؤيا مع حفظ ارتباطه بالجواب («أنا لزيد بن حارثة») وتصحيح الإسناد اللاحق."
+        }
+      ]
+    },
+    {
+      "segment_id": 9097,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النبي صلى الله عليه وسلم للجارية في سياق الحديث: «لمن أنت؟».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9098,
+      "assessment": "supported",
+      "note": "جواب الجارية في الجنة بأنها لزيد بن حارثة، تتمةً لبشارته بالجنة.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أنا لزيد بن حارثة"
+          ],
+          "rationale": "يبين بشارة زيد بن حارثة بالجنة وما أعد له فيها، مقيّدًا بتصنيف الإسناد في المقطع الختامي.",
+          "evidence_start": 1666728,
+          "evidence_end": 1666751,
+          "context_start": 1666591,
+          "context_end": 1666778,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9099,
+      "assessment": "supported",
+      "note": "حكم الذهبي على إسناد حديث الجارية في الجنة بأنه حسن.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "إسناده حسن"
+          ],
+          "rationale": "تعقيب الذهبي بتحسين إسناد حديث حسين بن واقد عن ابن بريدة في بشارة زيد.",
+          "evidence_start": 1666761,
+          "evidence_end": 1666771,
+          "context_start": 1666591,
+          "context_end": 1666778,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1659563,
+        "label": "تَسْمِيَتُهُ فِي الْقُرْآنِ وَفَضْلُهُ"
+      },
+      {
+        "at": 1659962,
+        "label": "خَبَرُهُ مَعَ ابْنِ نُفَيْلٍ وَنَقْدُ إِسْنَادِهِ"
+      },
+      {
+        "at": 1661563,
+        "label": "صِفَتُهُ وَسِنُّهُ وَقِصَّةُ أَسْرِهِ وَعِتْقِهِ"
+      },
+      {
+        "at": 1662699,
+        "label": "سَبْقُهُ إِلَى الْإِسْلَامِ وَنَسَبُهُ وَمَكَانَتُهُ"
+      },
+      {
+        "at": 1663236,
+        "label": "غَزَوَاتُهُ وَسَرَايَاهُ وَمَنْزِلَتُهُ عِنْدَ النَّبِيِّ"
+      },
+      {
+        "at": 1665581,
+        "label": "اسْتِشْهَادُهُ يَوْمَ مُؤْتَةَ وَمَا قِيلَ فِيهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1660428,
+        "end": 1660463
+      },
+      {
+        "start": 1661256,
+        "end": 1661278
+      },
+      {
+        "start": 1661344,
+        "end": 1661359
+      },
+      {
+        "start": 1661483,
+        "end": 1661500
+      },
+      {
+        "start": 1661949,
+        "end": 1661978
+      },
+      {
+        "start": 1662629,
+        "end": 1662654
+      },
+      {
+        "start": 1662854,
+        "end": 1662890
+      },
+      {
+        "start": 1663095,
+        "end": 1663121
+      },
+      {
+        "start": 1663137,
+        "end": 1663170
+      },
+      {
+        "start": 1663976,
+        "end": 1664023
+      },
+      {
+        "start": 1664224,
+        "end": 1664367
+      },
+      {
+        "start": 1664391,
+        "end": 1664407
+      },
+      {
+        "start": 1664486,
+        "end": 1664542
+      },
+      {
+        "start": 1665862,
+        "end": 1665902
+      },
+      {
+        "start": 1666167,
+        "end": 1666245
+      },
+      {
+        "start": 1666528,
+        "end": 1666549
+      },
+      {
+        "start": 1666672,
+        "end": 1666751
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1659524,
+        "end": 1659562
+      },
+      {
+        "start": 1659565,
+        "end": 1659641
+      },
+      {
+        "start": 1661510,
+        "end": 1661562
+      },
+      {
+        "start": 1661788,
+        "end": 1661812
+      },
+      {
+        "start": 1662737,
+        "end": 1662763
+      },
+      {
+        "start": 1663137,
+        "end": 1663170
+      },
+      {
+        "start": 1663984,
+        "end": 1664023
+      },
+      {
+        "start": 1665151,
+        "end": 1665157
+      },
+      {
+        "start": 1665196,
+        "end": 1665233
+      },
+      {
+        "start": 1665879,
+        "end": 1665902
+      },
+      {
+        "start": 1666528,
+        "end": 1666549
+      },
+      {
+        "start": 1666761,
+        "end": 1666771
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1659397,
+        "end": 1659409
+      },
+      {
+        "start": 1659443,
+        "end": 1659454
+      },
+      {
+        "start": 1659478,
+        "end": 1659490
+      },
+      {
+        "start": 1661530,
+        "end": 1661561
+      },
+      {
+        "start": 1661671,
+        "end": 1661695
+      },
+      {
+        "start": 1661841,
+        "end": 1661852
+      },
+      {
+        "start": 1662647,
+        "end": 1662654
+      },
+      {
+        "start": 1662674,
+        "end": 1662680
+      },
+      {
+        "start": 1662737,
+        "end": 1662748
+      },
+      {
+        "start": 1663266,
+        "end": 1663274
+      },
+      {
+        "start": 1663480,
+        "end": 1663495
+      },
+      {
+        "start": 1663613,
+        "end": 1663625
+      },
+      {
+        "start": 1664043,
+        "end": 1664051
+      },
+      {
+        "start": 1665151,
+        "end": 1665156
+      },
+      {
+        "start": 1665649,
+        "end": 1665660
+      },
+      {
+        "start": 1665781,
+        "end": 1665797
+      },
+      {
+        "start": 1665919,
+        "end": 1665944
+      },
+      {
+        "start": 1665954,
+        "end": 1665968
+      },
+      {
+        "start": 1666761,
+        "end": 1666771
+      }
+    ],
+    "names": [
+      {
+        "start": 1659248,
+        "end": 1659267
+      },
+      {
+        "start": 1659276,
+        "end": 1659282
+      },
+      {
+        "start": 1659288,
+        "end": 1659294
+      },
+      {
+        "start": 1659300,
+        "end": 1659359
+      },
+      {
+        "start": 1659411,
+        "end": 1659427
+      },
+      {
+        "start": 1659612,
+        "end": 1659624
+      },
+      {
+        "start": 1659627,
+        "end": 1659641
+      },
+      {
+        "start": 1659771,
+        "end": 1659781
+      },
+      {
+        "start": 1659820,
+        "end": 1659824
+      },
+      {
+        "start": 1659971,
+        "end": 1659989
+      },
+      {
+        "start": 1659998,
+        "end": 1660015
+      },
+      {
+        "start": 1660024,
+        "end": 1660028
+      },
+      {
+        "start": 1660039,
+        "end": 1660046
+      },
+      {
+        "start": 1660055,
+        "end": 1660064
+      },
+      {
+        "start": 1660073,
+        "end": 1660089
+      },
+      {
+        "start": 1660097,
+        "end": 1660102
+      },
+      {
+        "start": 1660126,
+        "end": 1660143
+      },
+      {
+        "start": 1660151,
+        "end": 1660163
+      },
+      {
+        "start": 1660168,
+        "end": 1660176
+      },
+      {
+        "start": 1660184,
+        "end": 1660204
+      },
+      {
+        "start": 1660209,
+        "end": 1660221
+      },
+      {
+        "start": 1660369,
+        "end": 1660390
+      },
+      {
+        "start": 1660431,
+        "end": 1660434
+      },
+      {
+        "start": 1660485,
+        "end": 1660489
+      },
+      {
+        "start": 1661014,
+        "end": 1661018
+      },
+      {
+        "start": 1661188,
+        "end": 1661192
+      },
+      {
+        "start": 1661195,
+        "end": 1661200
+      },
+      {
+        "start": 1661347,
+        "end": 1661350
+      },
+      {
+        "start": 1661375,
+        "end": 1661386
+      },
+      {
+        "start": 1661463,
+        "end": 1661466
+      },
+      {
+        "start": 1661521,
+        "end": 1661525
+      },
+      {
+        "start": 1661568,
+        "end": 1661589
+      },
+      {
+        "start": 1661644,
+        "end": 1661647
+      },
+      {
+        "start": 1661710,
+        "end": 1661717
+      },
+      {
+        "start": 1661722,
+        "end": 1661729
+      },
+      {
+        "start": 1661737,
+        "end": 1661759
+      },
+      {
+        "start": 1661779,
+        "end": 1661786
+      },
+      {
+        "start": 1661864,
+        "end": 1661869
+      },
+      {
+        "start": 1661925,
+        "end": 1661936
+      },
+      {
+        "start": 1662000,
+        "end": 1662004
+      },
+      {
+        "start": 1662012,
+        "end": 1662016
+      },
+      {
+        "start": 1662021,
+        "end": 1662030
+      },
+      {
+        "start": 1662043,
+        "end": 1662056
+      },
+      {
+        "start": 1662089,
+        "end": 1662092
+      },
+      {
+        "start": 1662101,
+        "end": 1662104
+      },
+      {
+        "start": 1662243,
+        "end": 1662247
+      },
+      {
+        "start": 1662254,
+        "end": 1662258
+      },
+      {
+        "start": 1662309,
+        "end": 1662313
+      },
+      {
+        "start": 1662324,
+        "end": 1662329
+      },
+      {
+        "start": 1662375,
+        "end": 1662398
+      },
+      {
+        "start": 1662411,
+        "end": 1662420
+      },
+      {
+        "start": 1662465,
+        "end": 1662477
+      },
+      {
+        "start": 1662530,
+        "end": 1662535
+      },
+      {
+        "start": 1662705,
+        "end": 1662719
+      },
+      {
+        "start": 1662750,
+        "end": 1662762
+      },
+      {
+        "start": 1662766,
+        "end": 1662778
+      },
+      {
+        "start": 1662783,
+        "end": 1662787
+      },
+      {
+        "start": 1662817,
+        "end": 1662829
+      },
+      {
+        "start": 1662834,
+        "end": 1662845
+      },
+      {
+        "start": 1662913,
+        "end": 1662932
+      },
+      {
+        "start": 1662937,
+        "end": 1662954
+      },
+      {
+        "start": 1662970,
+        "end": 1662983
+      },
+      {
+        "start": 1663081,
+        "end": 1663085
+      },
+      {
+        "start": 1663132,
+        "end": 1663135
+      },
+      {
+        "start": 1663219,
+        "end": 1663230
+      },
+      {
+        "start": 1663244,
+        "end": 1663253
+      },
+      {
+        "start": 1663283,
+        "end": 1663297
+      },
+      {
+        "start": 1663356,
+        "end": 1663368
+      },
+      {
+        "start": 1663401,
+        "end": 1663408
+      },
+      {
+        "start": 1663416,
+        "end": 1663438
+      },
+      {
+        "start": 1663443,
+        "end": 1663454
+      },
+      {
+        "start": 1663467,
+        "end": 1663479
+      },
+      {
+        "start": 1663504,
+        "end": 1663511
+      },
+      {
+        "start": 1663519,
+        "end": 1663533
+      },
+      {
+        "start": 1663538,
+        "end": 1663544
+      },
+      {
+        "start": 1663549,
+        "end": 1663553
+      },
+      {
+        "start": 1663558,
+        "end": 1663563
+      },
+      {
+        "start": 1663578,
+        "end": 1663590
+      },
+      {
+        "start": 1663618,
+        "end": 1663625
+      },
+      {
+        "start": 1663678,
+        "end": 1663681
+      },
+      {
+        "start": 1663849,
+        "end": 1663858
+      },
+      {
+        "start": 1663863,
+        "end": 1663887
+      },
+      {
+        "start": 1663892,
+        "end": 1663905
+      },
+      {
+        "start": 1663961,
+        "end": 1663973
+      },
+      {
+        "start": 1663979,
+        "end": 1663982
+      },
+      {
+        "start": 1664035,
+        "end": 1664039
+      },
+      {
+        "start": 1664072,
+        "end": 1664087
+      },
+      {
+        "start": 1664090,
+        "end": 1664099
+      },
+      {
+        "start": 1664104,
+        "end": 1664121
+      },
+      {
+        "start": 1664127,
+        "end": 1664134
+      },
+      {
+        "start": 1664176,
+        "end": 1664181
+      },
+      {
+        "start": 1664381,
+        "end": 1664388
+      },
+      {
+        "start": 1664413,
+        "end": 1664429
+      },
+      {
+        "start": 1664434,
+        "end": 1664446
+      },
+      {
+        "start": 1664451,
+        "end": 1664455
+      },
+      {
+        "start": 1664552,
+        "end": 1664556
+      },
+      {
+        "start": 1664616,
+        "end": 1664621
+      },
+      {
+        "start": 1664630,
+        "end": 1664660
+      },
+      {
+        "start": 1664681,
+        "end": 1664690
+      },
+      {
+        "start": 1664697,
+        "end": 1664703
+      },
+      {
+        "start": 1664708,
+        "end": 1664712
+      },
+      {
+        "start": 1664717,
+        "end": 1664722
+      },
+      {
+        "start": 1664738,
+        "end": 1664750
+      },
+      {
+        "start": 1664836,
+        "end": 1664843
+      },
+      {
+        "start": 1664942,
+        "end": 1664946
+      },
+      {
+        "start": 1665049,
+        "end": 1665057
+      },
+      {
+        "start": 1665062,
+        "end": 1665078
+      },
+      {
+        "start": 1665102,
+        "end": 1665109
+      },
+      {
+        "start": 1665126,
+        "end": 1665133
+      },
+      {
+        "start": 1665138,
+        "end": 1665145
+      },
+      {
+        "start": 1665160,
+        "end": 1665165
+      },
+      {
+        "start": 1665170,
+        "end": 1665176
+      },
+      {
+        "start": 1665181,
+        "end": 1665186
+      },
+      {
+        "start": 1665202,
+        "end": 1665206
+      },
+      {
+        "start": 1665258,
+        "end": 1665270
+      },
+      {
+        "start": 1665275,
+        "end": 1665280
+      },
+      {
+        "start": 1665285,
+        "end": 1665290
+      },
+      {
+        "start": 1665311,
+        "end": 1665315
+      },
+      {
+        "start": 1665380,
+        "end": 1665387
+      },
+      {
+        "start": 1665395,
+        "end": 1665402
+      },
+      {
+        "start": 1665408,
+        "end": 1665411
+      },
+      {
+        "start": 1665413,
+        "end": 1665425
+      },
+      {
+        "start": 1665587,
+        "end": 1665594
+      },
+      {
+        "start": 1665632,
+        "end": 1665635
+      },
+      {
+        "start": 1665740,
+        "end": 1665743
+      },
+      {
+        "start": 1665987,
+        "end": 1666006
+      },
+      {
+        "start": 1666011,
+        "end": 1666020
+      },
+      {
+        "start": 1666025,
+        "end": 1666034
+      },
+      {
+        "start": 1666086,
+        "end": 1666089
+      },
+      {
+        "start": 1666092,
+        "end": 1666096
+      },
+      {
+        "start": 1666099,
+        "end": 1666108
+      },
+      {
+        "start": 1666155,
+        "end": 1666158
+      },
+      {
+        "start": 1666179,
+        "end": 1666182
+      },
+      {
+        "start": 1666198,
+        "end": 1666201
+      },
+      {
+        "start": 1666222,
+        "end": 1666226
+      },
+      {
+        "start": 1666228,
+        "end": 1666245
+      },
+      {
+        "start": 1666255,
+        "end": 1666266
+      },
+      {
+        "start": 1666271,
+        "end": 1666292
+      },
+      {
+        "start": 1666314,
+        "end": 1666317
+      },
+      {
+        "start": 1666386,
+        "end": 1666393
+      },
+      {
+        "start": 1666565,
+        "end": 1666569
+      },
+      {
+        "start": 1666572,
+        "end": 1666585
+      },
+      {
+        "start": 1666593,
+        "end": 1666605
+      },
+      {
+        "start": 1666610,
+        "end": 1666619
+      },
+      {
+        "start": 1666739,
+        "end": 1666751
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1659956,
+        "end": 1659959
+      },
+      {
+        "start": 1660177,
+        "end": 1660180
+      },
+      {
+        "start": 1660517,
+        "end": 1660520
+      },
+      {
+        "start": 1661501,
+        "end": 1661504
+      },
+      {
+        "start": 1661526,
+        "end": 1661529
+      },
+      {
+        "start": 1661696,
+        "end": 1661699
+      },
+      {
+        "start": 1661980,
+        "end": 1661983
+      },
+      {
+        "start": 1662399,
+        "end": 1662402
+      },
+      {
+        "start": 1662681,
+        "end": 1662684
+      },
+      {
+        "start": 1662900,
+        "end": 1662903
+      },
+      {
+        "start": 1663205,
+        "end": 1663208
+      },
+      {
+        "start": 1663496,
+        "end": 1663499
+      },
+      {
+        "start": 1663682,
+        "end": 1663685
+      },
+      {
+        "start": 1663841,
+        "end": 1663844
+      },
+      {
+        "start": 1664052,
+        "end": 1664055
+      },
+      {
+        "start": 1664368,
+        "end": 1664371
+      },
+      {
+        "start": 1664622,
+        "end": 1664625
+      },
+      {
+        "start": 1664661,
+        "end": 1664664
+      },
+      {
+        "start": 1665035,
+        "end": 1665038
+      },
+      {
+        "start": 1665079,
+        "end": 1665082
+      },
+      {
+        "start": 1665117,
+        "end": 1665120
+      },
+      {
+        "start": 1665365,
+        "end": 1665368
+      },
+      {
+        "start": 1665575,
+        "end": 1665578
+      },
+      {
+        "start": 1665969,
+        "end": 1665972
+      },
+      {
+        "start": 1666247,
+        "end": 1666250
+      },
+      {
+        "start": 1666550,
+        "end": 1666553
+      },
+      {
+        "start": 1666752,
+        "end": 1666755
+      },
+      {
+        "start": 1666772,
+        "end": 1666775
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية الثماني والعشرون المثبتة بالقرائن النصية وتسلسل ترقيم الصفحات (PageV01P220–PageV01P230) إلى الملحق، وأُبقيت الأقواس النصية غير الرقمية (الأقوال النبوية والحوارية والعدد «سبع مائة» واسم الكتاب «المسند») ظاهرةً في المتن كما وردت، بما في ذلك الأقواس المتداخلة التي احتوت إشارة حاشية رقمية. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

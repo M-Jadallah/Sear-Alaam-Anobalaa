@@ -212,3 +212,139 @@ def test_segment_boundaries_cannot_orphan_linked_evidence(client, db):
     segment = db.execute("SELECT * FROM segments WHERE id=?", (hit["segment_id"],)).fetchone()
     assert segment["source_char_start"] == hit["segment_start"] and segment["source_char_end"] == hit["segment_end"]
     assert db.execute("SELECT COUNT(*) FROM review_log").fetchone()[0] == 0
+
+
+def test_search_and_mention_aliases_preserve_kunya_and_compound_name_boundaries(tmp_path):
+    from fastapi.testclient import TestClient
+    from backend.app import create_app
+    from backend.db import connect
+    from backend.importer import import_book
+
+    source = tmp_path / "synthetic-names.mARkdown"
+    source.write_text(
+        "######OpenITI#\n#META#Header#End#\n"
+        "### $ 1 - أبو عبيدة * (ع)\n# صاحب ترجمة مصطنع.\n"
+        "### $ 2 - محمد بن عبد الله * (خ، م)\n# صاحب ترجمة في عينة مصطنعة.\n"
+        "### $ 3 - شخصية اختبار مستقلة\n# قال عن أبي عبيدة وعن محمد بن عبد الله في نص مصطنع.\n"
+        "# ذُكر محمد بن عبد الرحمن في نص مصطنع.\n",
+        encoding="utf-8",
+    )
+    database = tmp_path / "names.sqlite3"
+    import_book(source, database)
+    with TestClient(create_app(database, source)) as client:
+        lookups = [client.get("/api/people", params={"q": q}).json()["items"] for q in ("أبو عبيدة", "أبي عبيدة", "أبا عبيدة")]
+        assert all(len(rows) == 1 and rows[0]["id"] == lookups[0][0]["id"] for rows in lookups)
+        assert lookups[0][0]["display_name"] == "أبو عبيدة"
+        mentions = client.get(f"/api/people/{lookups[0][0]['id']}/mentions").json()["items"]
+        assert [row["mention_literal"] for row in mentions] == ["أبي عبيدة"]
+        full = client.get("/api/people", params={"q": "محمد بن عبد الله"}).json()["items"][0]
+        mentions = client.get(f"/api/people/{full['id']}/mentions").json()["items"]
+        assert [row["mention_literal"] for row in mentions] == ["محمد بن عبد الله"]
+    with connect(database) as db:
+        assert db.execute("SELECT 1 FROM person_aliases WHERE normalized_alias IN ('محمد بن عبد','الله بن محمد')").fetchone() is None
+
+
+def test_identity_links_require_literal_support_and_preserve_audit_on_retraction(client, db, book):
+    first, second = [row[0] for row in db.execute("SELECT id FROM people ORDER BY id LIMIT 2")]
+    bio = db.execute("SELECT * FROM biographies WHERE subject_person_id=?", (first,)).fetchone()
+    payload = {
+        "other_person_id": second, "review_status": "reviewed", "biography_id": bio["id"],
+        "source_char_start": bio["source_char_start"], "source_char_end": bio["source_char_end"],
+        "reviewer": "مراجع عينة مصطنعة", "note": "قرار اختباري لربط سجلين في العينة",
+    }
+    first_route = f"/api/people/{first}/identity-links"
+    second_route = f"/api/people/{second}/identity-links"
+    assert client.post(first_route, json={**payload, "source_char_start": 0}).status_code == 422
+    added = client.post(first_route, json=payload)
+    assert added.status_code == 200
+    assert added.json()["evidence_text"] == book["text"][bio["source_char_start"]:bio["source_char_end"]]
+    assert client.get(first_route).json()["items"][0]["person_id"] == second
+    assert client.get(second_route).json()["items"][0]["person_id"] == first
+    assert client.post(second_route, json={
+        "other_person_id": first, "review_status": "retracted", "reviewer": "مراجع عينة مصطنعة",
+        "note": "التراجع عن قرار الاختبار",
+    }).status_code == 200
+    assert client.get(first_route).json()["items"] == client.get(second_route).json()["items"] == []
+    assert db.execute("SELECT review_status FROM person_identity_links").fetchone()[0] == "retracted"
+    assert db.execute("SELECT COUNT(*) FROM review_log WHERE entity_type='person_identity_link'").fetchone()[0] == 2
+    assert db.execute("SELECT subject_person_id FROM biographies WHERE id=?", (bio["id"],)).fetchone()[0] == first
+
+
+def test_title_search_restores_continuation_and_labels_incomplete_headings(tmp_path):
+    from fastapi.testclient import TestClient
+    from backend.app import create_app
+    from backend.importer import import_book
+
+    text = ("######OpenITI#\r\n#META#Header#End#\r\n"
+            "### $ 1 - رجل مصطنع\r\n~~ الفارسي\r\n# متن للاختبار.\r\n"
+            "### $ 89\r\n# - صاحب عنوان مصطنع *\r\n# متن للاختبار.\r\n"
+            "### $ 90\r\n# قال الراوي: عبارة اختبار * PageV01P001\r\n")
+    source = tmp_path / "synthetic-titles.mARkdown"
+    source.write_bytes(text.encode())
+    database = tmp_path / "titles.sqlite3"
+    import_book(source, database)
+    with TestClient(create_app(database, source)) as client:
+        found = client.get("/api/search", params={"q": "مصطنع الفارسي", "scope": "titles", "mode": "phrase"}).json()["items"]
+        assert len(found) == 1 and found[0]["title_label_kind"] == "continuation"
+        assert found[0]["heading"] == "1 - رجل مصطنع"
+        found = client.get("/api/biographies", params={"q": "صاحب عنوان"}).json()["items"]
+        assert len(found) == 1 and found[0]["title_label_kind"] == "candidate"
+        assert found[0]["heading"] == "89"
+        assert found[0]["subject_person_id"] is None
+        assert text[found[0]["title_label_start"]:found[0]["title_label_end"]] == "صاحب عنوان مصطنع *"
+        assert client.get("/api/biographies/3").json()["title_label"] is None
+
+
+def test_person_aliases_require_evidence_and_preserve_audit_on_retraction(client, db, book):
+    person = db.execute("SELECT * FROM people ORDER BY id LIMIT 1").fetchone()
+    bio = db.execute("SELECT * FROM biographies WHERE subject_person_id=?", (person["id"],)).fetchone()
+    route = f"/api/people/{person['id']}/aliases"
+    start = bio["source_char_start"]
+    end = min(bio["source_char_end"], start + 25)
+
+    assert client.post(route, json={
+        "alias": "لقب مصطنع مختبر", "review_status": "reviewed",
+        "reviewer": "مراجع مصطنع", "note": "بلا شاهد",
+    }).status_code == 422
+    assert client.post(route, json={
+        "alias": "لقب غير موجود", "review_status": "rejected",
+        "reviewer": "مراجع مصطنع", "note": "محاولة رفض غير موجود",
+    }).status_code == 404
+
+    added = client.post(route, json={
+        "alias": "لقب مصطنع مختبر", "review_status": "reviewed",
+        "evidence_biography_id": bio["id"], "source_char_start": start, "source_char_end": end,
+        "reviewer": "مراجع مصطنع", "note": "إضافة صيغة بشاهد من الترجمة",
+    })
+    assert added.status_code == 200
+    assert added.json()["review_status"] == "reviewed"
+    assert added.json()["evidence_text"] == book["text"][start:end]
+    assert added.json()["evidence_biography_ordinal"] == bio["source_ordinal"]
+
+    people_hits = client.get("/api/people", params={"q": "لقب مصطنع مختبر"}).json()["items"]
+    assert len(people_hits) == 1 and people_hits[0]["id"] == person["id"]
+    assert people_hits[0]["biography_heading"] == bio["heading"]
+    assert people_hits[0]["biography_ordinal"] == bio["source_ordinal"]
+
+    retracted = client.post(route, json={
+        "alias": "لقب مصطنع مختبر", "review_status": "rejected",
+        "reviewer": "مراجع مصطنع", "note": "التراجع عن الصيغة المضافة",
+    })
+    assert retracted.status_code == 200 and retracted.json()["review_status"] == "rejected"
+    assert client.get("/api/people", params={"q": "لقب مصطنع مختبر"}).json()["items"] == []
+    assert all(a["alias"] != "لقب مصطنع مختبر" for a in client.get(f"/api/people/{person['id']}").json()["aliases"])
+    all_aliases = client.get(f"/api/people/{person['id']}", params={"include_rejected": "true"}).json()["aliases"]
+    assert any(a["alias"] == "لقب مصطنع مختبر" and a["review_status"] == "rejected" for a in all_aliases)
+
+    restored = client.post(route, json={
+        "alias": "لقب مصطنع مختبر", "review_status": "reviewed",
+        "reviewer": "مراجع مصطنع", "note": "إعادة اعتماد الصيغة بعد التحقق",
+    })
+    assert restored.status_code == 200 and restored.json()["review_status"] == "reviewed"
+    assert len(client.get("/api/people", params={"q": "لقب مصطنع مختبر"}).json()["items"]) == 1
+    assert db.execute("SELECT COUNT(*) FROM review_log WHERE entity_type='person_alias'").fetchone()[0] == 3
+
+    mentions = client.get(f"/api/people/{person['id']}/mentions").json()["items"]
+    if mentions and mentions[0]["candidates"]:
+        candidate = mentions[0]["candidates"][0]
+        assert "display_name" in candidate and "biography_heading" in candidate and "biography_ordinal" in candidate

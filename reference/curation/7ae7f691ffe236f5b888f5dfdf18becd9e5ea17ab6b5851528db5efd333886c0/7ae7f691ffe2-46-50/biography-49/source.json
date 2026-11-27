@@ -1,0 +1,130 @@
+{
+  "biography_id": 49,
+  "source_ordinal": 49,
+  "heading": "49 - أبان بن سعيد الأموي *",
+  "source_char_start": 1690206,
+  "source_char_end": 1690830,
+  "full_text": "### $ 49 - أبان بن سعيد الأموي *\n# أبو الوليد الأموي، تأخر إسلامه، وكان تاجرا موسرا، سافر إلى الشام، وهو\n~~الذي أجار ابن عمه عثمان بن عفان يوم الحديبية حين بعثه النبي -صلى الله\n~~عليه وسلم- رسولا إلى مكة، فتلقاه أبان وهو يقول:\n# أقبل وأنسل ولا تخف أحدا ... بنو سعيد أعزة البلد (1)\n# ثم أسلم يوم الفتح، لا بل قبل الفتح، وهاجر، وذلك أن أخويه خالدا\n~~المذكور، وعمرا، لما قدما من هجرة الحبشة إلى المدينة، بعثا إليه يدعوانه\n~~إلى الله -تعالى- فبادر وقدم المدينة مسلما.\n# وقد استعمله رسول الله -صلى الله عليه وسلم- سنة تسع على البحرين.\n# ثم إنه استشهد هو وأخوه خالد يوم أجنادين على الصحيح.\n# وأبان: هو ابن عمة أبي جهل.\n# وأخوهما:\n",
+  "segments": [
+    {
+      "id": 9426,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 1,
+      "text_original": "# أبو الوليد الأموي، تأخر إسلامه، وكان تاجرا موسرا، سافر إلى الشام، وهو\n~~الذي أجار ابن عمه عثمان بن عفان يوم الحديبية حين بعثه النبي -صلى الله\n~~عليه وسلم- رسولا إلى مكة، فتلقاه أبان وهو يقول:\n",
+      "normalized_search_text": "ابو الوليد الاموي تاخر اسلامه وكان تاجرا موسرا سافر الي الشام وهو الذي اجار ابن عمه عثمان بن عفان يوم الحديبية حين بعثه النبي صلي الله عليه وسلم رسولا الي مكة فتلقاه ابان وهو يقول",
+      "source_char_start": 1690239,
+      "source_char_end": 1690433,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    },
+    {
+      "id": 9427,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 2,
+      "text_original": "# أقبل وأنسل ولا تخف أحدا ... بنو سعيد أعزة البلد (1)\n",
+      "normalized_search_text": "اقبل وانسل ولا تخف احدا بنو سعيد اعزة البلد 1",
+      "source_char_start": 1690433,
+      "source_char_end": 1690487,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    },
+    {
+      "id": 9428,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 3,
+      "text_original": "# ثم أسلم يوم الفتح، لا بل قبل الفتح، وهاجر، وذلك أن أخويه خالدا\n~~المذكور، وعمرا، لما قدما من هجرة الحبشة إلى المدينة، بعثا إليه يدعوانه\n~~إلى الله -تعالى- فبادر وقدم المدينة مسلما.\n",
+      "normalized_search_text": "ثم اسلم يوم الفتح لا بل قبل الفتح وهاجر وذلك ان اخويه خالدا المذكور وعمرا لما قدما من هجرة الحبشة الي المدينة بعثا اليه يدعوانه الي الله تعالي فبادر وقدم المدينة مسلما",
+      "source_char_start": 1690487,
+      "source_char_end": 1690670,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    },
+    {
+      "id": 9429,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 4,
+      "text_original": "# وقد استعمله رسول الله -صلى الله عليه وسلم- سنة تسع على البحرين.\n",
+      "normalized_search_text": "وقد استعمله رسول الله صلي الله عليه وسلم سنة تسع علي البحرين",
+      "source_char_start": 1690670,
+      "source_char_end": 1690736,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    },
+    {
+      "id": 9430,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 5,
+      "text_original": "# ثم إنه استشهد هو وأخوه خالد يوم أجنادين على الصحيح.\n",
+      "normalized_search_text": "ثم انه استشهد هو واخوه خالد يوم اجنادين علي الصحيح",
+      "source_char_start": 1690736,
+      "source_char_end": 1690790,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    },
+    {
+      "id": 9431,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 6,
+      "text_original": "# وأبان: هو ابن عمة أبي جهل.\n",
+      "normalized_search_text": "وابان هو ابن عمة ابي جهل",
+      "source_char_start": 1690790,
+      "source_char_end": 1690819,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    },
+    {
+      "id": 9432,
+      "source_id": 1,
+      "section_id": 332,
+      "biography_id": 49,
+      "segment_ordinal": 7,
+      "text_original": "# وأخوهما:\n",
+      "normalized_search_text": "واخوهما",
+      "source_char_start": 1690819,
+      "source_char_end": 1690830,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P261"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 856,
+      "topic_id": 72,
+      "segment_id": 9426,
+      "evidence_text": "سافر إلى",
+      "source_char_start": 1690291,
+      "source_char_end": 1690299,
+      "matched_phrase": "سافر الي",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": [
+    {
+      "start": 1690483,
+      "end": 1690486,
+      "raw": "(1)"
+    }
+  ]
+}

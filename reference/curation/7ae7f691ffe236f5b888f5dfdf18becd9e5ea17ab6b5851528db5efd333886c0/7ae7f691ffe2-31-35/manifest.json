@@ -1,0 +1,61 @@
+{
+  "version": "curation-batch-v2",
+  "batch_id": "7ae7f691ffe2-31-35",
+  "source_id": 1,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "start_ordinal": 31,
+  "end_ordinal": 35,
+  "curator": "سرب تحرير الدفعة ٣١–٣٥",
+  "biographies": [
+    {
+      "id": 31,
+      "source_ordinal": 31,
+      "heading": "31 - سعيد بن الحارث بن عبد المطلب *",
+      "source_char_start": 1644977,
+      "source_char_end": 1645222,
+      "status": "pending",
+      "directory": "biography-31",
+      "baseline_sha256": "be6af39cca2c25596d284c1ad83b191529c72b4f27679594bbf604f53b774773"
+    },
+    {
+      "id": 32,
+      "source_ordinal": 32,
+      "heading": "32 - أبو سفيان بن الحارث، المغيرة بن الحارث الهاشمي **",
+      "source_char_start": 1645222,
+      "source_char_end": 1647874,
+      "status": "pending",
+      "directory": "biography-32",
+      "baseline_sha256": "99b4157b4ae54ae94fcfbd9e3757387203e26f7e7f2907e69c405b3736e36bc8"
+    },
+    {
+      "id": 33,
+      "source_ordinal": 33,
+      "heading": "33 - ول : جعفر بن أبي سفيان *",
+      "source_char_start": 1647874,
+      "source_char_end": 1648004,
+      "status": "pending",
+      "directory": "biography-33",
+      "baseline_sha256": "3738f12db82a44f0260c3c7abfe22107bda8f363d38053d1a8138ed4d85b1e0e"
+    },
+    {
+      "id": 34,
+      "source_ordinal": 34,
+      "heading": "34 - جعفر بن أبي طالب عبد مناف الهاشمي *",
+      "source_char_start": 1648004,
+      "source_char_end": 1658036,
+      "status": "pending",
+      "directory": "biography-34",
+      "baseline_sha256": "91f54b6ccb2ff6d339149e173a90182ddba34bfe32e2454ea739e5d645a32abd"
+    },
+    {
+      "id": 35,
+      "source_ordinal": 35,
+      "heading": "35 - عقيل بن أبي طالب الهاشمي *",
+      "source_char_start": 1658036,
+      "source_char_end": 1659237,
+      "status": "pending",
+      "directory": "biography-35",
+      "baseline_sha256": "3eacb035a8d6d3f2e85fb3832dff471a06e076d1c4517c55402869f29af6af76"
+    }
+  ]
+}

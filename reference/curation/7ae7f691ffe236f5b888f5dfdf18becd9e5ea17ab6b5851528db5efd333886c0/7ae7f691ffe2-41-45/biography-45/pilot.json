@@ -1,0 +1,343 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 45,
+  "source_char_start": 1686095,
+  "source_char_end": 1686824,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "segments": [
+    {
+      "segment_id": 9379,
+      "assessment": "supported",
+      "note": "يفيد بأن أمه من قبيلة ثقيف.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أمه: من ثقيف"
+          ],
+          "rationale": "يثبت نسبة أمه إلى قبيلة ثقيف.",
+          "evidence_start": 1686170,
+          "evidence_end": 1686184,
+          "context_start": 1686168,
+          "context_end": 1686379,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9380,
+      "assessment": "supported",
+      "note": "يبين سبقه إلى الإسلام وكونه أسن من النبي صلى الله عليه وسلم بعشر سنين.",
+      "topics": [
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السابقين الأولين"
+          ],
+          "rationale": "ينص على كونه أحد السابقين الأولين إلى الإسلام.",
+          "evidence_start": 1686187,
+          "evidence_end": 1686212,
+          "context_start": 1686168,
+          "context_end": 1686379,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أسن من رسول الله بعشر سنين"
+          ],
+          "rationale": "يحدد فارق سنه ومولده نسبة إلى رسول الله صلى الله عليه وسلم.",
+          "evidence_start": 1686214,
+          "evidence_end": 1686268,
+          "context_start": 1686168,
+          "context_end": 1686379,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9381,
+      "assessment": "supported",
+      "note": "يذكر هجرته مع أخويه الطفيل وحصين، وصفته الخلقية، ومنزلته عند النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هاجر"
+          ],
+          "rationale": "يوثق هجرة عبيدة بن الحارث وأخويه الطفيل وحصين.",
+          "evidence_start": 1686271,
+          "evidence_end": 1686298,
+          "context_start": 1686168,
+          "context_end": 1686379,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ربعة من الرجال",
+            "مليحا"
+          ],
+          "rationale": "يصف هيئته الخلقية بأنه كان ربعة مليحًا.",
+          "evidence_start": 1686300,
+          "evidence_end": 1686326,
+          "context_start": 1686168,
+          "context_end": 1686379,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "كبير المنزلة"
+          ],
+          "rationale": "يثبت علو منزلته عند رسول الله صلى الله عليه وسلم.",
+          "evidence_start": 1686328,
+          "evidence_end": 1686378,
+          "context_start": 1686168,
+          "context_end": 1686379,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9382,
+      "assessment": "supported",
+      "note": "يروي مبارزته رأس المشركين يوم بدر ومقتل عتبة بمساعدة علي وحمزة، ووفاته بالصفراء في رمضان سنة اثنتين.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بارز رأس المشركين يوم بدر"
+          ],
+          "rationale": "تفصيل مبارزته يوم بدر ومقتل عتبة بن ربيعة على يد علي وحمزة وحملهما لعبيدة جريحًا.",
+          "evidence_start": 1686381,
+          "evidence_end": 1686509,
+          "context_start": 1686379,
+          "context_end": 1686589,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "بارز رأس المشركين"
+          ],
+          "rationale": "تجلي شجاعته في تقدمه للمبارزة يوم بدر.",
+          "evidence_start": 1686390,
+          "evidence_end": 1686415,
+          "context_start": 1686379,
+          "context_end": 1686589,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "توفي بالصفراء"
+          ],
+          "rationale": "يؤرخ وفاته بالصفراء في العشر الأخير من رمضان سنة اثنتين متأثرًا بجراح بدر.",
+          "evidence_start": 1686511,
+          "evidence_end": 1686572,
+          "context_start": 1686379,
+          "context_end": 1686589,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9383,
+      "assessment": "supported",
+      "note": "يفيد بتأمير النبي صلى الله عليه وسلم إياه على سرية من ستين راكبًا وعقده له أول لواء في الإسلام ولقائه قريشًا بأول قتال.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "عقد له لواء",
+            "أول قتال جرى في الإسلام"
+          ],
+          "rationale": "يوثق تأميره على ستين راكبًا من المهاجرين وعقد أول لواء له وأول قتال في الإسلام.",
+          "evidence_start": 1686626,
+          "evidence_end": 1686787,
+          "context_start": 1686589,
+          "context_end": 1686824,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أول لواء عقد في الإسلام"
+          ],
+          "rationale": "يميز منقبته الخاصة بحمل أول لواء عُقد في الإسلام.",
+          "evidence_start": 1686676,
+          "evidence_end": 1686704,
+          "context_start": 1686589,
+          "context_end": 1686824,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9384,
+      "assessment": "no_clear_topic",
+      "note": "عزو الخبر السابق إلى ابن إسحاق مع إشارة الحاشية (2) وعلامة PageV01P256؛ لا موضوع مستقلًا فيه.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1686379,
+        "label": "مُبَارَزَتُهُ يَوْمَ بَدْرٍ وَوَفَاتُهُ"
+      },
+      {
+        "at": 1686589,
+        "label": "أَوَّلُ لِوَاءٍ عُقِدَ فِي الْإِسْلَامِ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1686196,
+        "end": 1686212
+      },
+      {
+        "start": 1686514,
+        "end": 1686572
+      },
+      {
+        "start": 1686676,
+        "end": 1686704
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1686196,
+        "end": 1686212
+      },
+      {
+        "start": 1686271,
+        "end": 1686275
+      },
+      {
+        "start": 1686408,
+        "end": 1686415
+      },
+      {
+        "start": 1686521,
+        "end": 1686529
+      },
+      {
+        "start": 1686562,
+        "end": 1686572
+      },
+      {
+        "start": 1686681,
+        "end": 1686704
+      },
+      {
+        "start": 1686763,
+        "end": 1686786
+      }
+    ],
+    "names": [
+      {
+        "start": 1686106,
+        "end": 1686165
+      },
+      {
+        "start": 1686225,
+        "end": 1686234
+      },
+      {
+        "start": 1686285,
+        "end": 1686291
+      },
+      {
+        "start": 1686294,
+        "end": 1686298
+      },
+      {
+        "start": 1686347,
+        "end": 1686356
+      },
+      {
+        "start": 1686461,
+        "end": 1686464
+      },
+      {
+        "start": 1686466,
+        "end": 1686470
+      },
+      {
+        "start": 1686475,
+        "end": 1686479
+      },
+      {
+        "start": 1686496,
+        "end": 1686501
+      },
+      {
+        "start": 1686599,
+        "end": 1686604
+      },
+      {
+        "start": 1686726,
+        "end": 1686737
+      },
+      {
+        "start": 1686796,
+        "end": 1686805
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1686530,
+        "end": 1686533
+      },
+      {
+        "start": 1686806,
+        "end": 1686809
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية المثبتة بالقرائن النصية وتسلسلها مع علامات الصفحات إلى الملحق، وأُبقيت الأقواس التفسيرية وألفاظ القول النبوي ورموز تحويل الإسناد «(ح)» وأسماء الكتب ظاهرة في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

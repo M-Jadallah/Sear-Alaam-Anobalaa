@@ -1,0 +1,140 @@
+{
+  "biography_id": 21,
+  "source_ordinal": 21,
+  "heading": "21 - أبو عبس بن جبر بن عمرو الأوسي * (خ، ت، س)",
+  "source_char_start": 1636137,
+  "source_char_end": 1636699,
+  "full_text": "### $ 21 - أبو عبس بن جبر بن عمرو الأوسي * (خ، ت، س)\n# ابن زيد بن جشم بن حارثة بن الحارث الأوسي. واسمه: PageV01P188\n# عبد الرحمن.\n# بدري كبير، له ذرية بالمدينة وببغداد.\n# وكان يكتب بالعربية، وكان هو وأبو بردة بن نيار يكسران أصنام بني حارثة.\n# آخى رسول الله -صلى الله عليه وسلم- بينه وبين خنيس بن حذافة السهمي.\n# شهد بدرا والمشاهد، وكان فيمن قتل كعب بن الأشرف (1) ، وكان عمر وعثمان\n~~يبعثانه مصدقا (2) .\n# حدث عنه: ابنه زيد، وحفيده؛ أبو عبس بن محمد بن أبي عبس، وعباية بن\n~~رفاعة.\n# مات بالمدينة سنة أربع وثلاثين، وصلى عليه عثمان، وعاش سبعين سنة، وقبره\n~~بالبقيع.\n",
+  "segments": [
+    {
+      "id": 8650,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 1,
+      "text_original": "# ابن زيد بن جشم بن حارثة بن الحارث الأوسي. واسمه: PageV01P188\n",
+      "normalized_search_text": "ابن زيد بن جشم بن حارثة بن الحارث الاوسي واسمه pagev01p188",
+      "source_char_start": 1636190,
+      "source_char_end": 1636253,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P188"
+    },
+    {
+      "id": 8651,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 2,
+      "text_original": "# عبد الرحمن.\n",
+      "normalized_search_text": "عبد الرحمن",
+      "source_char_start": 1636253,
+      "source_char_end": 1636267,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    },
+    {
+      "id": 8652,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 3,
+      "text_original": "# بدري كبير، له ذرية بالمدينة وببغداد.\n",
+      "normalized_search_text": "بدري كبير له ذرية بالمدينة وببغداد",
+      "source_char_start": 1636267,
+      "source_char_end": 1636306,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    },
+    {
+      "id": 8653,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 4,
+      "text_original": "# وكان يكتب بالعربية، وكان هو وأبو بردة بن نيار يكسران أصنام بني حارثة.\n",
+      "normalized_search_text": "وكان يكتب بالعربية وكان هو وابو بردة بن نيار يكسران اصنام بني حارثة",
+      "source_char_start": 1636306,
+      "source_char_end": 1636378,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    },
+    {
+      "id": 8654,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 5,
+      "text_original": "# آخى رسول الله -صلى الله عليه وسلم- بينه وبين خنيس بن حذافة السهمي.\n",
+      "normalized_search_text": "اخي رسول الله صلي الله عليه وسلم بينه وبين خنيس بن حذافة السهمي",
+      "source_char_start": 1636378,
+      "source_char_end": 1636447,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    },
+    {
+      "id": 8655,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 6,
+      "text_original": "# شهد بدرا والمشاهد، وكان فيمن قتل كعب بن الأشرف (1) ، وكان عمر وعثمان\n~~يبعثانه مصدقا (2) .\n",
+      "normalized_search_text": "شهد بدرا والمشاهد وكان فيمن قتل كعب بن الاشرف 1 وكان عمر وعثمان يبعثانه مصدقا 2",
+      "source_char_start": 1636447,
+      "source_char_end": 1636540,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    },
+    {
+      "id": 8656,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 7,
+      "text_original": "# حدث عنه: ابنه زيد، وحفيده؛ أبو عبس بن محمد بن أبي عبس، وعباية بن\n~~رفاعة.\n",
+      "normalized_search_text": "حدث عنه ابنه زيد وحفيده ابو عبس بن محمد بن ابي عبس وعباية بن رفاعة",
+      "source_char_start": 1636540,
+      "source_char_end": 1636616,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    },
+    {
+      "id": 8657,
+      "source_id": 1,
+      "section_id": 301,
+      "biography_id": 21,
+      "segment_ordinal": 8,
+      "text_original": "# مات بالمدينة سنة أربع وثلاثين، وصلى عليه عثمان، وعاش سبعين سنة، وقبره\n~~بالبقيع.\n",
+      "normalized_search_text": "مات بالمدينة سنة اربع وثلاثين وصلي عليه عثمان وعاش سبعين سنة وقبره بالبقيع",
+      "source_char_start": 1636616,
+      "source_char_end": 1636699,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P189"
+    }
+  ],
+  "existing_hits": [],
+  "footnote_candidates": [
+    {
+      "start": 1636180,
+      "end": 1636189,
+      "raw": "(خ، ت، س)"
+    },
+    {
+      "start": 1636496,
+      "end": 1636499,
+      "raw": "(1)"
+    },
+    {
+      "start": 1636534,
+      "end": 1636537,
+      "raw": "(2)"
+    }
+  ]
+}

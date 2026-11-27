@@ -58,7 +58,7 @@ test('Real pilot note witness opens its exact marker and raw copy remains the or
   await page.getByRole('button', { name: 'نسخ النص مع المرجع', exact: true }).click();
   expect((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toContain(presentation.plain_text.replace(/\r\n/g, '\n'));
   await page.getByRole('button', { name: 'نسخ الأصل الحرفي', exact: true }).click();
-  expect((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(original.full_text.replace(/\r\n/g, '\n'));
+  await expect.poll(async () => (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(original.full_text.replace(/\r\n/g, '\n'));
   await page.getByRole('group', { name: 'وضع القراءة' }).getByRole('button', { name: 'النص الأصلي', exact: true }).click();
   expect(await page.getByTestId('original-text').textContent()).toBe(original.full_text);
   await page.screenshot({ path: path.join(directory, 'reader-1-original-desktop.png') });
@@ -90,16 +90,19 @@ test('Real topic review and public catalog distinguish proposals, and an uncurat
   await page.goto('/topics');
   const catalog = await (await request.get('/api/topics?page_size=100')).json();
   await expect(page.locator('.topic-row')).toHaveCount(catalog.total);
-  const proposed = catalog.items.find((topic: { dictionary_status: string }) => topic.dictionary_status === 'proposed_from_text');
+  const proposed = catalog.items.find((topic: { dictionary_status: string; hit_count: number }) =>
+    topic.dictionary_status === 'proposed_from_text' && topic.hit_count > 0);
   expect(proposed).toBeTruthy();
   await page.goto(`/topics/${proposed.id}`);
-  await expect(page.getByRole('region', { name: 'شواهد الموضوع من العينة' })).toBeVisible();
-  await expect(page.getByRole('region', { name: 'شواهد الموضوع من العينة' })).toContainText('فحص نصي بواسطة وكيل');
+  const editorial = page.locator('article[data-topic-audit-id]').first();
+  await expect(editorial).toBeVisible();
+  await expect(editorial).toContainText('شاهد موضوعي مفحوص نصيًا');
   await page.screenshot({ path: path.join(directory, 'proposed-topic-desktop.png') });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/reader/4');
   await page.getByRole('group', { name: 'وضع القراءة' }).getByRole('button', { name: 'قراءة منسّقة', exact: true }).click();
   await expect(page.getByTestId('pilot-reader')).toBeVisible();
+  await page.getByRole('button', { name: 'استعراض موضوعات الترجمة' }).click();
   await expect(page.getByRole('region', { name: 'موضوعات الترجمة وشواهدها' })).toBeVisible();
   await page.evaluate(() => window.scrollTo(0, 0));
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);

@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "16858a1f8f98120afc8ad593d154573d5189eea78be2eca131a435e81d72e143",
+  "reviewer": "مدقق مستقل للدفعتين ٤١–٥٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع السبعة والـ111 كلمة (109 مكتملة ورقمان غير منطبقين) لترجمة أبان بن سعيد (49): صحّ ضبط بيت الشعر «أَقْبِلْ وَأَنْسِلْ...» وأواخر الكلمات، وحُفظ الاستدراك في تاريخ إسلامه («لا بل قبل الفتح») والترجيح في يوم استشهاده («يوم أجنادين على الصحيح»)، وعُدّل المرشح 856 إلى «سافر إلى الشام» مع إبقاء عبارة الانتقال «وأخوهما:» على no_clear_topic، ونُقلت الحاشية (1).",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

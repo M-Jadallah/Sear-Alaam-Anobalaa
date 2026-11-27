@@ -1,0 +1,28 @@
+{
+  "authoring_sha256": "42308e168cc456638259fc320317584a8a8eab1fa03714ecc22e65bba7cd9439",
+  "reviewer": "مدقق مستقل للدفعة ٢٦–٣٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الخمسة والاثنتان والسبعون كلمة لترجمة عبد الله بن عبد الله بن الحارث: أُبقيت «السموم» معلّمة `uncertain` بلا إضافات لتنازع «السَّمُومُ» و«السُّمُومُ» في السياق مع غياب متن الحاشية، ومُنعت «إِسْحَاقَ» و«سُلَيْمَانَ» من الصرف وضُبطت أواخر الكلمات كلها على الوصل.",
+      "resolved": true
+    },
+    {
+      "note": "رُوعيت الحالة السلبية في المرشح 827 («وهو مع الخليفة سليمان، فصلى عليه») باستبعاده (`exclude`) لأنه ظرف لوفاته والصلاة عليه، بينما عُدّل 826 في صحبته للخليفة سليمان و825 في الشيوخ؛ وأُبقي رمز `(خ، م)` حرفيًا في العنوان ونُقلت `(3)` و`(1)` إلى الملحق.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

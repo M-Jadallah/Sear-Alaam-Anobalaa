@@ -1,0 +1,1277 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 32,
+  "source_char_start": 1645222,
+  "source_char_end": 1647874,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "segments": [
+    {
+      "segment_id": 8787,
+      "assessment": "supported",
+      "note": "يعرّف بنسبة صاحب الترجمة إلى بني هاشم وقرابته من النبي صلى الله عليه وسلم ويسوق اسمه «المغيرة بن الحارث».",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "المغيرة بن الحارث",
+            "الهاشمي"
+          ],
+          "rationale": "يذكر اسمه ونسبه الهاشمي الكامل إلى هاشم بن عبد مناف.",
+          "evidence_start": 1645322,
+          "evidence_end": 1645371,
+          "context_start": 1645283,
+          "context_end": 1645373,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8788,
+      "assessment": "no_clear_topic",
+      "note": "يذكر أخويه نوفلًا وربيعة في سطر تعريفي موجز، ويعرض في ختامه علامة الصفحة PageV01P202.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8789,
+      "assessment": "supported",
+      "note": "يروي تلقيه النبي صلى الله عليه وسلم قبل فتح مكة مسلمًا وإعراض النبي عنه لما سبق من أذيته ثم تذلله حتى رق له.",
+      "topics": [
+        {
+          "topic": "العفو",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "رق له",
+            "تذلل للنبي"
+          ],
+          "rationale": "يبين تجاوز النبي صلى الله عليه وسلم عن أذى أبي سفيان السابق وإقباله عليه حين جاء مسلمًا وتذلل.",
+          "evidence_start": 1645573,
+          "evidence_end": 1645615,
+          "context_start": 1645404,
+          "context_end": 1645617,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8790,
+      "assessment": "supported",
+      "note": "يصف حسن إسلامه وملازمته النبي صلى الله عليه وسلم مع العباس يوم حنين وأخذه بلجام البغلة حين فر الناس.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "ثبت معه يوم حنين",
+            "أخذ بلجام البغلة"
+          ],
+          "rationale": "يثبت ثباته وشجاعته يوم حنين إذ فر الناس.",
+          "evidence_start": 1645634,
+          "evidence_end": 1645711,
+          "context_start": 1645617,
+          "context_end": 1645713,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لزم رسول الله",
+            "أخذ بلجام البغلة"
+          ],
+          "rationale": "يبرز ملازمته لرسول الله صلى الله عليه وسلم ونصرته يوم حنين.",
+          "evidence_start": 1645634,
+          "evidence_end": 1645668,
+          "context_start": 1645617,
+          "context_end": 1645713,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8791,
+      "assessment": "supported",
+      "note": "يثبت رواية ولده عبد الملك عنه، ويقدم لحديث النهي عن الصدقة لبني هاشم في المقطع التالي.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "روى عنه",
+            "ولده عبد الملك"
+          ],
+          "rationale": "يثبت أن ولده عبد الملك من الرواة عنه.",
+          "evidence_start": 1645715,
+          "evidence_end": 1645741,
+          "context_start": 1645713,
+          "context_end": 1645815,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 829,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «روى عنه»؛ يُعدّل ليشمل عبارة «وقد روى عنه ولده عبد الملك» كاملة باعتباره راويًا وتلميذًا عنه."
+        }
+      ]
+    },
+    {
+      "segment_id": 8792,
+      "assessment": "supported",
+      "note": "ينقل حديث النهي عن الصدقة لبني هاشم برواية ولده عبد الملك عنه.",
+      "topics": [
+        {
+          "topic": "الزكاة والصدقة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الصدقة على بني هاشم",
+            "إياكم والصدقة"
+          ],
+          "rationale": "يروي نهي النبي صلى الله عليه وسلم بني هاشم عن أخذ الصدقة.",
+          "evidence_start": 1645781,
+          "evidence_end": 1645807,
+          "context_start": 1645713,
+          "context_end": 1645815,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8793,
+      "assessment": "supported",
+      "note": "يثبت أخوّته للنبي صلى الله عليه وسلم من الرضاعة وأن حليمة السعدية أرضعتهما معًا.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أخو النبي من الرضاعة",
+            "أرضعتهما حليمة"
+          ],
+          "rationale": "يبين منقبة أخوته للنبي صلى الله عليه وسلم من الرضاعة من حليمة.",
+          "evidence_start": 1645817,
+          "evidence_end": 1645879,
+          "context_start": 1645815,
+          "context_end": 1645881,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8794,
+      "assessment": "supported",
+      "note": "ينقل عن هشام بن الكلبي والزبير أن اسمه مغيرة.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سماه مغيرة"
+          ],
+          "rationale": "ينقل قول هشام بن الكلبي والزبير في تسميته مغيرة.",
+          "evidence_start": 1645883,
+          "evidence_end": 1645918,
+          "context_start": 1645881,
+          "context_end": 1645967,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8795,
+      "assessment": "supported",
+      "note": "ينقل القول المقابل بأن اسمه كنيته وأن المغيرة أخوهم.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "اسمه كنيته",
+            "الاختلاف في الاسم"
+          ],
+          "rationale": "ينقل خلاف النسابين في كون اسمه كنيته (أبو سفيان) أو المغيرة.",
+          "evidence_start": 1645934,
+          "evidence_end": 1645965,
+          "context_start": 1645881,
+          "context_end": 1645967,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 830,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «كنيته»؛ يُعدّل ليشمل عبارة «اسمه كنيته، وإنما المغيرة أخوهم» الدالة على الخلاف في اسمه وكنيته."
+        }
+      ]
+    },
+    {
+      "segment_id": 8796,
+      "assessment": "supported",
+      "note": "يذكر اشتراكه مع جعفر والحسن بن علي وقثم بن العباس في الشبه الخلقي بالنبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "يشبهون بالنبي"
+          ],
+          "rationale": "يذكر شبهه الخلقي بالنبي صلى الله عليه وسلم ضمن أربعة من آل البيت.",
+          "evidence_start": 1645975,
+          "evidence_end": 1646087,
+          "context_start": 1645967,
+          "context_end": 1646089,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8797,
+      "assessment": "supported",
+      "note": "يثبت شاعرية أبي سفيان ويمهد لبيتي حسان بن ثابت فيه.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "من الشعراء",
+            "قول حسان"
+          ],
+          "rationale": "ينص على كونه من الشعراء ويمهد لشعر حسان فيه.",
+          "evidence_start": 1646091,
+          "evidence_end": 1646132,
+          "context_start": 1646089,
+          "context_end": 1646241,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8798,
+      "assessment": "supported",
+      "note": "البيت الأول من رد حسان بن ثابت على أبي سفيان قبل إسلامه.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "ألا أبلغ أبا سفيان"
+          ],
+          "rationale": "بيت شعري لحسان بن ثابت موجه إلى أبي سفيان بن الحارث.",
+          "evidence_start": 1646136,
+          "evidence_end": 1646185,
+          "context_start": 1646089,
+          "context_end": 1646241,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8799,
+      "assessment": "supported",
+      "note": "البيت الثاني لحسان بن ثابت في الرد على هجاء أبي سفيان للنبي صلى الله عليه وسلم قبل إسلامه.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "هجوت محمدا فأجبت عنه"
+          ],
+          "rationale": "البيت الثاني من شعر حسان في الدفاع عن النبي صلى الله عليه وسلم.",
+          "evidence_start": 1646188,
+          "evidence_end": 1646236,
+          "context_start": 1646089,
+          "context_end": 1646241,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الذب عن النبي بالشعر",
+            "فأجبت عنه"
+          ],
+          "rationale": "يظهر نصرة حسان بن ثابت للنبي صلى الله عليه وسلم والرد على هجاء المشركين له.",
+          "evidence_start": 1646188,
+          "evidence_end": 1646208,
+          "context_start": 1646089,
+          "context_end": 1646241,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8800,
+      "assessment": "no_clear_topic",
+      "note": "سند رواية ابن إسحاق عن عاصم بن عمر عمن حدثه، وفيه راوٍ مبهم يمهد للخبر التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8801,
+      "assessment": "no_clear_topic",
+      "note": "بداية جملة «تراجع الناس يوم حنين» قبل علامة الصفحة PageV01P203، وتكتمل كلمتها التالية في المقطع 8802.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8802,
+      "assessment": "no_clear_topic",
+      "note": "بقية الجملة المنقسمة عند علامة الصفحة («حنين.») تمهيدًا لمحبة النبي لأبي سفيان في المقطع 8803.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8803,
+      "assessment": "supported",
+      "note": "يثبت محبة النبي صلى الله عليه وسلم لأبي سفيان وشهادته له بالجنة وقوله: أرجو أن يكون خلفًا من حمزة.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أحب أبا سفيان",
+            "شهد له بالجنة",
+            "خلفا من حمزة"
+          ],
+          "rationale": "يبين منقبته العظيمة بمحبة النبي له وشهادته له بالجنة وتمنيه أن يكون خلفًا من حمزة.",
+          "evidence_start": 1646358,
+          "evidence_end": 1646432,
+          "context_start": 1646241,
+          "context_end": 1646435,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8804,
+      "assessment": "supported",
+      "note": "يروي سبب مرض وفاته من قطع ثؤلول برأسه عند الحلق في الحج وموته بالمدينة وصلاة عمر عليه.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مرض الموت",
+            "مات بالمدينة",
+            "صلى عليه عمر"
+          ],
+          "rationale": "يفصل سبب مرضه وموته بالمدينة وصلاة الخليفة عمر عليه.",
+          "evidence_start": 1646494,
+          "evidence_end": 1646544,
+          "context_start": 1646435,
+          "context_end": 1646601,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8805,
+      "assessment": "supported",
+      "note": "يؤرخ وفاته بالنسبة إلى وفاة أخيه نوفل بن الحارث بأربعة أشهر.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مات بعد أخيه نوفل بأربعة أشهر"
+          ],
+          "rationale": "يحدد زمن وفاته بعد أخيه نوفل بن الحارث بأربعة أشهر.",
+          "evidence_start": 1646555,
+          "evidence_end": 1646594,
+          "context_start": 1646435,
+          "context_end": 1646601,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8806,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة خبر أبي إسحاق السبيعي عند احتضار أبي سفيان قبل إيراد قوله في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8807,
+      "assessment": "supported",
+      "note": "قوله عند الاحتضار: لا تبكوا علي، فإني لم أتنطف بخطيئة منذ أسلمت؛ يجمع بين النهي عن البكاء عليه وورعه بعد إسلامه.",
+      "topics": [
+        {
+          "topic": "البكاء والنياحة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "لا تبكوا علي"
+          ],
+          "rationale": "نهي أبي سفيان أهله عن البكاء عليه عند احتضاره.",
+          "evidence_start": 1646679,
+          "evidence_end": 1646691,
+          "context_start": 1646601,
+          "context_end": 1646734,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الورع",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "لم أتنطف بخطيئة منذ أسلمت"
+          ],
+          "rationale": "شهادة أبي سفيان على نفسه بالتورع واجتناب الخطيئة منذ إسلامه.",
+          "evidence_start": 1646693,
+          "evidence_end": 1646727,
+          "context_start": 1646601,
+          "context_end": 1646734,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8808,
+      "assessment": "supported",
+      "note": "مقدمة ابن إسحاق لمرثية أبي سفيان بن الحارث في النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "يرثي النبي"
+          ],
+          "rationale": "يقدم لقصيدة الرثاء التي نظمها أبو سفيان في وفاة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1646751,
+          "evidence_end": 1646794,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8809,
+      "assessment": "supported",
+      "note": "مطلع مرثية أبي سفيان في الأرق وطول ليل المصيبة بوفاة النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الأول من مرثية أبي سفيان بن الحارث في النبي صلى الله عليه وسلم.",
+          "evidence_start": 1646798,
+          "evidence_end": 1646849,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8810,
+      "assessment": "supported",
+      "note": "البيت الثاني من المرثية في قلة البكاء إزاء عظم المصاب بالرسول صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الثاني من مرثيته في بكاء المسلمين على النبي صلى الله عليه وسلم.",
+          "evidence_start": 1646852,
+          "evidence_end": 1646902,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8811,
+      "assessment": "supported",
+      "note": "البيت الثالث من المرثية في عظم المصيبة عشية قبض الرسول صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الثالث من مرثيته في خبر قبض الرسول صلى الله عليه وسلم.",
+          "evidence_start": 1646905,
+          "evidence_end": 1646954,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8812,
+      "assessment": "supported",
+      "note": "البيت الرابع من المرثية في فقد الوحي والتنزيل ومجيء جبريل عليه السلام.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الرابع من مرثيته في انقطاع الوحي بوفاة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1646957,
+          "evidence_end": 1647007,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8813,
+      "assessment": "supported",
+      "note": "البيت الخامس من المرثية في كون مصاب فقد الوحي والنبي أحق ما سالت عليه النفوس.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الخامس من مرثيته في جسامة الفقد على نفوس الخلق.",
+          "evidence_start": 1647010,
+          "evidence_end": 1647059,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8814,
+      "assessment": "supported",
+      "note": "البيت السادس من المرثية في ثنائه على جلاء النبي للشك بالوحي.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت السادس من مرثيته في وصف هداية النبي صلى الله عليه وسلم بالوحي.",
+          "evidence_start": 1647062,
+          "evidence_end": 1647110,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8815,
+      "assessment": "supported",
+      "note": "البيت السابع من المرثية في الهداية والأمن من الضلال بدلالة الرسول صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت السابع من مرثيته في دلالة النبي صلى الله عليه وسلم للأمة.",
+          "evidence_start": 1647113,
+          "evidence_end": 1647162,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8816,
+      "assessment": "supported",
+      "note": "البيت الثامن من المرثية في نفي النظير له في الأحياء والأموات، وترد عقبه علامة PageV01P204.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الثامن من مرثيته في تفرد منزلة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1647165,
+          "evidence_end": 1647216,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8817,
+      "assessment": "supported",
+      "note": "البيت التاسع من المرثية وفيه مخاطبة فاطمة رضي الله عنها في الجزع والصبر.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت التاسع من مرثيته في تعزية فاطمة رضي الله عنها.",
+          "evidence_start": 1647231,
+          "evidence_end": 1647281,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8818,
+      "assessment": "supported",
+      "note": "البيت العاشر من المرثية في الدعوة إلى العزاء والصبر وذكر ثواب الله عليه.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت العاشر من مرثيته في الحث على العزاء عند المصيبة.",
+          "evidence_start": 1647284,
+          "evidence_end": 1647333,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الصبر",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "العزاء",
+            "ثواب الله"
+          ],
+          "rationale": "يحث فاطمة على الصبر والعزاء طلبًا لثواب الله وفضله.",
+          "evidence_start": 1647284,
+          "evidence_end": 1647333,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8819,
+      "assessment": "supported",
+      "note": "البيت الحادي عشر من المرثية في الثناء المستمر على النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الحادي عشر من مرثيته في ذكر فضل النبي صلى الله عليه وسلم.",
+          "evidence_start": 1647336,
+          "evidence_end": 1647385,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8820,
+      "assessment": "supported",
+      "note": "خاتمة المرثية في تعظيم قبر النبي صلى الله عليه وسلم ومكانته.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مرثية أبي سفيان"
+          ],
+          "rationale": "البيت الثاني عشر والأخير من مرثية أبي سفيان بن الحارث.",
+          "evidence_start": 1647388,
+          "evidence_end": 1647434,
+          "context_start": 1646734,
+          "context_end": 1647439,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8821,
+      "assessment": "no_clear_topic",
+      "note": "إفادة تاريخية بانقراض نسل أبي سفيان بن الحارث.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8822,
+      "assessment": "no_clear_topic",
+      "note": "عزو خبر انقراض نسل أبي سفيان إلى ابن سعد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8823,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حماد بن سلمة عن علي بن زيد عن سعيد بن المسيب لرواية عبادة أبي سفيان.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8824,
+      "assessment": "supported",
+      "note": "يروي اجتهاده في صلاة التطوع نصف النهار في الصيف حتى تكره الصلاة ثم من الظهر إلى العصر؛ ولفظ «الصلاة» في «حتى تكره الصلاة» يدل على وقت النهي بينما الجملة بأكملها في عبادته.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "كان يصلي",
+            "يصلي من الظهر إلى العصر"
+          ],
+          "rationale": "يصف كثرة صلاته واجتهاده في العبادة في حر الصيف وبعد الظهر.",
+          "evidence_start": 1647557,
+          "evidence_end": 1647632,
+          "context_start": 1647482,
+          "context_end": 1647639,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 831,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الصلاة» داخل عبارة الوقت «حتى تكره الصلاة»؛ يُعدّل ليشمل وصف مواظبته على الصلاة في الجملة كاملة تحت باب العبادات."
+        }
+      ]
+    },
+    {
+      "segment_id": 8825,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حماد بن سلمة عن هشام بن عروة عن أبيه للحديث النبوي التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8826,
+      "assessment": "supported",
+      "note": "يثبت شهادة النبي صلى الله عليه وسلم بأن أبا سفيان سيد فتيان أهل الجنة؛ ولفظ «الجنة» هنا في لقب منقبة لا في وصف الجنة والنار.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سيد فتيان أهل الجنة"
+          ],
+          "rationale": "حديث نبوي في فضل أبي سفيان بن الحارث وأنه سيد فتيان أهل الجنة.",
+          "evidence_start": 1647726,
+          "evidence_end": 1647769,
+          "context_start": 1647639,
+          "context_end": 1647772,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 832,
+          "decision": "exclude",
+          "reason": "لفظ «الجنة» جاء جزءًا من لقب المنقبة النبوية «سيد فتيان أهل الجنة» ولا يتناول المقطع وصف الجنة والنار، والموضوع الحق للموضع هو المناقب والفضائل."
+        }
+      ]
+    },
+    {
+      "segment_id": 8827,
+      "assessment": "supported",
+      "note": "يصف قصة موته بسبب قطع الحلاق ثؤلولًا برأسه في الحج وعدّ الناس له شهيدًا.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قطع ثؤلولا فمات",
+            "يرونه شهيدا"
+          ],
+          "rationale": "يبين سبب وفاته بعد الحج واعتبار الناس إياه شهيدًا.",
+          "evidence_start": 1647793,
+          "evidence_end": 1647834,
+          "context_start": 1647772,
+          "context_end": 1647841,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8828,
+      "assessment": "supported",
+      "note": "يذكر القول بتاريخ وفاته ومكانها: سنة عشرين بالمدينة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مات سنة عشرين",
+            "بالمدينة"
+          ],
+          "rationale": "يحدد سنة وفاته عشرين وموضعها المدينة.",
+          "evidence_start": 1647850,
+          "evidence_end": 1647872,
+          "context_start": 1647841,
+          "context_end": 1647874,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 833,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على «مات سنة»؛ يُعدّل ليشمل السنة والموضع كاملين «مات سنة عشرين بالمدينة»."
+        }
+      ]
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1645404,
+        "label": "إِسْلَامُهُ وَثَبَاتُهُ يَوْمَ حُنَيْنٍ"
+      },
+      {
+        "at": 1645881,
+        "label": "الِاخْتِلَافُ فِي اسْمِهِ وَشَبَهُهُ وَشِعْرُهُ"
+      },
+      {
+        "at": 1646435,
+        "label": "مَرَضُهُ وَوَفَاتُهُ وَرِثَاؤُهُ النَّبِيَّ"
+      },
+      {
+        "at": 1647482,
+        "label": "عِبَادَتُهُ وَفَضْلُهُ وَتَارِيخُ وَفَاتِهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1645781,
+        "end": 1645811
+      },
+      {
+        "start": 1646402,
+        "end": 1646431
+      },
+      {
+        "start": 1646679,
+        "end": 1646731
+      },
+      {
+        "start": 1647727,
+        "end": 1647768
+      }
+    ],
+    "poetry": [
+      {
+        "start": 1646134,
+        "end": 1646241
+      },
+      {
+        "start": 1646796,
+        "end": 1647439
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1645574,
+        "end": 1645615
+      },
+      {
+        "start": 1646377,
+        "end": 1646391
+      },
+      {
+        "start": 1647747,
+        "end": 1647768
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1645822,
+        "end": 1645863
+      },
+      {
+        "start": 1646270,
+        "end": 1646278
+      },
+      {
+        "start": 1647557,
+        "end": 1647585
+      },
+      {
+        "start": 1647747,
+        "end": 1647768
+      }
+    ],
+    "names": [
+      {
+        "start": 1645233,
+        "end": 1645252
+      },
+      {
+        "start": 1645254,
+        "end": 1645279
+      },
+      {
+        "start": 1645295,
+        "end": 1645300
+      },
+      {
+        "start": 1645322,
+        "end": 1645371
+      },
+      {
+        "start": 1645379,
+        "end": 1645383
+      },
+      {
+        "start": 1645385,
+        "end": 1645390
+      },
+      {
+        "start": 1645411,
+        "end": 1645416
+      },
+      {
+        "start": 1645480,
+        "end": 1645485
+      },
+      {
+        "start": 1645546,
+        "end": 1645551
+      },
+      {
+        "start": 1645579,
+        "end": 1645584
+      },
+      {
+        "start": 1645643,
+        "end": 1645649
+      },
+      {
+        "start": 1645650,
+        "end": 1645659
+      },
+      {
+        "start": 1645732,
+        "end": 1645741
+      },
+      {
+        "start": 1645748,
+        "end": 1645753
+      },
+      {
+        "start": 1645826,
+        "end": 1645831
+      },
+      {
+        "start": 1645874,
+        "end": 1645879
+      },
+      {
+        "start": 1645888,
+        "end": 1645902
+      },
+      {
+        "start": 1645905,
+        "end": 1645911
+      },
+      {
+        "start": 1645913,
+        "end": 1645918
+      },
+      {
+        "start": 1645952,
+        "end": 1645959
+      },
+      {
+        "start": 1645993,
+        "end": 1645998
+      },
+      {
+        "start": 1646028,
+        "end": 1646032
+      },
+      {
+        "start": 1646035,
+        "end": 1646049
+      },
+      {
+        "start": 1646052,
+        "end": 1646065
+      },
+      {
+        "start": 1646068,
+        "end": 1646087
+      },
+      {
+        "start": 1646096,
+        "end": 1646105
+      },
+      {
+        "start": 1646128,
+        "end": 1646132
+      },
+      {
+        "start": 1646145,
+        "end": 1646154
+      },
+      {
+        "start": 1646193,
+        "end": 1646198
+      },
+      {
+        "start": 1646243,
+        "end": 1646252
+      },
+      {
+        "start": 1646257,
+        "end": 1646268
+      },
+      {
+        "start": 1646331,
+        "end": 1646336
+      },
+      {
+        "start": 1646362,
+        "end": 1646371
+      },
+      {
+        "start": 1646423,
+        "end": 1646427
+      },
+      {
+        "start": 1646445,
+        "end": 1646454
+      },
+      {
+        "start": 1646541,
+        "end": 1646544
+      },
+      {
+        "start": 1646568,
+        "end": 1646582
+      },
+      {
+        "start": 1646607,
+        "end": 1646624
+      },
+      {
+        "start": 1646636,
+        "end": 1646669
+      },
+      {
+        "start": 1646740,
+        "end": 1646749
+      },
+      {
+        "start": 1646753,
+        "end": 1646762
+      },
+      {
+        "start": 1646768,
+        "end": 1646773
+      },
+      {
+        "start": 1647001,
+        "end": 1647007
+      },
+      {
+        "start": 1647232,
+        "end": 1647236
+      },
+      {
+        "start": 1647455,
+        "end": 1647464
+      },
+      {
+        "start": 1647473,
+        "end": 1647480
+      },
+      {
+        "start": 1647484,
+        "end": 1647496
+      },
+      {
+        "start": 1647501,
+        "end": 1647511
+      },
+      {
+        "start": 1647516,
+        "end": 1647530
+      },
+      {
+        "start": 1647537,
+        "end": 1647556
+      },
+      {
+        "start": 1647641,
+        "end": 1647653
+      },
+      {
+        "start": 1647658,
+        "end": 1647670
+      },
+      {
+        "start": 1647687,
+        "end": 1647696
+      },
+      {
+        "start": 1647727,
+        "end": 1647746
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1645808,
+        "end": 1645811
+      },
+      {
+        "start": 1646237,
+        "end": 1646240
+      },
+      {
+        "start": 1646428,
+        "end": 1646431
+      },
+      {
+        "start": 1646595,
+        "end": 1646598
+      },
+      {
+        "start": 1646707,
+        "end": 1646710
+      },
+      {
+        "start": 1646728,
+        "end": 1646731
+      },
+      {
+        "start": 1647435,
+        "end": 1647438
+      },
+      {
+        "start": 1647633,
+        "end": 1647636
+      },
+      {
+        "start": 1647835,
+        "end": 1647838
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية التسع المثبتة بالقرائن النصية إلى الملحق، وأُبقيت أقواس الأحاديث النبوية المحيطة بإشارتي (1) وقوله «أبو سفيان بن الحارث سيد فتيان أهل الجنة» ظاهرة في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

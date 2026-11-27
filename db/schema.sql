@@ -53,6 +53,15 @@ CREATE TABLE IF NOT EXISTS mention_candidates (
  mention_id INTEGER NOT NULL REFERENCES person_mentions(id), person_id INTEGER NOT NULL REFERENCES people(id),
  PRIMARY KEY(mention_id,person_id)
 );
+CREATE TABLE IF NOT EXISTS person_identity_links (
+ id INTEGER PRIMARY KEY, first_person_id INTEGER NOT NULL REFERENCES people(id),
+ second_person_id INTEGER NOT NULL REFERENCES people(id), biography_id INTEGER NOT NULL REFERENCES biographies(id),
+ source_char_start INTEGER NOT NULL, source_char_end INTEGER NOT NULL, evidence_text TEXT NOT NULL,
+ review_status TEXT NOT NULL CHECK(review_status IN ('reviewed','retracted')),
+ CHECK(first_person_id<second_person_id), CHECK(source_char_start<source_char_end),
+ UNIQUE(first_person_id,second_person_id)
+);
+CREATE INDEX IF NOT EXISTS idx_identity_link_second ON person_identity_links(second_person_id,first_person_id);
 CREATE TABLE IF NOT EXISTS topics (
  id INTEGER PRIMARY KEY, parent_id INTEGER REFERENCES topics(id), name TEXT NOT NULL,
  search_terms_csv TEXT, dictionary_status TEXT NOT NULL DEFAULT 'proposed', UNIQUE(parent_id,name)
@@ -70,7 +79,18 @@ CREATE TABLE IF NOT EXISTS review_log (
 );
 CREATE VIRTUAL TABLE IF NOT EXISTS biographies_fts USING fts5(biography_id UNINDEXED,normalized_heading,normalized_search_text,tokenize='unicode61');
 CREATE VIRTUAL TABLE IF NOT EXISTS segments_fts USING fts5(segment_id UNINDEXED,normalized_search_text,tokenize='unicode61');
+CREATE TABLE IF NOT EXISTS lexical_index_versions(version INTEGER PRIMARY KEY);
+CREATE VIRTUAL TABLE IF NOT EXISTS lexical_segments_fts USING fts5(normalized_text,tokenize='unicode61');
+CREATE VIRTUAL TABLE IF NOT EXISTS lexical_bridges_fts USING fts5(normalized_text,boundary UNINDEXED,right_id UNINDEXED,tokenize='unicode61');
+CREATE VIRTUAL TABLE IF NOT EXISTS biography_titles_fts USING fts5(normalized_heading,tokenize='unicode61');
+CREATE TABLE IF NOT EXISTS biography_title_annotations (
+ biography_id INTEGER PRIMARY KEY REFERENCES biographies(id), label TEXT NOT NULL,
+ kind TEXT NOT NULL CHECK(kind IN ('continuation','candidate')), source_char_start INTEGER NOT NULL,
+ source_char_end INTEGER NOT NULL, normalized_heading TEXT NOT NULL
+);
 CREATE INDEX IF NOT EXISTS idx_markers ON page_markers(source_id,source_char_offset);
+CREATE INDEX IF NOT EXISTS idx_markers_lookup ON page_markers(raw_marker,source_id,source_char_offset);
+CREATE INDEX IF NOT EXISTS idx_sections_source_range ON source_sections(source_id,source_char_start,source_char_end);
 CREATE INDEX IF NOT EXISTS idx_bio_title ON biographies(normalized_heading);
 CREATE INDEX IF NOT EXISTS idx_bio_subject ON biographies(subject_person_id);
 CREATE INDEX IF NOT EXISTS idx_people_name ON people(normalized_name);
@@ -82,3 +102,4 @@ CREATE INDEX IF NOT EXISTS idx_mentions_segment ON person_mentions(segment_id);
 CREATE INDEX IF NOT EXISTS idx_candidates_person ON mention_candidates(person_id,mention_id);
 CREATE INDEX IF NOT EXISTS idx_hits_topic_review ON topic_hits(topic_id,review_status);
 CREATE INDEX IF NOT EXISTS idx_hits_segment ON topic_hits(segment_id);
+CREATE INDEX IF NOT EXISTS idx_review_log_entity ON review_log(entity_type,entity_id,id);

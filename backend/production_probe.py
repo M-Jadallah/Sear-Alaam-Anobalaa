@@ -1,19 +1,29 @@
 """Container-only read/search/auth acceptance against disposable CI volumes."""
-import json
 from concurrent.futures import ThreadPoolExecutor
+import json
 import os
 from pathlib import Path
 import statistics
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
-ORIGIN = "https://sear-alaam-anobalaa.jadallah.work"
+DEFAULT_ORIGIN = "https://sear-alaam-anobalaa.jadallah.work"
+
+
+def _origin_and_host():
+    origin = os.environ.get("SIYAR_PUBLIC_ORIGIN", DEFAULT_ORIGIN).rstrip("/")
+    parsed = urllib.parse.urlsplit(origin)
+    if parsed.scheme != "https" or not parsed.hostname:
+        raise ValueError("SIYAR_PUBLIC_ORIGIN must be an HTTPS origin")
+    return origin, (parsed.netloc or parsed.hostname)
 
 
 def request(path, payload=None, headers=None):
-    values = {"Host": "sear-alaam-anobalaa.jadallah.work", "Origin": ORIGIN, **(headers or {})}
+    origin, host = _origin_and_host()
+    values = {"Host": host, "Origin": origin, **(headers or {})}
     if payload is not None:
         values["Content-Type"] = "application/json"
     req = urllib.request.Request("http://127.0.0.1:8000" + path, data=json.dumps(payload).encode() if payload is not None else None, headers=values)
@@ -38,6 +48,8 @@ def main():
     witnesses = request("/api/pilot/evidence?page_size=100")[2]
     assert witnesses["total"] > 0
     assert all(row["human_status"] != "rejected" and row["agent_decision"] != "exclude" for row in witnesses["items"])
+    lexical = request("/api/search/lexical-preview", {"q": "الإخلاص"})
+    assert lexical[0] == 200 and lexical[2]["mode"] == "lexical_only" and lexical[2]["items"], lexical
     code, headers, session = request("/api/auth/login", {"username": os.environ["SIYAR_ADMIN_USERNAME"], "password": os.environ["SIYAR_ADMIN_PASSWORD"]})
     assert code == 200
     cookie = next(value for key, value in headers.items() if key.lower() == "set-cookie").split(";", 1)[0]

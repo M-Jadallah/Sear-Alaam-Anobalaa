@@ -1,0 +1,28 @@
+{
+  "authoring_sha256": "aacb21590c6dd4df3fa165637e06a9fc6c9a9dd16dc0be63d36d57e792a84dac",
+  "reviewer": "مدقق مستقل للدفعتين ٤١–٥٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الأربعة والثلاثون والـ413 كلمة (408 مكتملة الضبط و5 أرقام/رموز غير منطبقة) لترجمة معاذ بن عمرو بن الجموح (41): صحّ ضبط الأسماء المركبة والأنساب والأفعال وأواخر الكلمات على الوصل، وأُلّفت 3 عناوين تنظيمية مضبوطة حرفًا حرفًا، ووُصلت الرواية المتصلة عبر علامة PageV01P250 في «وأجهضني عنها القتال».",
+      "resolved": true
+    },
+    {
+      "note": "حُفظت تعليلات النقد الثلاثة كاملةً بنسبتها وقيودها («تفرد به: رشدين، وهو ضعيف»، «وليس هذا الحديث لصاحب الترجمة، بل لأبيه»، «وقد قالوا: إن عمرا قتل يوم أحد، فكيف يسمع منه أبو منصور؟!»)، وعُدّل المرشح 848 ليشمل «روى عنه: ابن عباس» واستُبعد 849 من «الفتن والحروب»، ونُقلت الإشارات الرقمية (1)(2)(1)(2) مع إبقاء «(الصحيحين)» والأقوال النبوية الثلاثة ظاهرة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

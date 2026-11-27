@@ -1,0 +1,1718 @@
+{
+  "batch_id": "7ae7f691ffe2-41-45",
+  "revision": "6fc7d868c2ab17c19b5b430263efba7a827c5b11c8d95dfb2729a68223a2d2de",
+  "gold_frozen_sha256": "91e0d64c1956b3190cebc187a1a1e4f29b8d03cf6355daea654f15e2e9a076e9",
+  "database": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-41-45\\preview.sqlite3",
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "metric": "Top 10, same source and biography; overlap >= min(40, ceil(25% of anchor length))",
+  "development_gold_not_human_adjudicated": true,
+  "unavailable": [],
+  "suites": [
+    {
+      "scope": "global",
+      "questions": 10,
+      "hits_at_10": 10,
+      "hit_rate_percent": 100.0,
+      "p95_wall_ms": 7640.902549999999,
+      "mean_wall_ms": 6843.8011,
+      "results": [
+        {
+          "question": "كيف قتل معاذ بن عمرو بن الجموح ومعاذ بن عفراء أبا جهل يوم بدر، ولمن قضى النبي صلى الله عليه وسلم بسلبه؟",
+          "biography_id": 41,
+          "anchor_start": 1680904,
+          "anchor_end": 1681587,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 7099.753,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 338601,
+              "source_char_end": 339339,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 373115,
+              "source_char_end": 374035,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 481733,
+              "source_char_end": 482460,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 387191,
+              "source_char_end": 388124,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 339186,
+              "source_char_end": 339616,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483104,
+              "source_char_end": 483966,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 600038,
+              "source_char_end": 600965,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا حدث ليد معاذ بن عمرو بن الجموح في غزوة بدر وكيف واصل القتال، وماذا قال ابن إسحاق عن مدة بقائه؟",
+          "biography_id": 41,
+          "anchor_start": 1681734,
+          "anchor_end": 1682075,
+          "first_hit_rank": 4,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 7164.895,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 338601,
+              "source_char_end": 339339,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 481733,
+              "source_char_end": 482460,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681619,
+              "source_char_end": 1681946,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483969,
+              "source_char_end": 484628,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 274007,
+              "source_char_end": 274899,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 356525,
+              "source_char_end": 357530,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 412176,
+              "source_char_end": 412451,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483104,
+              "source_char_end": 483966,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما النقد الإسنادي والتاريخي الذي وجهه الذهبي إلى حديث «إن أوليائي من عبادي...» المنسوب هنا في ترجمة معاذ؟",
+          "biography_id": 41,
+          "anchor_start": 1682701,
+          "anchor_end": 1682829,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 7177.824,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 101,
+              "source_char_start": 1999304,
+              "source_char_end": 2000158,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682280,
+              "source_char_end": 1682830,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2758,
+              "source_char_start": 8391612,
+              "source_char_end": 8392544,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 242,
+              "source_char_start": 2597073,
+              "source_char_end": 2597895,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 3112,
+              "source_char_start": 8901949,
+              "source_char_end": 8902616,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 101,
+              "source_char_start": 1998574,
+              "source_char_end": 1999456,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2975,
+              "source_char_start": 8740814,
+              "source_char_end": 8740884,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 2458404,
+              "source_char_end": 2459298,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1968,
+              "source_char_start": 7008731,
+              "source_char_end": 7009462,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1245,
+              "source_char_start": 5159702,
+              "source_char_end": 5159756,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الخبر المذكور عن شهود معوذ بن عمرو بن الجموح غزوة بدر، وما الاستدراك الذي أورده المصنف عن ابن إسحاق؟",
+          "biography_id": 42,
+          "anchor_start": 1682884,
+          "anchor_end": 1682949,
+          "first_hit_rank": 4,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 8019.785,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 481733,
+              "source_char_end": 482460,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 338601,
+              "source_char_end": 339339,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483104,
+              "source_char_end": 483966,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 6,
+              "source_char_start": 1591865,
+              "source_char_end": 1592787,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1622548,
+              "source_char_end": 1623449,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 337873,
+              "source_char_end": 338649,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الغزوتان اللتان شارك فيهما خلاد بن عمرو بن الجموح، ومتى استشهد؟",
+          "biography_id": 43,
+          "anchor_start": 1682998,
+          "anchor_end": 1683023,
+          "first_hit_rank": 3,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6319.456,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 272898,
+              "source_char_end": 273691,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 481733,
+              "source_char_end": 482460,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1244083,
+              "source_char_end": 1245029,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 67,
+              "source_char_start": 1742892,
+              "source_char_end": 1743746,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483104,
+              "source_char_end": 483966,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف كان إسلام عمرو بن الجموح في رواية عاصم بن عمر، وما الذي فعله فتيان بني سلمة بصنمه مناف؟",
+          "biography_id": 44,
+          "anchor_start": 1684412,
+          "anchor_end": 1684690,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6405.748,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 274007,
+              "source_char_end": 274899,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 482463,
+              "source_char_end": 483101,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483104,
+              "source_char_end": 483966,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 257240,
+              "source_char_end": 257891,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1324814,
+              "source_char_end": 1325621,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الذي قاله النبي صلى الله عليه وسلم لبني سلمة حين سألهم عن سيدهم، وبماذا وصف عمرو بن الجموح؟",
+          "biography_id": 44,
+          "anchor_start": 1684940,
+          "anchor_end": 1685122,
+          "first_hit_rank": 5,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 7111.856,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 481733,
+              "source_char_end": 482460,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 483104,
+              "source_char_end": 483966,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 274007,
+              "source_char_end": 274899,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684940,
+              "source_char_end": 1685005,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 974110,
+              "source_char_end": 974980,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 673085,
+              "source_char_end": 673870,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 232,
+              "source_char_start": 2508778,
+              "source_char_end": 2509701,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 8,
+              "source_char_start": 1608656,
+              "source_char_end": 1609588,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا وجد الناس عند حفر قبر عمرو بن الجموح وعبد الله بن عمرو بن حرام بعد ست وأربعين سنة من يوم أحد؟",
+          "biography_id": 44,
+          "anchor_start": 1685800,
+          "anchor_end": 1686074,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6552.567,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 67,
+              "source_char_start": 1742892,
+              "source_char_end": 1743746,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 272898,
+              "source_char_end": 273691,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 481733,
+              "source_char_end": 482460,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 67,
+              "source_char_start": 1742213,
+              "source_char_end": 1743060,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 473767,
+              "source_char_end": 474529,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 56,
+              "source_char_start": 1713266,
+              "source_char_end": 1714151,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1252373,
+              "source_char_end": 1253236,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما دور عبيدة بن الحارث في المبارزة يوم بدر، وأين ومتى توفي؟",
+          "biography_id": 45,
+          "anchor_start": 1686381,
+          "anchor_end": 1686588,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5880.409,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 370045,
+              "source_char_end": 371001,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1364257,
+              "source_char_end": 1365009,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 256,
+              "source_char_start": 2626039,
+              "source_char_end": 2626927,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 3,
+              "source_char_start": 1532039,
+              "source_char_end": 1532677,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1,
+              "source_char_start": 1500903,
+              "source_char_end": 1501840,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 522126,
+              "source_char_end": 522806,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2395,
+              "source_char_start": 7818637,
+              "source_char_end": 7818699,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1622548,
+              "source_char_end": 1623449,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 55,
+              "source_char_start": 1697019,
+              "source_char_end": 1697924,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما السرية التي عقد فيها النبي صلى الله عليه وسلم لعبيدة بن الحارث أول لواء في الإسلام، ومن التقى فيها؟",
+          "biography_id": 45,
+          "anchor_start": 1686591,
+          "anchor_end": 1686787,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6705.718,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 370045,
+              "source_char_end": 371001,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 318651,
+              "source_char_end": 319667,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 621981,
+              "source_char_end": 622797,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 78,
+              "source_char_start": 1779702,
+              "source_char_end": 1780561,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 8,
+              "source_char_start": 1610075,
+              "source_char_end": 1610984,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 341859,
+              "source_char_end": 342594,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 232,
+              "source_char_start": 2501324,
+              "source_char_end": 2502236,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 738759,
+              "source_char_end": 739648,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 525830,
+              "source_char_end": 526837,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "batch",
+      "questions": 10,
+      "hits_at_10": 10,
+      "hit_rate_percent": 100.0,
+      "p95_wall_ms": 2497.7568,
+      "mean_wall_ms": 2263.3627,
+      "results": [
+        {
+          "question": "كيف قتل معاذ بن عمرو بن الجموح ومعاذ بن عفراء أبا جهل يوم بدر، ولمن قضى النبي صلى الله عليه وسلم بسلبه؟",
+          "biography_id": 41,
+          "anchor_start": 1680904,
+          "anchor_end": 1681587,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2313.335,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا حدث ليد معاذ بن عمرو بن الجموح في غزوة بدر وكيف واصل القتال، وماذا قال ابن إسحاق عن مدة بقائه؟",
+          "biography_id": 41,
+          "anchor_start": 1681734,
+          "anchor_end": 1682075,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2317.652,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما النقد الإسنادي والتاريخي الذي وجهه الذهبي إلى حديث «إن أوليائي من عبادي...» المنسوب هنا في ترجمة معاذ؟",
+          "biography_id": 41,
+          "anchor_start": 1682701,
+          "anchor_end": 1682829,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 1982.54,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686790,
+              "source_char_end": 1686811,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686381,
+              "source_char_end": 1686588,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685505,
+              "source_char_end": 1685593,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682998,
+              "source_char_end": 1683034,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682884,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الخبر المذكور عن شهود معوذ بن عمرو بن الجموح غزوة بدر، وما الاستدراك الذي أورده المصنف عن ابن إسحاق؟",
+          "biography_id": 42,
+          "anchor_start": 1682884,
+          "anchor_end": 1682949,
+          "first_hit_rank": 3,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2367.152,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الغزوتان اللتان شارك فيهما خلاد بن عمرو بن الجموح، ومتى استشهد؟",
+          "biography_id": 43,
+          "anchor_start": 1682998,
+          "anchor_end": 1683023,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2315.101,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف كان إسلام عمرو بن الجموح في رواية عاصم بن عمر، وما الذي فعله فتيان بني سلمة بصنمه مناف؟",
+          "biography_id": 44,
+          "anchor_start": 1684412,
+          "anchor_end": 1684690,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2420.023,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الذي قاله النبي صلى الله عليه وسلم لبني سلمة حين سألهم عن سيدهم، وبماذا وصف عمرو بن الجموح؟",
+          "biography_id": 44,
+          "anchor_start": 1684940,
+          "anchor_end": 1685122,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2003.418,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686790,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا وجد الناس عند حفر قبر عمرو بن الجموح وعبد الله بن عمرو بن حرام بعد ست وأربعين سنة من يوم أحد؟",
+          "biography_id": 44,
+          "anchor_start": 1685800,
+          "anchor_end": 1686074,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2453.352,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683041,
+              "source_char_end": 1683919,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما دور عبيدة بن الحارث في المبارزة يوم بدر، وأين ومتى توفي؟",
+          "biography_id": 45,
+          "anchor_start": 1686381,
+          "anchor_end": 1686588,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 2534.088,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682076,
+              "source_char_end": 1682280,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682772,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما السرية التي عقد فيها النبي صلى الله عليه وسلم لعبيدة بن الحارث أول لواء في الإسلام، ومن التقى فيها؟",
+          "biography_id": 45,
+          "anchor_start": 1686591,
+          "anchor_end": 1686787,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 1926.966,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 45,
+              "source_char_start": 1686101,
+              "source_char_end": 1686811,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1683785,
+              "source_char_end": 1684594,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1682015,
+              "source_char_end": 1682829,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684550,
+              "source_char_end": 1685459,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1685261,
+              "source_char_end": 1686080,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 43,
+              "source_char_start": 1682956,
+              "source_char_end": 1683034,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681313,
+              "source_char_end": 1682142,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 44,
+              "source_char_start": 1684393,
+              "source_char_end": 1684691,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 42,
+              "source_char_start": 1682836,
+              "source_char_end": 1682949,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1680505,
+              "source_char_end": 1681424,
+              "match_type": "topic_candidate"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warmup": {
+    "wall_ms": 23996.089,
+    "mode": "hybrid",
+    "warning": null
+  },
+  "status": "measured"
+}

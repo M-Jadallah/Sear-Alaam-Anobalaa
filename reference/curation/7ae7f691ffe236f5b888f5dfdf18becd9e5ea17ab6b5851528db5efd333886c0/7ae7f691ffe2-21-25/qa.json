@@ -1,0 +1,42 @@
+{
+  "revision": "e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4",
+  "gold_frozen_sha256": "7bc2af2e8ea738d1ed742b8ece4b16002e98409b4334648d9e2860f9eb4e088a",
+  "reviewer": "الوكيل الرئيسي — فحص واجهة محلي",
+  "checks": {
+    "desktop": true,
+    "mobile": true,
+    "keyboard": true,
+    "copy_raw": true,
+    "copy_formatted": true,
+    "highlight": true,
+    "footnotes": true,
+    "no_horizontal_overflow": true,
+    "no_console_errors": true,
+    "unchanged_outside_batch": true,
+    "diacritics_toggle": true
+  },
+  "screenshots": [
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-21-desktop.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-21-mobile.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-22-desktop.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-22-mobile.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-23-desktop.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-23-mobile.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-24-desktop.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-24-mobile.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-25-desktop.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-25-mobile.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-21-footnote.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-22-footnote.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-23-footnote.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-24-footnote.png",
+    "qa-preview-images/e03b0a3d5d7396e02482995bb47ff33a34db2d1311e32c0124534cc44ee43fd4/biography-25-footnote.png"
+  ],
+  "notes": [
+    "قُوبل القارئ المرئي في التراجم الخمس مع نطاقات الأصل وإضافات التشكيل في Chromium. فُحص الحاسوب ١٤٤٠×١٠٠٠ والجوال المحاكى ٣٩٠×٨٤٤ مع التكبير إلى ٣٥ بكسل، بلا تجاوز أفقي أو أخطاء متصفح.",
+    "اختُبر حفظ خيار التشكيل بالكيبورد، والنسخ الحرفي والمنسق مع المرجع، وتظليل نص الشاهد وحرف أساس مع إضافته، واستقلال زري الإبراز. تؤكد اختبارات الواجهة المصطنعة رجوع القارئ إلى ضبط المصدر عند خلل الإضافات.",
+    "فُحصت الإشارات الثلاث عشرة في الملحق وموضع الرجوع لأول إشارة لكل ترجمة. لم توجد متون حواشٍ داخل النطاق، فبقيت إشارات الملحق مع النص الخام والسياق، وبقيت قوسا المتن والرموز في موضعها، كما فُحص عرض علامة OpenITI الخام.",
+    "ظهر شاهد موضوعي في لوحة المراجعة وحقل السياق وفي قائمة موضوعات القارئ، وتحقق الانتقال إلى نطاقه، وظلت الشواهد المقترحة بانتظار الاعتماد. قورنت المعاينة بمكتبة ما قبل النشر، وفحص القارئ الترجمتين ٢٠ و٢٦ خارج الدفعة.",
+    "الفحص البصري على Chromium بمحاكاة العرض. لا تشمل المعاينة أجهزة جوال فعلية أو متصفحات أخرى."
+  ]
+}

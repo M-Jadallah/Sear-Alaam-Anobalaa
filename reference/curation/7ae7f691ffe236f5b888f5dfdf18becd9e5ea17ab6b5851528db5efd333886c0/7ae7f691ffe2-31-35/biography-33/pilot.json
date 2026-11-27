@@ -1,0 +1,110 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 33,
+  "source_char_start": 1647874,
+  "source_char_end": 1648004,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "segments": [
+    {
+      "segment_id": 8829,
+      "assessment": "supported",
+      "note": "يثبت صحبة جعفر بن أبي سفيان وثباته مع أبيه يوم حنين؛ ولفظ «صحبة» هنا لإثبات الصحبة النبوية لا لخلق الصداقة.",
+      "topics": [
+        {
+          "topic": "الصحبة النبوية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "له صحبة",
+            "صحبة"
+          ],
+          "rationale": "يثبت لجعفر بن أبي سفيان الصحبة النبوية.",
+          "evidence_start": 1647912,
+          "evidence_end": 1647916,
+          "context_start": 1647910,
+          "context_end": 1647946,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "ثبت معه يوم حنين"
+          ],
+          "rationale": "يذكر ثباته مع النبي صلى الله عليه وسلم هو وأبوه يوم حنين.",
+          "evidence_start": 1647918,
+          "evidence_end": 1647944,
+          "context_start": 1647910,
+          "context_end": 1647946,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 834,
+          "decision": "exclude",
+          "reason": "المرشح السابق ربط لفظ «صحبة» بموضوع «الصحبة» في باب الأخلاق والآداب؛ والمقصود هنا إثبات «الصحبة النبوية» في باب التراجم والرجال."
+        }
+      ]
+    },
+    {
+      "segment_id": 8830,
+      "assessment": "no_clear_topic",
+      "note": "بيان امتداد عمره إلى وسط خلافة معاوية كتحديد زمني تقريبي، ولا يتناول نظام الخلافة والسياسة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8831,
+      "assessment": "no_clear_topic",
+      "note": "إسناد المعلومات السابقة إلى ابن سعد، وتقع علامة PageV01P205 في ختام السطر.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1647912,
+        "end": 1647944
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1647912,
+        "end": 1647916
+      },
+      {
+        "start": 1647936,
+        "end": 1647944
+      },
+      {
+        "start": 1647957,
+        "end": 1647973
+      }
+    ],
+    "names": [
+      {
+        "start": 1647890,
+        "end": 1647907
+      },
+      {
+        "start": 1647967,
+        "end": 1647973
+      },
+      {
+        "start": 1647983,
+        "end": 1647990
+      }
+    ],
+    "footnotes": [],
+    "footnote_notice": "لا توجد إشارات حواشٍ أو متون حواشٍ في هذه الترجمة."
+  }
+}

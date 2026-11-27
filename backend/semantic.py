@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import bisect
+from contextlib import closing
 import hashlib
 import importlib.util
 import json
@@ -98,7 +99,7 @@ def fetch_artifact(url, target):
 
 def sources_fingerprint(db_path):
     try:
-        with canonical_connection(db_path) as db:
+        with closing(canonical_connection(db_path)) as db:
             return [dict(row) for row in db.execute("SELECT id,sha256,parser_version,char_count FROM sources ORDER BY id")]
     except sqlite3.Error:
         return []
@@ -113,6 +114,8 @@ def runtime_backend():
     selected = MODEL_DIR / "runtime.json"
     if selected.is_file():
         return json.loads(selected.read_text(encoding="utf-8")).get("runtime", "torch-fp32-v1")
+    if os.environ.get("SIYAR_MODE") == "production":
+        return "onnxruntime-cpu-int8-rowwise-v3" if PROFILE_ID != "legacy-e5" else "onnxruntime-cpu-int8-v1"
     return "torch-fp32-v1"
 
 
@@ -234,7 +237,7 @@ def download_models():
             list(executor.map(fetch, names))
         files = []
         for path in sorted(destination.rglob("*")):
-            if path.is_file() and ".cache" not in path.parts:
+            if path.is_file() and ".cache" not in path.parts and not path.name.startswith("."):
                 files.append({"path": path.relative_to(destination).as_posix(), "size": path.stat().st_size, "sha256": file_sha256(path)})
         if runtime_backend() == "onnxruntime-cpu-int8-rowwise-v3":
             if not {"tokenizer.json", "config.json"}.issubset({item["path"] for item in files}):
@@ -387,6 +390,14 @@ def semantic_status(db_path=DEFAULT_DB, semantic_dir=None, include_paragraphs=Tr
             pass
     pointer = directory / "active.json"
     if not pointer.exists():
+        if os.environ.get("SIYAR_MODE") == "production":
+            return {
+                **base,
+                "runtime": "lexical-only",
+                "status": "missing",
+                "dependencies_available": optional_dependencies_available(),
+                "reason": "البحث الدلالي غير مضمّن في هذه النسخة؛ يعمل البحث اللفظي الكامل محليًا.",
+            }
         return {**base, "status": "missing", "dependencies_available": optional_dependencies_available(), "reason": "لم يُجهز الفهرس المحلي؛ نفذ python -m backend.semantic prepare."}
     try:
         active = json.loads(pointer.read_text(encoding="utf-8"))
@@ -488,7 +499,7 @@ def _prepare_locked(db_path, directory, download, batch_size):
     if not complete:
         db.execute("DELETE FROM windows")
         db.execute("DELETE FROM windows_fts")
-        with canonical_connection(db_path) as source:
+        with closing(canonical_connection(db_path)) as source:
             sections = source.execute("SELECT sc.*,s.sha256,b.id biography_id FROM source_sections sc JOIN sources s ON s.id=sc.source_id LEFT JOIN biographies b ON b.section_id=sc.id WHERE sc.section_kind!='front_matter' ORDER BY sc.source_id,sc.source_ordinal")
             count = 0
             for section_index, section in enumerate(sections, 1):

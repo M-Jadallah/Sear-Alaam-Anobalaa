@@ -1,0 +1,145 @@
+{
+  "biography_id": 38,
+  "source_ordinal": 38,
+  "heading": "38 - كلثوم بن الهدم بن امرئ القيس بن الحارث الأنصاري *",
+  "source_char_start": 1675679,
+  "source_char_end": 1676569,
+  "full_text": "### $ 38 - كلثوم بن الهدم بن امرئ القيس بن الحارث الأنصاري *\n# ابن ms1016 زيد بن عبيد بن زيد بن مالك بن عوف بن عمرو بن عوف بن مالك بن الأوس\n~~الأنصاري، العوفي، شيخ الأنصار، ومن نزل عليه النبي -صلى الله عليه وسلم-\n~~أول ما قدم المدينة بقباء، وكان قد شاخ.\n# قال صاحب (الطبقات) : أنبأنا محمد بن عمر، حدثنا مجمع بن يعقوب، عن سعيد\n~~بن عبد الرحمن بن رقيش، عن عبد الرحمن بن يزيد بن جارية، عن عمه مجمع. (ح)\n~~.\n# وأنبأنا محمد بن عمر، حدثنا ابن أبي سبرة، عن عثمان بن وثاب، عن أبي\n~~غطفان، عن ابن عباس، قالا:\n# كان كلثوم بن الهدم رجلا شريفا، وكان مسنا، أسلم قبل مقدم النبي -صلى\n~~الله عليه وسلم- المدينة، فلما هاجر، نزل عليه.\n# وكان يتحدث في منزل سعد بن خيثمة، وكان يسمى: منزل العزاب (2) .\n~~PageV01P242\n# فلذلك قال الواقدي:\n# قيل: نزل النبي -صلى الله عليه وسلم- على سعد بن خيثمة، ونزل على كلثوم\n~~بن الهدم جماعة من المهاجرين.\n# ثم لم يلبث أن توفي -رضي الله عنه- وذلك قبل بدر، وكان رجلا صالحا (1) .\n",
+  "segments": [
+    {
+      "id": 9243,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 1,
+      "text_original": "# ابن ms1016 زيد بن عبيد بن زيد بن مالك بن عوف بن عمرو بن عوف بن مالك بن الأوس\n~~الأنصاري، العوفي، شيخ الأنصار، ومن نزل عليه النبي -صلى الله عليه وسلم-\n~~أول ما قدم المدينة بقباء، وكان قد شاخ.\n",
+      "normalized_search_text": "ابن ms1016 زيد بن عبيد بن زيد بن مالك بن عوف بن عمرو بن عوف بن مالك بن الاوس الانصاري العوفي شيخ الانصار ومن نزل عليه النبي صلي الله عليه وسلم اول ما قدم المدينة بقباء وكان قد شاخ",
+      "source_char_start": 1675740,
+      "source_char_end": 1675933,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P242"
+    },
+    {
+      "id": 9244,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 2,
+      "text_original": "# قال صاحب (الطبقات) : أنبأنا محمد بن عمر، حدثنا مجمع بن يعقوب، عن سعيد\n~~بن عبد الرحمن بن رقيش، عن عبد الرحمن بن يزيد بن جارية، عن عمه مجمع. (ح)\n~~.\n",
+      "normalized_search_text": "قال صاحب الطبقات انبانا محمد بن عمر حدثنا مجمع بن يعقوب عن سعيد بن عبد الرحمن بن رقيش عن عبد الرحمن بن يزيد بن جارية عن عمه مجمع ح",
+      "source_char_start": 1675933,
+      "source_char_end": 1676083,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P242"
+    },
+    {
+      "id": 9245,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 3,
+      "text_original": "# وأنبأنا محمد بن عمر، حدثنا ابن أبي سبرة، عن عثمان بن وثاب، عن أبي\n~~غطفان، عن ابن عباس، قالا:\n",
+      "normalized_search_text": "وانبانا محمد بن عمر حدثنا ابن ابي سبرة عن عثمان بن وثاب عن ابي غطفان عن ابن عباس قالا",
+      "source_char_start": 1676083,
+      "source_char_end": 1676179,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P242"
+    },
+    {
+      "id": 9246,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 4,
+      "text_original": "# كان كلثوم بن الهدم رجلا شريفا، وكان مسنا، أسلم قبل مقدم النبي -صلى\n~~الله عليه وسلم- المدينة، فلما هاجر، نزل عليه.\n",
+      "normalized_search_text": "كان كلثوم بن الهدم رجلا شريفا وكان مسنا اسلم قبل مقدم النبي صلي الله عليه وسلم المدينة فلما هاجر نزل عليه",
+      "source_char_start": 1676179,
+      "source_char_end": 1676296,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P242"
+    },
+    {
+      "id": 9247,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 5,
+      "text_original": "# وكان يتحدث في منزل سعد بن خيثمة، وكان يسمى: منزل العزاب (2) .\n~~PageV01P242\n",
+      "normalized_search_text": "وكان يتحدث في منزل سعد بن خيثمة وكان يسمي منزل العزاب 2 pagev01p242",
+      "source_char_start": 1676296,
+      "source_char_end": 1676374,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P242"
+    },
+    {
+      "id": 9248,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 6,
+      "text_original": "# فلذلك قال الواقدي:\n",
+      "normalized_search_text": "فلذلك قال الواقدي",
+      "source_char_start": 1676374,
+      "source_char_end": 1676395,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P243"
+    },
+    {
+      "id": 9249,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 7,
+      "text_original": "# قيل: نزل النبي -صلى الله عليه وسلم- على سعد بن خيثمة، ونزل على كلثوم\n~~بن الهدم جماعة من المهاجرين.\n",
+      "normalized_search_text": "قيل نزل النبي صلي الله عليه وسلم علي سعد بن خيثمة ونزل علي كلثوم بن الهدم جماعة من المهاجرين",
+      "source_char_start": 1676395,
+      "source_char_end": 1676497,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P243"
+    },
+    {
+      "id": 9250,
+      "source_id": 1,
+      "section_id": 320,
+      "biography_id": 38,
+      "segment_ordinal": 8,
+      "text_original": "# ثم لم يلبث أن توفي -رضي الله عنه- وذلك قبل بدر، وكان رجلا صالحا (1) .\n",
+      "normalized_search_text": "ثم لم يلبث ان توفي رضي الله عنه وذلك قبل بدر وكان رجلا صالحا 1",
+      "source_char_start": 1676497,
+      "source_char_end": 1676569,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P243"
+    }
+  ],
+  "existing_hits": [],
+  "footnote_candidates": [
+    {
+      "start": 1675944,
+      "end": 1675953,
+      "raw": "(الطبقات)"
+    },
+    {
+      "start": 1676075,
+      "end": 1676078,
+      "raw": "(ح)"
+    },
+    {
+      "start": 1676354,
+      "end": 1676357,
+      "raw": "(2)"
+    },
+    {
+      "start": 1676563,
+      "end": 1676566,
+      "raw": "(1)"
+    }
+  ]
+}

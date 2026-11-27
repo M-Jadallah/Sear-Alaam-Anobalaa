@@ -1,0 +1,82 @@
+{
+  "biography_id": 28,
+  "source_ordinal": 28,
+  "heading": "28 - الحارث بن نوفل بن الحارث الهاشمي **",
+  "source_char_start": 1643161,
+  "source_char_end": 1643404,
+  "full_text": "### $ 28 - الحارث بن نوفل بن الحارث الهاشمي **\n# أسلم مع أبيه، وولي مكة لعمر وعثمان.\n# وقد استعمله النبي -صلى الله عليه وسلم- على بعض العمل.\n# وقيل: إنه نزل البصرة، وبنى بها دارا.\n# مات في خلافة عثمان عن نحو من سبعين سنة. PageV01P199\n# وابنه:\n",
+  "segments": [
+    {
+      "id": 8754,
+      "source_id": 1,
+      "section_id": 308,
+      "biography_id": 28,
+      "segment_ordinal": 1,
+      "text_original": "# أسلم مع أبيه، وولي مكة لعمر وعثمان.\n",
+      "normalized_search_text": "اسلم مع ابيه وولي مكة لعمر وعثمان",
+      "source_char_start": 1643208,
+      "source_char_end": 1643246,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8755,
+      "source_id": 1,
+      "section_id": 308,
+      "biography_id": 28,
+      "segment_ordinal": 2,
+      "text_original": "# وقد استعمله النبي -صلى الله عليه وسلم- على بعض العمل.\n",
+      "normalized_search_text": "وقد استعمله النبي صلي الله عليه وسلم علي بعض العمل",
+      "source_char_start": 1643246,
+      "source_char_end": 1643302,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8756,
+      "source_id": 1,
+      "section_id": 308,
+      "biography_id": 28,
+      "segment_ordinal": 3,
+      "text_original": "# وقيل: إنه نزل البصرة، وبنى بها دارا.\n",
+      "normalized_search_text": "وقيل انه نزل البصرة وبني بها دارا",
+      "source_char_start": 1643302,
+      "source_char_end": 1643341,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8757,
+      "source_id": 1,
+      "section_id": 308,
+      "biography_id": 28,
+      "segment_ordinal": 4,
+      "text_original": "# مات في خلافة عثمان عن نحو من سبعين سنة. PageV01P199\n",
+      "normalized_search_text": "مات في خلافة عثمان عن نحو من سبعين سنة pagev01p199",
+      "source_char_start": 1643341,
+      "source_char_end": 1643395,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P199"
+    },
+    {
+      "id": 8758,
+      "source_id": 1,
+      "section_id": 308,
+      "biography_id": 28,
+      "segment_ordinal": 5,
+      "text_original": "# وابنه:\n",
+      "normalized_search_text": "وابنه",
+      "source_char_start": 1643395,
+      "source_char_end": 1643404,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P200"
+    }
+  ],
+  "existing_hits": [],
+  "footnote_candidates": []
+}

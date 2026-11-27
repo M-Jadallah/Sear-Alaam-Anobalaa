@@ -1,0 +1,44 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 42,
+  "source_char_start": 1682830,
+  "source_char_end": 1682950,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "version": "pilot-reading-v2",
+  "paragraph_groups": [
+    {
+      "start": 1682830,
+      "end": 1682882
+    },
+    {
+      "start": 1682882,
+      "end": 1682950
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "start": 1682830,
+      "end": 1682882,
+      "context_start": 1682830,
+      "context_end": 1682950,
+      "reason": "عنوان الترجمة الأصلي منفردًا متضمنًا نسب معوذ وعلامة النجمة."
+    },
+    {
+      "start": 1682882,
+      "end": 1682950,
+      "context_start": 1682830,
+      "context_end": 1682950,
+      "reason": "يجمع متن الترجمة المختصرة في فقرة واحدة تحفظ الاستدراك المقترن بشهوده بدرًا («لكن لم يذكره ابن إسحاق، فالله أعلم»)."
+    }
+  ],
+  "criticism": [
+    {
+      "start": 1682914,
+      "end": 1682949,
+      "context_start": 1682882,
+      "context_end": 1682950,
+      "kind": "report",
+      "reason": "استدراك نقدي على خبر شهوده غزوة بدر بأن ابن إسحاق لم يذكره، مع التوقف بعبارة «فالله أعلم» دون جزم."
+    }
+  ]
+}

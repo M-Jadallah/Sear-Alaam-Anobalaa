@@ -1,0 +1,93 @@
+{
+  "biography_id": 31,
+  "source_ordinal": 31,
+  "heading": "31 - سعيد بن الحارث بن عبد المطلب *",
+  "source_char_start": 1644977,
+  "source_char_end": 1645222,
+  "full_text": "### $ 31 - سعيد بن الحارث بن عبد المطلب *\n# ابن عم رسول الله -صلى الله عليه وسلم-.\n# له حديث واحد فيمن لقي الله مؤمنا دخل الجنة (2) .\n# رواه عنه: سلمان الأغر، لكن في إسناده ابن لهيعة.\n# ذكره الحاكم في الصحابة من (صحيحه) ، وما رأيت من ذكره غيره.\n",
+  "segments": [
+    {
+      "id": 8783,
+      "source_id": 1,
+      "section_id": 311,
+      "biography_id": 31,
+      "segment_ordinal": 1,
+      "text_original": "# ابن عم رسول الله -صلى الله عليه وسلم-.\n",
+      "normalized_search_text": "ابن عم رسول الله صلي الله عليه وسلم",
+      "source_char_start": 1645019,
+      "source_char_end": 1645060,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    },
+    {
+      "id": 8784,
+      "source_id": 1,
+      "section_id": 311,
+      "biography_id": 31,
+      "segment_ordinal": 2,
+      "text_original": "# له حديث واحد فيمن لقي الله مؤمنا دخل الجنة (2) .\n",
+      "normalized_search_text": "له حديث واحد فيمن لقي الله مؤمنا دخل الجنة 2",
+      "source_char_start": 1645060,
+      "source_char_end": 1645111,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    },
+    {
+      "id": 8785,
+      "source_id": 1,
+      "section_id": 311,
+      "biography_id": 31,
+      "segment_ordinal": 3,
+      "text_original": "# رواه عنه: سلمان الأغر، لكن في إسناده ابن لهيعة.\n",
+      "normalized_search_text": "رواه عنه سلمان الاغر لكن في اسناده ابن لهيعة",
+      "source_char_start": 1645111,
+      "source_char_end": 1645161,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    },
+    {
+      "id": 8786,
+      "source_id": 1,
+      "section_id": 311,
+      "biography_id": 31,
+      "segment_ordinal": 4,
+      "text_original": "# ذكره الحاكم في الصحابة من (صحيحه) ، وما رأيت من ذكره غيره.\n",
+      "normalized_search_text": "ذكره الحاكم في الصحابة من صحيحه وما رايت من ذكره غيره",
+      "source_char_start": 1645161,
+      "source_char_end": 1645222,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P202"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 828,
+      "topic_id": 32,
+      "segment_id": 8784,
+      "evidence_text": "الجنة",
+      "source_char_start": 1645099,
+      "source_char_end": 1645104,
+      "matched_phrase": "الجنة",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": [
+    {
+      "start": 1645105,
+      "end": 1645108,
+      "raw": "(2)"
+    },
+    {
+      "start": 1645189,
+      "end": 1645196,
+      "raw": "(صحيحه)"
+    }
+  ]
+}

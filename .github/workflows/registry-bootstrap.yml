@@ -1,4 +1,4 @@
-name: Verify private GHCR creation using empty images
+name: Bootstrap private unlinked GHCR packages using empty images
 on:
   workflow_dispatch:
 permissions:
@@ -9,45 +9,147 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      - name: Require classic PAT for private unlinked bootstrap
+        env:
+          GHCR_BOOTSTRAP_TOKEN: ${{ secrets.GHCR_BOOTSTRAP_TOKEN }}
+        run: |
+          if [ -z "$GHCR_BOOTSTRAP_TOKEN" ]; then
+            echo "::error::Missing repository secret GHCR_BOOTSTRAP_TOKEN (classic PAT with write:packages, read:packages, delete:packages)."
+            echo "Why: On a public repository under a personal account, pushing a brand-new GHCR package with GITHUB_TOKEN automatically links it to the public repository and creates it with PUBLIC visibility."
+            echo "Fix: Create a GitHub personal access token (classic) with write:packages, read:packages, and delete:packages scopes, store it in repository secrets as GHCR_BOOTSTRAP_TOKEN, and re-run this workflow."
+            exit 1
+          fi
       - uses: docker/login-action@v3
         with:
           registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Bootstrap only private packages without application data
+          username: ${{ github.repository_owner }}
+          password: ${{ secrets.GHCR_BOOTSTRAP_TOKEN }}
+      - name: Bootstrap only private unlinked packages without application data
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GHCR_BOOTSTRAP_TOKEN }}
         run: |
-          python - <<'PY'
-          import urllib.request,urllib.error,json,os,subprocess,tempfile,pathlib
-          def api(path,method='GET'):
-              request=urllib.request.Request('https://api.github.com/'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'siyar-private-bootstrap'},method=method)
-              with urllib.request.urlopen(request,timeout=30) as response:
-                  return None if response.status==204 else json.load(response)
-          tag='privacy-probe-'+os.environ['GITHUB_RUN_ID']
+          python3 - <<'PY'
+          import json
+          import os
+          import pathlib
+          import subprocess
+          import tempfile
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          OWNER = "M-Jadallah"
+          OWNER_LOWER = OWNER.lower()
+          ACCEPT = ", ".join([
+              "application/vnd.oci.image.index.v1+json",
+              "application/vnd.docker.distribution.manifest.list.v2+json",
+              "application/vnd.oci.image.manifest.v1+json",
+              "application/vnd.docker.distribution.manifest.v2+json",
+          ])
+
+          def api(path, method="GET"):
+              request = urllib.request.Request(
+                  "https://api.github.com/" + path,
+                  headers={
+                      "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                      "Accept": "application/vnd.github+json",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                      "User-Agent": "siyar-private-bootstrap",
+                  },
+                  method=method,
+              )
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return None if response.status == 204 else json.load(response)
+
+          def anonymous_pull_status(package, reference):
+              scope = urllib.parse.quote(f"repository:{OWNER_LOWER}/{package}:pull", safe=":")
+              token_req = urllib.request.Request(
+                  f"https://ghcr.io/token?service=ghcr.io&scope={scope}",
+                  headers={"User-Agent": "siyar-private-bootstrap"},
+              )
+              try:
+                  with urllib.request.urlopen(token_req, timeout=30) as response:
+                      token = json.load(response).get("token")
+              except urllib.error.HTTPError as error:
+                  return error.code
+              manifest_req = urllib.request.Request(
+                  f"https://ghcr.io/v2/{OWNER_LOWER}/{package}/manifests/{reference}",
+                  method="HEAD",
+                  headers={
+                      "Authorization": "Bearer " + (token or ""),
+                      "Accept": ACCEPT,
+                      "User-Agent": "siyar-private-bootstrap",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(manifest_req, timeout=30) as response:
+                      return response.status
+              except urllib.error.HTTPError as error:
+                  return error.code
+
+          def withdraw_probe(path, details, tag):
+              versions = api(path + "/versions?per_page=100")
+              assert versions and all(v["metadata"]["container"]["tags"] == [tag] for v in versions)
+              assert len(versions) == details["version_count"]
+              api(path, "DELETE")
+
+          tag = "privacy-probe-" + os.environ["GITHUB_RUN_ID"]
           with tempfile.TemporaryDirectory() as temporary:
-              root=pathlib.Path(temporary)
-              (root/'Dockerfile').write_text('FROM scratch\nLABEL org.opencontainers.image.source="https://github.com/M-Jadallah/Sear-Alaam-Anobalaa"\nLABEL org.opencontainers.image.description="Empty privacy probe; no application data"\n')
-              for kind in ('api','web'):
-                  path='users/M-Jadallah/packages/container/sear-alaam-anobalaa-'+kind
+              root = pathlib.Path(temporary)
+              # Intentionally omit org.opencontainers.image.source so GHCR does not
+              # auto-link the new package to the public repository and inherit public visibility.
+              (root / "Dockerfile").write_text(
+                  'FROM scratch\n'
+                  'LABEL org.opencontainers.image.description="Empty private package bootstrap probe; no application data"\n',
+                  encoding="utf-8",
+              )
+              for kind in ("api", "web"):
+                  package = "sear-alaam-anobalaa-" + kind
+                  path = f"users/{OWNER}/packages/container/" + package
                   try:
-                      details=api(path)
+                      details = api(path)
                   except urllib.error.HTTPError as error:
-                      if error.code!=404:raise
-                      details=None
+                      if error.code != 404:
+                          raise
+                      details = None
                   if details:
-                      assert details['visibility']=='private', 'Existing package is not private'
-                      print(json.dumps({'package':kind,'visibility':'private','created':False}))
+                      assert details["visibility"] == "private", f"Existing package {package} is not private"
+                      anon = anonymous_pull_status(package, "latest")
+                      assert anon in (401, 403), f"Existing private package {package} allowed anonymous pull ({anon})"
+                      print(json.dumps({
+                          "package": package,
+                          "visibility": "private",
+                          "created": False,
+                          "linked_repository": (details.get("repository") or {}).get("full_name"),
+                          "anonymous_pull_status": anon,
+                      }))
                       continue
-                  image='ghcr.io/m-jadallah/sear-alaam-anobalaa-'+kind+':'+tag
-                  subprocess.run(['docker','build','-t',image,str(root)],check=True)
-                  subprocess.run(['docker','push',image],check=True)
-                  details=api(path)
-                  print(json.dumps({'package':kind,'visibility':details['visibility'],'created_at':details['created_at'],'updated_at':details['updated_at']}))
-                  if details['visibility']!='private':
-                      versions=api(path+'/versions?per_page=100')
-                      assert versions and all(v['metadata']['container']['tags']==[tag] for v in versions)
-                      assert len(versions)==details['version_count']
-                      api(path,'DELETE')
-                      raise RuntimeError('New empty package was not private and has been withdrawn; no application data uploaded')
+                  image = f"ghcr.io/{OWNER_LOWER}/{package}:{tag}"
+                  subprocess.run(["docker", "build", "-t", image, str(root)], check=True)
+                  subprocess.run(["docker", "push", image], check=True)
+                  details = api(path)
+                  anon = anonymous_pull_status(package, tag)
+                  print(json.dumps({
+                      "package": package,
+                      "visibility": details["visibility"],
+                      "created": True,
+                      "linked_repository": (details.get("repository") or {}).get("full_name"),
+                      "anonymous_pull_status": anon,
+                      "created_at": details["created_at"],
+                      "updated_at": details["updated_at"],
+                  }))
+                  if details["visibility"] != "private" or anon not in (401, 403):
+                      withdraw_probe(path, details, tag)
+                      raise RuntimeError(
+                          f"New empty package {package} was not private (visibility={details['visibility']}, anon={anon}) "
+                          "and has been withdrawn; no application data uploaded"
+                      )
+
+          print("")
+          print("Private GHCR packages verified! Complete this one-time GitHub UI step before running deploy.yml:")
+          for kind in ("api", "web"):
+              print(f"  1. Open https://github.com/users/{OWNER}/packages/container/sear-alaam-anobalaa-{kind}/settings")
+          print("  2. Under 'Manage Actions access' -> 'Add Repository' -> add M-Jadallah/Sear-Alaam-Anobalaa with Write (or Admin for automatic old-SHA pruning).")
+          print("  3. Do NOT enable 'Inherit access from source repository' and do NOT change visibility to Public.")
+          print("  4. Optional: if you prefer PAT-based publishing/pruning from CI, store a classic PAT (read:packages, write:packages, delete:packages) as repository secret GHCR_TOKEN; otherwise GITHUB_TOKEN works once Actions access is granted.")
           PY

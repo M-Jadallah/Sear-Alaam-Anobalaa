@@ -12,7 +12,7 @@ import {
 import type { Row, List } from "./api";
 import { number, params } from "./api";
 import { FormattedText, citationFor } from "./formatted-text";
-import { scopeLabels, stanceLabels } from './pilot-reader';
+import { scopeLabels, stanceLabels } from './topic-labels';
 
 export function Notice({
   children,
@@ -125,7 +125,7 @@ export function SearchForm({
             aria-label="عبارة البحث"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="أدخل كلمة، أو اسم عَلَم، أو موضوعًا…"
+            placeholder={area === "pages" ? "PageV01P005" : "أدخل كلمة، أو اسم عَلَم، أو موضوعًا…"}
             maxLength={250}
           />
         </div>
@@ -145,6 +145,7 @@ export function SearchForm({
           <option value="titles">عناوين التراجم</option>
           <option value="people">أسماء الأعلام</option>
           <option value="topics">الموضوعات</option>
+          <option value="pages">علامات الصفحات في OpenITI</option>
         </select>
       </label>
       <Link className="text-link describe-link" to="/search?kind=description">
@@ -160,7 +161,7 @@ export function Pagination({
   setPage,
   disabled = false,
 }: {
-  data?: List;
+  data?: Pick<List, "total" | "page_size">;
   page: number;
   setPage: (n: number) => void;
   disabled?: boolean;
@@ -189,15 +190,40 @@ export function Pagination({
     </nav>
   );
 }
+export function reviewStageLabel(stage?: Row["review_stage"]) {
+  switch (stage) {
+    case "human_reviewed":
+      return "مراجعة بشرية مكتملة";
+    case "in_human_review":
+      return "قيد المراجعة البشرية";
+    case "agent_audited_pending_human":
+      return "مفحوص تحريريًا — بانتظار المراجعة البشرية";
+    case "automatic_candidates":
+      return "مرشحات آلية بانتظار المراجعة";
+    default:
+      return undefined;
+  }
+}
+
 export function BiographyRows({ items }: { items: Row[] }) {
   return (
     <div className="rows">
       {items.map((item) => (
         <Link className="bio-row" to={`/reader/${item.id}`} key={item.id}>
           <div>
-            <h3>{item.heading}</h3>
+            <h3>{item.title_label ?? item.heading}</h3>
             <span className="muted small">
               ترجمة {number(item.source_ordinal)}
+              {item.title_label_kind === "candidate" && " · عنوان مقترح"}
+              {item.reading_status === "vocalized" && " · تشكيل تحريري"}
+              {item.reading_status === "editorial" && " · قراءة محرَّرة"}
+              {item.reading_status === "source_only" && " · قراءة المصدر"}
+              {typeof item.uncertain_words === "number" && (
+                item.uncertain_words > 0
+                  ? ` · ${number(item.uncertain_words)} كلمة ملتبسة`
+                  : " · لا كلمات ملتبسة"
+              )}
+              {item.review_stage && ` · ${reviewStageLabel(item.review_stage)}`}
               {item.first_page_marker && (
                 <>
                   {" "}
@@ -214,12 +240,13 @@ export function BiographyRows({ items }: { items: Row[] }) {
   );
 }
 export function readerLink(item: Row) {
-  const audited = item.reader_url?.match(/^\/(reader|sections)\/([1-9]\d*)\?start=(\d+)&end=(\d+)$/);
-  if (audited) {
+  const expectedKind = item.biography_id ? 'reader' : 'sections';
+  const expectedId = item.biography_id ?? item.section_id ?? item.id;
+  for (const url of [item.highlight_url, item.reader_url]) {
+    const audited = url?.match(/^\/(reader|sections)\/([1-9]\d*)\?start=(\d+)&end=(\d+)$/);
+    if (!audited) continue;
     const start = Number(audited[3]), end = Number(audited[4]);
-    const expectedKind = item.biography_id ? 'reader' : 'sections';
-    const expectedId = item.biography_id ?? item.section_id ?? item.id;
-    if (audited[1] === expectedKind && Number(audited[2]) === expectedId && Number.isSafeInteger(start) && Number.isSafeInteger(end) && end > start) return item.reader_url!;
+    if (audited[1] === expectedKind && Number(audited[2]) === expectedId && Number.isSafeInteger(start) && Number.isSafeInteger(end) && end > start) return url!;
   }
   return `${item.biography_id ? `/reader/${item.biography_id}` : `/sections/${item.section_id ?? item.id}`}?${params({ start: item.source_char_start, end: item.source_char_end })}`;
 }
@@ -235,12 +262,13 @@ export function Evidence({
   const [raw, setRaw] = useState(false);
   const text =
     item.evidence_text ?? item.text_original ?? item.mention_literal ?? "";
+  const context = item.context_text ?? item.text_original;
   const qualifiedContext = item.topic_audit_id !== undefined && !!(item.context_reading_view || item.context_text);
   return (
-    <article className="evidence">
+    <article className="evidence" data-topic-audit-id={item.topic_audit_id}>
       <div className="evidence-heading">
         <Link to={readerLink(item)}>
-          {item.heading ??
+          {item.title_label ?? item.heading ??
             item.canonical_name ??
             item.topic_name ??
             item.name ??
@@ -255,6 +283,7 @@ export function Evidence({
           }
         />
       </div>
+      {item.title_label_kind === "candidate" && <div className="muted small">تسمية مقترحة من أول الترجمة · عنوان المصدر {item.heading}</div>}
       {item.method && (
         <div className="muted small">
           {item.method === "keyword_candidate"
@@ -297,7 +326,7 @@ export function Evidence({
         <summary>السياق الموضوعي المؤهل</summary>
         {item.context_reading_view ? <div className="quote formatted-quote"><FormattedText view={item.context_reading_view} /></div> : <pre className="quote">{item.context_text}</pre>}
       </details>}
-      {!qualifiedContext && item.text_original && item.text_original !== text && (
+      {!qualifiedContext && context && context !== text && (
         <details className="context-details">
           <summary>عرض الفقرة الحاضنة كما في المصدر</summary>
           {item.context_reading_view ? (
@@ -305,7 +334,7 @@ export function Evidence({
               <FormattedText view={item.context_reading_view} />
             </div>
           ) : (
-            <pre className="quote">{item.text_original}</pre>
+            <pre className="quote">{context}</pre>
           )}
         </details>
       )}
@@ -314,7 +343,7 @@ export function Evidence({
           هويات مرشّحة لهذا اللفظ:{" "}
           {item.candidates.map((c) => (
             <Link key={c.id} to={`/people/${c.id}`}>
-              {c.canonical_name} (هوية {number(c.id)})؛{" "}
+              {c.display_name ?? c.canonical_name} (هوية {number(c.id)})؛{" "}
             </Link>
           ))}
         </p>
@@ -322,6 +351,14 @@ export function Evidence({
       <div className="evidence-footer">
         <div className="reference">
           <span>مصدر {number(item.source_id)}</span>
+          {item.source_sha256 && (
+            <span title={item.source_sha256}>
+              SHA-256 <bdi>{item.source_sha256.slice(0, 12)}</bdi>
+            </span>
+          )}
+          {item.source_ordinal !== undefined && (
+            <span>ترتيب الترجمة {number(item.source_ordinal)}</span>
+          )}
           <span>
             نطاق الشاهد:{" "}
             <bdi>
@@ -354,7 +391,7 @@ export function Evidence({
               onClick={async () => {
                 try {
                   await navigator.clipboard.writeText(
-                    `${item.reading_view?.plain_text}\n\n${citationFor(item.source_id, item.source_char_start, item.source_char_end, item.page_marker)}`,
+                    `${item.reading_view?.plain_text}\n\n${citationFor(item)}`,
                   );
                   setCopied(true);
                   setTimeout(() => setCopied(false), 1800);

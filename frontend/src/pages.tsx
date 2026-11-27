@@ -4,8 +4,8 @@ import { ArrowLeft, BookOpen, Search, UsersRound } from "lucide-react";
 import { number, params, useApi, useAllTopics } from "./api";
 import type { List, Row, Stats } from "./api";
 import { SmartSearch } from "./smart-search";
-import { AuditEvidence } from './pilot-reader';
-import type { TopicAudit } from './pilot-types';
+import { PersonAliases, PersonLinks } from "./person-links";
+import { useAuth } from "./auth";
 import {
   BiographyRows,
   Empty,
@@ -14,6 +14,7 @@ import {
   Notice,
   PageTitle,
   Pagination,
+  readerLink,
   SearchForm,
   Status,
 } from "./components";
@@ -57,8 +58,9 @@ function KeywordSearchPage() {
   const scope = query.get("scope") ?? "text";
   const page = Number(query.get("page") ?? 1);
   const mode = query.get("mode") ?? "words";
+  const isPageLookup = scope === "pages";
   const result = useApi<List>(
-    q ? `/api/search?${params({ q, scope, page, mode })}` : null,
+    q ? isPageLookup ? `/api/page-markers?${params({ q, page })}` : `/api/search?${params({ q, scope, page, mode })}` : null,
   );
   const update = (values: Record<string, string>) =>
     setQuery({ ...Object.fromEntries(query), ...values });
@@ -77,7 +79,7 @@ function KeywordSearchPage() {
                 {result.data && `(${number(result.data.total)})`}
               </span>
             </h2>
-            <label className="inline-label">
+            {!isPageLookup && <label className="inline-label">
               طريقة البحث
               <select
                 value={mode}
@@ -86,18 +88,29 @@ function KeywordSearchPage() {
                 <option value="words">جميع الكلمات</option>
                 <option value="phrase">عبارة متصلة</option>
               </select>
-            </label>
+            </label>}
           </div>
           <LoadState {...result} />
           {result.data?.items.map((row) =>
-            scope === "people" ? (
+            isPageLookup ? (
+              <Link className="directory-row" key={row.id} to={readerLink(row)}>
+                <BookOpen />
+                <div>
+                  <h3><bdi>{row.raw_marker}</bdi> · {row.heading}</h3>
+                  <span className="small muted">
+                    السطر {number(row.source_line)} · {row.is_placeholder ? "علامة صفرية" : "علامة OpenITI خام، غير محققة طباعيًا"}
+                  </span>
+                </div>
+                <ArrowLeft size={18} />
+              </Link>
+            ) : scope === "people" ? (
               <Link
                 className="directory-row"
                 key={row.id}
                 to={`/people/${row.id}`}
               >
                 <UsersRound />
-                <span>{row.canonical_name ?? row.heading ?? row.name}</span>
+                <span>{row.display_name ?? row.canonical_name ?? row.heading ?? row.name}</span>
                 <Status value={row.identity_review_status} />
                 <ArrowLeft size={18} />
               </Link>
@@ -115,7 +128,7 @@ function KeywordSearchPage() {
               <Evidence key={`${row.id}-${row.segment_id}`} item={row} />
             ),
           )}
-          {result.data && !result.data.total && <Empty />}
+          {result.data && !result.data.total && <Empty>{isPageLookup ? "لم تظهر هذه العلامة في المصدر المستورد." : undefined}</Empty>}
           <Pagination
             data={result.data}
             page={page}
@@ -204,7 +217,7 @@ export function PeoplePage() {
                 >
                   <UsersRound size={22} />
                   <div>
-                    <h3>{person.canonical_name}</h3>
+                    <h3>{person.display_name ?? person.canonical_name}</h3>
                     <span className="muted small">
                       هوية {number(person.id)} · {number(person.mention_count)}{" "}
                       موضع ذكر مرشّح
@@ -229,10 +242,13 @@ export function PeoplePage() {
 }
 export function PersonPage() {
   const { id } = useParams();
+  const { session } = useAuth();
   const [page, setPage] = useState(1);
   const [status, setStatus] = useState("all");
+  const [revision, setRevision] = useState(0);
   const detail = useApi<{ person: Row; biographies: Row[]; aliases: Row[] }>(
-    `/api/people/${id}`,
+    `/api/people/${id}${session?.authenticated ? "?include_rejected=true" : ""}`,
+    revision,
   );
   const mentions = useApi<List>(
     `/api/people/${id}/mentions?${params({ page, status })}`,
@@ -246,10 +262,13 @@ export function PersonPage() {
       <LoadState {...detail} />
       {detail.data && (
         <>
-          <PageTitle title={detail.data.person.canonical_name ?? "بطاقة عَلَم"}>
+          <PageTitle title={detail.data.person.display_name ?? detail.data.person.canonical_name ?? "بطاقة عَلَم"}>
             هوية رقم {number(detail.data.person.id)} ·{" "}
             <Status value={detail.data.person.identity_review_status} />
           </PageTitle>
+          {detail.data.person.display_name && detail.data.person.display_name !== detail.data.person.canonical_name && (
+            <p className="muted small">الاسم الكامل كما في العنوان: {detail.data.person.canonical_name}</p>
+          )}
           <Notice>
             نسبة الترجمة إلى صاحبها مستخرجة من العنوان وتحتاج تحقيقًا. مواضع
             الذكر اللفظية لا تثبت هوية المذكور حتى مراجعتها.
@@ -258,12 +277,14 @@ export function PersonPage() {
           <section className="panel">
             <BiographyRows items={detail.data.biographies} />
           </section>
-          {detail.data.aliases.length > 0 && (
-            <p className="muted">
-              الأسماء المفهرسة:{" "}
-              {detail.data.aliases.map((a) => a.alias).join("، ")}
-            </p>
-          )}
+          <PersonAliases
+            key={`aliases-${detail.data.person.id}-${revision}`}
+            person={detail.data.person}
+            aliases={detail.data.aliases}
+            biographies={detail.data.biographies}
+            onChanged={() => setRevision(value => value + 1)}
+          />
+          <PersonLinks key={detail.data.person.id} person={detail.data.person} />
           <div className="section-heading">
             <h2>ذكره في تراجم أخرى</h2>
             <StatusFilter
@@ -388,13 +409,11 @@ export function TopicPage() {
   const { id } = useParams();
   const [status, setStatus] = useState("all");
   const [page, setPage] = useState(1);
-  const [pilotPage, setPilotPage] = useState(1);
   const topics = useAllTopics();
   const topic = topics.data?.items.find((t) => String(t.id) === id);
   const evidence = useApi<List>(
     `/api/topics/${id}/evidence?${params({ status, page })}`,
   );
-  const pilotEvidence = useApi<Omit<List, 'items'> & { items: TopicAudit[] }>(status === 'rejected' ? null : `/api/pilot/evidence?${params({ topic_id: id, status: status === 'candidate' ? 'pending' : status, page: pilotPage, page_size: 10 })}`);
   return (
     <>
       <Link className="text-link back" to="/topics">
@@ -421,7 +440,6 @@ export function TopicPage() {
           change={(v) => {
             setStatus(v);
             setPage(1);
-            setPilotPage(1);
           }}
         />
       </div>
@@ -429,14 +447,8 @@ export function TopicPage() {
       {evidence.data?.items.map((e) => (
         <Evidence key={e.id} item={e} />
       ))}
-      {evidence.data && !evidence.data.total && !pilotEvidence.data?.total && <Empty />}
+      {evidence.data && !evidence.data.total && <Empty />}
       <Pagination data={evidence.data} page={page} setPage={setPage} />
-      {!!pilotEvidence.data?.total && <section className="panel pilot-topics" aria-label="شواهد الموضوع من العينة">
-        <h2>شواهد من الفهرس النصي للعينة</h2>
-        <p className="muted small">فحص الوكيل مستقل عن اعتماد الإنسان؛ ورود الموضوع داخل ترجمة لا يجعله صفة لصاحبها.</p>
-        {pilotEvidence.data.items.map(item => <AuditEvidence key={item.id} item={item} />)}
-        <Pagination data={pilotEvidence.data as unknown as List} page={pilotPage} setPage={setPilotPage} />
-      </section>}
     </>
   );
 }
@@ -537,6 +549,7 @@ export function SourcePage({ stats }: { stats?: Stats }) {
         <div className="coverage">
           {[
             ["التراجم", stats?.biographies],
+            ["تراجم بطبقة تحريرية", stats?.editorial_biographies],
             ["المقاطع", stats?.segments],
             ["المطابقات الموضوعية", stats?.topic_hits],
             ["مواضع ذكر الأعلام", stats?.mentions],

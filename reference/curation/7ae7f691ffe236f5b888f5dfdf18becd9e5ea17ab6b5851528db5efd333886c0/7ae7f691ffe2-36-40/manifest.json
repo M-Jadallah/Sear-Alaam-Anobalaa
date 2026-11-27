@@ -1,0 +1,61 @@
+{
+  "version": "curation-batch-v2",
+  "batch_id": "7ae7f691ffe2-36-40",
+  "source_id": 1,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "start_ordinal": 36,
+  "end_ordinal": 40,
+  "curator": "سرب تحرير الدفعة ٣٦–٤٠",
+  "biographies": [
+    {
+      "id": 36,
+      "source_ordinal": 36,
+      "heading": "36 - زيد بن حارثة الكلبي *",
+      "source_char_start": 1659237,
+      "source_char_end": 1666778,
+      "status": "pending",
+      "directory": "biography-36",
+      "baseline_sha256": "8c439091d14dbe8639046a249baa1b956d26b98cf89fce5f1ba4ba0c9b7dfae4"
+    },
+    {
+      "id": 37,
+      "source_ordinal": 37,
+      "heading": "37 - عبد الله بن رواحة بن ثعلبة بن امرئ القيس الأنصاري *",
+      "source_char_start": 1666778,
+      "source_char_end": 1674615,
+      "status": "pending",
+      "directory": "biography-37",
+      "baseline_sha256": "9119d15a6ab3cacdf348929d4c6d81ff6563f1b11bbf9ae190ce60e2f94da0f7"
+    },
+    {
+      "id": 38,
+      "source_ordinal": 38,
+      "heading": "38 - كلثوم بن الهدم بن امرئ القيس بن الحارث الأنصاري *",
+      "source_char_start": 1675679,
+      "source_char_end": 1676569,
+      "status": "pending",
+      "directory": "biography-38",
+      "baseline_sha256": "888476eb5fe29436d37dc72ca4b28f149cbfe4861385a9c1151bd7adbf94111b"
+    },
+    {
+      "id": 39,
+      "source_ordinal": 39,
+      "heading": "39 - أبو دجانة الأنصاري سماك بن خرشة بن لوذان *",
+      "source_char_start": 1676569,
+      "source_char_end": 1678393,
+      "status": "pending",
+      "directory": "biography-39",
+      "baseline_sha256": "53fe64edd867dc8dd83cf56c64c0abde92be80d0f96b4b032718c85c8057b23a"
+    },
+    {
+      "id": 40,
+      "source_ordinal": 40,
+      "heading": "40 - خبيب بن عدي بن عامر بن مجدعة الأنصاري *",
+      "source_char_start": 1678393,
+      "source_char_end": 1680499,
+      "status": "pending",
+      "directory": "biography-40",
+      "baseline_sha256": "9ae37197d65a808834bda26f7a4357274760a20025e016ac46ab7a1b6d10abac"
+    }
+  ]
+}

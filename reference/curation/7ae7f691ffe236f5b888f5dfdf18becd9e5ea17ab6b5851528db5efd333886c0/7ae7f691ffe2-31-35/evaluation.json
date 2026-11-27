@@ -1,0 +1,2222 @@
+{
+  "batch_id": "7ae7f691ffe2-31-35",
+  "revision": "b1e1e68805a1260307e4bb87be3d9384842903f2e9fb81c58450f4fe5ec0ecb2",
+  "gold_frozen_sha256": "e6089af37e4f9942ab688208e6815daa36c9d346b52516d04a137a35abea41fc",
+  "database": "C:\\My-Project\\Sear-Alaam-Anobalaa\\reference\\curation\\7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0\\7ae7f691ffe2-31-35\\preview.sqlite3",
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "metric": "Top 10, same source and biography; overlap >= min(40, ceil(25% of anchor length))",
+  "development_gold_not_human_adjudicated": true,
+  "unavailable": [],
+  "suites": [
+    {
+      "scope": "global",
+      "questions": 13,
+      "hits_at_10": 11,
+      "hit_rate_percent": 84.615,
+      "p95_wall_ms": 6861.5794000000005,
+      "mean_wall_ms": 6462.309846153847,
+      "results": [
+        {
+          "question": "من روى عن سعيد بن الحارث بن عبد المطلب حديثه، وما العلة المذكورة في إسناده؟",
+          "biography_id": 31,
+          "anchor_start": 1645113,
+          "anchor_end": 1645159,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6521.123,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 31,
+              "source_char_start": 1644983,
+              "source_char_end": 1645221,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 764,
+              "source_char_start": 3838414,
+              "source_char_end": 3839428,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 352,
+              "source_char_start": 2916077,
+              "source_char_end": 2916980,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 239,
+              "source_char_start": 2554521,
+              "source_char_end": 2555004,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 763,
+              "source_char_start": 3833047,
+              "source_char_end": 3833743,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1168,
+              "source_char_start": 4907866,
+              "source_char_end": 4908850,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 47,
+              "source_char_start": 1688763,
+              "source_char_end": 1689158,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 975,
+              "source_char_start": 4378762,
+              "source_char_end": 4379755,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1737,
+              "source_char_start": 6330973,
+              "source_char_end": 6331038,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 618,
+              "source_char_start": 3531894,
+              "source_char_end": 3532762,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "من ذكر سعيد بن الحارث في الصحابة، وما تعقيب الذهبي على ذلك؟",
+          "biography_id": 31,
+          "anchor_start": 1645163,
+          "anchor_end": 1645220,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6726.564,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 31,
+              "source_char_start": 1644983,
+              "source_char_end": 1645221,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1865,
+              "source_char_start": 6711073,
+              "source_char_end": 6712032,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1298026,
+              "source_char_end": 1298174,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 450,
+              "source_char_start": 3167132,
+              "source_char_end": 3168057,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 618,
+              "source_char_start": 3532706,
+              "source_char_end": 3532733,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1289709,
+              "source_char_end": 1290477,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 519359,
+              "source_char_end": 520291,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1168,
+              "source_char_start": 4907866,
+              "source_char_end": 4908850,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 416,
+              "source_char_start": 3082078,
+              "source_char_end": 3082948,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2395,
+              "source_char_start": 7817123,
+              "source_char_end": 7818001,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف كان إسلام أبي سفيان بن الحارث وموقفه يوم حنين؟",
+          "biography_id": 32,
+          "anchor_start": 1645406,
+          "anchor_end": 1645711,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6197.875,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 839799,
+              "source_char_end": 840712,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 229,
+              "source_char_start": 2494768,
+              "source_char_end": 2495685,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 844540,
+              "source_char_end": 845303,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 437560,
+              "source_char_end": 438478,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 836975,
+              "source_char_end": 837302,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1071698,
+              "source_char_end": 1072606,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 835853,
+              "source_char_end": 836849,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 847229,
+              "source_char_end": 847596,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بماذا رثى أبو سفيان بن الحارث النبي صلى الله عليه وسلم عند وفاته؟",
+          "biography_id": 32,
+          "anchor_start": 1646798,
+          "anchor_end": 1647434,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6406.869,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1077,
+              "source_char_start": 4679624,
+              "source_char_end": 4679794,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 27679,
+              "source_char_end": 28435,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 838268,
+              "source_char_end": 839074,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1354,
+              "source_char_start": 5512467,
+              "source_char_end": 5513366,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 115,
+              "source_char_start": 2151921,
+              "source_char_end": 2152808,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1071698,
+              "source_char_end": 1072606,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 496230,
+              "source_char_end": 497110,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1354,
+              "source_char_start": 5515703,
+              "source_char_end": 5516608,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا نقل ابن المسيب عن صلاة أبي سفيان بن الحارث، وبم وصف النبي صلى الله عليه وسلم منزلته؟",
+          "biography_id": 32,
+          "anchor_start": 1647534,
+          "anchor_end": 1647768,
+          "first_hit_rank": 3,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6888.202,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 450,
+              "source_char_start": 3144080,
+              "source_char_end": 3144999,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 82,
+              "source_char_start": 1800970,
+              "source_char_end": 1801820,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646852,
+              "source_char_end": 1647771,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 309,
+              "source_char_start": 2858102,
+              "source_char_end": 2859089,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1878,
+              "source_char_start": 6820812,
+              "source_char_end": 6821564,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 701,
+              "source_char_start": 3738415,
+              "source_char_end": 3739027,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 767519,
+              "source_char_end": 768261,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 450,
+              "source_char_start": 3161621,
+              "source_char_end": 3162585,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 701750,
+              "source_char_end": 702504,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الذي ثبت من صحبة جعفر بن أبي سفيان وموقفه يوم حنين؟",
+          "biography_id": 33,
+          "anchor_start": 1647912,
+          "anchor_end": 1647944,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6328.718,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 33,
+              "source_char_start": 1647880,
+              "source_char_end": 1647991,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1734958,
+              "source_char_end": 1735008,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1253239,
+              "source_char_end": 1253488,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1077,
+              "source_char_start": 4699839,
+              "source_char_end": 4700747,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 27,
+              "source_char_start": 1642922,
+              "source_char_end": 1643074,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1071698,
+              "source_char_end": 1072606,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645617,
+              "source_char_end": 1645713,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 839799,
+              "source_char_end": 840712,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 1190,
+              "source_char_start": 5051180,
+              "source_char_end": 5052035,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "إلى متى عاش جعفر بن أبي سفيان، ومن نقل ذلك؟",
+          "biography_id": 33,
+          "anchor_start": 1647948,
+          "anchor_end": 1647990,
+          "first_hit_rank": null,
+          "hit_at_10": false,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5507.574,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 745,
+              "source_char_start": 3801959,
+              "source_char_end": 3802540,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 657,
+              "source_char_start": 3662799,
+              "source_char_end": 3663697,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2835,
+              "source_char_start": 8499800,
+              "source_char_end": 8500047,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2763,
+              "source_char_start": 8408891,
+              "source_char_end": 8408976,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 5255,
+              "source_char_start": 11701808,
+              "source_char_end": 11701870,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 264,
+              "source_char_start": 2701800,
+              "source_char_end": 2702766,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 992,
+              "source_char_start": 4441919,
+              "source_char_end": 4442048,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 4054,
+              "source_char_start": 10013599,
+              "source_char_end": 10013675,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2724,
+              "source_char_start": 8315679,
+              "source_char_end": 8315740,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 376,
+              "source_char_start": 2992332,
+              "source_char_end": 2992465,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بماذا احتج جعفر بن أبي طالب أمام النجاشي عند سؤاله عن عدم السجود له وعن قول المسلمين في عيسى وأمه؟",
+          "biography_id": 34,
+          "anchor_start": 1649152,
+          "anchor_end": 1649460,
+          "first_hit_rank": 5,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6775.607,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 152593,
+              "source_char_end": 153350,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 155490,
+              "source_char_end": 156388,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 406831,
+              "source_char_end": 407706,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 149093,
+              "source_char_end": 149838,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648814,
+              "source_char_end": 1649704,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 85,
+              "source_char_start": 1840149,
+              "source_char_end": 1840950,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 85,
+              "source_char_start": 1845639,
+              "source_char_end": 1846503,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 85,
+              "source_char_start": 1839429,
+              "source_char_end": 1840273,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 85,
+              "source_char_start": 1833194,
+              "source_char_end": 1833897,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كم إصابة أصابت جعفر بن أبي طالب يوم مؤتة في حديث ابن عباس، وكيف قُطعت يداه وبماذا عوّضه الله؟",
+          "biography_id": 34,
+          "anchor_start": 1652989,
+          "anchor_end": 1653195,
+          "first_hit_rank": null,
+          "hit_at_10": false,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6843.831,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651851,
+              "source_char_end": 1652753,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 740406,
+              "source_char_end": 741335,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 753563,
+              "source_char_end": 754405,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 217,
+              "source_char_start": 2448152,
+              "source_char_end": 2449148,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 236,
+              "source_char_start": 2542223,
+              "source_char_end": 2543115,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 743872,
+              "source_char_end": 744887,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 470702,
+              "source_char_end": 471588,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1439597,
+              "source_char_end": 1440467,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 3583,
+              "source_char_start": 9468030,
+              "source_char_end": 9468754,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بأي قاعدة قضى النبي صلى الله عليه وسلم بحضانة ابنة حمزة لجعفر بن أبي طالب دون علي وزيد؟",
+          "biography_id": 34,
+          "anchor_start": 1654664,
+          "anchor_end": 1654739,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6522.579,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 729871,
+              "source_char_end": 730481,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 333045,
+              "source_char_end": 333902,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 730496,
+              "source_char_end": 731131,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 367538,
+              "source_char_end": 368312,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 921500,
+              "source_char_end": 922279,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 191969,
+              "source_char_end": 192876,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 754415,
+              "source_char_end": 755184,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 110,
+              "source_char_start": 2082608,
+              "source_char_end": 2083476,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف أُسر عقيل بن أبي طالب يوم بدر، ومن فداه؟",
+          "biography_id": 35,
+          "anchor_start": 1658257,
+          "anchor_end": 1658332,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6395.718,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 236,
+              "source_char_start": 2542223,
+              "source_char_end": 2543115,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 476595,
+              "source_char_end": 477079,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 1247722,
+              "source_char_end": 1247917,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 69,
+              "source_char_start": 1747707,
+              "source_char_end": 1748534,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657193,
+              "source_char_end": 1657293,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 41,
+              "source_char_start": 1681619,
+              "source_char_end": 1681946,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 258,
+              "source_char_start": 2628755,
+              "source_char_end": 2629559,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 216,
+              "source_char_start": 2413640,
+              "source_char_end": 2413724,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 109317,
+              "source_char_end": 110197,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "متى هاجر عقيل بن أبي طالب وما المشاهد التي شهدها والتي تخلف عنها، وما الذي أطعمه النبي صلى الله عليه وسلم بخيبر؟",
+          "biography_id": 35,
+          "anchor_start": 1658471,
+          "anchor_end": 1658675,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6680.206,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 236,
+              "source_char_start": 2542223,
+              "source_char_end": 2543115,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 275144,
+              "source_char_end": 276101,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 779169,
+              "source_char_end": 779906,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 906798,
+              "source_char_end": 907533,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 91,
+              "source_char_start": 1962595,
+              "source_char_end": 1963511,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 884053,
+              "source_char_end": 884908,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 4662,
+              "source_char_start": 10888444,
+              "source_char_end": 10889291,
+              "match_type": "keyword_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 981955,
+              "source_char_end": 982785,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 2125,
+              "source_char_start": 7328662,
+              "source_char_end": 7329622,
+              "match_type": "semantic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما قصة المخيط التي رواها زيد بن أسلم عن عقيل بن أبي طالب؟",
+          "biography_id": 35,
+          "anchor_start": 1658781,
+          "anchor_end": 1658951,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 6215.162,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658781,
+              "source_char_end": 1659224,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 393,
+              "source_char_start": 3030164,
+              "source_char_end": 3031023,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 320599,
+              "source_char_end": 321371,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 97343,
+              "source_char_end": 98231,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": null,
+              "source_char_start": 755151,
+              "source_char_end": 755990,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 762,
+              "source_char_start": 3832083,
+              "source_char_end": 3832995,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 266,
+              "source_char_start": 2750712,
+              "source_char_end": 2751660,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 762,
+              "source_char_start": 3831398,
+              "source_char_end": 3832218,
+              "match_type": "keyword_candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "batch",
+      "questions": 13,
+      "hits_at_10": 13,
+      "hit_rate_percent": 100.0,
+      "p95_wall_ms": 5033.609399999999,
+      "mean_wall_ms": 4465.988846153846,
+      "results": [
+        {
+          "question": "من روى عن سعيد بن الحارث بن عبد المطلب حديثه، وما العلة المذكورة في إسناده؟",
+          "biography_id": 31,
+          "anchor_start": 1645113,
+          "anchor_end": 1645159,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 3719.968,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 31,
+              "source_char_start": 1644983,
+              "source_char_end": 1645221,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646852,
+              "source_char_end": 1647771,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "من ذكر سعيد بن الحارث في الصحابة، وما تعقيب الذهبي على ذلك؟",
+          "biography_id": 31,
+          "anchor_start": 1645163,
+          "anchor_end": 1645220,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 3622.547,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 31,
+              "source_char_start": 1644983,
+              "source_char_end": 1645221,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 33,
+              "source_char_start": 1647880,
+              "source_char_end": 1647991,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646852,
+              "source_char_end": 1647771,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648814,
+              "source_char_end": 1649704,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف كان إسلام أبي سفيان بن الحارث وموقفه يوم حنين؟",
+          "biography_id": 32,
+          "anchor_start": 1645406,
+          "anchor_end": 1645711,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 3940.015,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 33,
+              "source_char_start": 1647880,
+              "source_char_end": 1647991,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646852,
+              "source_char_end": 1647771,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651851,
+              "source_char_end": 1652753,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بماذا رثى أبو سفيان بن الحارث النبي صلى الله عليه وسلم عند وفاته؟",
+          "biography_id": 32,
+          "anchor_start": 1646798,
+          "anchor_end": 1647434,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4890.219,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646852,
+              "source_char_end": 1647771,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ماذا نقل ابن المسيب عن صلاة أبي سفيان بن الحارث، وبم وصف النبي صلى الله عليه وسلم منزلته؟",
+          "biography_id": 32,
+          "anchor_start": 1647534,
+          "anchor_end": 1647768,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4513.023,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646852,
+              "source_char_end": 1647771,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1649511,
+              "source_char_end": 1650450,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما الذي ثبت من صحبة جعفر بن أبي سفيان وموقفه يوم حنين؟",
+          "biography_id": 33,
+          "anchor_start": 1647912,
+          "anchor_end": 1647944,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4454.824,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 33,
+              "source_char_start": 1647880,
+              "source_char_end": 1647991,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651851,
+              "source_char_end": 1652753,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "إلى متى عاش جعفر بن أبي سفيان، ومن نقل ذلك؟",
+          "biography_id": 33,
+          "anchor_start": 1647948,
+          "anchor_end": 1647990,
+          "first_hit_rank": 2,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4390.122,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 33,
+              "source_char_start": 1647880,
+              "source_char_end": 1647991,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651851,
+              "source_char_end": 1652753,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بماذا احتج جعفر بن أبي طالب أمام النجاشي عند سؤاله عن عدم السجود له وعن قول المسلمين في عيسى وأمه؟",
+          "biography_id": 34,
+          "anchor_start": 1649152,
+          "anchor_end": 1649460,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4595.694,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648814,
+              "source_char_end": 1649704,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1650367,
+              "source_char_end": 1651270,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كم إصابة أصابت جعفر بن أبي طالب يوم مؤتة في حديث ابن عباس، وكيف قُطعت يداه وبماذا عوّضه الله؟",
+          "biography_id": 34,
+          "anchor_start": 1652989,
+          "anchor_end": 1653195,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4850.815,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651851,
+              "source_char_end": 1652753,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1647641,
+              "source_char_end": 1647873,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "بأي قاعدة قضى النبي صلى الله عليه وسلم بحضانة ابنة حمزة لجعفر بن أبي طالب دون علي وزيد؟",
+          "biography_id": 34,
+          "anchor_start": 1654664,
+          "anchor_end": 1654739,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4802.952,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1650367,
+              "source_char_end": 1651270,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1645228,
+              "source_char_end": 1646185,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1652587,
+              "source_char_end": 1653475,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "كيف أُسر عقيل بن أبي طالب يوم بدر، ومن فداه؟",
+          "biography_id": 35,
+          "anchor_start": 1658257,
+          "anchor_end": 1658332,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4568.538,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "semantic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 33,
+              "source_char_start": 1647912,
+              "source_char_end": 1647991,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1659123,
+              "source_char_end": 1659224,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "متى هاجر عقيل بن أبي طالب وما المشاهد التي شهدها والتي تخلف عنها، وما الذي أطعمه النبي صلى الله عليه وسلم بخيبر؟",
+          "biography_id": 35,
+          "anchor_start": 1658471,
+          "anchor_end": 1658675,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 5248.695,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1653301,
+              "source_char_end": 1654225,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            }
+          ]
+        },
+        {
+          "question": "ما قصة المخيط التي رواها زيد بن أسلم عن عقيل بن أبي طالب؟",
+          "biography_id": 35,
+          "anchor_start": 1658781,
+          "anchor_end": 1658951,
+          "first_hit_rank": 1,
+          "hit_at_10": true,
+          "mode": "hybrid",
+          "cache_hit": false,
+          "wall_ms": 4460.443,
+          "warning": null,
+          "returned_ranges": [
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658781,
+              "source_char_end": 1659224,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 35,
+              "source_char_start": 1658042,
+              "source_char_end": 1658908,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1657116,
+              "source_char_end": 1658023,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654192,
+              "source_char_end": 1655065,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1656384,
+              "source_char_end": 1657308,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1654917,
+              "source_char_end": 1655685,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1648010,
+              "source_char_end": 1648899,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 32,
+              "source_char_start": 1646091,
+              "source_char_end": 1647007,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1655564,
+              "source_char_end": 1656439,
+              "match_type": "topic_candidate"
+            },
+            {
+              "source_id": 1,
+              "biography_id": 34,
+              "source_char_start": 1651108,
+              "source_char_end": 1651997,
+              "match_type": "topic_candidate"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warmup": {
+    "wall_ms": 20183.946,
+    "mode": "hybrid",
+    "warning": null
+  },
+  "status": "measured"
+}

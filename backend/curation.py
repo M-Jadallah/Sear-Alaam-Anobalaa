@@ -29,7 +29,7 @@ LEGACY_VERSION = "curation-batch-v1"
 VERSION = "curation-batch-v2"
 WORK_DIR = ROOT / "reference" / "curation"
 BASE_AUDIT_CHECKS = ("source_coverage", "paragraphs", "criticism_context", "topic_evidence", "negative_cases")
-AUDIT_CHECKS = (*BASE_AUDIT_CHECKS, "diacritics", "paragraph_context")
+AUDIT_CHECKS = (*BASE_AUDIT_CHECKS, "diacritics", "paragraph_context", "word_endings", "compound_names", "inflection_ambiguity")
 BASE_QA_CHECKS = ("desktop", "mobile", "keyboard", "copy_raw", "copy_formatted", "highlight", "footnotes", "no_horizontal_overflow", "no_console_errors", "unchanged_outside_batch")
 QA_CHECKS = (*BASE_QA_CHECKS, "diacritics_toggle")
 PRESENTATION_KEYS = ("headings", "quotes", "poetry", "lists", "bold", "keywords", "names", "footnotes")
@@ -60,7 +60,7 @@ def _screenshot_valid(path):
 def _readonly(db_path):
     if not Path(db_path).is_file():
         raise ValueError("قاعدة المصدر غير موجودة؛ لا ينشئ التصدير قاعدة بديلة")
-    db = sqlite3.connect(Path(db_path).resolve().as_uri() + "?mode=ro", uri=True)
+    db = sqlite3.connect(Path(db_path).resolve().as_uri() + "?mode=ro", uri=True, timeout=60)
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA foreign_keys=ON")
     return db
@@ -332,11 +332,11 @@ def _validate(db, source, manifest, bundles, *, require_audit=True, allow_publis
         footnotes=bundle["footnotes"]
         if footnotes.get("bodies_status") not in ("absent","present_unlinked","linked","uncertain") or not str(footnotes.get("notice","")).strip():
             raise ValueError("يلزم وصف حالة متون الحواشي وتنبيهها من الفحص الفعلي")
-        if footnotes["bodies_status"]=="linked":
-            raise ValueError("ربط متون الحواشي غير مدعوم في هذه النسخة؛ أبقها present_unlinked وظاهرة في المتن")
         body_ranges=footnotes.get("body_ranges")
         if not isinstance(body_ranges,list):raise ValueError("نطاقات متون الحواشي غير صالحة")
         for body in body_ranges:
+            if not isinstance(body, dict):
+                raise ValueError("نطاق متن الحاشية غير صالح")
             a,b=body.get("start"),body.get("end")
             if type(a) is not int or type(b) is not int or not bio["source_char_start"]<=a<b<=bio["source_char_end"] or any(a<y and b>x for x,y in moved):
                 raise ValueError("متن حاشية خارج الترجمة أو مخفي من العرض")
@@ -344,6 +344,26 @@ def _validate(db, source, manifest, bundles, *, require_audit=True, allow_publis
             raise ValueError("متون موجودة بلا نطاقات موثقة")
         if footnotes["bodies_status"]=="absent" and body_ranges:
             raise ValueError("وصف غياب الحواشي يناقض النطاقات")
+        links = footnotes.get("links", [])
+        if not isinstance(links, list) or bool(links) != (footnotes["bodies_status"] == "linked"):
+            raise ValueError("ربط متون الحواشي يتطلب روابط صريحة بين الإشارة المثبتة والمتن")
+        if links:
+            markers = set()
+            bodies = {(item["start"], item["end"]) for item in body_ranges}
+            linked_bodies = set()
+            for link in links:
+                if not isinstance(link, dict) or any(type(link.get(key)) is not int for key in (
+                    "marker_start", "marker_end", "body_start", "body_end",
+                )) or not isinstance(link.get("reason"), str):
+                    raise ValueError("حدود رابط الحاشية وتعليله غير صالحين")
+                marker = (link["marker_start"], link["marker_end"])
+                body = (link["body_start"], link["body_end"])
+                if marker not in moved or marker in markers or body not in bodies or not link["reason"].strip():
+                    raise ValueError("رابط الحاشية يحتاج إشارة مثبتة فريدة ومتنًا معروفًا وتعليلًا")
+                markers.add(marker)
+                linked_bodies.add(body)
+            if linked_bodies != bodies:
+                raise ValueError("متون موجودة بلا رابط. يُستعمل الربط بعد تحقق المتون المسجلة.")
         if pilot["presentation"].get("footnote_notice")!=footnotes["notice"]:
             raise ValueError("تنبيه الحواشي في العرض لا يطابق سجل فحصها")
         gold_document = bundle["gold"]
@@ -521,6 +541,13 @@ def _publish(batch,db_path,source_path,*,preview=False):
                 if entry["status"]=="skipped":continue
                 bundle=bundles[entry["id"]]
                 _install_document(db,bundle["pilot"],bundle["reading"],revision)
+                db.executemany("""INSERT INTO curation_footnote_links(
+                    biography_id,source_sha256,revision,marker_start,marker_end,body_start,body_end,reason
+                ) VALUES (?,?,?,?,?,?,?,?)""", [
+                    (entry["id"], source["sha256"], revision, link["marker_start"], link["marker_end"],
+                     link["body_start"], link["body_end"], link["reason"])
+                    for link in bundle["footnotes"].get("links", [])
+                ])
                 if manifest["version"] == VERSION:
                     from .diacritics import install_document as install_diacritics
                     install_diacritics(db, bundle["diacritics"], revision)

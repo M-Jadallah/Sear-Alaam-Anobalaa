@@ -1,0 +1,3576 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 37,
+  "source_char_start": 1666778,
+  "source_char_end": 1674615,
+  "reviewer": "سرب تحرير الدفعة ٣٦–٤٠",
+  "segments": [
+    {
+      "segment_id": 9100,
+      "assessment": "supported",
+      "note": "يكمل نسب عبد الله بن رواحة في عمود النسب «ابن ثعلبة».",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ابن ثعلبة"
+          ],
+          "rationale": "يتصل بنسب صاحب الترجمة في مفتتحها.",
+          "evidence_start": 1666843,
+          "evidence_end": 1666853,
+          "context_start": 1666778,
+          "context_end": 1666941,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9101,
+      "assessment": "supported",
+      "note": "يذكر ألقاب صاحب الترجمة وكنيته ونسبته الأنصارية الخزرجية ومكانته الشعرية والقيادية.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو عمرو",
+            "الأنصاري",
+            "الخزرجي"
+          ],
+          "rationale": "يعرّف بكنيته أبو عمرو ونسبته الأنصارية الخزرجية.",
+          "evidence_start": 1666887,
+          "evidence_end": 1666913,
+          "context_start": 1666854,
+          "context_end": 1666941,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الأمير",
+            "السعيد",
+            "الشهيد",
+            "البدري",
+            "النقيب"
+          ],
+          "rationale": "يصفه بالأمير والسعيد والشهيد والبدري والنقيب والشاعر.",
+          "evidence_start": 1666856,
+          "evidence_end": 1666940,
+          "context_start": 1666854,
+          "context_end": 1666941,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9102,
+      "assessment": "supported",
+      "note": "يذكر شيوخ رواية عبد الله بن رواحة: النبي -صلى الله عليه وسلم- وبلالًا.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "له عن",
+            "الشيوخ"
+          ],
+          "rationale": "يثبت سماعه وروايته عن النبي -صلى الله عليه وسلم- وعن بلال.",
+          "evidence_start": 1666943,
+          "evidence_end": 1666986,
+          "context_start": 1666941,
+          "context_end": 1667129,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9103,
+      "assessment": "supported",
+      "note": "يبدأ سرد الآخذين عنه مسندًا ومرسلًا، وتقع علامة PageV01P230 قبل إتمام اسم قيس بن أبي حازم.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "حدث عنه",
+            "أرسل عنه"
+          ],
+          "rationale": "يعدد الرواة عن عبد الله بن رواحة: أنس والنعمان بن بشير وقيس بن أبي حازم.",
+          "evidence_start": 1666989,
+          "evidence_end": 1667064,
+          "context_start": 1666987,
+          "context_end": 1667129,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9104,
+      "assessment": "supported",
+      "note": "يتم قائمة المرسلين والآخذين عنه: قيس بن أبي حازم وأبو سلمة وعطاء بن يسار وعكرمة.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الرواة عنه"
+          ],
+          "rationale": "يواصل سرد التلاميذ والآخذين عن ابن رواحة بعد علامة الصفحة.",
+          "evidence_start": 1667067,
+          "evidence_end": 1667128,
+          "context_start": 1666987,
+          "context_end": 1667129,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9105,
+      "assessment": "supported",
+      "note": "يثبت شهوده غزوة بدر وبيعة العقبة.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد بدرا"
+          ],
+          "rationale": "يثبت مشاركته في غزوة بدر.",
+          "evidence_start": 1667131,
+          "evidence_end": 1667139,
+          "context_start": 1667129,
+          "context_end": 1667150,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "العقبة",
+            "بيعة العقبة"
+          ],
+          "rationale": "يثبت شهوده بيعة العقبة المبكرة.",
+          "evidence_start": 1667141,
+          "evidence_end": 1667148,
+          "context_start": 1667129,
+          "context_end": 1667150,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9106,
+      "assessment": "supported",
+      "note": "يذكر بقية كناه (أبا محمد وأبا رواحة) وانقطاع عقبه.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبا محمد",
+            "أبا رواحة",
+            "ليس له عقب"
+          ],
+          "rationale": "يعرّف بكنيتيه الأخريين وبأنه لم يعقب.",
+          "evidence_start": 1667152,
+          "evidence_end": 1667193,
+          "context_start": 1667150,
+          "context_end": 1667194,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9107,
+      "assessment": "supported",
+      "note": "يبين صلته العائلية بالصحابي النعمان بن بشير وأنه خاله.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "خال النعمان بن بشير"
+          ],
+          "rationale": "يذكر قرابة الخؤولة بين ابن رواحة والنعمان بن بشير.",
+          "evidence_start": 1667196,
+          "evidence_end": 1667220,
+          "context_start": 1667194,
+          "context_end": 1667221,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9108,
+      "assessment": "supported",
+      "note": "يذكر أنه كان من كتّاب الأنصار المعدودين.",
+      "topics": [
+        {
+          "topic": "الكتابة والعلم",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "كتاب الأنصار",
+            "الكتابة"
+          ],
+          "rationale": "يفيد تميز عبد الله بن رواحة بالكتابة ضمن كتاب الأنصار.",
+          "evidence_start": 1667223,
+          "evidence_end": 1667244,
+          "context_start": 1667221,
+          "context_end": 1667245,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9109,
+      "assessment": "supported",
+      "note": "يفيد استخلافه على المدينة في غزوة بدر الموعد وإرساله في سرية إلى أسير بن رزام بخيبر وقتله؛ والمرشح السابق في التصلية مستبعد.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "استخلافه على المدينة"
+          ],
+          "rationale": "يذكر استخلاف النبي -صلى الله عليه وسلم- إياه على المدينة في غزوة بدر الموعد.",
+          "evidence_start": 1667247,
+          "evidence_end": 1667312,
+          "context_start": 1667245,
+          "context_end": 1667424,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "سرية",
+            "أسير بن رزام",
+            "خيبر"
+          ],
+          "rationale": "يروي بعثه أمير سرية في ثلاثين راكبًا إلى أسير بن رزام اليهودي بخيبر وقتله.",
+          "evidence_start": 1667321,
+          "evidence_end": 1667423,
+          "context_start": 1667245,
+          "context_end": 1667424,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 844,
+          "decision": "exclude",
+          "reason": "ورد لفظ «الصلاة» ضمن صيغة التصلية «عليه الصلاة والسلام» على النبي، لا بوصفه حكمًا أو خبرًا في باب العبادات."
+        }
+      ]
+    },
+    {
+      "segment_id": 9110,
+      "assessment": "supported",
+      "note": "ينقل عن الواقدي بعث النبي لابن رواحة خارصًا لثمار خيبر.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "خارصا على خيبر",
+            "الخرص"
+          ],
+          "rationale": "يثبت تكليفه بخرص ثمار خيبر من جهة النبي -صلى الله عليه وسلم-.",
+          "evidence_start": 1667426,
+          "evidence_end": 1667492,
+          "context_start": 1667424,
+          "context_end": 1667545,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9111,
+      "assessment": "no_clear_topic",
+      "note": "تعقيب للذهبي على خبر الواقدي بتقدير وقوع الخرص مرة واحدة أو مرتين على بعد، وهو بيان تاريخي تابع لما قبله.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9112,
+      "assessment": "supported",
+      "note": "ينقل عن قتيبة أن ابن رواحة وأبا الدرداء أخوان لأم.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أخوان لأم",
+            "أبو الدرداء"
+          ],
+          "rationale": "يثبت الأخوة من الأم بين ابن رواحة وأبي الدرداء.",
+          "evidence_start": 1667547,
+          "evidence_end": 1667592,
+          "context_start": 1667545,
+          "context_end": 1667593,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9113,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حديث مسند أحمد عن أنس تمهيدًا للخبر التالي، وذكر «مسنده» مرجع كتاب لا تصنيف مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9114,
+      "assessment": "supported",
+      "note": "يروي حرص ابن رواحة على دعوة أصحابه إلى مجالس الإيمان والذكر بقوله «تعال نؤمن ساعة».",
+      "topics": [
+        {
+          "topic": "الإيمان",
+          "category": "العقيدة",
+          "aliases": [
+            "تعال نؤمن ساعة"
+          ],
+          "rationale": "يدل على اعتياده دعوة إخوانه لتجديد الإيمان ومذاكرته.",
+          "evidence_start": 1667677,
+          "evidence_end": 1667736,
+          "context_start": 1667593,
+          "context_end": 1667960,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9115,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد قصصي لغضب الرجل من دعوة ابن رواحة وذهابه إلى النبي -صلى الله عليه وسلم-.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9116,
+      "assessment": "no_clear_topic",
+      "note": "شكوى الرجل عند النبي من قول ابن رواحة «إيمان ساعة»، وهي مقدمة حوارية لبيان النبي في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9117,
+      "assessment": "supported",
+      "note": "يروي دعاء النبي لابن رواحة بالرحمة وتنويهه بمحبته لمجالس الذكر التي تتباهى بها الملائكة.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "رحم الله ابن رواحة"
+          ],
+          "rationale": "تزكية نبوية ودعاء بالرحمة لابن رواحة في رده على الشاكي.",
+          "evidence_start": 1667871,
+          "evidence_end": 1667959,
+          "context_start": 1667593,
+          "context_end": 1667960,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الذكر",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "المجالس التي تتباهى بها الملائكة"
+          ],
+          "rationale": "بيان فضل مجالس الذكر ومباهاة الملائكة بها.",
+          "evidence_start": 1667898,
+          "evidence_end": 1667938,
+          "context_start": 1667593,
+          "context_end": 1667960,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9118,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حماد بن زيد عن ثابت عن عبد الرحمن بن أبي ليلى تمهيدًا لخبر الجلوس خارج المسجد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9119,
+      "assessment": "no_clear_topic",
+      "note": "بداية القصة في إتيان ابن رواحة المسجد والنبي يخطب وسماعه أمره «اجلسوا».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9120,
+      "assessment": "supported",
+      "note": "يبين شدة امتثاله لأمر النبي بالجلوس خارج المسجد حتى فرغ من خطبته، ودعاء النبي له بالحرص على الطاعة.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "حرصا على طواعية الله ورسوله"
+          ],
+          "rationale": "شهادة نبوية ودعاء لابن رواحة بزيادة الحرص على طاعة الله ورسوله لامتثاله الفوري.",
+          "evidence_start": 1668109,
+          "evidence_end": 1668239,
+          "context_start": 1667960,
+          "context_end": 1668277,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9121,
+      "assessment": "supported",
+      "note": "يذكر متابعة إسنادية لرواية بعض القصة عن عروة عن عائشة.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وروي بعضه",
+            "متابعة"
+          ],
+          "rationale": "تخريج رواية أخرى عن عروة عن عائشة لبعض الخبر.",
+          "evidence_start": 1668242,
+          "evidence_end": 1668276,
+          "context_start": 1667960,
+          "context_end": 1668277,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9122,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حماد بن سلمة عن أبي عمران الجوني تمهيدًا لقصة إغماء ابن رواحة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9123,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد قصصي لإخبار القوم بإغماء عبد الله بن رواحة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9124,
+      "assessment": "supported",
+      "note": "يروي عيادة النبي لابن رواحة في إغمائه ودعاءه له بالتيسير أو الشفاء.",
+      "topics": [
+        {
+          "topic": "عيادة المريض",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فأتاه النبي",
+            "عيادة المريض"
+          ],
+          "rationale": "عيادة النبي -صلى الله عليه وسلم- لابن رواحة عند إغمائه.",
+          "evidence_start": 1668354,
+          "evidence_end": 1668443,
+          "context_start": 1668277,
+          "context_end": 1668576,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اللهم إن كان حضر أجله"
+          ],
+          "rationale": "دعاء النبي -صلى الله عليه وسلم- للمريض بالتيسير عند حضور الأجل أو الشفاء.",
+          "evidence_start": 1668394,
+          "evidence_end": 1668441,
+          "context_start": 1668277,
+          "context_end": 1668576,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9125,
+      "assessment": "supported",
+      "note": "يروي إفاقة ابن رواحة وإخباره عن ندب أمه «واجبلاه واظهراه» وتهديد الملك له بالمرزبة.",
+      "topics": [
+        {
+          "topic": "البكاء والنياحة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "واجبلاه",
+            "واظهراه",
+            "الندب"
+          ],
+          "rationale": "التحذير من الندب والنياحة عند المصيبة من خلال خبر المغمى عليه وأمه والملك.",
+          "evidence_start": 1668446,
+          "evidence_end": 1668575,
+          "context_start": 1668277,
+          "context_end": 1668576,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9126,
+      "assessment": "no_clear_topic",
+      "note": "مطلع حديث أبي الدرداء في السفر، وتكتمل الجملة عند لفظ «الحار» في المقطع التالي بعد PageV01P232.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9127,
+      "assessment": "supported",
+      "note": "يثبت صيام عبد الله بن رواحة مع النبي -صلى الله عليه وسلم- في السفر في اليوم الحار دون بقية القوم.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "صائم",
+            "الصوم في السفر"
+          ],
+          "rationale": "شهادة أبي الدرداء بمداومة ابن رواحة على الصيام في السفر الشاق مع النبي.",
+          "evidence_start": 1668683,
+          "evidence_end": 1668771,
+          "context_start": 1668576,
+          "context_end": 1668810,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9128,
+      "assessment": "supported",
+      "note": "يوثق تعدد رواة الحديث عن أم الدرداء عن أبي الدرداء.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "رواه غير واحد"
+          ],
+          "rationale": "تخريج تعدد الطرق الإسنادية للخبر عن أم الدرداء.",
+          "evidence_start": 1668774,
+          "evidence_end": 1668809,
+          "context_start": 1668576,
+          "context_end": 1668810,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9129,
+      "assessment": "no_clear_topic",
+      "note": "إسناد معمر عن ثابت عن ابن أبي ليلى تمهيدًا لخبر صنيعه في بيته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9130,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد قصصي لسؤال الرجل الذي تزوج أرملة ابن رواحة عن عبادته في بيته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9131,
+      "assessment": "supported",
+      "note": "يفيد مداومته على صلاة ركعتين عند الخروج من بيته وعند الدخول إليه لا يدع ذلك أبدًا.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "صلى ركعتين",
+            "صلاة الدخول والخروج"
+          ],
+          "rationale": "بيان محافظته على ركعتين عند دخول البيت والخروج منه.",
+          "evidence_start": 1668943,
+          "evidence_end": 1669067,
+          "context_start": 1668810,
+          "context_end": 1669068,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9132,
+      "assessment": "supported",
+      "note": "يروي عن عروة قلق ابن رواحة عند نزول قوله تعالى {والشعراء يتبعهم الغاوون} وخشيته دخوله فيهم.",
+      "topics": [
+        {
+          "topic": "التفسير",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "الشعراء",
+            "سبب النزول"
+          ],
+          "rationale": "يربط نزول آية الشعراء بخوف ابن رواحة من شمولها له.",
+          "evidence_start": 1669070,
+          "evidence_end": 1669144,
+          "context_start": 1669068,
+          "context_end": 1669200,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "الشعراء"
+          ],
+          "rationale": "موقف ابن رواحة بوصفه شاعرًا من آية ذم الشعراء الغاوين.",
+          "evidence_start": 1669070,
+          "evidence_end": 1669144,
+          "context_start": 1669068,
+          "context_end": 1669200,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9133,
+      "assessment": "supported",
+      "note": "يروي نزول الاستثناء القرآني {إلا الذين آمنوا وعملوا الصالحات} في سياق قصة ابن رواحة.",
+      "topics": [
+        {
+          "topic": "التفسير",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "إلا الذين آمنوا وعملوا الصالحات"
+          ],
+          "rationale": "تقرير استثناء الشعراء المؤمنين العاملين للصالحات بعد الآية السابقة.",
+          "evidence_start": 1669147,
+          "evidence_end": 1669199,
+          "context_start": 1669068,
+          "context_end": 1669200,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9134,
+      "assessment": "supported",
+      "note": "يسمي ابن سيرين شعراء رسول الله الثلاثة: عبد الله بن رواحة وحسان بن ثابت وكعب بن مالك.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "شعراء رسول الله"
+          ],
+          "rationale": "تعيين ابن رواحة وحسان وكعب شعراء للرسول -صلى الله عليه وسلم-.",
+          "evidence_start": 1669202,
+          "evidence_end": 1669308,
+          "context_start": 1669200,
+          "context_end": 1669309,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9135,
+      "assessment": "supported",
+      "note": "يروي تجهيز النبي للأمراء الثلاثة إلى مؤتة وتوليته زيدًا فجعفرًا فابن رواحة.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الأمراء الثلاثة",
+            "مؤتة"
+          ],
+          "rationale": "تأمير النبي -صلى الله عليه وسلم- لزيد وجعفر وابن رواحة في غزوة مؤتة.",
+          "evidence_start": 1669311,
+          "evidence_end": 1669409,
+          "context_start": 1669309,
+          "context_end": 1669451,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9136,
+      "assessment": "supported",
+      "note": "يتم نص عهد النبي في الإمرة إلى جعفر ثم إلى عبد الله بن رواحة.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الأمير الثالث في مؤتة"
+          ],
+          "rationale": "تحديد إمارة عبد الله بن رواحة ثالثًا بعد زيد وجعفر.",
+          "evidence_start": 1669412,
+          "evidence_end": 1669450,
+          "context_start": 1669309,
+          "context_end": 1669451,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9137,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة إخبارية تصف كراهة ابن رواحة للإقدام بعد مقتل صاحبيه تمهيدًا لرجزه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9138,
+      "assessment": "supported",
+      "note": "البيت الأول من رجز ابن رواحة يحرض فيه نفسه على النزول للقتال في مؤتة.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز مؤتة"
+          ],
+          "rationale": "بيت رجز يستنهض به نفسه في معركة مؤتة.",
+          "evidence_start": 1669495,
+          "evidence_end": 1669539,
+          "context_start": 1669451,
+          "context_end": 1669612,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الإقدام",
+            "إلزام النفس"
+          ],
+          "rationale": "قسر النفس على النزول لمواجهة العدو عند شدة البأس.",
+          "evidence_start": 1669495,
+          "evidence_end": 1669539,
+          "context_start": 1669451,
+          "context_end": 1669612,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9139,
+      "assessment": "supported",
+      "note": "البيت الثاني من رجز مؤتة يلوم فيه نفسه على التردد عن الجنة.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز مؤتة"
+          ],
+          "rationale": "تتمة الرجز المروي في استنهاض النفس للنزول.",
+          "evidence_start": 1669542,
+          "evidence_end": 1669594,
+          "context_start": 1669451,
+          "context_end": 1669612,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "تكرهين الجنه"
+          ],
+          "rationale": "حمل النفس على الشوق إلى الجنة والإقدام على الشهادة.",
+          "evidence_start": 1669542,
+          "evidence_end": 1669594,
+          "context_start": 1669451,
+          "context_end": 1669612,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9140,
+      "assessment": "supported",
+      "note": "يختم الخبر بنزوله وقتاله في مؤتة حتى استشهاده.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قتل",
+            "استشهد"
+          ],
+          "rationale": "بيان استشهاد عبد الله بن رواحة مقاتلًا في غزوة مؤتة.",
+          "evidence_start": 1669597,
+          "evidence_end": 1669611,
+          "context_start": 1669309,
+          "context_end": 1669612,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "فقاتل حتى قتل"
+          ],
+          "rationale": "ثباته وقتاله في سبيل الله حتى القتل.",
+          "evidence_start": 1669597,
+          "evidence_end": 1669611,
+          "context_start": 1669309,
+          "context_end": 1669612,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9141,
+      "assessment": "no_clear_topic",
+      "note": "إسناد مدرك بن عمارة عن ابن رواحة تمهيدًا لخبر إنشاده بين يدي النبي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9142,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد حواري يسأل فيه النبي ابن رواحة عن طريقته في نظم الشعر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9143,
+      "assessment": "no_clear_topic",
+      "note": "جواب ابن رواحة للنبي بأنه يتروى ثم يقول الشعر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9144,
+      "assessment": "supported",
+      "note": "أمر النبي -صلى الله عليه وسلم- ابن رواحة بتوجيه شعره إلى الرد على المشركين.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "فعليك بالمشركين"
+          ],
+          "rationale": "توجيه نبوي لابن رواحة بتوظيف الشعر في مناصرة الدين والرد على المشركين.",
+          "evidence_start": 1669780,
+          "evidence_end": 1669804,
+          "context_start": 1669612,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9145,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد لارتجال ابن رواحة الأبيات بين يدي النبي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9146,
+      "assessment": "supported",
+      "note": "بيت ارتجله ابن رواحة في التهوين من شأن قريش قبل الإسلام.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "فخبروني أثمان العباء"
+          ],
+          "rationale": "شاهد شعري من ارتجال ابن رواحة بحضرة النبي.",
+          "evidence_start": 1669836,
+          "evidence_end": 1669892,
+          "context_start": 1669612,
+          "context_end": 1669946,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9147,
+      "assessment": "no_clear_topic",
+      "note": "وصف كراهة النبي تعيير قومه بذلك البيت واستدراك ابن رواحة بمدح بني هاشم في الأبيات التالية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9148,
+      "assessment": "supported",
+      "note": "البيت 1 من أبيات الثناء على النبي -صلى الله عليه وسلم- وتفضيل بني هاشم والدعاء له بالنصر.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مدح النبي وبني هاشم"
+          ],
+          "rationale": "بيت من قصيدة ابن رواحة في الثناء على النبي وفضله ومؤازرته.",
+          "evidence_start": 1669948,
+          "evidence_end": 1670006,
+          "context_start": 1669893,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9149,
+      "assessment": "supported",
+      "note": "البيت 2 من أبيات الثناء على النبي -صلى الله عليه وسلم- وتفضيل بني هاشم والدعاء له بالنصر.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مدح النبي وبني هاشم"
+          ],
+          "rationale": "بيت من قصيدة ابن رواحة في الثناء على النبي وفضله ومؤازرته.",
+          "evidence_start": 1670009,
+          "evidence_end": 1670066,
+          "context_start": 1669893,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9150,
+      "assessment": "supported",
+      "note": "البيت 3 من أبيات الثناء على النبي -صلى الله عليه وسلم- وتفضيل بني هاشم والدعاء له بالنصر.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مدح النبي وبني هاشم"
+          ],
+          "rationale": "بيت من قصيدة ابن رواحة في الثناء على النبي وفضله ومؤازرته.",
+          "evidence_start": 1670069,
+          "evidence_end": 1670127,
+          "context_start": 1669893,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9151,
+      "assessment": "supported",
+      "note": "البيت 4 من أبيات الثناء على النبي -صلى الله عليه وسلم- وتفضيل بني هاشم والدعاء له بالنصر.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "مدح النبي وبني هاشم"
+          ],
+          "rationale": "بيت من قصيدة ابن رواحة في الثناء على النبي وفضله ومؤازرته.",
+          "evidence_start": 1670130,
+          "evidence_end": 1670187,
+          "context_start": 1669893,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "تثبيت موسى ونصرا"
+          ],
+          "rationale": "دعاء شعري للنبي -صلى الله عليه وسلم- بالتثبيت والنصر.",
+          "evidence_start": 1670130,
+          "evidence_end": 1670187,
+          "context_start": 1669893,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9152,
+      "assessment": "supported",
+      "note": "يروي استبشار النبي بالأبيات الأخيرة ودعاءه لابن رواحة بقوله «وإياك فثبت الله».",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "وإياك فثبت الله"
+          ],
+          "rationale": "استبشار النبي بشعر ابن رواحة ودعاؤه له بالثبات.",
+          "evidence_start": 1670190,
+          "evidence_end": 1670275,
+          "context_start": 1669893,
+          "context_end": 1670276,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9153,
+      "assessment": "supported",
+      "note": "موازنة ابن سيرين بين شعر حسان وكعب بالأيام والمآثر وشعر ابن رواحة بتعيير المشركين بالكفر وأثره بعد إسلامهم.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "شعر النقائض",
+            "تعيير المشركين بالكفر"
+          ],
+          "rationale": "توصيف دقيق لمنهج ابن رواحة الشعري مقابل حسان بن ثابت وكعب بن مالك.",
+          "evidence_start": 1670278,
+          "evidence_end": 1670453,
+          "context_start": 1670276,
+          "context_end": 1670454,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9154,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ثابت عن أنس لحديث دخول مكة في عمرة القضاء.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9155,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد الخبر بإنشاد ابن رواحة بين يدي النبي -صلى الله عليه وسلم- عند دخول مكة في عمرة القضاء.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9156,
+      "assessment": "supported",
+      "note": "البيت 1 من رجز ابن رواحة في عمرة القضاء المنشد بين يدي النبي لنصرة التنزيل.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز عمرة القضاء"
+          ],
+          "rationale": "بيت رجز أُنشد بين يدي النبي في عمرة القضاء.",
+          "evidence_start": 1670558,
+          "evidence_end": 1670610,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "خلوا بني الكفار",
+            "اليوم نضربكم على تنزيله"
+          ],
+          "rationale": "مناصرة النبي والوحي بالرجز الحماسي عند دخول مكة.",
+          "evidence_start": 1670558,
+          "evidence_end": 1670610,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9157,
+      "assessment": "supported",
+      "note": "البيت 2 من رجز ابن رواحة في عمرة القضاء المنشد بين يدي النبي لنصرة التنزيل.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز عمرة القضاء"
+          ],
+          "rationale": "بيت رجز أُنشد بين يدي النبي في عمرة القضاء.",
+          "evidence_start": 1670613,
+          "evidence_end": 1670663,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "خلوا بني الكفار",
+            "اليوم نضربكم على تنزيله"
+          ],
+          "rationale": "مناصرة النبي والوحي بالرجز الحماسي عند دخول مكة.",
+          "evidence_start": 1670613,
+          "evidence_end": 1670663,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9158,
+      "assessment": "supported",
+      "note": "اعتراض عمر بن الخطاب على إنشاد الشعر في حرم الله وبين يدي رسول الله.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "إنشاد الشعر في الحرم"
+          ],
+          "rationale": "إنكار عمر إنشاد الشعر في الحرم، وهو موقف معقّب عليه بإقرار النبي في المقطع التالي.",
+          "evidence_start": 1670666,
+          "evidence_end": 1670733,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9159,
+      "assessment": "supported",
+      "note": "إقرار النبي لرجز ابن رواحة وقوله لعمر: «هو أسرع فيهم من نضح النبل».",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "أسرع فيهم من نضح النبل"
+          ],
+          "rationale": "شهادة نبوية بأثر شعر ابن رواحة في المشركين وإقراره في الحرم.",
+          "evidence_start": 1670736,
+          "evidence_end": 1670812,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "إقرار النبي لشعره"
+          ],
+          "rationale": "تأييد النبي -صلى الله عليه وسلم- لابن رواحة وثناؤه على أثر كلامه.",
+          "evidence_start": 1670736,
+          "evidence_end": 1670812,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9160,
+      "assessment": "supported",
+      "note": "يورد لفظًا آخر للحديث في أن كلام ابن رواحة أشد على المشركين من وقع النبل.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "أشد من وقع النبل"
+          ],
+          "rationale": "رواية أخرى تقرر أثر شعر ابن رواحة في قمع المشركين.",
+          "evidence_start": 1670815,
+          "evidence_end": 1670879,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9161,
+      "assessment": "supported",
+      "note": "يوثق متابعة معمر عن الزهري عن أنس لحديث عمرة القضاء.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ورواه معمر"
+          ],
+          "rationale": "ذكر متابعة إسنادية عن الزهري عن أنس.",
+          "evidence_start": 1670882,
+          "evidence_end": 1670913,
+          "context_start": 1670454,
+          "context_end": 1670914,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9162,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة نقل كلام الترمذي حول رواية أخرى في رجز عمرة القضاء.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9163,
+      "assessment": "supported",
+      "note": "ينقل عن الترمذي روايةً أن كعبًا هو الذي قال ذلك الرجز في عمرة القضاء، وهي محل خلاف في المقطعين التاليين.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وكعب يقول ذلك"
+          ],
+          "rationale": "إيراد رواية مخالفة في تعيين القائل بالرجز يوم عمرة القضاء.",
+          "evidence_start": 1670960,
+          "evidence_end": 1671028,
+          "context_start": 1670914,
+          "context_end": 1671187,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9164,
+      "assessment": "supported",
+      "note": "ينقل تعليل الترمذي عن بعض أهل العلم بتقديم مقتل ابن رواحة يوم مؤتة على عمرة القضاء، وهو تعليل رده الذهبي لاحقًا.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قتل يوم مؤتة"
+          ],
+          "rationale": "تعليل مروي لموضع استشهاد ابن رواحة يوم مؤتة وعلاقته بعمرة القضاء.",
+          "evidence_start": 1671031,
+          "evidence_end": 1671105,
+          "context_start": 1670914,
+          "context_end": 1671187,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        },
+        {
+          "topic": "علل الحديث",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "أصح عند بعض أهل العلم"
+          ],
+          "rationale": "ترجيح نقدي مروي مبني على تعليل تاريخي متنازع فيه.",
+          "evidence_start": 1671031,
+          "evidence_end": 1671105,
+          "context_start": 1670914,
+          "context_end": 1671187,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9165,
+      "assessment": "supported",
+      "note": "يتم تعليل الترمذي بأن عمرة القضاء كانت بعد مؤتة، وقد أبطله الذهبي في المقطع التالي.",
+      "topics": [
+        {
+          "topic": "علل الحديث",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "عمرة القضاء بعد ذلك"
+          ],
+          "rationale": "تتمة التعليل التاريخي المعترض عليه في المقطع اللاحق.",
+          "evidence_start": 1671108,
+          "evidence_end": 1671144,
+          "context_start": 1670914,
+          "context_end": 1671187,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9166,
+      "assessment": "supported",
+      "note": "استدراك الذهبي الجازم على الترمذي بأن غزوة مؤتة كانت بعد عمرة القضاء بستة أشهر.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مؤتة بعدها بستة أشهر"
+          ],
+          "rationale": "تصحيح تاريخي من الذهبي لترتيب زمن عمرة القضاء ومقتل ابن رواحة بمؤتة.",
+          "evidence_start": 1671147,
+          "evidence_end": 1671186,
+          "context_start": 1670914,
+          "context_end": 1671187,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9167,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة سؤال أبي زرعة الدمشقي للإمام أحمد بن حنبل عن حديث الغرز.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9168,
+      "assessment": "supported",
+      "note": "ينقل متن الحديث المسؤول عنه: دخول النبي مكة وابن رواحة آخذ بغرزه؛ والمرشح السابق في التصلية مستبعد.",
+      "topics": [
+        {
+          "topic": "الأحاديث الضعيفة",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "آخذ بغرزه"
+          ],
+          "rationale": "عرض متن الحديث الذي سئل عنه أحمد بن حنبل وحكم عليه بأنه لا أصل له.",
+          "evidence_start": 1671232,
+          "evidence_end": 1671309,
+          "context_start": 1671187,
+          "context_end": 1671330,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 845,
+          "decision": "exclude",
+          "reason": "ورد لفظ «الصلاة» ضمن صيغة التصلية «عليه الصلاة والسلام» أثناء السؤال عن حديث دخول مكة، وليس في باب العبادات."
+        }
+      ]
+    },
+    {
+      "segment_id": 9169,
+      "assessment": "supported",
+      "note": "جواب الإمام أحمد بن حنبل عن حديث أخذ ابن رواحة بغرز النبي بأنه «ليس له أصل».",
+      "topics": [
+        {
+          "topic": "الأحاديث الضعيفة",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ليس له أصل"
+          ],
+          "rationale": "تضعيف صريح ونفي لأصل الرواية المنسوب إلى أحمد بن حنبل.",
+          "evidence_start": 1671312,
+          "evidence_end": 1671329,
+          "context_start": 1671187,
+          "context_end": 1671330,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9170,
+      "assessment": "no_clear_topic",
+      "note": "إسناد قيس بن أبي حازم تمهيدًا لقصة تحريك الركاب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9171,
+      "assessment": "no_clear_topic",
+      "note": "أمر النبي -صلى الله عليه وسلم- ابن رواحة بالنزول لتحريك الركاب بالحداء.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9172,
+      "assessment": "no_clear_topic",
+      "note": "اعتذار ابن رواحة بأنه ترك قول الشعر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9173,
+      "assessment": "no_clear_topic",
+      "note": "توجيه عمر لابن رواحة بالسمع والطاعة لأمر النبي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9174,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد إنشاده الأرجوزة بعد النزول.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9175,
+      "assessment": "supported",
+      "note": "البيت المذكور من رجزه في تحريك الركاب معترفًا بفضل الله في الهداية والصدقة والصلاة.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "تالله لولا الله ما اهتدينا"
+          ],
+          "rationale": "رجز أنشده ابن رواحة طاعة لأمر النبي في الحداء.",
+          "evidence_start": 1671507,
+          "evidence_end": 1671558,
+          "context_start": 1671330,
+          "context_end": 1671579,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشكر",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "لولا الله ما اهتدينا"
+          ],
+          "rationale": "إسناد النعمة في الهداية والعبادة إلى فضل الله وحده.",
+          "evidence_start": 1671507,
+          "evidence_end": 1671558,
+          "context_start": 1671330,
+          "context_end": 1671579,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9176,
+      "assessment": "no_clear_topic",
+      "note": "إشارة ختامية إلى سياق بقية الأرجوزة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9177,
+      "assessment": "no_clear_topic",
+      "note": "إسناد إسماعيل بن أبي خالد عن قيس تمهيدًا لخبر بكاء ابن رواحة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9178,
+      "assessment": "no_clear_topic",
+      "note": "مطلع القصة في بكاء ابن رواحة وبكاء امرأته وسؤاله لها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9179,
+      "assessment": "no_clear_topic",
+      "note": "جواب الزوجة بأنها بكت لبكائه تمهيدًا لبيان سببه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9180,
+      "assessment": "supported",
+      "note": "يذكر سبب بكاء ابن رواحة وتذكره ورود النار خوفًا من الله، وتكتمل عبارته في المقطع التالي.",
+      "topics": [
+        {
+          "topic": "الخوف من الله",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "وارد النار",
+            "البكاء من خشية الله"
+          ],
+          "rationale": "تجسد خوف ابن رواحة وبكائه من أهوال الآخرة.",
+          "evidence_start": 1671681,
+          "evidence_end": 1671726,
+          "context_start": 1671579,
+          "context_end": 1671760,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9181,
+      "assessment": "supported",
+      "note": "يتم قول ابن رواحة «وما أدري أناج منها أم لا»، مما يعبر عن الورع وعدم الجزم بالمصير.",
+      "topics": [
+        {
+          "topic": "عدم الجزم بالمصير",
+          "category": "العقيدة",
+          "aliases": [
+            "وما أدري أناج منها أم لا"
+          ],
+          "rationale": "تعبير صريح عن عدم الاغترار أو الجزم بالنجاة مع الورع.",
+          "evidence_start": 1671729,
+          "evidence_end": 1671759,
+          "context_start": 1671579,
+          "context_end": 1671760,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الخوف من الله",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "أناج منها أم لا"
+          ],
+          "rationale": "تمام كلامه الباعث على البكاء من خشية الله.",
+          "evidence_start": 1671729,
+          "evidence_end": 1671759,
+          "context_start": 1671579,
+          "context_end": 1671760,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9182,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الزهري عن سليمان بن يسار تمهيدًا لخبر خرص خيبر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9183,
+      "assessment": "supported",
+      "note": "يفيد إرسال النبي لابن رواحة إلى خيبر للخرص بينه وبين يهودها.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يخرص بينه وبين يهود"
+          ],
+          "rationale": "قيام ابن رواحة بمهمة الخرص والتقدير بين النبي ويهود خيبر.",
+          "evidence_start": 1671791,
+          "evidence_end": 1671873,
+          "context_start": 1671760,
+          "context_end": 1672138,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9184,
+      "assessment": "supported",
+      "note": "يروي جمع يهود خيبر حلي نسائهم وعرضه رشوة على ابن رواحة ليخفف عنهم في الخرص.",
+      "topics": [
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "حليا من نسائهم",
+            "خفف عنا"
+          ],
+          "rationale": "محاولة إغراء بالرشوة لاختبار العدل والأمانة في القضاء والخرص.",
+          "evidence_start": 1671876,
+          "evidence_end": 1671924,
+          "context_start": 1671760,
+          "context_end": 1672138,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9185,
+      "assessment": "supported",
+      "note": "يروي رفض ابن رواحة الحازم للرشوة وتأكيده أن بغضه لهم لا يحمله على الجور، وأن الرشوة سحت.",
+      "topics": [
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لا يحملني على أن أحيف",
+            "الإنصاف مع المخالف"
+          ],
+          "rationale": "التزام العدل مع المخالفين والامتناع عن الحيف رغم البغض.",
+          "evidence_start": 1671927,
+          "evidence_end": 1672028,
+          "context_start": 1671760,
+          "context_end": 1672138,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الأمانة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "والرشوة سحت"
+          ],
+          "rationale": "عفة ابن رواحة ورفضه الرشوة وتقريره تحريمها.",
+          "evidence_start": 1672016,
+          "evidence_end": 1672027,
+          "context_start": 1671760,
+          "context_end": 1672138,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9186,
+      "assessment": "supported",
+      "note": "ينقل قول يهود خيبر تعقيبًا على عدل ابن رواحة: «بهذا قامت السماء والأرض».",
+      "topics": [
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "بهذا قامت السماء والأرض"
+          ],
+          "rationale": "شهادة أهل خيبر بأن العدل والأمانة قوام السماء والأرض.",
+          "evidence_start": 1672031,
+          "evidence_end": 1672068,
+          "context_start": 1671760,
+          "context_end": 1672138,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9187,
+      "assessment": "supported",
+      "note": "يذكر متابعة حماد بن سلمة عن ابن عمر في قصة خرص خيبر مع تحرزه في اسم شيخه.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "فيما نحسب",
+            "نحوه"
+          ],
+          "rationale": "متابعة إسنادية لقصة الخرص مع تقييد التحرز في نسبة الراوي.",
+          "evidence_start": 1672071,
+          "evidence_end": 1672137,
+          "context_start": 1671760,
+          "context_end": 1672138,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9188,
+      "assessment": "no_clear_topic",
+      "note": "صدر الإسناد المتصل إلى الذهبي عبر PageV01P237 تمهيدًا لقصة الجارية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9189,
+      "assessment": "no_clear_topic",
+      "note": "تتمة سلسلة الإسناد إلى عبد العزيز ابن أخي الماجشون.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9190,
+      "assessment": "no_clear_topic",
+      "note": "مطلع القصة في استسرار ابن رواحة جارية ورؤية امرأته له معها وعتابها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9191,
+      "assessment": "no_clear_topic",
+      "note": "إنكار ابن رواحة ذلك في سياق المحاورة مع زوجته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9192,
+      "assessment": "no_clear_topic",
+      "note": "شرط الزوجة عليه أن يقرأ آية من القرآن ليتبين صدقه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9193,
+      "assessment": "no_clear_topic",
+      "note": "كلمة «قال:» الممهدة للبيت الأول.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9194,
+      "assessment": "supported",
+      "note": "البيت الأول الذي أنشده ابن رواحة لزوجته موهمًا أنه قرآن، ويتضمن الشهادة بحق الوعد ومصير الكافرين.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "شهدت بأن وعد الله حق"
+          ],
+          "rationale": "توظيف الشعر في مخرج التورية مع زوجته.",
+          "evidence_start": 1672634,
+          "evidence_end": 1672683,
+          "context_start": 1672440,
+          "context_end": 1672922,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9195,
+      "assessment": "no_clear_topic",
+      "note": "طلب الزوجة زيادة آية أخرى.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9196,
+      "assessment": "no_clear_topic",
+      "note": "كلمة «فقال:» الممهدة للبيتين التاليين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9197,
+      "assessment": "supported",
+      "note": "البيت الثاني في ذكر العرش فوق الماء وأن رب العالمين فوق العرش.",
+      "topics": [
+        {
+          "topic": "صفات الله",
+          "category": "العقيدة",
+          "aliases": [
+            "فوق العرش رب العالمينا"
+          ],
+          "rationale": "إقرار بعلو الله فوق العرش في بيت شعري منسوب لابن رواحة.",
+          "evidence_start": 1672713,
+          "evidence_end": 1672764,
+          "context_start": 1672440,
+          "context_end": 1672922,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "وأن العرش فوق الماء طاف"
+          ],
+          "rationale": "تتمة الأبيات المنسوبة إليه في القصة.",
+          "evidence_start": 1672713,
+          "evidence_end": 1672764,
+          "context_start": 1672440,
+          "context_end": 1672922,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9198,
+      "assessment": "supported",
+      "note": "البيت الثالث في ذكر الملائكة المقربين حملة العرش.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "وتحمله ملائكة كرام"
+          ],
+          "rationale": "خاتمة الأبيات الثلاثة التي أنشدها لزوجته في الرواية الأولى.",
+          "evidence_start": 1672767,
+          "evidence_end": 1672810,
+          "context_start": 1672440,
+          "context_end": 1672922,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9199,
+      "assessment": "no_clear_topic",
+      "note": "قول الزوجة «آمنت بالله، وكذبت البصر» ختامًا لمحاورتها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9200,
+      "assessment": "supported",
+      "note": "يروي إخبار النبي -صلى الله عليه وسلم- بالواقعة وضحكه وعدم تغييره على ابن رواحة.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فضحك، ولم يغير عليه"
+          ],
+          "rationale": "إقرار النبي وتبسمه من لطيفة ابن رواحة مع زوجته.",
+          "evidence_start": 1672847,
+          "evidence_end": 1672921,
+          "context_start": 1672440,
+          "context_end": 1672922,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9201,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ابن وهب عن أسامة بن زيد عن نافع للرواية الثانية في قصة الجارية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9202,
+      "assessment": "no_clear_topic",
+      "note": "مطلع الرواية الثانية ومفادها وقوعه على جاريته ومراجعة زوجته له.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9203,
+      "assessment": "no_clear_topic",
+      "note": "طلب الزوجة منه القراءة مع كونه جنبًا في سياق الاختبار.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9204,
+      "assessment": "no_clear_topic",
+      "note": "كلمة «فقال:» الممهدة للبيتين في الرواية الثانية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9205,
+      "assessment": "supported",
+      "note": "البيت الأول من الرواية الثانية في الشهادة بالرسالة وعلو الله فوق السموات.",
+      "topics": [
+        {
+          "topic": "صفات الله",
+          "category": "العقيدة",
+          "aliases": [
+            "فوق السموات من عل"
+          ],
+          "rationale": "تقرير صفة العلو فوق السموات في البيت المروي.",
+          "evidence_start": 1673111,
+          "evidence_end": 1673178,
+          "context_start": 1672922,
+          "context_end": 1673253,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        },
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "شهدت بإذن الله أن محمدا"
+          ],
+          "rationale": "شاهد شعري من الرواية الثانية مع التنبيه في آخرها على روايته لحسان.",
+          "evidence_start": 1673111,
+          "evidence_end": 1673178,
+          "context_start": 1672922,
+          "context_end": 1673253,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9206,
+      "assessment": "supported",
+      "note": "البيت الثاني في ذكر أبي يحيى ويحيى وقبول عملهما.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "وأن أبا يحيى ويحيى"
+          ],
+          "rationale": "تتمة البيتين المتنازع في نسبتهما بين ابن رواحة وحسان.",
+          "evidence_start": 1673181,
+          "evidence_end": 1673234,
+          "context_start": 1672922,
+          "context_end": 1673253,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9207,
+      "assessment": "supported",
+      "note": "تنبيه نقدي على أن البيتين الأخيرين رويا أيضًا لحسان بن ثابت.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "وقد رويا لحسان"
+          ],
+          "rationale": "توثيق اختلاف نسبة البيتين بين ابن رواحة وحسان بن ثابت.",
+          "evidence_start": 1673237,
+          "evidence_end": 1673252,
+          "context_start": 1672922,
+          "context_end": 1673253,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9208,
+      "assessment": "no_clear_topic",
+      "note": "إسناد شريك عن المقدام بن شريح عن أبيه عن عائشة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9209,
+      "assessment": "supported",
+      "note": "شهادة عائشة بأن النبي -صلى الله عليه وسلم- كان يتمثل بشعر عبد الله بن رواحة.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "يتمثل النبي بشعر عبد الله بن رواحة"
+          ],
+          "rationale": "مكانة شعر ابن رواحة وتمثل النبي -صلى الله عليه وسلم- به.",
+          "evidence_start": 1673302,
+          "evidence_end": 1673375,
+          "context_start": 1673253,
+          "context_end": 1673413,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9210,
+      "assessment": "supported",
+      "note": "يورد الشطر الذي كان النبي يتمثل به أحيانًا «ويأتيك بالأخبار من لم تزود» (لغير ابن رواحة في السياق).",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "ويأتيك بالأخبار من لم تزود"
+          ],
+          "rationale": "تمثل النبي ببيت شعري متداول في سياق الحديث عن تمثله بشعر ابن رواحة.",
+          "evidence_start": 1673378,
+          "evidence_end": 1673412,
+          "context_start": 1673253,
+          "context_end": 1673413,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9211,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ابن إسحاق عن محمد بن جعفر عن عروة في أخبار غزوة مؤتة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9212,
+      "assessment": "supported",
+      "note": "يفيد أخذ ابن رواحة الراية في معركة مؤتة بعد قتل صاحبه.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "أخذ الراية"
+          ],
+          "rationale": "تسلم ابن رواحة قيادة الجيش والراية في مؤتة بعد استشهاد الأمير قبله.",
+          "evidence_start": 1673472,
+          "evidence_end": 1673509,
+          "context_start": 1673413,
+          "context_end": 1673856,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9213,
+      "assessment": "supported",
+      "note": "يصف التواء ابن رواحة وتردده ثم استنزاله نفسه للتقدم للقتال على فرسه.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "يستنزل نفسه"
+          ],
+          "rationale": "معالجة النفس وتغليب الإقدام بعد لحظة التردد في ساحة مؤتة.",
+          "evidence_start": 1673512,
+          "evidence_end": 1673602,
+          "context_start": 1673413,
+          "context_end": 1673856,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9214,
+      "assessment": "no_clear_topic",
+      "note": "ذكر إسناد عبد الله بن أبي بكر بن حزم لأرجوزة النزول.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9215,
+      "assessment": "no_clear_topic",
+      "note": "عبارة التمهيد «أنه قال عند ذلك:».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9216,
+      "assessment": "supported",
+      "note": "البيت الأول من أرجوزة مؤتة يقسم فيها على نفسه بالنزول للقتال طوعًا أو كرهًا.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "أقسمت بالله لتنزلنه"
+          ],
+          "rationale": "بيت رجز قيل عند حملة مؤتة.",
+          "evidence_start": 1673666,
+          "evidence_end": 1673709,
+          "context_start": 1673603,
+          "context_end": 1673856,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لتنزلنه طائعة أو لا لتكرهنه"
+          ],
+          "rationale": "إلزام النفس بالنزول إلى القتال في شدة الحرب.",
+          "evidence_start": 1673666,
+          "evidence_end": 1673709,
+          "context_start": 1673603,
+          "context_end": 1673856,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9217,
+      "assessment": "supported",
+      "note": "البيت الثاني يعاتب فيه نفسه على كراهية الجنة رغم جلبة القتال.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "إن أجلب الناس وشدوا الرنه"
+          ],
+          "rationale": "تتمة رجز ابن رواحة في مؤتة.",
+          "evidence_start": 1673712,
+          "evidence_end": 1673765,
+          "context_start": 1673603,
+          "context_end": 1673856,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "ما لي أراك تكرهين الجنه"
+          ],
+          "rationale": "تحفيز النفس بطلب الجنة والشهادة.",
+          "evidence_start": 1673712,
+          "evidence_end": 1673765,
+          "context_start": 1673603,
+          "context_end": 1673856,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9218,
+      "assessment": "supported",
+      "note": "البيت الثالث يذكر فيه نفسه بأصلها المهين وزوال الدعة.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "هل أنت إلا نطفة في شنه"
+          ],
+          "rationale": "البيت الثالث من أرجوزة النزول عن الفرس بمؤتة.",
+          "evidence_start": 1673768,
+          "evidence_end": 1673818,
+          "context_start": 1673603,
+          "context_end": 1673856,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9219,
+      "assessment": "supported",
+      "note": "يثبت نزول ابن رواحة وقتاله في مؤتة حتى استشهاده.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فقاتل حتى قتل"
+          ],
+          "rationale": "توثيق استشهاده بمؤتة في رواية ابن إسحاق.",
+          "evidence_start": 1673821,
+          "evidence_end": 1673855,
+          "context_start": 1673413,
+          "context_end": 1673856,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "نزل فقاتل"
+          ],
+          "rationale": "مباشرة القتال ترجلًا حتى نيل الشهادة.",
+          "evidence_start": 1673821,
+          "evidence_end": 1673855,
+          "context_start": 1673413,
+          "context_end": 1673856,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9220,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد الانتقال «وقال أيضا:» إلى الأرجوزة الثانية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9221,
+      "assessment": "supported",
+      "note": "البيت الأول من الأرجوزة الثانية يذكّر فيه نفسه بحتمية الموت واقتراب منيته.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "يا نفس إن لا تقتلي تموتي"
+          ],
+          "rationale": "شاهد رجز ثانٍ لابن رواحة في غزوة مؤتة.",
+          "evidence_start": 1673871,
+          "evidence_end": 1673929,
+          "context_start": 1673856,
+          "context_end": 1674006,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الموت والآخرة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "حمام الموت"
+          ],
+          "rationale": "استحضار حتمية الموت وتفضيل القتل في سبيل الله.",
+          "evidence_start": 1673871,
+          "evidence_end": 1673929,
+          "context_start": 1673856,
+          "context_end": 1674006,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9222,
+      "assessment": "supported",
+      "note": "البيت الثاني يقر فيه بأن الشهادة كانت أمنيته وأن الاقتداء بصاحبيه زيد وجعفر هداية.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "وما تمنيت فقد أعطيت"
+          ],
+          "rationale": "تتمة رجز الشهادة والاقتداء بالأميرين.",
+          "evidence_start": 1673932,
+          "evidence_end": 1673976,
+          "context_start": 1673856,
+          "context_end": 1674006,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "وما تمنيت فقد أعطيت"
+          ],
+          "rationale": "التصريح بتمني الشهادة والابتهاج بإعطائها.",
+          "evidence_start": 1673932,
+          "evidence_end": 1673976,
+          "context_start": 1673856,
+          "context_end": 1674006,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9223,
+      "assessment": "supported",
+      "note": "البيت الثالث يحذر فيه نفسه من الشقاء إن تأخرت عن الإقدام.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "وإن تأخرت فقد شقيت"
+          ],
+          "rationale": "خاتمة الأرجوزة الثانية في معركة مؤتة.",
+          "evidence_start": 1673979,
+          "evidence_end": 1674005,
+          "context_start": 1673856,
+          "context_end": 1674006,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9224,
+      "assessment": "supported",
+      "note": "خبر الوليد بن مسلم عن مسير المسلمين إلى معان وبلوغهم حشد الروم واستشارة زيد لأصحابه.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "ناحية معان",
+            "الروم قد جمعوا"
+          ],
+          "rationale": "سياق التحشد الحربي للروم بناحية معان ومشاورة القيادة.",
+          "evidence_start": 1674008,
+          "evidence_end": 1674130,
+          "context_start": 1674006,
+          "context_end": 1674297,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9225,
+      "assessment": "no_clear_topic",
+      "note": "رأي بعض الصحابة في الشورى بالاكتفاء بإخافة أهل البلاد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9226,
+      "assessment": "no_clear_topic",
+      "note": "انصراف المجلس مع سكوت ابن رواحة تمهيدًا لسؤاله ومشورته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9227,
+      "assessment": "supported",
+      "note": "مشورة ابن رواحة بالمضي للقاء الروم مؤكدًا أنهم لم يخرجوا لغنائم ولا يقاتلون بعدد ولا عدة.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الرأي المسير إليهم"
+          ],
+          "rationale": "إقدام ابن رواحة وثبات رأيه على المسير للقاء العدو.",
+          "evidence_start": 1674195,
+          "evidence_end": 1674296,
+          "context_start": 1674006,
+          "context_end": 1674297,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "التوكل",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "لسنا نقاتلهم بعدد ولا عدة"
+          ],
+          "rationale": "تقرير أن النصر ليس بالعدد والعدة المادية.",
+          "evidence_start": 1674195,
+          "evidence_end": 1674296,
+          "context_start": 1674006,
+          "context_end": 1674297,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9228,
+      "assessment": "no_clear_topic",
+      "note": "إسناد عروة بن الزبير للخبر الختامي في غزوة مؤتة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9229,
+      "assessment": "supported",
+      "note": "عهد النبي للمسلمين بارتضاء رجل من بينهم إذا أصيب ابن رواحة في مؤتة.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فليرتض المسلمون رجلا"
+          ],
+          "rationale": "تنظيم إمارة الجيش بالشورى والاختيار إذا استشهد ابن رواحة.",
+          "evidence_start": 1674321,
+          "evidence_end": 1674399,
+          "context_start": 1674297,
+          "context_end": 1674615,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9230,
+      "assessment": "supported",
+      "note": "خبر نزول هرقل بمآب في مائتي ألف من الروم والمستعربة مقابل المسلمين بمعان.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هرقل",
+            "بمآب",
+            "مائة ألف من الروم"
+          ],
+          "rationale": "رصد قوة جيش هرقل والمستعربة في مؤتة.",
+          "evidence_start": 1674402,
+          "evidence_end": 1674502,
+          "context_start": 1674297,
+          "context_end": 1674615,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9231,
+      "assessment": "supported",
+      "note": "خطبة ابن رواحة في تشجيع الناس عند معان وتذكيرهم بأنهم خرجوا طلبًا للشهادة.",
+      "topics": [
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "للتي خرجتم لها: الشهادة"
+          ],
+          "rationale": "تذكير الجيش بأن مقصد خروجهم هو نيل الشهادة.",
+          "evidence_start": 1674505,
+          "evidence_end": 1674593,
+          "context_start": 1674297,
+          "context_end": 1674615,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فشجع الناس ابن رواحة"
+          ],
+          "rationale": "دوره القيادي في تثبيت الجنود وتشجيعهم عند لقاء الجمع الكبير.",
+          "evidence_start": 1674505,
+          "evidence_end": 1674593,
+          "context_start": 1674297,
+          "context_end": 1674615,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9232,
+      "assessment": "supported",
+      "note": "يفيد قلة عدد جيش المسلمين في مؤتة (ثلاثة آلاف) مقابل حشود الروم.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "ثلاثة آلاف"
+          ],
+          "rationale": "توثيق عدد الجيش الإسلامي في غزوة مؤتة.",
+          "evidence_start": 1674596,
+          "evidence_end": 1674614,
+          "context_start": 1674297,
+          "context_end": 1674615,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1666941,
+        "label": "شُيُوخُهُ وَتَلَامِيذُهُ وَمَشَاهِدُهُ"
+      },
+      {
+        "at": 1667245,
+        "label": "وِلَايَتُهُ وَسَرَايَاهُ وَخَرْصُ خَيْبَرَ"
+      },
+      {
+        "at": 1667593,
+        "label": "عِبَادَتُهُ وَمَنَاقِبُهُ"
+      },
+      {
+        "at": 1669068,
+        "label": "شِعْرُهُ فِي نُصْرَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+      },
+      {
+        "at": 1671579,
+        "label": "خَوْفُهُ مِنَ اللَّهِ وَأَمَانَتُهُ"
+      },
+      {
+        "at": 1672138,
+        "label": "خَبَرُهُ مَعَ أَهْلِهِ وَجَارِيَتِهِ"
+      },
+      {
+        "at": 1673413,
+        "label": "غَزْوَةُ مُؤْتَةَ وَاسْتِشْهَادُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1667721,
+        "end": 1667735
+      },
+      {
+        "start": 1667877,
+        "end": 1667939
+      },
+      {
+        "start": 1668096,
+        "end": 1668104
+      },
+      {
+        "start": 1668194,
+        "end": 1668237
+      },
+      {
+        "start": 1668394,
+        "end": 1668441
+      },
+      {
+        "start": 1668486,
+        "end": 1668503
+      },
+      {
+        "start": 1669090,
+        "end": 1669115
+      },
+      {
+        "start": 1669159,
+        "end": 1669197
+      },
+      {
+        "start": 1669385,
+        "end": 1669448
+      },
+      {
+        "start": 1669710,
+        "end": 1669746
+      },
+      {
+        "start": 1669785,
+        "end": 1669802
+      },
+      {
+        "start": 1670238,
+        "end": 1670255
+      },
+      {
+        "start": 1670769,
+        "end": 1670810
+      },
+      {
+        "start": 1670824,
+        "end": 1670873
+      },
+      {
+        "start": 1671405,
+        "end": 1671424
+      },
+      {
+        "start": 1671907,
+        "end": 1671924
+      },
+      {
+        "start": 1671932,
+        "end": 1672028
+      },
+      {
+        "start": 1672039,
+        "end": 1672062
+      },
+      {
+        "start": 1674208,
+        "end": 1674296
+      },
+      {
+        "start": 1674353,
+        "end": 1674397
+      },
+      {
+        "start": 1674533,
+        "end": 1674587
+      }
+    ],
+    "poetry": [
+      {
+        "start": 1669493,
+        "end": 1669595
+      },
+      {
+        "start": 1669834,
+        "end": 1669893
+      },
+      {
+        "start": 1669946,
+        "end": 1670188
+      },
+      {
+        "start": 1670556,
+        "end": 1670664
+      },
+      {
+        "start": 1671505,
+        "end": 1671559
+      },
+      {
+        "start": 1672632,
+        "end": 1672684
+      },
+      {
+        "start": 1672711,
+        "end": 1672811
+      },
+      {
+        "start": 1673109,
+        "end": 1673235
+      },
+      {
+        "start": 1673376,
+        "end": 1673413
+      },
+      {
+        "start": 1673664,
+        "end": 1673819
+      },
+      {
+        "start": 1673869,
+        "end": 1674006
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1667224,
+        "end": 1667243
+      },
+      {
+        "start": 1667721,
+        "end": 1667735
+      },
+      {
+        "start": 1667878,
+        "end": 1667938
+      },
+      {
+        "start": 1668195,
+        "end": 1668232
+      },
+      {
+        "start": 1668982,
+        "end": 1669061
+      },
+      {
+        "start": 1670770,
+        "end": 1670809
+      },
+      {
+        "start": 1671147,
+        "end": 1671186
+      },
+      {
+        "start": 1671312,
+        "end": 1671329
+      },
+      {
+        "start": 1672016,
+        "end": 1672027
+      },
+      {
+        "start": 1674246,
+        "end": 1674295
+      },
+      {
+        "start": 1674547,
+        "end": 1674587
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1666915,
+        "end": 1666921
+      },
+      {
+        "start": 1666923,
+        "end": 1666929
+      },
+      {
+        "start": 1666933,
+        "end": 1666939
+      },
+      {
+        "start": 1667135,
+        "end": 1667139
+      },
+      {
+        "start": 1667142,
+        "end": 1667148
+      },
+      {
+        "start": 1667231,
+        "end": 1667243
+      },
+      {
+        "start": 1667297,
+        "end": 1667312
+      },
+      {
+        "start": 1667472,
+        "end": 1667486
+      },
+      {
+        "start": 1667726,
+        "end": 1667735
+      },
+      {
+        "start": 1668214,
+        "end": 1668232
+      },
+      {
+        "start": 1668705,
+        "end": 1668709
+      },
+      {
+        "start": 1669013,
+        "end": 1669023
+      },
+      {
+        "start": 1669221,
+        "end": 1669236
+      },
+      {
+        "start": 1669355,
+        "end": 1669359
+      },
+      {
+        "start": 1669597,
+        "end": 1669610
+      },
+      {
+        "start": 1670382,
+        "end": 1670395
+      },
+      {
+        "start": 1670515,
+        "end": 1670526
+      },
+      {
+        "start": 1671703,
+        "end": 1671713
+      },
+      {
+        "start": 1672017,
+        "end": 1672027
+      },
+      {
+        "start": 1673237,
+        "end": 1673251
+      },
+      {
+        "start": 1673829,
+        "end": 1673842
+      },
+      {
+        "start": 1674580,
+        "end": 1674587
+      }
+    ],
+    "names": [
+      {
+        "start": 1666789,
+        "end": 1666838
+      },
+      {
+        "start": 1666887,
+        "end": 1666904
+      },
+      {
+        "start": 1666981,
+        "end": 1666985
+      },
+      {
+        "start": 1666998,
+        "end": 1667009
+      },
+      {
+        "start": 1667012,
+        "end": 1667027
+      },
+      {
+        "start": 1667040,
+        "end": 1667071
+      },
+      {
+        "start": 1667074,
+        "end": 1667096
+      },
+      {
+        "start": 1667099,
+        "end": 1667111
+      },
+      {
+        "start": 1667114,
+        "end": 1667119
+      },
+      {
+        "start": 1667159,
+        "end": 1667167
+      },
+      {
+        "start": 1667170,
+        "end": 1667179
+      },
+      {
+        "start": 1667204,
+        "end": 1667219
+      },
+      {
+        "start": 1667383,
+        "end": 1667387
+      },
+      {
+        "start": 1667430,
+        "end": 1667437
+      },
+      {
+        "start": 1667551,
+        "end": 1667556
+      },
+      {
+        "start": 1667558,
+        "end": 1667567
+      },
+      {
+        "start": 1667570,
+        "end": 1667581
+      },
+      {
+        "start": 1667595,
+        "end": 1667599
+      },
+      {
+        "start": 1667619,
+        "end": 1667628
+      },
+      {
+        "start": 1667636,
+        "end": 1667641
+      },
+      {
+        "start": 1667646,
+        "end": 1667658
+      },
+      {
+        "start": 1667665,
+        "end": 1667668
+      },
+      {
+        "start": 1667681,
+        "end": 1667690
+      },
+      {
+        "start": 1667828,
+        "end": 1667837
+      },
+      {
+        "start": 1667887,
+        "end": 1667896
+      },
+      {
+        "start": 1667962,
+        "end": 1667973
+      },
+      {
+        "start": 1667981,
+        "end": 1667985
+      },
+      {
+        "start": 1667990,
+        "end": 1668012
+      },
+      {
+        "start": 1668019,
+        "end": 1668036
+      },
+      {
+        "start": 1668256,
+        "end": 1668260
+      },
+      {
+        "start": 1668265,
+        "end": 1668270
+      },
+      {
+        "start": 1668279,
+        "end": 1668291
+      },
+      {
+        "start": 1668300,
+        "end": 1668316
+      },
+      {
+        "start": 1668323,
+        "end": 1668340
+      },
+      {
+        "start": 1668582,
+        "end": 1668593
+      },
+      {
+        "start": 1668746,
+        "end": 1668765
+      },
+      {
+        "start": 1668793,
+        "end": 1668803
+      },
+      {
+        "start": 1668812,
+        "end": 1668816
+      },
+      {
+        "start": 1668821,
+        "end": 1668825
+      },
+      {
+        "start": 1668830,
+        "end": 1668842
+      },
+      {
+        "start": 1668866,
+        "end": 1668875
+      },
+      {
+        "start": 1668923,
+        "end": 1668931
+      },
+      {
+        "start": 1669074,
+        "end": 1669078
+      },
+      {
+        "start": 1669122,
+        "end": 1669131
+      },
+      {
+        "start": 1669206,
+        "end": 1669215
+      },
+      {
+        "start": 1669259,
+        "end": 1669278
+      },
+      {
+        "start": 1669281,
+        "end": 1669293
+      },
+      {
+        "start": 1669296,
+        "end": 1669307
+      },
+      {
+        "start": 1669393,
+        "end": 1669396
+      },
+      {
+        "start": 1669422,
+        "end": 1669426
+      },
+      {
+        "start": 1669438,
+        "end": 1669447
+      },
+      {
+        "start": 1669468,
+        "end": 1669477
+      },
+      {
+        "start": 1669618,
+        "end": 1669631
+      },
+      {
+        "start": 1669637,
+        "end": 1669646
+      },
+      {
+        "start": 1669951,
+        "end": 1669955
+      },
+      {
+        "start": 1670165,
+        "end": 1670169
+      },
+      {
+        "start": 1670283,
+        "end": 1670292
+      },
+      {
+        "start": 1670298,
+        "end": 1670302
+      },
+      {
+        "start": 1670305,
+        "end": 1670308
+      },
+      {
+        "start": 1670372,
+        "end": 1670381
+      },
+      {
+        "start": 1670456,
+        "end": 1670460
+      },
+      {
+        "start": 1670465,
+        "end": 1670468
+      },
+      {
+        "start": 1670529,
+        "end": 1670538
+      },
+      {
+        "start": 1670671,
+        "end": 1670674
+      },
+      {
+        "start": 1670679,
+        "end": 1670688
+      },
+      {
+        "start": 1670776,
+        "end": 1670779
+      },
+      {
+        "start": 1670889,
+        "end": 1670893
+      },
+      {
+        "start": 1670898,
+        "end": 1670904
+      },
+      {
+        "start": 1670909,
+        "end": 1670912
+      },
+      {
+        "start": 1670920,
+        "end": 1670927
+      },
+      {
+        "start": 1671015,
+        "end": 1671018
+      },
+      {
+        "start": 1671068,
+        "end": 1671077
+      },
+      {
+        "start": 1671193,
+        "end": 1671209
+      },
+      {
+        "start": 1671216,
+        "end": 1671228
+      },
+      {
+        "start": 1671238,
+        "end": 1671241
+      },
+      {
+        "start": 1671282,
+        "end": 1671291
+      },
+      {
+        "start": 1671336,
+        "end": 1671351
+      },
+      {
+        "start": 1671394,
+        "end": 1671403
+      },
+      {
+        "start": 1671475,
+        "end": 1671478
+      },
+      {
+        "start": 1671581,
+        "end": 1671600
+      },
+      {
+        "start": 1671605,
+        "end": 1671608
+      },
+      {
+        "start": 1671621,
+        "end": 1671630
+      },
+      {
+        "start": 1671762,
+        "end": 1671768
+      },
+      {
+        "start": 1671773,
+        "end": 1671787
+      },
+      {
+        "start": 1671830,
+        "end": 1671839
+      },
+      {
+        "start": 1672072,
+        "end": 1672084
+      },
+      {
+        "start": 1672089,
+        "end": 1672097
+      },
+      {
+        "start": 1672115,
+        "end": 1672119
+      },
+      {
+        "start": 1672124,
+        "end": 1672131
+      },
+      {
+        "start": 1672147,
+        "end": 1672168
+      },
+      {
+        "start": 1672184,
+        "end": 1672198
+      },
+      {
+        "start": 1672230,
+        "end": 1672243
+      },
+      {
+        "start": 1672251,
+        "end": 1672272
+      },
+      {
+        "start": 1672281,
+        "end": 1672303
+      },
+      {
+        "start": 1672311,
+        "end": 1672333
+      },
+      {
+        "start": 1672341,
+        "end": 1672362
+      },
+      {
+        "start": 1672372,
+        "end": 1672383
+      },
+      {
+        "start": 1672391,
+        "end": 1672403
+      },
+      {
+        "start": 1672411,
+        "end": 1672438
+      },
+      {
+        "start": 1672458,
+        "end": 1672475
+      },
+      {
+        "start": 1672924,
+        "end": 1672931
+      },
+      {
+        "start": 1672939,
+        "end": 1672951
+      },
+      {
+        "start": 1672956,
+        "end": 1672961
+      },
+      {
+        "start": 1672981,
+        "end": 1672990
+      },
+      {
+        "start": 1673129,
+        "end": 1673134
+      },
+      {
+        "start": 1673185,
+        "end": 1673193
+      },
+      {
+        "start": 1673189,
+        "end": 1673193
+      },
+      {
+        "start": 1673247,
+        "end": 1673251
+      },
+      {
+        "start": 1673255,
+        "end": 1673259
+      },
+      {
+        "start": 1673264,
+        "end": 1673279
+      },
+      {
+        "start": 1673293,
+        "end": 1673298
+      },
+      {
+        "start": 1673344,
+        "end": 1673361
+      },
+      {
+        "start": 1673415,
+        "end": 1673424
+      },
+      {
+        "start": 1673432,
+        "end": 1673454
+      },
+      {
+        "start": 1673459,
+        "end": 1673463
+      },
+      {
+        "start": 1673617,
+        "end": 1673643
+      },
+      {
+        "start": 1674012,
+        "end": 1674026
+      },
+      {
+        "start": 1674111,
+        "end": 1674114
+      },
+      {
+        "start": 1674177,
+        "end": 1674186
+      },
+      {
+        "start": 1674303,
+        "end": 1674317
+      },
+      {
+        "start": 1674363,
+        "end": 1674372
+      },
+      {
+        "start": 1674438,
+        "end": 1674442
+      },
+      {
+        "start": 1674516,
+        "end": 1674525
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1667313,
+        "end": 1667316
+      },
+      {
+        "start": 1667388,
+        "end": 1667391
+      },
+      {
+        "start": 1667487,
+        "end": 1667490
+      },
+      {
+        "start": 1667942,
+        "end": 1667945
+      },
+      {
+        "start": 1668233,
+        "end": 1668236
+      },
+      {
+        "start": 1668271,
+        "end": 1668274
+      },
+      {
+        "start": 1668570,
+        "end": 1668573
+      },
+      {
+        "start": 1668766,
+        "end": 1668769
+      },
+      {
+        "start": 1669062,
+        "end": 1669065
+      },
+      {
+        "start": 1669192,
+        "end": 1669195
+      },
+      {
+        "start": 1669591,
+        "end": 1669594
+      },
+      {
+        "start": 1670256,
+        "end": 1670259
+      },
+      {
+        "start": 1670874,
+        "end": 1670877
+      },
+      {
+        "start": 1670928,
+        "end": 1670931
+      },
+      {
+        "start": 1671139,
+        "end": 1671142
+      },
+      {
+        "start": 1671304,
+        "end": 1671307
+      },
+      {
+        "start": 1671573,
+        "end": 1671576
+      },
+      {
+        "start": 1671754,
+        "end": 1671757
+      },
+      {
+        "start": 1672063,
+        "end": 1672066
+      },
+      {
+        "start": 1672905,
+        "end": 1672908
+      },
+      {
+        "start": 1672914,
+        "end": 1672917
+      },
+      {
+        "start": 1673231,
+        "end": 1673234
+      },
+      {
+        "start": 1673405,
+        "end": 1673408
+      },
+      {
+        "start": 1674002,
+        "end": 1674005
+      },
+      {
+        "start": 1674155,
+        "end": 1674158
+      },
+      {
+        "start": 1674588,
+        "end": 1674591
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية الست والعشرون المثبتة بالقرائن التسلسلية عبر الصفحات إلى الملحق، وأُبقي عنوان الكتاب (مسنده) والأقوال النبوية -بما فيها القوس المركب المتداخل في (زادك الله حرصا على طواعية الله ورسوله (...))- ظاهرةً في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

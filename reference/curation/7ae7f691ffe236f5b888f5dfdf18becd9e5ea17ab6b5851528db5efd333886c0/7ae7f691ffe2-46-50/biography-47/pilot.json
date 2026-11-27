@@ -1,0 +1,280 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 47,
+  "source_char_start": 1688757,
+  "source_char_end": 1689159,
+  "reviewer": "سرب تحرير الدفعة ٤٦–٥٠",
+  "segments": [
+    {
+      "segment_id": 9405,
+      "assessment": "supported",
+      "note": "يعرّف بأخوّته لربيعة ونوفل ابني الحارث.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أخو ربيعة ونوفل"
+          ],
+          "rationale": "يثبت نسبه وصلة أخوته لربيعة ونوفل.",
+          "evidence_start": 1688813,
+          "evidence_end": 1688829,
+          "context_start": 1688811,
+          "context_end": 1688830,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9406,
+      "assessment": "supported",
+      "note": "يذكر أن اسمه كان «عبد شمس»، وهاجر قبيل الفتح فغيّر النبي صلى الله عليه وسلم اسمه إلى «عبد الله».",
+      "topics": [
+        {
+          "topic": "تغيير الاسم",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "عبد شمس",
+            "عبد الله"
+          ],
+          "rationale": "يروي تسمية النبي صلى الله عليه وسلم له «عبد الله» بعد أن كان اسمه «عبد شمس».",
+          "evidence_start": 1688832,
+          "evidence_end": 1688929,
+          "context_start": 1688830,
+          "context_end": 1688930,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هاجر قبيل الفتح"
+          ],
+          "rationale": "يثبت هجرته قبيل فتح مكة.",
+          "evidence_start": 1688864,
+          "evidence_end": 1688883,
+          "context_start": 1688830,
+          "context_end": 1688930,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9407,
+      "assessment": "supported",
+      "note": "يذكر خروجه في بعض المغازي مع النبي ووفاته بالصفراء وتكفينه في قميص النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "المغازي"
+          ],
+          "rationale": "يثبت خروجه مع النبي صلى الله عليه وسلم في بعض مغازيه.",
+          "evidence_start": 1688932,
+          "evidence_end": 1688980,
+          "context_start": 1688930,
+          "context_end": 1689053,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مات بالصفراء"
+          ],
+          "rationale": "يحدد موضع وفاة عبد الله بن الحارث بالصفراء أثناء بعض المغازي.",
+          "evidence_start": 1688982,
+          "evidence_end": 1688995,
+          "context_start": 1688930,
+          "context_end": 1689053,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "التكفين",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "تكفينه في قميصه"
+          ],
+          "rationale": "ينقل تكفين النبي صلى الله عليه وسلم لعبد الله بن الحارث في قميصه.",
+          "evidence_start": 1688997,
+          "evidence_end": 1689052,
+          "context_start": 1688930,
+          "context_end": 1689053,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9408,
+      "assessment": "supported",
+      "note": "يورد بصيغة التمريض («وقد قيل») قول النبي فيه: «هو سعيد، أدركته السعادة»، ويقيّده المقطع التالي بعدم وجود إسناد.",
+      "topics": [
+        {
+          "topic": "الثناء والنقد",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "هو سعيد، أدركته السعادة"
+          ],
+          "rationale": "ينقل بشارة النبي صلى الله عليه وسلم المروية في عبد الله بن الحارث بصيغة التمريض مع التنبيه اللاحق لابن سعد على انقطاع إسنادها.",
+          "evidence_start": 1689055,
+          "evidence_end": 1689108,
+          "context_start": 1689053,
+          "context_end": 1689143,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 854,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «قال فيه»؛ يُعدّل ليشمل القول كاملًا مع صيغة التمريض «وقد قيل» وربطه بسياق المقطع التالي «بلا إسناد»."
+        }
+      ]
+    },
+    {
+      "segment_id": 9409,
+      "assessment": "supported",
+      "note": "يعقّب على القول السابق بأن ابن سعد أورده بلا إسناد.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "بلا إسناد"
+          ],
+          "rationale": "ينبه على أن إيراد ابن سعد للقول النبوي في المقطع السابق جاء بلا إسناد.",
+          "evidence_start": 1689111,
+          "evidence_end": 1689142,
+          "context_start": 1689053,
+          "context_end": 1689143,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9410,
+      "assessment": "supported",
+      "note": "يفيد أنه لم يترك عقبًا ولا نسلًا.",
+      "topics": [
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "لا نسل له"
+          ],
+          "rationale": "ينفي وجود نسل أو ذرية لصاحب الترجمة.",
+          "evidence_start": 1689145,
+          "evidence_end": 1689158,
+          "context_start": 1689143,
+          "context_end": 1689159,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "negated"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1688930,
+        "label": "وَفَاتُهُ بِالصَّفْرَاءِ وَالْقَوْلُ فِيهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1689077,
+        "end": 1689106
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1689111,
+        "end": 1689142
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1688868,
+        "end": 1688883
+      },
+      {
+        "start": 1688997,
+        "end": 1689013
+      },
+      {
+        "start": 1689132,
+        "end": 1689141
+      }
+    ],
+    "names": [
+      {
+        "start": 1688768,
+        "end": 1688808
+      },
+      {
+        "start": 1688817,
+        "end": 1688822
+      },
+      {
+        "start": 1688824,
+        "end": 1688828
+      },
+      {
+        "start": 1688843,
+        "end": 1688850
+      },
+      {
+        "start": 1688891,
+        "end": 1688896
+      },
+      {
+        "start": 1688920,
+        "end": 1688928
+      },
+      {
+        "start": 1688940,
+        "end": 1688945
+      },
+      {
+        "start": 1689026,
+        "end": 1689031
+      },
+      {
+        "start": 1689120,
+        "end": 1689127
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1689102,
+        "end": 1689105
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية الرقمية المثبتة (2) إلى الملحق، مع إبقاء القوسين الحاويين للقول المنقول ظاهرين في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

@@ -75,6 +75,9 @@ def test_manual_evidence_crossing_inline_marker_retains_both_raw_page_endpoints(
     assert row["page_marker_crossed"] is True
     assert row["page_reference_status"] == "raw_unverified"
     assert row["evidence_text"] == text[start:end]
+    assert row["source_ordinal"] == 1
+    import hashlib
+    assert row["source_sha256"] == hashlib.sha256(text.encode()).hexdigest()
 
 
 def test_zero_placeholder_is_retained_raw_but_never_claimed_as_known_page(page_book):
@@ -107,3 +110,59 @@ def test_title_result_preview_is_400_unicode_code_points_with_its_own_literal_ra
     assert short["preview_truncated"] == 0
     assert short["source_char_end"] == short["biography_char_end"]
     assert short["text_original"] == text[short["source_char_start"]:short["source_char_end"]]
+
+
+def test_raw_marker_lookup_paginates_identical_occurrences_and_anchors_original(client, book):
+    rows = []
+    for page in (1, 2):
+        response = client.get("/api/page-markers", params={"q": "pagev01p001", "page": page, "page_size": 1})
+        assert response.status_code == 200
+        result = response.json()
+        assert result["total"] == 2
+        rows.extend(result["items"])
+    assert rows[0]["source_char_start"] < rows[1]["source_char_start"]
+    for row in rows:
+        start, end = row["source_char_start"], row["source_char_end"]
+        assert book["text"][start:end] == row["raw_marker"] == "PageV01P001"
+        assert row["source_line"] == book["text"][:start].count("\n") + 1
+        assert row["biography_id"] is not None
+    assert client.get("/api/page-markers", params={"q": "PageV01P001", "source_id": 99}).json()["total"] == 0
+    assert client.get("/api/page-markers", params={"q": "1:1"}).status_code == 422
+
+
+def test_lexical_index_bridges_incomplete_page_break_with_literal_witness(tmp_path):
+    from backend.app import create_app
+    from backend.importer import import_book
+
+    original = (
+        "######OpenITI#\r\n#META#Header#End#\r\n"
+        "### $ شخصية مصطنعة\r\n# 🧪 نص مصطنع عند يوم\r\n~~PageV01P005\r\n"
+        "# السَّقيفَةِ في مثال مصطنع. PageV01P006\r\n"
+        "# فقرة مستقلة للاختبار. PageV01P007\r\n"
+        "# عبارة مستقلة للاختبار تبدأ بعد تمام السابقة ms0915. PageV01P008\r\n"
+    )
+    source = tmp_path / "synthetic-bridges.mARkdown"
+    source.write_bytes(original.encode("utf-8"))
+    database = tmp_path / "bridges.sqlite3"
+    import_book(source, database, DICTIONARY)
+    # Reopening a database created with the older schema reconstructs the
+    # derived index without modifying source records or segment IDs.
+    with sqlite3.connect(database) as db:
+        baseline = list(db.execute("SELECT id,text_original FROM segments ORDER BY id"))
+        db.execute("DROP TABLE lexical_segments_fts")
+        db.execute("DROP TABLE lexical_bridges_fts")
+        db.execute("DROP TABLE lexical_index_versions")
+    with TestClient(create_app(database, source)) as client:
+        result = client.get("/api/search", params={"q": "يوم السقيفة", "mode": "phrase"}).json()
+        assert result["total"] == 1
+        item = result["items"][0]
+        assert item["text_original"] == "يوم\r\n~~PageV01P005\r\n# السَّقيفَةِ"
+        assert item["text_original"] == original[item["source_char_start"]:item["source_char_end"]]
+        assert item["context_text"] == original[item["context_char_start"]:item["context_char_end"]]
+        assert (item["first_page_marker"], item["last_page_marker"], item["page_marker_crossed"]) == (
+            "PageV01P005", "PageV01P006", True,
+        )
+        for phrase in ("PageV01P005", "ms0915", "للاختبار عبارة"):
+            assert client.get("/api/search", params={"q": phrase, "mode": "phrase"}).json()["total"] == 0
+    with sqlite3.connect(database) as db:
+        assert list(db.execute("SELECT id,text_original FROM segments ORDER BY id")) == baseline

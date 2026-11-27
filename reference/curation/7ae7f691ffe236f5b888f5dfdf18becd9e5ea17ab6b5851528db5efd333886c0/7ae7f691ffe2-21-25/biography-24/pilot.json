@@ -1,0 +1,264 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 24,
+  "source_char_start": 1638805,
+  "source_char_end": 1639451,
+  "reviewer": "مؤلف الدفعة ٢١–٢٥ — Codex",
+  "segments": [
+    {
+      "segment_id": 8686,
+      "assessment": "no_clear_topic",
+      "note": "العامري تمام التعريف بصاحب العنوان، وبعده يبدأ خبر بدر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8687,
+      "assessment": "supported",
+      "note": "يذكر كتمان إيمانه في خروجه مع أبيه وتحوله إلى المسلمين وقت اللقاء، ثم عده بدريًا.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غزوة بدر"
+          ],
+          "rationale": "يصف الخبر خروجه إلى بدر ثم انتقاله عند التقاء الجمعين، قبل عده من البدريين.",
+          "evidence_start": 1638862,
+          "evidence_end": 1638959,
+          "context_start": 1638860,
+          "context_end": 1638976,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8688,
+      "assessment": "supported",
+      "note": "يذكر غزواته ومواقفه بإجمال، ويصرح بموضع استشهاده وعمره.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "اليمامة"
+          ],
+          "rationale": "يذكر يوم اليمامة موضع الاستشهاد في الخبر، ويقرنه بالعمر.",
+          "evidence_start": 1638996,
+          "evidence_end": 1639037,
+          "context_start": 1638976,
+          "context_end": 1639039,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8689,
+      "assessment": "supported",
+      "note": "قول مصدَّر بلفظ «وقيل» في السبق إلى الإسلام والهجرة الأولى إلى الحبشة، من غير تعيين القائل هنا.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الهجرة الأولى إلى الحبشة"
+          ],
+          "rationale": "تُحفظ صيغة «وقيل»، مع تعيين الحبشة والهجرة الأولى في النقل دون حسمه.",
+          "evidence_start": 1639041,
+          "evidence_end": 1639108,
+          "context_start": 1638860,
+          "context_end": 1639127,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8690,
+      "assessment": "no_clear_topic",
+      "note": "صدر النقل عن الواقدي يتعلق بلقاء الحج والقول الآتيين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8691,
+      "assessment": "no_clear_topic",
+      "note": "يضبط الواقدي موعد اللقاء بحج أبي بكر قبل حجة الوداع، وهو الموعد الذي يرد عليه التعقيب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8692,
+      "assessment": "supported",
+      "note": "هذا بلاغ يذكره سهيل لأبي بكر، ولفظ الحديث هنا جزء من رواية اللقاء التي ناقش المصنف توقيتها.",
+      "topics": [
+        {
+          "topic": "شفاعة الشهيد",
+          "category": "العقيدة",
+          "aliases": [
+            "يشفع الشهيد"
+          ],
+          "rationale": "هذا لفظ البلاغ الذي ساقه سهيل بحسب النقل. تعقيب المصنف يناقش زمن قول سهيل على فرض صدوره، والسياق يحفظ هذا القيد.",
+          "evidence_start": 1639288,
+          "evidence_end": 1639316,
+          "context_start": 1639127,
+          "context_end": 1639446,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8693,
+      "assessment": "supported",
+      "note": "يطبق سهيل في الخبر لفظ الشفاعة على رجائه من ابنه عبد الله. علامة الصفحة تقع قبل التعقيب المتصل برجائه.",
+      "topics": [
+        {
+          "topic": "شفاعة الشهيد",
+          "category": "العقيدة",
+          "aliases": [
+            "الرجاء في شفاعة الابن"
+          ],
+          "rationale": "الرجاء منسوب إلى سهيل في خبر ذُكر له توقيت اعترض عليه المصنف، وقيد نسبة القول.",
+          "evidence_start": 1639326,
+          "evidence_end": 1639351,
+          "context_start": 1639127,
+          "context_end": 1639446,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8694,
+      "assessment": "no_clear_topic",
+      "note": "يعترض المصنف على التوقيت الوارد في الخبر الأول، ويقترح توقيتًا مشروطًا بصحة صدور القول.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8695,
+      "assessment": "no_clear_topic",
+      "note": "واو تمهيدية في آخر النص قبل عنوان سهيل التالي؛ لا دلالة موضوعية مستقلة لها.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1638860,
+        "label": "مِنْ أَخْبَارِ عَبْدِ اللَّهِ"
+      },
+      {
+        "at": 1639127,
+        "label": "خَبَرُ شَفَاعَةِ الشَّهِيدِ وَالتَّعْقِيبُ عَلَيْهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1639231,
+        "end": 1639247
+      },
+      {
+        "start": 1639288,
+        "end": 1639316
+      },
+      {
+        "start": 1639326,
+        "end": 1639351
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1638882,
+        "end": 1638893
+      },
+      {
+        "start": 1639367,
+        "end": 1639381
+      },
+      {
+        "start": 1639394,
+        "end": 1639405
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1638878,
+        "end": 1638881
+      },
+      {
+        "start": 1639008,
+        "end": 1639015
+      },
+      {
+        "start": 1639088,
+        "end": 1639094
+      },
+      {
+        "start": 1639176,
+        "end": 1639186
+      },
+      {
+        "start": 1639288,
+        "end": 1639299
+      }
+    ],
+    "names": [
+      {
+        "start": 1638816,
+        "end": 1638824
+      },
+      {
+        "start": 1638828,
+        "end": 1638840
+      },
+      {
+        "start": 1639134,
+        "end": 1639141
+      },
+      {
+        "start": 1639157,
+        "end": 1639164
+      },
+      {
+        "start": 1639193,
+        "end": 1639205
+      },
+      {
+        "start": 1639240,
+        "end": 1639247
+      },
+      {
+        "start": 1639251,
+        "end": 1639260
+      },
+      {
+        "start": 1639340,
+        "end": 1639348
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1639317,
+        "end": 1639320
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية المثبتة بقرينة نصية إلى الملحق. لم يظهر متن الحاشية داخل الترجمة."
+  }
+}

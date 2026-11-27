@@ -4,6 +4,7 @@ from __future__ import annotations
 import asyncio
 from concurrent.futures import ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
+from contextlib import closing
 import copy
 import hashlib
 import json
@@ -20,6 +21,7 @@ from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, field_validator
 
 from .normalization import normalize_arabic
+from .references import reference_row
 from .semantic import (DEFAULT_DB, DEFAULT_SEMANTIC_DIR, canonical_connection, semantic_status,
                        load_models, file_sha256)
 from .semantic import model_artifact_stamps, DIMENSION, VECTOR_DTYPE, QUERY_PREFIX, PROFILE_ID
@@ -95,9 +97,16 @@ def _bound_terms(values):
     return list(dict.fromkeys(str(value).strip() for value in values if str(value).strip()))[:16]
 
 
+def _readonly_windows(directory):
+    path = (Path(directory) / "windows.sqlite3").resolve()
+    connection = sqlite3.connect(path.as_uri() + "?mode=ro&immutable=1", uri=True, timeout=30)
+    connection.row_factory = sqlite3.Row
+    return connection
+
+
 def _topic_expansions(db_path, topic_ids):
     values = []
-    with canonical_connection(db_path) as db:
+    with closing(canonical_connection(db_path)) as db:
         for topic_id in topic_ids[:16]:
             row = db.execute("SELECT name,search_terms_csv FROM topics WHERE id=? AND parent_id IS NOT NULL", (topic_id,)).fetchone()
             if row:
@@ -130,7 +139,7 @@ def _attach_topic_context(target, row):
     qualified={'criticism','contested','accusation','negated'}
     if target.get('stance') in qualified and row.get('stance') not in qualified:
         return
-    for field in ('topic_audit_id','topic_id','topic_name','topic_review_status','agent_decision','human_status','subject_scope','stance','rationale','relation_type','context_char_start','context_char_end','context_text'):
+    for field in ('topic_audit_id','topic_id','topic_name','topic_review_status','agent_decision','human_status','subject_scope','stance','rationale','relation_type','context_char_start','context_char_end','context_text','topic_witness_start','topic_witness_end'):
         if field in row:target[field]=row[field]
 
 
@@ -234,18 +243,24 @@ def _lexical_candidates(db_path, query, status):
         return []
     if status.get("ready"):
         _vectors(status)
-        with sqlite3.connect(Path(status["directory"]) / "windows.sqlite3") as db:
-            db.row_factory = sqlite3.Row
+        with closing(_readonly_windows(status["directory"])) as db:
             scope=status.get('pilot_biography_ids')
             if scope == []: return []
             clause = ' AND w.biography_id IN ('+','.join('?' for _ in scope)+')' if scope is not None else ''
             return [dict(row) for row in db.execute("SELECT w.* FROM windows_fts f JOIN windows w ON w.id=f.window_id WHERE windows_fts MATCH ?"+clause+" ORDER BY bm25(windows_fts) LIMIT ?", (query,*(scope or []),LEXICAL_CANDIDATES))]
     from .reading import build_reading_view
-    with canonical_connection(db_path) as db:
+    from .lexical_search import index_ready
+    with closing(canonical_connection(db_path)) as db:
         scope=status.get('pilot_biography_ids')
         if scope == []: return []
         clause=' AND s.biography_id IN ('+','.join('?' for _ in scope)+')' if scope is not None else ''
-        rows = db.execute("SELECT s.id,s.source_id,s.section_id,s.biography_id,s.source_char_start,s.source_char_end,s.text_original,COALESCE(b.heading,sc.heading) heading FROM segments_fts f JOIN segments s ON s.id=f.segment_id JOIN source_sections sc ON sc.id=s.section_id LEFT JOIN biographies b ON b.id=s.biography_id WHERE segments_fts MATCH ?"+clause+" ORDER BY bm25(segments_fts) LIMIT ?", (query,*(scope or []),LEXICAL_CANDIDATES)).fetchall()
+        table, key = ("lexical_segments_fts", "rowid") if index_ready(db) else ("segments_fts", "segment_id")
+        rows = db.execute(f"""
+            SELECT s.id,s.source_id,s.section_id,s.biography_id,s.source_char_start,s.source_char_end,
+                   s.text_original,COALESCE(b.heading,sc.heading) heading
+              FROM {table} f JOIN segments s ON s.id=f.{key} JOIN source_sections sc ON sc.id=s.section_id
+              LEFT JOIN biographies b ON b.id=s.biography_id WHERE {table} MATCH ?
+        """ + clause + f" ORDER BY bm25({table}),s.id LIMIT ?", (query,*(scope or []),LEXICAL_CANDIDATES)).fetchall()
         result = []
         for row in rows:
             item = dict(row)
@@ -297,7 +312,7 @@ def _semantic_candidates(query, status):
         elif not scope:
             return []
         else:
-            with sqlite3.connect(Path(directory)/'windows.sqlite3') as scoped_db:
+            with closing(_readonly_windows(directory)) as scoped_db:
                 eligible=np.array([row[0]-1 for row in scoped_db.execute('SELECT id FROM windows WHERE biography_id IN ('+','.join('?' for _ in scope)+')',scope)],dtype=np.int64)
         count=min(count,len(eligible))
         if not count:return []
@@ -310,8 +325,7 @@ def _semantic_candidates(query, status):
         return []
     indices = scoped_indices(status['directory'],scores,count)
     rows = []
-    with sqlite3.connect(Path(status["directory"]) / "windows.sqlite3") as db:
-        db.row_factory = sqlite3.Row
+    with closing(_readonly_windows(status["directory"])) as db:
         for index in indices:
             row = dict(db.execute("SELECT * FROM windows WHERE id=?", (int(index) + 1,)).fetchone())
             row["cosine"] = float(scores[index])
@@ -323,8 +337,7 @@ def _semantic_candidates(query, status):
         take = min(50,len(paragraph_scores))
         selected = scoped_indices(paragraph['directory'],paragraph_scores,take)
         paragraph_rows=[]
-        with sqlite3.connect(Path(paragraph["directory"])/"windows.sqlite3") as db:
-            db.row_factory=sqlite3.Row
+        with closing(_readonly_windows(paragraph["directory"])) as db:
             for index in selected:
                 row=dict(db.execute("SELECT * FROM windows WHERE id=?",(int(index)+1,)).fetchone())
                 row["id"]=-row["id"]
@@ -378,8 +391,10 @@ def _rerank(query, rows, model_fingerprint=None):
 
 def _literal_results(rows, db_path, hybrid):
     from .reading import build_reading_view
+    if not rows:
+        return []
     result = []
-    with canonical_connection(db_path) as db:
+    with closing(canonical_connection(db_path)) as db:
         sources = {row["id"]: dict(row) for row in db.execute("SELECT id,sha256,full_text FROM sources")}
         for row in rows:
             item = {key: value for key, value in row.items() if key not in ("clean_text", "text_original", "cosine", "source_sha256", "token_count")}
@@ -409,17 +424,7 @@ def _literal_results(rows, db_path, hybrid):
                 item['match_type']='topic_candidate'
                 item['reason']='ترشيح من فهرس الموضوعات: '+item.get('topic_name','')+'؛ '+item.get('rationale','')+' · '+('اعتماد بشري للوسم' if item.get('topic_review_status')=='reviewed' else 'مراجعة نصية بواسطة وكيل، بانتظار اعتمادك')
             item['retrieval_methods']=methods
-            def page_at(offset):
-                previous = db.execute("SELECT raw_marker,source_char_offset,source_char_end FROM page_markers WHERE source_id=? AND source_char_offset<=? ORDER BY source_char_offset DESC LIMIT 1", (item["source_id"], offset)).fetchone()
-                if previous and offset < previous["source_char_end"]:
-                    return previous
-                return db.execute("SELECT raw_marker,source_char_offset,source_char_end FROM page_markers WHERE source_id=? AND source_char_offset>=? ORDER BY source_char_offset LIMIT 1", (item["source_id"], offset)).fetchone()
-            marker, last_marker = page_at(a), page_at(b - 1)
-            item["first_page_marker"] = marker[0] if marker else None
-            item["last_page_marker"] = last_marker[0] if last_marker else None
-            item["page_marker_crossed"] = (marker["source_char_offset"] if marker else None) != (last_marker["source_char_offset"] if last_marker else None)
-            item["page_marker"] = marker[0] if marker and marker[0] != "PageV00P000" else None
-            item["page_reference_status"] = "raw_unverified"
+            reference_row(db, item)
             # Context can be read separately, but rejected/approved tags are not
             # turned into automatic scientific assertions about this new search.
             item["reader_url"] = f"/reader/{item['biography_id']}?start={a}&end={b}" if item.get("biography_id") else f"/sections/{item['section_id']}?start={a}&end={b}"
@@ -430,13 +435,16 @@ def _literal_results(rows, db_path, hybrid):
                     raise RuntimeError('سياق موضوعي خارج الترجمة؛ رفضت النتيجة')
                 item['context_text']=source['full_text'][ca:cb]
                 item['context_reading_view']=build_reading_view(item['context_text'],ca,starts_at_line_start=(ca==0 or source['full_text'][ca-1]=='\n'))
-                item['reader_url']=f"/reader/{item['biography_id']}?start={ca}&end={cb}"
+                item["reader_url"] = f"/reader/{item['biography_id']}?start={ca}&end={cb}"
+                wa, wb = item.get("topic_witness_start", a), item.get("topic_witness_end", b)
+                if ca <= wa < wb <= cb:
+                    item["highlight_url"] = f"/reader/{item['biography_id']}?start={wa}&end={wb}"
             result.append(item)
     return result
 
 
 def _cache_revision(db_path, status):
-    with canonical_connection(db_path) as db:
+    with closing(canonical_connection(db_path)) as db:
         review = db.execute("SELECT COALESCE(MAX(id),0) FROM review_log").fetchone()[0]
         dictionary = [tuple(row) for row in db.execute("SELECT id,name,search_terms_csv,dictionary_status FROM topics ORDER BY id")]
         from .pilot import pilot_revision
@@ -454,6 +462,50 @@ def _cache_revision(db_path, status):
         paragraph_artifacts=[(str(path.name),path.stat().st_size,path.stat().st_mtime_ns) for path in paths if path.exists()]
     dictionary_fingerprint = hashlib.sha256(json.dumps(dictionary, ensure_ascii=False).encode()).hexdigest()
     return {"index": status.get("fingerprint"), "profile": PROFILE_ID, "model_fingerprint": status.get("model_fingerprint"), "model_artifacts": model_artifact_stamps(), "dictionary": dictionary_fingerprint, "artifacts": artifacts,"paragraph_artifacts":paragraph_artifacts, "status": status["status"], "sources": status["sources"], "review_log": review,'pilot':pilot}
+
+
+def _lookup_scope(plan, db_path):
+    topic_terms = _topic_expansions(db_path, plan.get("topic_ids", []))
+    from .pilot import search_scope
+    biographies, spans = search_scope(db_path, plan)
+
+    def filter_candidates(rows):
+        return [
+            row for row in _include(_exclude(rows, plan), plan)
+            if (biographies is None or row.get("biography_id") in biographies)
+            and (spans is None or any(
+                row["source_id"] == source and row["source_char_start"] < end and row["source_char_end"] > start
+                for source, start, end in spans
+            ))
+        ]
+
+    return topic_terms, biographies, filter_candidates
+
+
+def lexical_preview(request, db_path):
+    """Retrieve a provisional lexical page without initializing inference."""
+    started = time.perf_counter()
+    query = request.q.strip()
+    if not query:
+        raise ValueError("اكتب طلبًا للبحث.")
+    plan = request.plan.model_dump() if request.plan else {"meaning": query}
+    topic_terms, biographies, filter_candidates = _lookup_scope(plan, db_path)
+    meaning = (plan.get("meaning") or query).strip()
+    expression = _lexical_query(meaning, plan, topic_terms)
+    from .pilot import topic_candidates
+    lexical = filter_candidates(_lexical_candidates(db_path, expression, {"ready": False, "pilot_biography_ids": biographies}))
+    topical = filter_candidates(topic_candidates(db_path, expression, plan))
+    ranked = deduplicate_overlaps(rrf_fuse(lexical, [], topical=topical))[:RERANK_CANDIDATES]
+    begin = (request.page - 1) * request.page_size
+    return {
+        "mode": "lexical_only", "items": _literal_results(ranked[begin:begin + request.page_size], db_path, False),
+        "total": len(ranked), "page": request.page, "page_size": request.page_size, "query": query,
+        "interpretation": plan, "cache_hit": False, "elapsed_ms": round((time.perf_counter() - started) * 1000, 2),
+        "ranking": {
+            "lexical_candidates": len(lexical), "semantic_candidates": 0, "topic_candidates": len(topical), "reranked": 0,
+        },
+        "total_scope": "retrieved_candidates_not_book_coverage",
+    }
 
 
 def smart_search(payload, db_path=DEFAULT_DB, semantic_dir=None):
@@ -485,17 +537,13 @@ def smart_search(payload, db_path=DEFAULT_DB, semantic_dir=None):
             except Exception as error:
                 integrity_warning="فهرس الفقرات غير صالح؛ استخدم الفهرس السياقي المكتمل وحده. "+str(error)
                 status={**status,"paragraph_status":{**status["paragraph_status"],"ready":False,"status":"stale"},"semantic_granularity":"context_only"}
-        topic_terms = _topic_expansions(db_path, plan.get("topic_ids", []))
-        from .pilot import topic_candidates, search_scope
-        biography_scope,topic_spans=search_scope(db_path,plan)
+        topic_terms, biography_scope, filter_candidates = _lookup_scope(plan, db_path)
+        from .pilot import topic_candidates
         status={**status,'pilot_biography_ids':biography_scope}
-        def scope_rows(rows):
-            return [row for row in rows if (biography_scope is None or row.get('biography_id') in biography_scope) and
-                    (topic_spans is None or any(row['source_id']==source and row['source_char_start']<b and row['source_char_end']>a for source,a,b in topic_spans))]
         selected_meaning = (plan.get("meaning") or q).strip()
         lexical_query = _lexical_query(selected_meaning, plan, topic_terms)
-        lexical = scope_rows(_include(_exclude(_lexical_candidates(db_path, lexical_query, status), plan), plan))
-        topical=scope_rows(_include(_exclude(topic_candidates(db_path,lexical_query,plan),plan),plan))
+        lexical = filter_candidates(_lexical_candidates(db_path, lexical_query, status))
+        topical = filter_candidates(topic_candidates(db_path, lexical_query, plan))
         semantic, morphological, warning = [], [], integrity_warning
         # An edited description is authoritative. The original request remains
         # returned as query for audit; it must not silently override the edit.
@@ -506,11 +554,11 @@ def smart_search(payload, db_path=DEFAULT_DB, semantic_dir=None):
         hybrid = bool(status.get("ready"))
         if hybrid:
             try:
-                semantic = scope_rows(_include(_exclude(_semantic_candidates(query_text, status), plan), plan))
+                semantic = filter_candidates(_semantic_candidates(query_text, status))
                 if PROFILE_ID != "legacy-e5" and status.get("paragraph_status", {}).get("ready"):
                     from .morphology import candidates as morphology_candidates
                     try:
-                        morphological = scope_rows(_include(_exclude(morphology_candidates(selected_meaning, status), plan), plan))
+                        morphological = filter_candidates(morphology_candidates(selected_meaning, status))
                     except Exception as error:
                         warning = ((warning + " ") if warning else "") + "تعذر فهرس اشتقاق الصيغ؛ يعمل الاسترجاع بالنص والدلالة المتاحين فقط. " + str(error)
             except ValueError:
@@ -606,6 +654,13 @@ def smart_router(db_path, semantic_dir=None):
     @router.get("/api/semantic/status")
     def status():
         return semantic_status(db_path, semantic_dir)
+
+    @router.post("/api/search/lexical-preview")
+    def preview(payload: SmartRequest):
+        try:
+            return lexical_preview(payload, db_path)
+        except ValueError as error:
+            raise HTTPException(422, str(error)) from error
 
     @router.post("/api/search/smart")
     async def search(payload: SmartRequest):

@@ -1,0 +1,1051 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 26,
+  "source_char_start": 1640338,
+  "source_char_end": 1642554,
+  "reviewer": "سرب تحرير الدفعة ٢٦–٣٠",
+  "segments": [
+    {
+      "segment_id": 8711,
+      "assessment": "supported",
+      "note": "يسرد تمام نسب البراء بن مالك إلى النجار ونسبته الأنصارية النجارية المدنية.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "نسب البراء بن مالك",
+            "الأنصاري النجاري المدني"
+          ],
+          "rationale": "يستكمل نسب صاحب الترجمة إلى بني النجار ونسبته إلى المدينة.",
+          "evidence_start": 1640394,
+          "evidence_end": 1640477,
+          "context_start": 1640338,
+          "context_end": 1640479,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8712,
+      "assessment": "supported",
+      "note": "يصف البراء بالبطل الكرار وبصحبة رسول الله صلى الله عليه وسلم وأخوة أنس بن مالك.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "البطل الكرار"
+          ],
+          "rationale": "وصف صريح لصاحب الترجمة بالبسالة والكر في القتال.",
+          "evidence_start": 1640481,
+          "evidence_end": 1640493,
+          "context_start": 1640479,
+          "context_end": 1640583,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الصحبة النبوية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "صاحب رسول الله"
+          ],
+          "rationale": "يثبت صحبة البراء بن مالك لرسول الله صلى الله عليه وسلم مع ذكر أخيه أنس.",
+          "evidence_start": 1640495,
+          "evidence_end": 1640530,
+          "context_start": 1640479,
+          "context_end": 1640583,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8713,
+      "assessment": "supported",
+      "note": "يثبت شهود البراء غزوة أحد ومبايعته بيعة الرضوان تحت الشجرة.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غزوة أحد",
+            "شهد أحدا"
+          ],
+          "rationale": "ينص على مشاركة البراء بن مالك في غزوة أحد.",
+          "evidence_start": 1640585,
+          "evidence_end": 1640593,
+          "context_start": 1640479,
+          "context_end": 1640625,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "بيعة الرضوان",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بايع تحت الشجرة"
+          ],
+          "rationale": "المبايعة تحت الشجرة هي بيعة الرضوان التي شهدها صاحب الترجمة.",
+          "evidence_start": 1640595,
+          "evidence_end": 1640611,
+          "context_start": 1640479,
+          "context_end": 1640625,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8714,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد إسنادي بصيغة التمريض «قيل» يقدم نص كتاب عمر بن الخطاب إلى أمراء الجيش في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8715,
+      "assessment": "supported",
+      "note": "نص كتاب عمر المروي بصيغة «قيل» في التحذير من تأمير البراء على جيش لإفراطه في الإقدام، مع علامة ms0996 والرقم (1).",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "تولية الإمارة على الجيش",
+            "النهي عن تأمير البراء"
+          ],
+          "rationale": "ينهى عمر بن الخطاب أمراء الجيش عن استعمال البراء في القيادة العسكرية خشية إهلاك الجيش بإقدامه، والخبر مسبوق بصيغة «قيل».",
+          "evidence_start": 1640669,
+          "evidence_end": 1640727,
+          "context_start": 1640625,
+          "context_end": 1640741,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8716,
+      "assessment": "supported",
+      "note": "صدر خبر حديقة اليمامة بصيغة «وبلغنا»، وفيه أمر البراء أصحابه بإلقائه في الحديقة على ترس.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "حرب مسيلمة الكذاب",
+            "يوم الحديقة"
+          ],
+          "rationale": "يصف واقعة حرب مسيلمة الكذاب باليمامة واقتحام الحديقة، مع إبقاء صيغة البلاغ «وبلغنا».",
+          "evidence_start": 1640753,
+          "evidence_end": 1640849,
+          "context_start": 1640741,
+          "context_end": 1640995,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8717,
+      "assessment": "supported",
+      "note": "يتم خبر الحديقة ببيان اقتحام البراء وحده وفتحه باب الحديقة.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الاقتحام في القتال",
+            "فتح باب الحديقة"
+          ],
+          "rationale": "شاهد صريح على إقدام البراء وقتاله داخل الحديقة حتى فتح بابها.",
+          "evidence_start": 1640853,
+          "evidence_end": 1640905,
+          "context_start": 1640741,
+          "context_end": 1640995,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8718,
+      "assessment": "supported",
+      "note": "يذكر كثرة جراحه باليمامة وإقامة خالد بن الوليد عليه شهرًا لمداواته، مع الرقم (2).",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "جراح الحرب",
+            "حديقة اليمامة"
+          ],
+          "rationale": "يوثق إصابة البراء ببضعة وثمانين جرحًا في حرب اليمامة وإقامة خالد بن الوليد لمداواته شهرًا.",
+          "evidence_start": 1640909,
+          "evidence_end": 1640988,
+          "context_start": 1640741,
+          "context_end": 1640995,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8719,
+      "assessment": "supported",
+      "note": "يروي بصيغة «وقد اشتهر» قتل البراء مائة نفس من الشجعان مبارزة.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "المبارزة",
+            "قتال الشجعان"
+          ],
+          "rationale": "يذكر ما اشتهر من قتله مائة مقاتل مبارزة في حروبه، مع حفظ صيغة التمريض والشهرة.",
+          "evidence_start": 1640997,
+          "evidence_end": 1641056,
+          "context_start": 1640995,
+          "context_end": 1641058,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8720,
+      "assessment": "no_clear_topic",
+      "note": "إسناد خبر حصار تستر: معمر عن أيوب عن ابن سيرين؛ تمهيد نقلي بلا موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8721,
+      "assessment": "supported",
+      "note": "يبدأ متن خبر حصار تستر بمخاطبة الأشعري للبراء في تدبير دخول السرب مع نفر، وفيه الحاشية (3).",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "حصار تستر",
+            "دخول السرب"
+          ],
+          "rationale": "يتعلق بتدبير حصار تستر وتكليف أبي موسى الأشعري للبراء باختيار نفر لدخول السرب.",
+          "evidence_start": 1641096,
+          "evidence_end": 1641219,
+          "context_start": 1641058,
+          "context_end": 1641573,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8722,
+      "assessment": "no_clear_topic",
+      "note": "مبدأ حوار البراء مع مجزأة بن ثور في طلب رجل جلد من قومه، وتمام المقصود في المقاطع اللاحقة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8723,
+      "assessment": "no_clear_topic",
+      "note": "سؤال مقتضب داخل الحوار المتصل («قال: ولم؟»).",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8724,
+      "assessment": "no_clear_topic",
+      "note": "جواب مقتضب داخل الحوار المتصل («قال: لحاجة.»).",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8725,
+      "assessment": "no_clear_topic",
+      "note": "عرض مجزأة نفسه للمهمة داخل الحوار قبل بيانها؛ يتوسطه علامة الصفحة PageV01P196.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8726,
+      "assessment": "no_clear_topic",
+      "note": "بيان البراء لمهمة دخول السرب في سياق الحوار المتصل مع مجزأة بن ثور.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8727,
+      "assessment": "no_clear_topic",
+      "note": "موافقة مجزأة بن ثور على مصاحبة البراء في دخول السرب؛ تمهد لخبر الاقتحام في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8728,
+      "assessment": "supported",
+      "note": "خاتمة خبر السرب في تستر: مقتل مجزأة بن ثور أول الداخلين، ثم خروج البراء وقتاله وقتله وفتح تستر؛ يفصل بين مصير مجزأة ومصير البراء.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مقتل مجزأة بن ثور"
+          ],
+          "rationale": "يصف مقتل مجزأة بن ثور عند خروجه أول من دخل السرب بصخرة، وهو شخص مذكور لا صاحب الترجمة.",
+          "evidence_start": 1641412,
+          "evidence_end": 1641465,
+          "context_start": 1641058,
+          "context_end": 1641573,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فتح تستر"
+          ],
+          "rationale": "يذكر اقتحام البراء والناس السرب والقتال في جوف المدينة حتى تم فتح تستر.",
+          "evidence_start": 1641492,
+          "evidence_end": 1641566,
+          "context_start": 1641058,
+          "context_end": 1641573,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "استشهاد البراء بتستر"
+          ],
+          "rationale": "يثبت مقتل البراء بن مالك صاحب الترجمة في جوف المدينة يوم فتح تستر.",
+          "evidence_start": 1641492,
+          "evidence_end": 1641548,
+          "context_start": 1641058,
+          "context_end": 1641573,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8729,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الحديث المرفوع: سلامة عن عمه عقيل عن الزهري؛ مدخل نقلي بلا موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8730,
+      "assessment": "supported",
+      "note": "يروي عن أنس مرفوعًا منقبة البراء بن مالك في إبرار الله لقسمه؛ والأقواس هنا لحصر القول النبوي (body_literal) لا علامة حاشية.",
+      "topics": [
+        {
+          "topic": "الثناء والنقد",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "منقبة البراء",
+            "الثناء النبوي"
+          ],
+          "rationale": "ثناء نبوي صريح على البراء بن مالك في جملة من يبر الله قسمهم رغم رثاثة هيئتهم الظاهرة.",
+          "evidence_start": 1641629,
+          "evidence_end": 1641702,
+          "context_start": 1641573,
+          "context_end": 1641931,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "إبرار القسم",
+            "إجابة الدعاء"
+          ],
+          "rationale": "ينص الحديث المرفوع على كرامة إبرار القسم على الله وإجابة دعائه.",
+          "evidence_start": 1641656,
+          "evidence_end": 1641702,
+          "context_start": 1641573,
+          "context_end": 1641931,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8731,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد سردي لواقعة اشتداد القتال وإيجاع المشركين في المسلمين قبل استشفاعهم بقسم البراء.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8732,
+      "assessment": "no_clear_topic",
+      "note": "تذكير المسلمين للبراء بقول النبي وطلبهم منه أن يقسم على ربه؛ مقدمة مباشرة لدعائه في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8733,
+      "assessment": "supported",
+      "note": "ينقل دعاء البراء وقسمه على الله بالنصر في المعركة («أقسم عليك يا رب...»)، مع عبارة «وذكر الحديث» والرقم (2).",
+      "topics": [
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "القسم على الله",
+            "الدعاء عند اشتداد القتال"
+          ],
+          "rationale": "دعاء صريح من البراء بن مالك وقسم على الله بطلب النصر في سياق القتال الممهد له في المقطعين السابقين.",
+          "evidence_start": 1641877,
+          "evidence_end": 1641911,
+          "context_start": 1641573,
+          "context_end": 1641931,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8734,
+      "assessment": "no_clear_topic",
+      "note": "صدر إسناد عبد السلام بن مطهر عن أبي سهل البصري (3) عن محمد بن سيرين؛ ينتهي السطر بعلامة PageV01P197 وسط الإسناد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8735,
+      "assessment": "no_clear_topic",
+      "note": "تتمة الإسناد («عن أنس:») المفصول بعلامة الصفحة السابقة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8736,
+      "assessment": "no_clear_topic",
+      "note": "مدخل حوار أنس بن مالك مع أخيه البراء وإنكاره تغنيه؛ يكتمل المضمون في جواب البراء والرواية التالية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8737,
+      "assessment": "supported",
+      "note": "جواب البراء لأخيه أنس وفيه تمنيه ألا يموت على فراشه رغم قتله تسعة وتسعين نفسًا مبارزة، مع الحاشية (1).",
+      "topics": [
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "تمني الشهادة",
+            "ألا أموت على فراشي"
+          ],
+          "rationale": "يظهر فيه خوف البراء من الموت على فراشه وتعلقه بالشهادة بعد ما خاضه من القتال.",
+          "evidence_start": 1642079,
+          "evidence_end": 1642180,
+          "context_start": 1641931,
+          "context_end": 1642247,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "المبارزة"
+          ],
+          "rationale": "إخبار البراء نفسه عن قتله تسعة وتسعين من المشركين مبارزة سوى ما شارك فيه.",
+          "evidence_start": 1642111,
+          "evidence_end": 1642180,
+          "context_start": 1641931,
+          "context_end": 1642247,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8738,
+      "assessment": "supported",
+      "note": "رواية أخرى لمراجعة أنس لأخيه البراء في تغنيه بالشعر بعد أن أبدله الله به القرآن.",
+      "topics": [
+        {
+          "topic": "تلاوة القرآن",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "تفضيل القرآن على الشعر",
+            "مراجعة أنس في التغني بالشعر"
+          ],
+          "rationale": "يعاتب أنس بن مالك أخاه البراء على التغني بالشعر مع تذكيره بما أبدله الله به من القرآن؛ والعتاب صادر عن أنس (شخص مذكور) موجه إلى صاحب الترجمة.",
+          "evidence_start": 1642200,
+          "evidence_end": 1642246,
+          "context_start": 1641931,
+          "context_end": 1642247,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8739,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الرواية الثانية في التغني عن حماد بن سلمة بلفظ «زعم ثابت، عن أنس».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8740,
+      "assessment": "no_clear_topic",
+      "note": "مطلع الحوار في رواية ثابت عن أنس: دخوله على البراء وهو يتغنى ويرنم قوسه وسؤاله له.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8741,
+      "assessment": "supported",
+      "note": "جواب البراء في رواية ثابت مؤكدًا تطلعه للشهادة لا الموت على فراشه وحلفه على قتله بضعًا وتسعين، مع الرقم (2).",
+      "topics": [
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "أتراني أموت على فراشي"
+          ],
+          "rationale": "ينكر البراء على نفسه توقع الموت على الفراش شوقًا إلى الشهادة بعد قتله بضعًا وتسعين.",
+          "evidence_start": 1642358,
+          "evidence_end": 1642407,
+          "context_start": 1642247,
+          "context_end": 1642414,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8742,
+      "assessment": "no_clear_topic",
+      "note": "إسناد خبر الزارة: ابن عون عن محمد؛ مدخل نقلي بلا موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8743,
+      "assessment": "supported",
+      "note": "خبر مبارزة البراء لمرزبان الزارة وطعنه وصرعه وأخذ سلبه، مع علامة ms0997 والرقمين (3) و(4).",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "مبارزة مرزبان الزارة"
+          ],
+          "rationale": "شاهد على مبارزة البراء لمرزبان الزارة وطعنه وقتله في المواجهة.",
+          "evidence_start": 1642441,
+          "evidence_end": 1642490,
+          "context_start": 1642414,
+          "context_end": 1642508,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "السلب والغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "أخذ السلب",
+            "سلب القتيل"
+          ],
+          "rationale": "يذكر أخذ البراء سلب المقتول بعد مبارزته وقتله.",
+          "evidence_start": 1642492,
+          "evidence_end": 1642501,
+          "context_start": 1642414,
+          "context_end": 1642508,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8744,
+      "assessment": "supported",
+      "note": "يؤرخ استشهاد البراء بن مالك يوم فتح تستر سنة عشرين للهجرة، وتختم به علامة PageV01P198.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "استشهد سنة عشرين",
+            "فتح تستر"
+          ],
+          "rationale": "تعيين زمان استشهاد البراء بن مالك ومكانه يوم فتح تستر سنة عشرين.",
+          "evidence_start": 1642510,
+          "evidence_end": 1642540,
+          "context_start": 1642414,
+          "context_end": 1642554,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فتح تستر"
+          ],
+          "rationale": "يربط الوفاة بوقعة فتح تستر سنة عشرين.",
+          "evidence_start": 1642517,
+          "evidence_end": 1642540,
+          "context_start": 1642414,
+          "context_end": 1642554,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1640625,
+        "label": "مِنْ مَشَاهِدِهِ وَأَخْبَارِ شَجَاعَتِهِ"
+      },
+      {
+        "at": 1641058,
+        "label": "خَبَرُ حِصَارِ تُسْتَرَ"
+      },
+      {
+        "at": 1641573,
+        "label": "مَنْقَبَةُ الْقَسَمِ عَلَى اللَّهِ"
+      },
+      {
+        "at": 1641931,
+        "label": "مُرَاجَعَتُهُ فِي التَّغَنِّي وَطَلَبُ الشَّهَادَةِ"
+      },
+      {
+        "at": 1642414,
+        "label": "مُبَارَزَتُهُ بِالزَّارَةِ وَتَارِيخُ اسْتِشْهَادِهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1640669,
+        "end": 1640727
+      },
+      {
+        "start": 1641150,
+        "end": 1641220
+      },
+      {
+        "start": 1641250,
+        "end": 1641288
+      },
+      {
+        "start": 1641296,
+        "end": 1641300
+      },
+      {
+        "start": 1641308,
+        "end": 1641314
+      },
+      {
+        "start": 1641322,
+        "end": 1641341
+      },
+      {
+        "start": 1641361,
+        "end": 1641392
+      },
+      {
+        "start": 1641400,
+        "end": 1641409
+      },
+      {
+        "start": 1641628,
+        "end": 1641703
+      },
+      {
+        "start": 1641776,
+        "end": 1641869
+      },
+      {
+        "start": 1641877,
+        "end": 1641911
+      },
+      {
+        "start": 1642065,
+        "end": 1642071
+      },
+      {
+        "start": 1642079,
+        "end": 1642180
+      },
+      {
+        "start": 1642200,
+        "end": 1642246
+      },
+      {
+        "start": 1642338,
+        "end": 1642350
+      },
+      {
+        "start": 1642358,
+        "end": 1642407
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1640481,
+        "end": 1640493
+      },
+      {
+        "start": 1640669,
+        "end": 1640695
+      },
+      {
+        "start": 1640853,
+        "end": 1640905
+      },
+      {
+        "start": 1641877,
+        "end": 1641911
+      },
+      {
+        "start": 1642079,
+        "end": 1642106
+      },
+      {
+        "start": 1642510,
+        "end": 1642540
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1640589,
+        "end": 1640593
+      },
+      {
+        "start": 1640596,
+        "end": 1640611
+      },
+      {
+        "start": 1640702,
+        "end": 1640707
+      },
+      {
+        "start": 1640842,
+        "end": 1640849
+      },
+      {
+        "start": 1640920,
+        "end": 1640937
+      },
+      {
+        "start": 1641050,
+        "end": 1641056
+      },
+      {
+        "start": 1641118,
+        "end": 1641127
+      },
+      {
+        "start": 1641168,
+        "end": 1641171
+      },
+      {
+        "start": 1641659,
+        "end": 1641680
+      },
+      {
+        "start": 1642052,
+        "end": 1642057
+      },
+      {
+        "start": 1642147,
+        "end": 1642153
+      },
+      {
+        "start": 1642214,
+        "end": 1642220
+      },
+      {
+        "start": 1642239,
+        "end": 1642245
+      },
+      {
+        "start": 1642321,
+        "end": 1642330
+      },
+      {
+        "start": 1642441,
+        "end": 1642445
+      },
+      {
+        "start": 1642497,
+        "end": 1642501
+      },
+      {
+        "start": 1642510,
+        "end": 1642529
+      }
+    ],
+    "names": [
+      {
+        "start": 1640349,
+        "end": 1640380
+      },
+      {
+        "start": 1640398,
+        "end": 1640449
+      },
+      {
+        "start": 1640500,
+        "end": 1640509
+      },
+      {
+        "start": 1640541,
+        "end": 1640546
+      },
+      {
+        "start": 1640570,
+        "end": 1640581
+      },
+      {
+        "start": 1640636,
+        "end": 1640649
+      },
+      {
+        "start": 1640681,
+        "end": 1640687
+      },
+      {
+        "start": 1640753,
+        "end": 1640759
+      },
+      {
+        "start": 1640768,
+        "end": 1640781
+      },
+      {
+        "start": 1640950,
+        "end": 1640964
+      },
+      {
+        "start": 1641010,
+        "end": 1641016
+      },
+      {
+        "start": 1641060,
+        "end": 1641064
+      },
+      {
+        "start": 1641069,
+        "end": 1641073
+      },
+      {
+        "start": 1641078,
+        "end": 1641087
+      },
+      {
+        "start": 1641100,
+        "end": 1641107
+      },
+      {
+        "start": 1641134,
+        "end": 1641148
+      },
+      {
+        "start": 1641228,
+        "end": 1641234
+      },
+      {
+        "start": 1641236,
+        "end": 1641248
+      },
+      {
+        "start": 1641417,
+        "end": 1641422
+      },
+      {
+        "start": 1641497,
+        "end": 1641503
+      },
+      {
+        "start": 1641575,
+        "end": 1641580
+      },
+      {
+        "start": 1641589,
+        "end": 1641593
+      },
+      {
+        "start": 1641598,
+        "end": 1641604
+      },
+      {
+        "start": 1641611,
+        "end": 1641614
+      },
+      {
+        "start": 1641688,
+        "end": 1641702
+      },
+      {
+        "start": 1641712,
+        "end": 1641718
+      },
+      {
+        "start": 1641779,
+        "end": 1641783
+      },
+      {
+        "start": 1641788,
+        "end": 1641797
+      },
+      {
+        "start": 1641933,
+        "end": 1641951
+      },
+      {
+        "start": 1641959,
+        "end": 1641973
+      },
+      {
+        "start": 1641983,
+        "end": 1641996
+      },
+      {
+        "start": 1642017,
+        "end": 1642020
+      },
+      {
+        "start": 1642041,
+        "end": 1642047
+      },
+      {
+        "start": 1642254,
+        "end": 1642266
+      },
+      {
+        "start": 1642272,
+        "end": 1642276
+      },
+      {
+        "start": 1642281,
+        "end": 1642284
+      },
+      {
+        "start": 1642302,
+        "end": 1642308
+      },
+      {
+        "start": 1642416,
+        "end": 1642423
+      },
+      {
+        "start": 1642428,
+        "end": 1642432
+      },
+      {
+        "start": 1642446,
+        "end": 1642452
+      },
+      {
+        "start": 1642453,
+        "end": 1642459
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1640735,
+        "end": 1640738
+      },
+      {
+        "start": 1640989,
+        "end": 1640992
+      },
+      {
+        "start": 1641128,
+        "end": 1641131
+      },
+      {
+        "start": 1641567,
+        "end": 1641570
+      },
+      {
+        "start": 1641925,
+        "end": 1641928
+      },
+      {
+        "start": 1641974,
+        "end": 1641977
+      },
+      {
+        "start": 1642181,
+        "end": 1642184
+      },
+      {
+        "start": 1642408,
+        "end": 1642411
+      },
+      {
+        "start": 1642474,
+        "end": 1642477
+      },
+      {
+        "start": 1642502,
+        "end": 1642505
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية العشر المثبتة بتسلسل الصفحات إلى الملحق، وبقيت الأقواس القولية مثل الحديث المرفوع «(كم من ضعيف...)» حرفية في المتن. لم تظهر متون الحواشي داخل الترجمة."
+  }
+}

@@ -26,3 +26,5 @@ CREATE TABLE IF NOT EXISTS pilot_topic_aliases (
 CREATE VIRTUAL TABLE IF NOT EXISTS pilot_topics_fts USING fts5(evidence_id UNINDEXED,topic_text,context_text,tokenize='unicode61');
 CREATE INDEX IF NOT EXISTS idx_pilot_evidence_topic ON pilot_evidence(topic_id,human_status,agent_decision);
 CREATE INDEX IF NOT EXISTS idx_pilot_evidence_bio ON pilot_evidence(biography_id);
+CREATE INDEX IF NOT EXISTS idx_pilot_evidence_segment ON pilot_evidence(segment_id);
+CREATE INDEX IF NOT EXISTS idx_pilot_events_evidence ON pilot_events(evidence_id);

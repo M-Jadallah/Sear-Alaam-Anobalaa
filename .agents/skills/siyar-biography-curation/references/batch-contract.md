@@ -60,7 +60,7 @@ python -m backend.curation upgrade --batch <batch-directory> --db <database> --s
 
 `candidates:[{start,end,raw,decision,reason}]` يراجع جميع المرشحات المصدرة مرة واحدة، بالنص الحرفي نفسه؛ `decision` من `verified_marker,body_literal,ambiguous`. النشر الحالي ينقل فقط الإشارة الرقمية ASCII المثبتة مثل `(1)`؛ غيرها يبقى ظاهرًا ويُسجل القيد، ولا يُحذف خلسة.
 
-احفظ `bodies_status` من `absent,present_unlinked,uncertain`، و`body_ranges:[{start,end}]`، و`notice` صادقًا للدفعة؛ انسخ التنبيه نفسه حرفيًا إلى `pilot.presentation.footnote_notice`. `present_unlinked` يحتاج نطاق متن واحدًا على الأقل، و`absent` لا تحمل نطاقات متن. الإصدار الحالي يرفض `linked` لأن الربط الفعلي بين الإشارة والمتن غير مدعوم؛ تبقى المتون المكتشفة ظاهرة بوصفها `present_unlinked`، ولا تُكتب رسالة الغياب. قد لا يغطي كاشف الأقواس القصيرة كل شكل جديد؛ افحص النص كاملًا وأبق غير المدعوم ظاهرًا مع ملاحظة، ولا تعدل `source.json` لإجباره على القبول.
+احفظ `bodies_status` من `absent,present_unlinked,linked,uncertain`، و`body_ranges:[{start,end}]`، و`notice` صادقًا للدفعة؛ انسخ التنبيه نفسه حرفيًا إلى `pilot.presentation.footnote_notice`. `present_unlinked` يحتاج نطاق متن واحدًا على الأقل، و`absent` لا تحمل نطاقات متن. استخدم `linked` عند تحقق جميع المتون المسجلة، وأضف `links:[{marker_start,marker_end,body_start,body_end,reason}]`. طابق الإشارة مع قرار `verified_marker` والمتن مع نطاقه الحرفي داخل الترجمة. تبقى المتون ظاهرة في القارئ والنسخ. قد يفوت الكاشف بعض الأقواس؛ افحص النص كاملًا وأبق الموضع غير المدعوم ظاهرًا مع ملاحظة.
 
 ### `audit.json`
 
@@ -68,7 +68,7 @@ python -m backend.curation upgrade --batch <batch-directory> --db <database> --s
 
 ## التحقق والمعاينة والنشر
 
-تضم بصمة التأليف في v2 ملف `diacritics.json` أيضًا، وتلزم بوابتا التدقيق `checks.diacritics` و`checks.paragraph_context`، إضافةً إلى البوابات السابقة. لا يُرحّل نجاح v1 إلى هذه البوابات؛ المدقق يراجع الضبط والإعراب والأسماء وأسباب الحدود فعليًا. الحالات اللغوية المعلقة الموثقة ليست إخفاق تحقق بنيويًا، لكنها تبقى ظاهرة بوصفها غير محسومة.
+تضم بصمة التأليف في v2 ملف `diacritics.json` أيضًا، وتلزم بوابات التدقيق `checks.diacritics` و`checks.paragraph_context` و`checks.word_endings` و`checks.compound_names` و`checks.inflection_ambiguity`، إضافةً إلى البوابات السابقة. لا يُرحّل نجاح v1 إلى هذه البوابات؛ المدقق يراجع الضبط وأواخر الكلمات والأسماء المركبة ومواضع التباس الإعراب وأسباب الحدود فعليًا. الحالات اللغوية المعلقة الموثقة ليست إخفاق تحقق بنيويًا، لكنها تبقى ظاهرة بوصفها غير محسومة.
 
 ```powershell
 python -m backend.curation status --batch <batch-directory> --db <database> --source <source.mARkdown>

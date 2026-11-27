@@ -1,0 +1,739 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 46,
+  "source_char_start": 1687340,
+  "source_char_end": 1688757,
+  "reviewer": "سرب تحرير الدفعة ٤٦–٥٠",
+  "segments": [
+    {
+      "segment_id": 9386,
+      "assessment": "supported",
+      "note": "يعرّف بكنية صاحب الترجمة «أبو أروى».",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو أروى"
+          ],
+          "rationale": "يثبت كنية ربيعة بن الحارث «أبو أروى».",
+          "evidence_start": 1687401,
+          "evidence_end": 1687410,
+          "context_start": 1687399,
+          "context_end": 1687411,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9387,
+      "assessment": "supported",
+      "note": "يعدد أولاد ربيعة بن الحارث الذكور والإناث، ومنهم آدم في ختام القائمة.",
+      "topics": [
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الأولاد",
+            "الذرية"
+          ],
+          "rationale": "يسرد ذرية ربيعة بن الحارث وأسماء بنيه وبناته.",
+          "evidence_start": 1687413,
+          "evidence_end": 1687526,
+          "context_start": 1687411,
+          "context_end": 1687527,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9388,
+      "assessment": "supported",
+      "note": "يذكر استرضاع ابنه آدم في هذيل ومقتله طفلاً بحجر في حرب بين هذيل وبني ليث بن بكر؛ والخبر عن ابنه المذكور.",
+      "topics": [
+        {
+          "topic": "الرضاع",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "المسترضع"
+          ],
+          "rationale": "يذكر استرضاع آدم بن ربيعة في قبيلة هذيل.",
+          "evidence_start": 1687529,
+          "evidence_end": 1687557,
+          "context_start": 1687527,
+          "context_end": 1687647,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "حرب هذيل وبني ليث"
+          ],
+          "rationale": "يروي مقتل الطفل آدم بن ربيعة بحجر أثناء حرب قبلية بين هذيل وبني ليث بن بكر.",
+          "evidence_start": 1687559,
+          "evidence_end": 1687646,
+          "context_start": 1687527,
+          "context_end": 1687647,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9389,
+      "assessment": "supported",
+      "note": "ينقل قول النبي صلى الله عليه وسلم في إهدار دم ابن ربيعة بن الحارث أول دماء الجاهلية الموضوعة.",
+      "topics": [
+        {
+          "topic": "القصاص والعفو",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "وضع الدماء",
+            "دماء الجاهلية"
+          ],
+          "rationale": "يورد الحكم النبوي بوضع دم ابن ربيعة بن الحارث أول دماء الجاهلية مرتبطًا بقصة مقتله.",
+          "evidence_start": 1687682,
+          "evidence_end": 1687729,
+          "context_start": 1687527,
+          "context_end": 1687732,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9390,
+      "assessment": "no_clear_topic",
+      "note": "يمهّد لمناقشة تصحيف اسم الابن («آدم») وتنقسم الجملة الثانية عبر PageV01P257 إلى المقطع التالي؛ استُبعد مرشح «الثناء والنقد» لأن «قال فيه» هنا عن تسمية الطفل.",
+      "topics": [],
+      "existing_hits": [
+        {
+          "hit_id": 852,
+          "decision": "exclude",
+          "reason": "لفظ «قال فيه» في «قال فيه: (آدم)» يخبر عن رواية اسم الولد المقتول ومناقشة التصحيف في الكتاب، وليس مدحًا أو جرحًا."
+        }
+      ]
+    },
+    {
+      "segment_id": 9391,
+      "assessment": "supported",
+      "note": "يتمم التعقيب النقدي على تسمية الطفل «آدم» بزيادة ألف في قراءة «دم ابن ربيعة»، مع ترجيح أنه لصغره لم يُحفظ اسمه.",
+      "topics": [
+        {
+          "topic": "التثبت في الأخبار",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "التصحيف",
+            "ضبط الاسم"
+          ],
+          "rationale": "ينقد رواية تسمية المولود بـ«آدم» بأنها نشأت من تصحيف «دم ابن ربيعة» بزيادة ألف، ويرجح أن اسمه لم يُحفظ لصغره.",
+          "evidence_start": 1687788,
+          "evidence_end": 1687849,
+          "context_start": 1687732,
+          "context_end": 1687887,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9392,
+      "assessment": "supported",
+      "note": "يورد قولًا آخر في اسم ابن ربيعة المقتول وهو «تمام بن ربيعة».",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "تمام بن ربيعة",
+            "اسم الابن"
+          ],
+          "rationale": "ينقل قولًا مغايرًا في تسمية ابن ربيعة المقتول بأنه تمام بن ربيعة في سياق الخلاف حول اسمه.",
+          "evidence_start": 1687852,
+          "evidence_end": 1687886,
+          "context_start": 1687732,
+          "context_end": 1687887,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9393,
+      "assessment": "supported",
+      "note": "يذكر فارق السن بين ربيعة وعمه العباس (بسنتين) وغيابه بالشام وقت غزوة بدر.",
+      "topics": [
+        {
+          "topic": "الميلاد والنشأة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السن",
+            "أسن من العباس"
+          ],
+          "rationale": "يحدد سن ربيعة مقارنة بعمه العباس.",
+          "evidence_start": 1687896,
+          "evidence_end": 1687931,
+          "context_start": 1687887,
+          "context_end": 1687969,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرحلات",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الشام",
+            "غائب بالشام"
+          ],
+          "rationale": "يفيد غياب ربيعة في الشام إبان غزوة بدر.",
+          "evidence_start": 1687933,
+          "evidence_end": 1687968,
+          "context_start": 1687887,
+          "context_end": 1687969,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9394,
+      "assessment": "supported",
+      "note": "ينقل عن ابن سعد خروج العباس ونوفل مهاجرَين أيام الخندق وتشييع ربيعة لهما إلى الأبواء وهمّه بالرجوع.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "مهاجرين أيام الخندق"
+          ],
+          "rationale": "يذكر هجرة العباس ونوفل أيام الخندق ومرافقة ربيعة لهما إلى الأبواء.",
+          "evidence_start": 1687984,
+          "evidence_end": 1688105,
+          "context_start": 1687969,
+          "context_end": 1688256,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9395,
+      "assessment": "no_clear_topic",
+      "note": "حوار العباس ونوفل مع ربيعة عند الأبواء لثنيه عن الرجوع إلى دار الشرك؛ يتم مع ٩٣٩٤ و٩٣٩٦ قصة إسلامه وهجرته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9396,
+      "assessment": "supported",
+      "note": "خاتمة قصة هجرة ربيعة مع العباس ونوفل وقدومهم المدينة مسلمين.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قدوم المدينة مسلمين",
+            "إسلام ربيعة"
+          ],
+          "rationale": "يفيد استجابة ربيعة ومسيره مع العباس ونوفل حتى قدموا مسلمين.",
+          "evidence_start": 1688221,
+          "evidence_end": 1688255,
+          "context_start": 1687969,
+          "context_end": 1688256,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9397,
+      "assessment": "supported",
+      "note": "يذكر عطاء النبي له بخيبر وشهوده الفتح وحنينًا وبناءه دارًا بالمدينة.",
+      "topics": [
+        {
+          "topic": "الصحبة النبوية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "طعمته بخيبر",
+            "شهد معه"
+          ],
+          "rationale": "يبين إطعام النبي لربيعة بخيبر وصحبته له وبناءه بالمدينة.",
+          "evidence_start": 1688258,
+          "evidence_end": 1688322,
+          "context_start": 1688256,
+          "context_end": 1688372,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الفتح وحنين"
+          ],
+          "rationale": "يثبت شهود ربيعة غزوتي الفتح وحنين مع النبي صلى الله عليه وسلم.",
+          "evidence_start": 1688324,
+          "evidence_end": 1688348,
+          "context_start": 1688256,
+          "context_end": 1688372,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9398,
+      "assessment": "supported",
+      "note": "يؤرخ وفاة ربيعة بن الحارث في خلافة عمر بن الخطاب.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "خلافة عمر"
+          ],
+          "rationale": "يذكر وفاة صاحب الترجمة في خلافة عمر.",
+          "evidence_start": 1688374,
+          "evidence_end": 1688398,
+          "context_start": 1688372,
+          "context_end": 1688399,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9399,
+      "assessment": "supported",
+      "note": "ينقل ثناء النبي صلى الله عليه وسلم على ربيعة («نعم العبد») مع توجيهه بتقصير شعره وتشمير ثوبه.",
+      "topics": [
+        {
+          "topic": "الثناء والنقد",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "نعم العبد"
+          ],
+          "rationale": "يروي ثناء النبي على ربيعة وتوجيهه بتقصير شعره وتشمير ثوبه.",
+          "evidence_start": 1688442,
+          "evidence_end": 1688505,
+          "context_start": 1688399,
+          "context_end": 1688508,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9400,
+      "assessment": "supported",
+      "note": "يذكر شراكة ربيعة مع عثمان في التجارة، ثم يبدأ إحالة حديث جابر في المناسك المكمل في المقطع التالي.",
+      "topics": [
+        {
+          "topic": "العمل والكسب",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "التجارة",
+            "شركة التجارة"
+          ],
+          "rationale": "يثبت اشتغال ربيعة بالتجارة وشراكته مع عثمان بن عفان.",
+          "evidence_start": 1688510,
+          "evidence_end": 1688544,
+          "context_start": 1688508,
+          "context_end": 1688589,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9401,
+      "assessment": "supported",
+      "note": "يتمم لفظ حديث جابر في المناسك بوضع دم ابن ربيعة بن الحارث.",
+      "topics": [
+        {
+          "topic": "القصاص والعفو",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "حديث جابر",
+            "وضع الدم"
+          ],
+          "rationale": "يورد لفظ حديث جابر في المناسك بوضع دم ابن ربيعة بن الحارث.",
+          "evidence_start": 1688600,
+          "evidence_end": 1688643,
+          "context_start": 1688508,
+          "context_end": 1688692,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9402,
+      "assessment": "supported",
+      "note": "يشرح معنى وضع دم ابن ربيعة بأنه الدية التي كان يستحقها ربيعة من أجل ولده.",
+      "topics": [
+        {
+          "topic": "القصاص والعفو",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الدية"
+          ],
+          "rationale": "يفسر المراد بوضع الدم أنه الدية التي يستحقها ربيعة من أجل ولده.",
+          "evidence_start": 1688648,
+          "evidence_end": 1688691,
+          "context_start": 1688508,
+          "context_end": 1688692,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9403,
+      "assessment": "supported",
+      "note": "يذكر قولًا آخر في سنة وفاة ربيعة (سنة ثلاث عشرة)؛ يعدّل المرشح السابق ليشمل السنة كاملة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سنة ثلاث عشرة"
+          ],
+          "rationale": "يسجل القول المروي بوفاته سنة ثلاث عشرة مع صيغة الاختلاف «وقيل».",
+          "evidence_start": 1688694,
+          "evidence_end": 1688723,
+          "context_start": 1688372,
+          "context_end": 1688724,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 853,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على «توفي سنة» دون «ثلاث عشرة» وصيغة «وقيل»؛ يُعدّل ليشمل الجملة كاملة."
+        }
+      ]
+    },
+    {
+      "segment_id": 9404,
+      "assessment": "supported",
+      "note": "ينسب صاحب الترجمة إلى أمه غزية بنت قيس بن طريف.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أمه",
+            "غزية بنت قيس"
+          ],
+          "rationale": "يعرّف بنسب أمه غزية بنت قيس بن طريف.",
+          "evidence_start": 1688726,
+          "evidence_end": 1688756,
+          "context_start": 1688724,
+          "context_end": 1688757,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1687527,
+        "label": "قِصَّةُ ابْنِهِ آدَمَ وَوَضْعُ دَمِهِ"
+      },
+      {
+        "at": 1687887,
+        "label": "إِسْلَامُهُ وَمَشَاهِدُهُ وَوَفَاتُهُ"
+      },
+      {
+        "at": 1688399,
+        "label": "ثَنَاءُ النَّبِيِّ عَلَيْهِ وَشَرَاكَتُهُ وَخَتْمُ التَّرْجَمَةِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1687682,
+        "end": 1687729
+      },
+      {
+        "start": 1688118,
+        "end": 1688218
+      },
+      {
+        "start": 1688442,
+        "end": 1688505
+      },
+      {
+        "start": 1688600,
+        "end": 1688643
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1687819,
+        "end": 1687848
+      },
+      {
+        "start": 1688443,
+        "end": 1688468
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1687538,
+        "end": 1687549
+      },
+      {
+        "start": 1687684,
+        "end": 1687695
+      },
+      {
+        "start": 1687820,
+        "end": 1687848
+      },
+      {
+        "start": 1688236,
+        "end": 1688254
+      },
+      {
+        "start": 1688673,
+        "end": 1688678
+      }
+    ],
+    "names": [
+      {
+        "start": 1687351,
+        "end": 1687396
+      },
+      {
+        "start": 1687401,
+        "end": 1687409
+      },
+      {
+        "start": 1687427,
+        "end": 1687431
+      },
+      {
+        "start": 1687434,
+        "end": 1687442
+      },
+      {
+        "start": 1687445,
+        "end": 1687451
+      },
+      {
+        "start": 1687454,
+        "end": 1687460
+      },
+      {
+        "start": 1687463,
+        "end": 1687467
+      },
+      {
+        "start": 1687470,
+        "end": 1687477
+      },
+      {
+        "start": 1687480,
+        "end": 1687492
+      },
+      {
+        "start": 1687495,
+        "end": 1687506
+      },
+      {
+        "start": 1687509,
+        "end": 1687512
+      },
+      {
+        "start": 1687515,
+        "end": 1687519
+      },
+      {
+        "start": 1687522,
+        "end": 1687525
+      },
+      {
+        "start": 1687530,
+        "end": 1687533
+      },
+      {
+        "start": 1687565,
+        "end": 1687579
+      },
+      {
+        "start": 1687654,
+        "end": 1687659
+      },
+      {
+        "start": 1687703,
+        "end": 1687724
+      },
+      {
+        "start": 1687760,
+        "end": 1687763
+      },
+      {
+        "start": 1687798,
+        "end": 1687807
+      },
+      {
+        "start": 1687867,
+        "end": 1687880
+      },
+      {
+        "start": 1687901,
+        "end": 1687906
+      },
+      {
+        "start": 1687918,
+        "end": 1687924
+      },
+      {
+        "start": 1687947,
+        "end": 1687952
+      },
+      {
+        "start": 1687975,
+        "end": 1687982
+      },
+      {
+        "start": 1687993,
+        "end": 1687999
+      },
+      {
+        "start": 1688001,
+        "end": 1688005
+      },
+      {
+        "start": 1688010,
+        "end": 1688019
+      },
+      {
+        "start": 1688071,
+        "end": 1688076
+      },
+      {
+        "start": 1688150,
+        "end": 1688159
+      },
+      {
+        "start": 1688264,
+        "end": 1688273
+      },
+      {
+        "start": 1688295,
+        "end": 1688300
+      },
+      {
+        "start": 1688389,
+        "end": 1688392
+      },
+      {
+        "start": 1688410,
+        "end": 1688415
+      },
+      {
+        "start": 1688453,
+        "end": 1688468
+      },
+      {
+        "start": 1688515,
+        "end": 1688520
+      },
+      {
+        "start": 1688528,
+        "end": 1688533
+      },
+      {
+        "start": 1688562,
+        "end": 1688566
+      },
+      {
+        "start": 1688623,
+        "end": 1688642
+      },
+      {
+        "start": 1688664,
+        "end": 1688669
+      },
+      {
+        "start": 1688735,
+        "end": 1688755
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1687696,
+        "end": 1687699
+      },
+      {
+        "start": 1687725,
+        "end": 1687728
+      },
+      {
+        "start": 1687881,
+        "end": 1687884
+      },
+      {
+        "start": 1688393,
+        "end": 1688396
+      },
+      {
+        "start": 1688501,
+        "end": 1688504
+      },
+      {
+        "start": 1688619,
+        "end": 1688622
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية الست المثبتة بالقرائن النصية إلى الملحق، مع إبقاء الأقواس الحاوية للأقوال النبوية ولفظ «(آدم)» ظاهرةً في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

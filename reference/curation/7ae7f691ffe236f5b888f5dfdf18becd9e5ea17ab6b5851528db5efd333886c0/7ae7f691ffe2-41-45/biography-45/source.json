@@ -1,0 +1,107 @@
+{
+  "biography_id": 45,
+  "source_ordinal": 45,
+  "heading": "45 - عبيدة بن الحارث بن المطلب بن عبد مناف بن قصي القرشي المطلبي *",
+  "source_char_start": 1686095,
+  "source_char_end": 1686824,
+  "full_text": "### $ 45 - عبيدة بن الحارث بن المطلب بن عبد مناف بن قصي القرشي المطلبي *\n# وأمه: من ثقيف.\n# وكان أحد السابقين الأولين، وهو أسن من رسول الله -صلى الله عليه وسلم-\n~~بعشر سنين.\n# هاجر هو وأخوه الطفيل، وحصين، وكان ربعة من الرجال، مليحا، كبير المنزلة\n~~عند رسول الله -صلى الله عليه وسلم-.\n# وهو الذي بارز رأس المشركين يوم بدر، فاختلفا ضربتين، فأثبت كل منهما\n~~الآخر، وشد علي وحمزة على عتبة فقتلاه، واحتملا عبيدة وبه رمق، ثم توفي\n~~بالصفراء (1) ، في العشر الأخير من رمضان، سنة اثنتين -رضي الله عنه-.\n# وقد كان النبي -صلى الله عليه وسلم- أمره على ستين راكبا من المهاجرين،\n~~وعقد له لواء، فكان أول لواء عقد في الإسلام، فالتقى قريشا وعليهم أبو\n~~سفيان عند ثنية المرة، وكان ذاك أول قتال جرى في الإسلام.\n# قاله: ابن إسحاق (2) . PageV01P256\n",
+  "segments": [
+    {
+      "id": 9379,
+      "source_id": 1,
+      "section_id": 327,
+      "biography_id": 45,
+      "segment_ordinal": 1,
+      "text_original": "# وأمه: من ثقيف.\n",
+      "normalized_search_text": "وامه من ثقيف",
+      "source_char_start": 1686168,
+      "source_char_end": 1686185,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P256"
+    },
+    {
+      "id": 9380,
+      "source_id": 1,
+      "section_id": 327,
+      "biography_id": 45,
+      "segment_ordinal": 2,
+      "text_original": "# وكان أحد السابقين الأولين، وهو أسن من رسول الله -صلى الله عليه وسلم-\n~~بعشر سنين.\n",
+      "normalized_search_text": "وكان احد السابقين الاولين وهو اسن من رسول الله صلي الله عليه وسلم بعشر سنين",
+      "source_char_start": 1686185,
+      "source_char_end": 1686269,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P256"
+    },
+    {
+      "id": 9381,
+      "source_id": 1,
+      "section_id": 327,
+      "biography_id": 45,
+      "segment_ordinal": 3,
+      "text_original": "# هاجر هو وأخوه الطفيل، وحصين، وكان ربعة من الرجال، مليحا، كبير المنزلة\n~~عند رسول الله -صلى الله عليه وسلم-.\n",
+      "normalized_search_text": "هاجر هو واخوه الطفيل وحصين وكان ربعة من الرجال مليحا كبير المنزلة عند رسول الله صلي الله عليه وسلم",
+      "source_char_start": 1686269,
+      "source_char_end": 1686379,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P256"
+    },
+    {
+      "id": 9382,
+      "source_id": 1,
+      "section_id": 327,
+      "biography_id": 45,
+      "segment_ordinal": 4,
+      "text_original": "# وهو الذي بارز رأس المشركين يوم بدر، فاختلفا ضربتين، فأثبت كل منهما\n~~الآخر، وشد علي وحمزة على عتبة فقتلاه، واحتملا عبيدة وبه رمق، ثم توفي\n~~بالصفراء (1) ، في العشر الأخير من رمضان، سنة اثنتين -رضي الله عنه-.\n",
+      "normalized_search_text": "وهو الذي بارز راس المشركين يوم بدر فاختلفا ضربتين فاثبت كل منهما الاخر وشد علي وحمزة علي عتبة فقتلاه واحتملا عبيدة وبه رمق ثم توفي بالصفراء 1 في العشر الاخير من رمضان سنة اثنتين رضي الله عنه",
+      "source_char_start": 1686379,
+      "source_char_end": 1686589,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P256"
+    },
+    {
+      "id": 9383,
+      "source_id": 1,
+      "section_id": 327,
+      "biography_id": 45,
+      "segment_ordinal": 5,
+      "text_original": "# وقد كان النبي -صلى الله عليه وسلم- أمره على ستين راكبا من المهاجرين،\n~~وعقد له لواء، فكان أول لواء عقد في الإسلام، فالتقى قريشا وعليهم أبو\n~~سفيان عند ثنية المرة، وكان ذاك أول قتال جرى في الإسلام.\n",
+      "normalized_search_text": "وقد كان النبي صلي الله عليه وسلم امره علي ستين راكبا من المهاجرين وعقد له لواء فكان اول لواء عقد في الاسلام فالتقي قريشا وعليهم ابو سفيان عند ثنية المرة وكان ذاك اول قتال جري في الاسلام",
+      "source_char_start": 1686589,
+      "source_char_end": 1686788,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P256"
+    },
+    {
+      "id": 9384,
+      "source_id": 1,
+      "section_id": 327,
+      "biography_id": 45,
+      "segment_ordinal": 6,
+      "text_original": "# قاله: ابن إسحاق (2) . PageV01P256\n",
+      "normalized_search_text": "قاله ابن اسحاق 2 pagev01p256",
+      "source_char_start": 1686788,
+      "source_char_end": 1686824,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P256"
+    }
+  ],
+  "existing_hits": [],
+  "footnote_candidates": [
+    {
+      "start": 1686530,
+      "end": 1686533,
+      "raw": "(1)"
+    },
+    {
+      "start": 1686806,
+      "end": 1686809,
+      "raw": "(2)"
+    }
+  ]
+}

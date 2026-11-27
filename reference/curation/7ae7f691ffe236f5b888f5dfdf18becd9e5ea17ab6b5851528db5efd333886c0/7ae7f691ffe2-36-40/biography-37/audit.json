@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "4d3ec37a8a89692e8655cf2a4d5e435032ec5d00cf26ade5285a1269ca95b0ca",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع المئة والثلاثة والثلاثون والستون والواحد وستون مجموعة فقرات والألف والثلاثمئة والثلاث والسبعون كلمة لترجمة عبد الله بن رواحة: أُبقيت «بطارق» و«وطئت البلاد وأخفت» معلّمة `uncertain` بلا إضافات لتنازع الرواية والمعنى مع غياب متن الحاشية، وضُبطت أوزان الأراجيز («لَتَنْزِلِنَّهْ / لَتُكْرَهِنَّهْ») والممنوعات من الصرف وأواخر الوصل، وحُفظت تعقيبات التحقيق التسعة (رد الذهبي على الترمذي في زمن مؤتة وقول أحمد «ليس له أصل»)، واستُبعد المرشحان 844 و845 (تصلية «عليه الصلاة والسلام»)، ونُقلت الحواشي الـ26 مع حفظ أقواس الأقوال المتداخلة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

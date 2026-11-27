@@ -62,6 +62,31 @@ def test_empty_default_meaning_keeps_original_query_fallback(book, smart_module)
     assert [item["source_char_start"] for item in omitted["items"]] == [item["source_char_start"] for item in empty["items"]]
 
 
+def test_lexical_preview_bypasses_inference_and_respects_the_same_plan(book, smart_module, monkeypatch):
+    from backend.app import create_app
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("Lexical preview must not access the inference worker, models or vector status")
+
+    for name in ("semantic_status", "ProcessPoolExecutor", "_vectors", "_models"):
+        monkeypatch.setattr(smart_module, name, forbidden)
+    with TestClient(create_app(book["database"], book["source"])) as client:
+        response = client.post("/api/search/lexical-preview", json={
+            "q": "الإخلاص", "plan": {"meaning": "الإخلاص", "include_terms": ["الصدق"]},
+        })
+        assert response.status_code == 200
+        result = response.json()
+        assert result["mode"] == "lexical_only" and result["ranking"]["semantic_candidates"] == 0
+        assert result["total"] == 1
+        row = result["items"][0]
+        assert row["text_original"] == book["text"][row["source_char_start"]:row["source_char_end"]]
+        assert "الصدق" in row["text_original"]
+        empty = client.post("/api/search/lexical-preview", json={
+            "q": "الإخلاص", "plan": {"meaning": "الإخلاص", "topic_mode": "filter"},
+        }).json()
+        assert empty["items"] == []
+
+
 def test_missing_models_return_explicit_lexical_candidates_exact_source_and_never_persist_labels(book, db, smart_module):
     before = {table: db.execute("SELECT COUNT(*) FROM " + table).fetchone()[0] for table in ("review_log", "topic_hits", "person_mentions")}
     result = smart_module.smart_search({"q": "الإخلاص", "plan": {"meaning": "الإخلاص", "include_terms": [], "exclude_terms": [], "expansion_terms": [], "topic_ids": []}}, book["database"])

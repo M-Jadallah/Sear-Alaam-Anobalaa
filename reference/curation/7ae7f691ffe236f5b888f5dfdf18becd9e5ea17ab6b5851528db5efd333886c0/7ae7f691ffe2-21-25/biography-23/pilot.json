@@ -1,0 +1,297 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 23,
+  "source_char_start": 1638188,
+  "source_char_end": 1638805,
+  "reviewer": "مؤلف الدفعة ٢١–٢٥ — Codex",
+  "segments": [
+    {
+      "segment_id": 8675,
+      "assessment": "supported",
+      "note": "يكمل نسب أبي جندل إلى فهر، وتختم النسبة العامرية والقرشية وصف صاحب الترجمة.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "النسب القرشي العامري"
+          ],
+          "rationale": "يفصّل النسب إلى فهر، ويختم بالنسبة العامرية والقرشية في متن الترجمة.",
+          "evidence_start": 1638242,
+          "evidence_end": 1638325,
+          "context_start": 1638188,
+          "context_end": 1638343,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8676,
+      "assessment": "no_clear_topic",
+      "note": "يعيّن الاسم الشخصي لصاحب الكنية بلفظ «العاص».",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8677,
+      "assessment": "supported",
+      "note": "يبدأ بحبسه على أثر الإسلام، ثم يصف وصوله بالقيود إلى مجلس كتابة الصلح وحضور أبيه.",
+      "topics": [
+        {
+          "topic": "المحن والسجون",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الحبس والتقييد"
+          ],
+          "rationale": "الحبس والتقييد منسوبان للأب، ويتصل الخبر بخروج أبي جندل مقيدًا إلى مجلس الصلح.",
+          "evidence_start": 1638366,
+          "evidence_end": 1638391,
+          "context_start": 1638343,
+          "context_end": 1638681,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "صلح الحديبية",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الحديبية"
+          ],
+          "rationale": "يُصرح بصلح الحديبية زمنًا لبلوغه مجلس الصلح، ويشمل السياق التفاوض بشأن رده.",
+          "evidence_start": 1638393,
+          "evidence_end": 1638438,
+          "context_start": 1638343,
+          "context_end": 1638681,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8678,
+      "assessment": "no_clear_topic",
+      "note": "يتكلم الأب في سياق التفاوض، ويطلب أن يكون أبو جندل أول من يقاضي النبي عليه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8679,
+      "assessment": "no_clear_topic",
+      "note": "قول قصير مجيبٌ لطلب الأب، يطلب فيه النبي أن يهبه أبا جندل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8680,
+      "assessment": "supported",
+      "note": "يذكر امتناع الأب والردّ ويختم بنداء أبي جندل المحتج وهو في قيوده.",
+      "topics": [
+        {
+          "topic": "صلح الحديبية",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "رد أبي جندل"
+          ],
+          "rationale": "الرد والنداء مرحلة من خبر التفاوض، وينقل معه رفض الأب ثم الهرب اللاحق.",
+          "evidence_start": 1638559,
+          "evidence_end": 1638611,
+          "context_start": 1638343,
+          "context_end": 1638681,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8681,
+      "assessment": "no_clear_topic",
+      "note": "يذكر هربًا تالياً بإيجاز بعد الرد، بلا تفاصيل طريق أو زمن.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8682,
+      "assessment": "no_clear_topic",
+      "note": "يحيل إلى الصحيح والمغازي في تمام القصة دون تفصيل جديد أو لفظ تقويم لهذا الخبر هنا.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8683,
+      "assessment": "supported",
+      "note": "يذكر الخلاص والهجرة والجهاد إجمالًا، وتتصل به جملة الشام بعد علامة الصفحة.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [],
+          "rationale": "يثبت المقطع الهجرة بعد الخلاص إجمالًا، دون تسمية مقصد الهجرة نفسها.",
+          "evidence_start": 1638683,
+          "evidence_end": 1638702,
+          "context_start": 1638681,
+          "context_end": 1638796,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8684,
+      "assessment": "supported",
+      "note": "يذكر الجهاد بالشام ثم الوفاة في طاعون عمواس بالأردن وسنة الوفاة.",
+      "topics": [
+        {
+          "topic": "الوباء والمجاعة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "طاعون عمواس"
+          ],
+          "rationale": "يربط خبر الوفاة بالطاعون المسمى ويحدد السنة والمكان كما وردا.",
+          "evidence_start": 1638743,
+          "evidence_end": 1638794,
+          "context_start": 1638681,
+          "context_end": 1638796,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [],
+          "rationale": "يثبت المقطع وصف الوفاة وزمانها ومكانها في رواية المصدر.",
+          "evidence_start": 1638743,
+          "evidence_end": 1638794,
+          "context_start": 1638681,
+          "context_end": 1638796,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8685,
+      "assessment": "no_clear_topic",
+      "note": "إشارة انتقال إلى ترجمة الأخ بعد حد هذه الترجمة، ولا يسمى في هذا المقطع.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1638343,
+        "label": "أَبُو جَنْدَلٍ يَوْمَ الْحُدَيْبِيَةِ"
+      },
+      {
+        "at": 1638681,
+        "label": "هِجْرَتُهُ وَوَفَاتُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1638509,
+        "end": 1638539
+      },
+      {
+        "start": 1638549,
+        "end": 1638555
+      },
+      {
+        "start": 1638586,
+        "end": 1638611
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1638421,
+        "end": 1638438
+      },
+      {
+        "start": 1638743,
+        "end": 1638777
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1638357,
+        "end": 1638364
+      },
+      {
+        "start": 1638376,
+        "end": 1638380
+      },
+      {
+        "start": 1638387,
+        "end": 1638391
+      },
+      {
+        "start": 1638406,
+        "end": 1638420
+      },
+      {
+        "start": 1638654,
+        "end": 1638660
+      },
+      {
+        "start": 1638672,
+        "end": 1638679
+      },
+      {
+        "start": 1638731,
+        "end": 1638741
+      },
+      {
+        "start": 1638758,
+        "end": 1638769
+      }
+    ],
+    "names": [
+      {
+        "start": 1638199,
+        "end": 1638207
+      },
+      {
+        "start": 1638208,
+        "end": 1638237
+      },
+      {
+        "start": 1638242,
+        "end": 1638325
+      },
+      {
+        "start": 1638336,
+        "end": 1638341
+      },
+      {
+        "start": 1638459,
+        "end": 1638464
+      },
+      {
+        "start": 1638535,
+        "end": 1638539
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1638661,
+        "end": 1638664
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية المثبتة بقرينة نصية إلى الملحق. لم يظهر متن الحاشية داخل الترجمة."
+  }
+}

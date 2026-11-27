@@ -1,0 +1,163 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 28,
+  "source_char_start": 1643161,
+  "source_char_end": 1643404,
+  "reviewer": "سرب تحرير الدفعة ٢٦–٣٠",
+  "segments": [
+    {
+      "segment_id": 8754,
+      "assessment": "supported",
+      "note": "يذكر إسلامه مع أبيه نوفل وتوليته إمارة مكة في خلافتي عمر وعثمان.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "ولاية مكة"
+          ],
+          "rationale": "يثبت تولية الحارث بن نوفل إمارة مكة في خلافة عمر بن الخطاب وعثمان بن عفان.",
+          "evidence_start": 1643224,
+          "evidence_end": 1643245,
+          "context_start": 1643208,
+          "context_end": 1643302,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8755,
+      "assessment": "supported",
+      "note": "يفيد تكليف النبي صلى الله عليه وسلم له ببعض الأعمال الإدارية قبل خلافتي عمر وعثمان.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الاستعمال على العمل"
+          ],
+          "rationale": "يثبت أن النبي صلى الله عليه وسلم استعمله على بعض العمل الإداري.",
+          "evidence_start": 1643248,
+          "evidence_end": 1643301,
+          "context_start": 1643208,
+          "context_end": 1643302,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8756,
+      "assessment": "supported",
+      "note": "ينقل بصيغة «وقيل» نزوله مدينة البصرة وبناءه دارًا بها.",
+      "topics": [
+        {
+          "topic": "المدن والأمصار",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "البصرة"
+          ],
+          "rationale": "ينقل خبر نزوله البصرة واتخاذه دارًا فيها بصيغة «وقيل».",
+          "evidence_start": 1643304,
+          "evidence_end": 1643340,
+          "context_start": 1643302,
+          "context_end": 1643341,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8757,
+      "assessment": "supported",
+      "note": "يؤرخ وفاته في خلافة عثمان عن نحو سبعين سنة؛ وذكر الخلافة هنا مجرد تحديد زمني للوفاة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "وفاته في خلافة عثمان"
+          ],
+          "rationale": "يحدد زمن وفاته بخلافة عثمان بن عفان وسنه التقريبية بنحو سبعين سنة.",
+          "evidence_start": 1643343,
+          "evidence_end": 1643382,
+          "context_start": 1643341,
+          "context_end": 1643395,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8758,
+      "assessment": "no_clear_topic",
+      "note": "سطر انتقال نسبي («وابنه:») يمهد لترجمة ابنه عبد الله بن الحارث، وليس فيه موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1643302,
+        "label": "نُزُولُهُ الْبَصْرَةَ وَوَفَاتُهُ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1643224,
+        "end": 1643244
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1643225,
+        "end": 1643232
+      },
+      {
+        "start": 1643314,
+        "end": 1643324
+      },
+      {
+        "start": 1643343,
+        "end": 1643361
+      }
+    ],
+    "names": [
+      {
+        "start": 1643172,
+        "end": 1643204
+      },
+      {
+        "start": 1643234,
+        "end": 1643237
+      },
+      {
+        "start": 1643239,
+        "end": 1643244
+      },
+      {
+        "start": 1643260,
+        "end": 1643265
+      },
+      {
+        "start": 1643356,
+        "end": 1643361
+      }
+    ],
+    "footnotes": [],
+    "footnote_notice": "لا توجد إشارات حواشٍ مرشحة ولا متون حواشٍ داخل هذه الترجمة."
+  }
+}

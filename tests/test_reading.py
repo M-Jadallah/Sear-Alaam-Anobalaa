@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 import pytest
 
 from backend.parser import parse_source
-from backend.reading import RENDERER_VERSION, build_reading_view, enrich_reading_views, reading_plain_with_map, reading_router
+from backend.reading import READING_WINDOW_CHARS, RENDERER_VERSION, build_reading_view, enrich_reading_views, reading_plain_with_map, reading_router
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -164,6 +164,68 @@ def test_reading_router_and_excerpt_line_boundary(book,db):
     assert db.execute("SELECT full_text FROM sources WHERE id=?",(bio["source_id"],)).fetchone()[0]==book["text"]
 
 
+def test_reader_windows_reconstruct_the_source_and_open_a_boundary_witness(tmp_path):
+    from backend.app import create_app
+    from backend.importer import import_book
+
+    text = "######OpenITI#\r\n#META#Header#End#\r\n### $ 1 - ترجمة مصطنعة\r\n"
+    text += "".join(
+        f"# فقرة اختبار {index} 🧪 {('نَصّ أصلي مصطنع للاختبار ' * 12)}\r\n"
+        f"~~ تابع الفقرة. PageV01P{index:03d}\r\n"
+        for index in range(1, 80)
+    )
+    source = tmp_path / "synthetic-long.mARkdown"
+    source.write_bytes(text.encode("utf-8"))
+    database = tmp_path / "long.sqlite3"
+    import_book(source_path=source, db_path=database)
+
+    detail_url = "/api/biographies/1"
+    view_url = detail_url + "/reading-view"
+    with TestClient(create_app(db_path=database, source_path=source)) as client:
+        original = client.get(detail_url).json()
+        metadata = client.get(detail_url, params={"include_text": "false"}).json()
+        assert metadata == {key: value for key, value in original.items() if key != "full_text"}
+        full = client.get(view_url).json()
+        documented_start = metadata["source_char_start"]
+        seen_blocks, raw_parts, offsets = [], [], [documented_start]
+        at = None
+        while True:
+            params = {"window": "true"}
+            if at is not None:
+                params["at"] = at
+            clean = client.get(view_url, params=params).json()
+            raw = client.get(view_url, params={**params, "mode": "raw"}).json()
+            start, end = raw["source_char_start"], raw["source_char_end"]
+            assert start == offsets[-1]
+            assert 0 < end - start <= READING_WINDOW_CHARS
+            assert list(clean["window"]) == list(raw["window"])
+            assert clean["window"] == raw["window"]
+            assert all(key not in clean for key in ("plain_text", "text_original", "hidden"))
+            assert "blocks" not in raw
+            assert raw["text_original"] == text[start:end]
+            assert clean["window"]["previous_at"] == (offsets[-2] if len(offsets) > 1 else None)
+            seen_blocks.extend(clean["blocks"])
+            raw_parts.append(raw["text_original"])
+            offsets.append(end)
+            at = clean["window"]["next_at"]
+            if at is None:
+                break
+            assert at == end
+        assert len(raw_parts) >= 3
+        assert seen_blocks == full["blocks"]
+        assert "".join(raw_parts) == original["full_text"]
+        assert client.get(view_url, params={"mode": "raw", "plain_only": "true"}).json() == {"text_original": original["full_text"]}
+        assert client.get(view_url, params={"plain_only": "true"}).json() == {"plain_text": full["plain_text"]}
+        boundary = offsets[-2]
+        witness = client.get(view_url, params={"window": "true", "at": boundary - 20, "through": boundary + 25}).json()
+        assert witness["source_char_start"] < boundary < witness["source_char_end"]
+        assert witness["window"]["last"] == len(raw_parts)
+        assert witness["window"]["first"] == witness["window"]["last"] - 1
+        assert witness["window"]["next_at"] is None
+        malformed = client.get(view_url, params={"window": "true", "at": 999999}).json()
+        assert malformed["source_char_start"] == documented_start
+
+
 def test_batched_evidence_and_context_views_keep_distinct_absolute_ranges(book,db):
     hit=db.execute("SELECT h.*,s.source_id,s.text_original,s.source_char_start context_char_start FROM topic_hits h JOIN segments s ON s.id=h.segment_id ORDER BY h.id LIMIT 1").fetchone()
     result={"items":[dict(hit)],"total":1}
@@ -198,3 +260,61 @@ def test_all_real_source_sections_have_lossless_mapped_reading_views():
                     assert re.fullmatch(r"ms[0-9]+|</span>",run["text"])
     assert covered==len(source)
     assert page_runs==len(parsed.pages)
+
+
+def test_reading_status_reports_layer_uncertain_words_and_review_stage(tmp_path):
+    from backend import curation
+    from backend.db import connect
+    from backend.diacritics import derive_insertions
+    from backend.importer import import_book
+    from backend.reading_status import add_reading_status
+    from test_curation import author, exported, qa, synthetic, write
+
+    source = tmp_path / "status-synthetic.mARkdown"
+    source.write_text(synthetic(8), encoding="utf-8")
+    database = tmp_path / "status.sqlite3"
+    import_book(source, database)
+    lib = {"source": source, "db": database, "work": tmp_path / "work"}
+
+    batch = exported(lib, 6, 7)
+    manifest = author(batch)
+    for entry in manifest["biographies"]:
+        folder = batch / entry["directory"]
+        bundle = curation._bundle(batch, entry)
+        text = bundle["source"]["full_text"]
+        at = entry["source_char_start"] + text.index("خبر")
+        doc = bundle["diacritics"]
+        doc["insertions"] = derive_insertions("خبر", "خَبَرٌ", at)
+        next(w for w in doc["words"] if w["start"] == at).update(status="complete", reason="مبتدأ مصطنع")
+        write(folder / "diacritics.json", doc)
+        bundle = curation._bundle(batch, entry)
+        audit = bundle["audit"]
+        audit["authoring_sha256"] = curation.authoring_digest(bundle)
+        write(folder / "audit.json", audit)
+    preview = curation.preview_batch(batch, db_path=database, source_path=source)
+    qa(batch, preview)
+    curation.publish_batch(batch, db_path=database, source_path=source)
+
+    with closing(connect(database)) as db:
+        rows = [{"id": i} for i in (1, 6, 7)]
+        add_reading_status(db, rows)
+        assert rows[0] == {"id": 1, "reading_status": "source_only", "uncertain_words": None, "review_stage": "automatic_candidates"}
+        assert rows[1]["reading_status"] == "vocalized"
+        assert rows[1]["uncertain_words"] >= 1
+        assert rows[1]["review_stage"] == "agent_audited_pending_human"
+
+        # Mark biography 6 partially reviewed by human.
+        seg_id = db.execute("SELECT segment_id FROM pilot_coverage WHERE biography_id=6 LIMIT 1").fetchone()[0]
+        db.execute("UPDATE pilot_coverage SET human_checked=1 WHERE segment_id=?", (seg_id,))
+        # Mark biography 7 completely human-reviewed.
+        db.execute("UPDATE pilot_coverage SET human_checked=1 WHERE biography_id=7")
+        db.execute("UPDATE pilot_evidence SET human_status='reviewed' WHERE biography_id=7")
+        db.execute("UPDATE topic_hits SET review_status='reviewed' WHERE segment_id IN (SELECT id FROM segments WHERE biography_id=7)")
+        db.execute("UPDATE topic_hits SET review_status='reviewed' WHERE id=(SELECT h.id FROM topic_hits h JOIN segments s ON s.id=h.segment_id WHERE s.biography_id=1 LIMIT 1)")
+        db.commit()
+
+        rows = [{"id": i} for i in (1, 6, 7)]
+        add_reading_status(db, rows)
+        assert rows[0]["review_stage"] == "in_human_review"
+        assert rows[1]["review_stage"] == "in_human_review"
+        assert rows[2]["review_stage"] == "human_reviewed"

@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "5d77fb70804c9d723ffca05130d802477bfd965d62fb9e6a39b7f0b0cb87c0bc",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الأربعة والأربع مجموعات فقرات والخمس والأربعون كلمة لترجمة سعيد بن الحارث بن عبد المطلب: أُبقي اسم الكتاب (صحيحه) ظاهرًا في المتن ونُقلت إشارة (2) إلى الملحق، واستُبعد المرشح 828 («الجنة») لأنه اختصار متن حديث لا وصف الجنة والنار، وضُبطت «ابْنُ لَهِيعَةَ» بالفتحة لمنعه من الصرف وسائر الأواخر على الوصل، مع إثبات تعليل الإسناد وانفراد الحاكم في التحقيق.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 43,
+  "source_char_start": 1682950,
+  "source_char_end": 1683035,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "version": "pilot-reading-v2",
+  "paragraph_groups": [
+    {
+      "start": 1682950,
+      "end": 1682996
+    },
+    {
+      "start": 1682996,
+      "end": 1683025
+    },
+    {
+      "start": 1683025,
+      "end": 1683035
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "start": 1682950,
+      "end": 1682996,
+      "context_start": 1682950,
+      "context_end": 1683025,
+      "reason": "عنوان الترجمة الأصلي منفردًا متضمنًا اسم خلاد وعلامة النجمتين."
+    },
+    {
+      "start": 1682996,
+      "end": 1683025,
+      "context_start": 1682950,
+      "context_end": 1683035,
+      "reason": "يفرد الخبر الموضوعي للترجمة في شهوده بدرًا واستشهاده يوم أحد."
+    },
+    {
+      "start": 1683025,
+      "end": 1683035,
+      "context_start": 1682996,
+      "context_end": 1683035,
+      "reason": "فقرة انتقال وصل نصية («وأبوهم:») تربط الإخوة الثلاثة بالترجمة اللاحقة لوالدهم عمرو بن الجموح في الأصل."
+    }
+  ],
+  "criticism": []
+}

@@ -37,6 +37,7 @@ interface InterpretationResponse {
 }
 interface SmartResult extends List {
   mode: "hybrid" | "lexical_only";
+  provisional?: boolean;
   warning?: string;
   reason?: string;
   elapsed_ms?: number;
@@ -151,41 +152,56 @@ export function SmartSearch({ initial = "" }: { initial?: string }) {
     request.current = controller;
     setBusy("search");
     setError("");
+    if (nextPage === 1) {
+      setResult(undefined);
+      setPage(1);
+    }
+    const payload = {
+      q: q.trim(),
+      plan: {
+        id: selected.id,
+        meaning: selected.meaning,
+        expansion_terms: terms(expansionText),
+        include_terms: terms(includeText),
+        exclude_terms: terms(excludeText),
+        topic_ids: selected.topic_ids,
+        topic_mode: selected.topic_mode ?? "boost",
+        reviewed_only: selected.reviewed_only ?? false,
+        pilot_only: selected.pilot_only ?? false,
+        ...(selected.batch_id ? { batch_id: selected.batch_id } : {}),
+      },
+      page: nextPage,
+      page_size: 10,
+    };
+    const active = () => !controller.signal.aborted && request.current === controller;
+    let scrolled = false;
+    const showResults = () => {
+      if (scrolled) return;
+      scrolled = true;
+      setTimeout(() => {
+        if (active()) resultsRef.current?.scrollIntoView({ block: "start", behavior: "instant" });
+      }, 0);
+    };
+    let finalResultReceived = false;
+    if (ready && nextPage === 1) {
+      void postApi<SmartResult>("/api/search/lexical-preview", payload, controller.signal).then(response => {
+        if (active() && !finalResultReceived && response.mode === "lexical_only" && response.items?.length) {
+          setResult({ ...response, provisional: true });
+          showResults();
+        }
+      }).catch(() => { /* The final search still runs if the preliminary query fails. */ });
+    }
     try {
-      const response = await postApi<SmartResult>(
-        "/api/search/smart",
-        {
-          q: q.trim(),
-          plan: {
-            id: selected.id,
-            meaning: selected.meaning,
-            expansion_terms: terms(expansionText),
-            include_terms: terms(includeText),
-            exclude_terms: terms(excludeText),
-            topic_ids: selected.topic_ids,
-            topic_mode: selected.topic_mode ?? 'boost',
-            reviewed_only: selected.reviewed_only ?? false,
-            pilot_only: selected.pilot_only ?? false,
-            ...(selected.batch_id ? { batch_id: selected.batch_id } : {}),
-          },
-          page: nextPage,
-          page_size: 10,
-        },
-        controller.signal,
-      );
-      if (controller.signal.aborted || request.current !== controller) return;
+      const response = await postApi<SmartResult>("/api/search/smart", payload, controller.signal);
+      if (!active()) return;
+      finalResultReceived = true;
       setResult(response);
       setPage(nextPage);
-      setTimeout(
-        () =>
-          resultsRef.current?.scrollIntoView({
-            block: "start",
-            behavior: "instant",
-          }),
-        0,
-      );
+      showResults();
     } catch (e) {
-      if ((e as Error).name !== "AbortError") setError((e as Error).message);
+      if (active() && (e as Error).name !== "AbortError") {
+        setError((e as Error).message);
+      }
     } finally {
       if (request.current === controller) setBusy(null);
     }
@@ -484,10 +500,13 @@ export function SmartSearch({ initial = "" }: { initial?: string }) {
           <div className="section-heading">
             <h2>المقاطع المرشّحة للمعنى المختار</h2>
             <span className="status">
-              {result.mode === "hybrid" ? "بحث لفظي ودلالي" : "نتائج لفظية فقط"}
+              {result.provisional ? "نتائج لفظية أولية" : result.mode === "hybrid" ? "بحث لفظي ودلالي" : "نتائج لفظية فقط"}
             </span>
           </div>
           {result.warning && <Notice>{result.warning}</Notice>}
+          {result.provisional && <p className="muted small" role="status">
+            {busy === "search" ? "يجري ترتيب النتائج الدلالية." : "تعذر إكمال البحث الدلالي. يمكنك متابعة قراءة هذه النتائج."}
+          </p>}
           <p className="muted small">
             {number(result.total)} نتيجة مرشّحة متاحة للعرض، ضمن أفضل المرشحين؛
             لا يمثل العدد جميع مواضع المعنى في الكتاب.
@@ -504,14 +523,14 @@ export function SmartSearch({ initial = "" }: { initial?: string }) {
               تخفيف الشروط؛ هذا لا يثبت غياب المعنى عن الكتاب.
             </Empty>
           )}
-          <Pagination
+          {!result.provisional && <Pagination
             data={result}
             page={page}
             disabled={!!busy}
             setPage={(n) => {
               void search(n);
             }}
-          />
+          />}
           <details className="context-details">
             <summary>كيف تُرتّب هذه النتائج؟</summary>
             <p>

@@ -41,3 +41,30 @@ def test_real_import_has_exact_source_full_coverage_and_literal_evidence():
         for mention in connection.execute("SELECT * FROM person_mentions WHERE source_id=?", (source["id"],)):
             assert source_text[mention["source_char_start"]:mention["source_char_end"]] == mention["mention_literal"]
         assert connection.execute("PRAGMA foreign_key_check").fetchall() == []
+
+
+def test_real_editorial_coverage_distinguishes_published_and_source_only_reading():
+    from backend.reading_status import add_reading_status, editorial_count
+
+    database_path = ROOT / "data" / "library.sqlite3"
+    if not database_path.exists():
+        pytest.skip("يلزم استيراد المصدر الحقيقي لقياس التغطية التحريرية")
+    with sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True) as connection:
+        if not editorial_count(connection):
+            pytest.skip("طبقة التحرير المحلية غير مثبتة في هذه القاعدة")
+        rows = [{"id": row[0]} for row in connection.execute("""
+            SELECT b.id FROM biographies b JOIN pilot_documents p ON b.id=p.biography_id
+             JOIN sources s ON s.id=p.source_id WHERE s.sha256=p.source_sha256 ORDER BY b.id LIMIT 1
+        """)]
+        uncurated = connection.execute("""
+            SELECT b.id FROM biographies b WHERE NOT EXISTS (
+                SELECT 1 FROM pilot_documents p JOIN sources s ON s.id=p.source_id
+                 WHERE p.biography_id=b.id AND s.sha256=p.source_sha256
+            ) ORDER BY b.id LIMIT 1
+        """).fetchone()
+        if uncurated:
+            rows.append({"id": uncurated[0]})
+        add_reading_status(connection, rows)
+        assert rows[0]["reading_status"] in ("editorial", "vocalized")
+        if uncurated:
+            assert rows[1]["reading_status"] == "source_only"

@@ -1,0 +1,61 @@
+{
+  "version": "curation-batch-v2",
+  "batch_id": "7ae7f691ffe2-41-45",
+  "source_id": 1,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "start_ordinal": 41,
+  "end_ordinal": 45,
+  "curator": "سرب تحرير الدفعة ٤١–٤٥",
+  "biographies": [
+    {
+      "id": 41,
+      "source_ordinal": 41,
+      "heading": "41 - معاذ بن عمرو بن الجموح بن كعب الأنصاري *",
+      "source_char_start": 1680499,
+      "source_char_end": 1682830,
+      "status": "pending",
+      "directory": "biography-41",
+      "baseline_sha256": "dcdf8fd9bc3941f37f1c9872370380912a075375d3cb915bbac8c62b72df83b1"
+    },
+    {
+      "id": 42,
+      "source_ordinal": 42,
+      "heading": "42 - معوذ بن عمرو بن الجموح الأنصاري السلمي *",
+      "source_char_start": 1682830,
+      "source_char_end": 1682950,
+      "status": "pending",
+      "directory": "biography-42",
+      "baseline_sha256": "3bb89665ce72ab6261c219285e610c5e61d7044fe90a78d0c281d499e78025fc"
+    },
+    {
+      "id": 43,
+      "source_ordinal": 43,
+      "heading": "43 - خلاد بن عمرو بن الجموح الأنصاري **",
+      "source_char_start": 1682950,
+      "source_char_end": 1683035,
+      "status": "pending",
+      "directory": "biography-43",
+      "baseline_sha256": "b1fd23d4fc8487c77a289aeda285369bb47fa1a6e30cedbdb71bba5b170d7ead"
+    },
+    {
+      "id": 44,
+      "source_ordinal": 44,
+      "heading": "44 - عمرو بن الجموح بن زيد بن حرام السلمي ***",
+      "source_char_start": 1683035,
+      "source_char_end": 1686095,
+      "status": "pending",
+      "directory": "biography-44",
+      "baseline_sha256": "5ea297f34aa77bf7630f11aa9557b7e7567e043150d02fb60d474af94227f09c"
+    },
+    {
+      "id": 45,
+      "source_ordinal": 45,
+      "heading": "45 - عبيدة بن الحارث بن المطلب بن عبد مناف بن قصي القرشي المطلبي *",
+      "source_char_start": 1686095,
+      "source_char_end": 1686824,
+      "status": "pending",
+      "directory": "biography-45",
+      "baseline_sha256": "6da0b735fd78834294e0ee6d09a1fa1132d67a3f9a3a9d49a94df23e40588135"
+    }
+  ]
+}

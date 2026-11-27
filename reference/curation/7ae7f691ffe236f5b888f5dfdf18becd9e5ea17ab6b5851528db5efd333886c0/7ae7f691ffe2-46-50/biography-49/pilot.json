@@ -1,0 +1,319 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 49,
+  "source_char_start": 1690206,
+  "source_char_end": 1690830,
+  "reviewer": "سرب تحرير الدفعة ٤٦–٥٠",
+  "segments": [
+    {
+      "segment_id": 9426,
+      "assessment": "supported",
+      "note": "يعرف بكنية أبان وتأخر إسلامه واشتغاله بالتجارة وسفره إلى الشام وإجارته لعثمان بن عفان يوم الحديبية؛ يعدّل المرشح السابق ليشمل سفر التجارة إلى الشام.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو الوليد الأموي"
+          ],
+          "rationale": "يثبت كنية أبان بن سعيد «أبو الوليد» ونسبته الأموية.",
+          "evidence_start": 1690241,
+          "evidence_end": 1690258,
+          "context_start": 1690239,
+          "context_end": 1690433,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "العمل والكسب",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "تاجرا موسرا"
+          ],
+          "rationale": "يصف أبان بن سعيد بأنه كان تاجرًا موسرًا يسافر في تجارته.",
+          "evidence_start": 1690273,
+          "evidence_end": 1690305,
+          "context_start": 1690239,
+          "context_end": 1690433,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرحلات",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سافر إلى الشام"
+          ],
+          "rationale": "يوسّع المرشح السابق ليثبت سفره إلى الشام في تجارته.",
+          "evidence_start": 1690291,
+          "evidence_end": 1690305,
+          "context_start": 1690239,
+          "context_end": 1690433,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "صلح الحديبية",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أجار عثمان يوم الحديبية"
+          ],
+          "rationale": "يروي إجارة أبان بن سعيد لابن عمه عثمان بن عفان حين بعثه النبي صلى الله عليه وسلم رسولًا إلى مكة يوم الحديبية.",
+          "evidence_start": 1690307,
+          "evidence_end": 1690409,
+          "context_start": 1690239,
+          "context_end": 1690487,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 856,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «سافر إلى» مبتورًا؛ يُعدّل ليشمل العبارة الكاملة «سافر إلى الشام» في سياق تجارته."
+        }
+      ]
+    },
+    {
+      "segment_id": 9427,
+      "assessment": "supported",
+      "note": "بيت شعر قاله أبان بن سعيد تأمينًا لعثمان بن عفان واعتزازًا ببني سعيد.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "أقبل وأنسل"
+          ],
+          "rationale": "يورد بيت الشعر الذي تلقى به أبان بن سعيد عثمان بن عفان يوم الحديبية.",
+          "evidence_start": 1690435,
+          "evidence_end": 1690486,
+          "context_start": 1690239,
+          "context_end": 1690487,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9428,
+      "assessment": "supported",
+      "note": "يصحح تاريخ إسلام أبان (قبل الفتح لا يومه)، ويذكر قدوم أخويه خالد وعمرو من هجرة الحبشة ومراسلتهما إياه فقدم المدينة مسلمًا.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "إسلام أبان",
+            "قدم المدينة مسلما"
+          ],
+          "rationale": "يذكر إسلام أبان قبل الفتح وهجرته إلى المدينة بعد دعوة أخويه له.",
+          "evidence_start": 1690489,
+          "evidence_end": 1690669,
+          "context_start": 1690487,
+          "context_end": 1690670,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قدما من هجرة الحبشة"
+          ],
+          "rationale": "يشير إلى قدوم أخويه خالد وعمرو من هجرة الحبشة إلى المدينة؛ والصفة راجعة إلى الأخوين المذكورين.",
+          "evidence_start": 1690532,
+          "evidence_end": 1690605,
+          "context_start": 1690487,
+          "context_end": 1690670,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9429,
+      "assessment": "supported",
+      "note": "تولية النبي صلى الله عليه وسلم أبان بن سعيد على البحرين سنة تسع.",
+      "topics": [
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "استعمله على البحرين"
+          ],
+          "rationale": "يثبت استعمال النبي صلى الله عليه وسلم لأبان على البحرين في السنة التاسعة.",
+          "evidence_start": 1690672,
+          "evidence_end": 1690735,
+          "context_start": 1690670,
+          "context_end": 1690736,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9430,
+      "assessment": "supported",
+      "note": "يرجّح استشهاد أبان وأخيه خالد يوم أجنادين بلفظ «على الصحيح».",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "يوم أجنادين",
+            "على الصحيح"
+          ],
+          "rationale": "يذكر استشهاد أبان بن سعيد وأخيه خالد يوم أجنادين، مع عبارة الترجيح «على الصحيح».",
+          "evidence_start": 1690738,
+          "evidence_end": 1690789,
+          "context_start": 1690736,
+          "context_end": 1690790,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9431,
+      "assessment": "supported",
+      "note": "يذكر قرابته من أبي جهل بأنه ابن عمته.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ابن عمة أبي جهل"
+          ],
+          "rationale": "يبين صلة قرابة أبان بن سعيد بأبي جهل.",
+          "evidence_start": 1690792,
+          "evidence_end": 1690818,
+          "context_start": 1690790,
+          "context_end": 1690819,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9432,
+      "assessment": "no_clear_topic",
+      "note": "جملة انتقالية قصيرة («وأخوهما:») تمهّد مباشرة لترجمة الأخ الثالث عمرو بن سعيد بن العاص في الترجمة ٥٠.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1690487,
+        "label": "إِسْلَامُهُ وَوِلَايَتُهُ وَاسْتِشْهَادُهُ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [
+      {
+        "start": 1690433,
+        "end": 1690487
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1690778,
+        "end": 1690788
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1690278,
+        "end": 1690289
+      },
+      {
+        "start": 1690318,
+        "end": 1690357
+      },
+      {
+        "start": 1690514,
+        "end": 1690523
+      },
+      {
+        "start": 1690723,
+        "end": 1690734
+      }
+    ],
+    "names": [
+      {
+        "start": 1690217,
+        "end": 1690236
+      },
+      {
+        "start": 1690241,
+        "end": 1690258
+      },
+      {
+        "start": 1690331,
+        "end": 1690344
+      },
+      {
+        "start": 1690367,
+        "end": 1690372
+      },
+      {
+        "start": 1690418,
+        "end": 1690422
+      },
+      {
+        "start": 1690463,
+        "end": 1690471
+      },
+      {
+        "start": 1690546,
+        "end": 1690551
+      },
+      {
+        "start": 1690564,
+        "end": 1690568
+      },
+      {
+        "start": 1690684,
+        "end": 1690693
+      },
+      {
+        "start": 1690761,
+        "end": 1690765
+      },
+      {
+        "start": 1690793,
+        "end": 1690797
+      },
+      {
+        "start": 1690810,
+        "end": 1690817
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1690483,
+        "end": 1690486
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية الرقمية المثبتة (1) إلى الملحق. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

@@ -1,0 +1,4197 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 34,
+  "source_char_start": 1648004,
+  "source_char_end": 1658036,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "segments": [
+    {
+      "segment_id": 8832,
+      "assessment": "supported",
+      "note": "يعرف بألقاب جعفر وكنيته «أبو عبد الله» ونسبه الهاشمي وأنه أخو علي بن أبي طالب وأسن منه بعشر سنين.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السيد",
+            "الشهيد",
+            "علم المجاهدين"
+          ],
+          "rationale": "يصفه بألقاب الفضل والشرف والشهادة والريادة في الجهاد.",
+          "evidence_start": 1648053,
+          "evidence_end": 1648095,
+          "context_start": 1648051,
+          "context_end": 1648263,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو عبد الله",
+            "الهاشمي"
+          ],
+          "rationale": "يثبت كنيته «أبو عبد الله» وعمود نسبه الهاشمي وولادته قبل أخيه علي بعشر سنين.",
+          "evidence_start": 1648097,
+          "evidence_end": 1648261,
+          "context_start": 1648051,
+          "context_end": 1648263,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8833,
+      "assessment": "supported",
+      "note": "يلخص هجرتيه إلى الحبشة ثم المدينة عند خيبر، وإمارته على جيش غزوة مؤتة واستشهاده فيها.",
+      "topics": [
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هاجر الهجرتين",
+            "الحبشة",
+            "المدينة"
+          ],
+          "rationale": "يثبت هجرتي جعفر وقدومه من الحبشة إلى المدينة إثر فتح خيبر.",
+          "evidence_start": 1648265,
+          "evidence_end": 1648370,
+          "context_start": 1648263,
+          "context_end": 1648454,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غزوة مؤتة",
+            "الكرك"
+          ],
+          "rationale": "يثبت تأمير النبي صلى الله عليه وسلم له على جيش غزوة مؤتة واستشهاده بها.",
+          "evidence_start": 1648375,
+          "evidence_end": 1648452,
+          "context_start": 1648263,
+          "context_end": 1648454,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8834,
+      "assessment": "supported",
+      "note": "يبين فرح النبي صلى الله عليه وسلم بقدوم جعفر وحزنه البالغ على استشهاده.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سر بقدومه",
+            "حزن لوفاته"
+          ],
+          "rationale": "يدل على عظيم مكانة جعفر عند النبي صلى الله عليه وسلم بفرحه بقدومه وحزنه لوفاته.",
+          "evidence_start": 1648456,
+          "evidence_end": 1648530,
+          "context_start": 1648263,
+          "context_end": 1648531,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8835,
+      "assessment": "supported",
+      "note": "يقوّم مقدار رواية جعفر للحديث بأنها قليلة.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "روى شيئا يسيرا"
+          ],
+          "rationale": "يفيد قلة مرويات جعفر بن أبي طالب في الحديث.",
+          "evidence_start": 1648533,
+          "evidence_end": 1648548,
+          "context_start": 1648531,
+          "context_end": 1648614,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8836,
+      "assessment": "supported",
+      "note": "يسرد الرواة الذين رووا عن جعفر: ابن مسعود وعمرو بن العاص وأم سلمة وابنه عبد الله.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "روى عنه"
+          ],
+          "rationale": "يعدد الآخذين للرواية عن جعفر بن أبي طالب.",
+          "evidence_start": 1648551,
+          "evidence_end": 1648613,
+          "context_start": 1648531,
+          "context_end": 1648614,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8837,
+      "assessment": "no_clear_topic",
+      "note": "إسناد تمهيدي لحديث ابن مسعود في قصة الهجرة إلى الحبشة ومقابلة النجاشي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8838,
+      "assessment": "supported",
+      "note": "يذكر بعثة النبي صلى الله عليه وسلم ثمانين رجلا إلى النجاشي وفيهم جعفر وابن مسعود وأبو موسى.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بعثنا إلى النجاشي"
+          ],
+          "rationale": "يروي إرسال النبي صلى الله عليه وسلم ثمانين صحابيًا إلى النجاشي، وذكر جعفر فيهم.",
+          "evidence_start": 1648688,
+          "evidence_end": 1648811,
+          "context_start": 1648614,
+          "context_end": 1648912,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8839,
+      "assessment": "supported",
+      "note": "يذكر إرسال قريش عمرو بن العاص وعمارة بن الوليد بهدية إلى النجاشي وسجودهما له.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بعثت قريش",
+            "النجاشي"
+          ],
+          "rationale": "يروي سعي قريش بسفارة عمرو وعمارة إلى النجاشي لمطالبة رد المهاجرين.",
+          "evidence_start": 1648814,
+          "evidence_end": 1648881,
+          "context_start": 1648686,
+          "context_end": 1648972,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8840,
+      "assessment": "no_clear_topic",
+      "note": "متابعة سردية لوصول مبعوثي قريش وجلوسهما عن يمين النجاشي وشماله.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8841,
+      "assessment": "supported",
+      "note": "ينقل دعوى وفد قريش عند النجاشي بأن المهاجرين فارقوا دين قومهم ونزلوا بأرضه.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "رغبوا عن ملتنا"
+          ],
+          "rationale": "ينقل شكوى وفد قريش واتهامهم المهاجرين بمفارقة ملة قومهم أمام النجاشي.",
+          "evidence_start": 1648974,
+          "evidence_end": 1649020,
+          "context_start": 1648912,
+          "context_end": 1649071,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "accusation"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8842,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النجاشي عن موضع المهاجرين في سياق الحوار.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8843,
+      "assessment": "no_clear_topic",
+      "note": "جواب مبعوثي قريش بأنهم بأرضه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8844,
+      "assessment": "no_clear_topic",
+      "note": "أمر النجاشي باستدعاء المهاجرين، تمهيدًا لحضور جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8845,
+      "assessment": "supported",
+      "note": "يبادر جعفر إلى تمثيل المهاجرين متحدثًا باسمهم أمام النجاشي.",
+      "topics": [
+        {
+          "topic": "الخطابة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أنا خطيبكم"
+          ],
+          "rationale": "يثبت تصدر جعفر للخطابة والمنافحة عن المهاجرين أمام النجاشي.",
+          "evidence_start": 1649073,
+          "evidence_end": 1649095,
+          "context_start": 1649053,
+          "context_end": 1649178,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8846,
+      "assessment": "no_clear_topic",
+      "note": "انتقال سردي لدخول جعفر والمهاجرين على النجاشي وتسليمهم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8847,
+      "assessment": "no_clear_topic",
+      "note": "سؤال إنكاري في المجلس عن سبب ترك جعفر السجود للملك.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8848,
+      "assessment": "supported",
+      "note": "يجهر جعفر أمام الملك وحاشيته بأنهم لا يسجدون إلا لله وحده.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "لا نسجد إلا لله"
+          ],
+          "rationale": "يعلن جعفر إفراد الله تعالى بالسجود ورفض السجود للمخلوق.",
+          "evidence_start": 1649152,
+          "evidence_end": 1649177,
+          "context_start": 1649119,
+          "context_end": 1649282,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8849,
+      "assessment": "no_clear_topic",
+      "note": "سؤال استيضاحي في الحوار عن سبب الامتناع عن السجود.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8850,
+      "assessment": "supported",
+      "note": "يعرف جعفر بالإسلام وما أمرهم به الرسول من التوحيد وإقامة الصلاة وإيتاء الزكاة.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "أرسل فينا رسولا",
+            "لا نسجد إلا لله"
+          ],
+          "rationale": "يبين بعثة الرسول والأمر بإفراد الله بالسجود.",
+          "evidence_start": 1649203,
+          "evidence_end": 1649253,
+          "context_start": 1649178,
+          "context_end": 1649282,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الصلاة",
+            "الزكاة"
+          ],
+          "rationale": "يذكر أمر النبي صلى الله عليه وسلم بالصلاة والزكاة ضمن أصول شريعة الإسلام.",
+          "evidence_start": 1649255,
+          "evidence_end": 1649280,
+          "context_start": 1649178,
+          "context_end": 1649282,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8851,
+      "assessment": "supported",
+      "note": "يثير عمرو بن العاص خلاف عقيدة المسلمين مع النصارى في عيسى وأمه لإيغار صدر النجاشي.",
+      "topics": [
+        {
+          "topic": "الإيمان",
+          "category": "العقيدة",
+          "aliases": [
+            "ابن مريم وأمه"
+          ],
+          "rationale": "ينقل إثارة عمرو بن العاص مسألة عقيدة المسلمين في عيسى ومريم أمام النجاشي.",
+          "evidence_start": 1649284,
+          "evidence_end": 1649330,
+          "context_start": 1649282,
+          "context_end": 1649461,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "accusation"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8852,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النجاشي للمسلمين عن قولهم في ابن مريم وأمه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8853,
+      "assessment": "supported",
+      "note": "يجيب جعفر بعقيدة القرآن في عيسى وأمه مريم العذراء البتول.",
+      "topics": [
+        {
+          "topic": "الإيمان",
+          "category": "العقيدة",
+          "aliases": [
+            "روح الله",
+            "العذراء البتول"
+          ],
+          "rationale": "يقرر عقيدة الإسلام في عيسى بن مريم وأمه كما أنزلها الله.",
+          "evidence_start": 1649378,
+          "evidence_end": 1649459,
+          "context_start": 1649282,
+          "context_end": 1649705,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8854,
+      "assessment": "no_clear_topic",
+      "note": "جملة وصفية لرفع النجاشي عودا من الأرض تمهيدًا لخطابه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8855,
+      "assessment": "supported",
+      "note": "يشهد النجاشي برسالة النبي صلى الله عليه وسلم وتبشير عيسى به في الإنجيل وتمنيه خدمته.",
+      "topics": [
+        {
+          "topic": "الإيمان",
+          "category": "العقيدة",
+          "aliases": [
+            "أشهد أنه رسول الله",
+            "بشر به عيسى"
+          ],
+          "rationale": "شهادة النجاشي بصدق نبوة محمد صلى الله عليه وسلم وبشارة عيسى به.",
+          "evidence_start": 1649572,
+          "evidence_end": 1649626,
+          "context_start": 1649366,
+          "context_end": 1649730,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8856,
+      "assessment": "supported",
+      "note": "يؤمّن النجاشي المهاجرين في بلاده ويأذن لهم بالنزول حيث شاؤوا.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "انزلوا حيث شئتم"
+          ],
+          "rationale": "تأمين النجاشي للمسلمين وإيواؤهم في أرض الحبشة.",
+          "evidence_start": 1649707,
+          "evidence_end": 1649729,
+          "context_start": 1649509,
+          "context_end": 1649765,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8857,
+      "assessment": "supported",
+      "note": "يرد النجاشي هدية مبعوثي قريش رافضًا تسليم المهاجرين.",
+      "topics": [
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فردت عليهما"
+          ],
+          "rationale": "رفض النجاشي هدية مبعوثي قريش وإرجاعها إليهما عدلًا ونصرةً للمستجيرين.",
+          "evidence_start": 1649732,
+          "evidence_end": 1649764,
+          "context_start": 1649509,
+          "context_end": 1649765,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8858,
+      "assessment": "supported",
+      "note": "يذكر تعجل ابن مسعود في الرجوع من الحبشة وشهوده غزوة بدر.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فشهد بدرا"
+          ],
+          "rationale": "يفيد رجوع ابن مسعود من الحبشة ومشاركته في غزوة بدر.",
+          "evidence_start": 1649772,
+          "evidence_end": 1649798,
+          "context_start": 1649765,
+          "context_end": 1649805,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8859,
+      "assessment": "supported",
+      "note": "يوثق متابعة مجالد عن الشعبي عن عبد الله بن جعفر عن أبيه لقصة الحبشة.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وروى نحوا منه"
+          ],
+          "rationale": "يثبت طريقًا آخر للقصة يرويه عبد الله بن جعفر عن أبيه جعفر بن أبي طالب.",
+          "evidence_start": 1649807,
+          "evidence_end": 1649874,
+          "context_start": 1649805,
+          "context_end": 1649933,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8860,
+      "assessment": "supported",
+      "note": "يوثق متابعة ابن عون عن عمير بن إسحاق عن عمرو بن العاص للقصة نفسها.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وروى نحوه"
+          ],
+          "rationale": "يثبت إسنادًا متابعًا للقصة من رواية عمرو بن العاص.",
+          "evidence_start": 1649877,
+          "evidence_end": 1649932,
+          "context_start": 1649805,
+          "context_end": 1649933,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8861,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح إسناد رواية أم سلمة في سبب الهجرة إلى الحبشة، موصول بما بعد علامة PageV01P207.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8862,
+      "assessment": "no_clear_topic",
+      "note": "تتمة إسناد أم سلمة بعد فاصل الصفحة، موصولة بمتن قصتها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8863,
+      "assessment": "supported",
+      "note": "تصف أم سلمة أذى قريش للمسلمين وفتنتهم بمكة وبقاء النبي في منعة من قومه وعمه.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "ضاقت علينا مكة",
+            "أوذي أصحاب رسول الله"
+          ],
+          "rationale": "يوضح اشتداد البلاء والفتنة على الصحابة بمكة بوصفه الدافع الأول للهجرة إلى الحبشة.",
+          "evidence_start": 1650021,
+          "evidence_end": 1650232,
+          "context_start": 1649933,
+          "context_end": 1650451,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8864,
+      "assessment": "supported",
+      "note": "يشير النبي صلى الله عليه وسلم على أصحابه باللحاق بأرض الحبشة لعلمه بعدل ملكها.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بأرض الحبشة ملكا لا يظلم أحد عنده"
+          ],
+          "rationale": "أمر النبي صلى الله عليه وسلم بالهجرة إلى الحبشة وإرشاده إلى عدل ملكها.",
+          "evidence_start": 1650276,
+          "evidence_end": 1650362,
+          "context_start": 1650019,
+          "context_end": 1650451,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لا يظلم أحد عنده"
+          ],
+          "rationale": "شهادة النبي صلى الله عليه وسلم لملك الحبشة بأنه لا يُظلم عنده أحد.",
+          "evidence_start": 1650292,
+          "evidence_end": 1650315,
+          "context_start": 1650019,
+          "context_end": 1650451,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8865,
+      "assessment": "supported",
+      "note": "تصف أم سلمة خروج المسلمين أرسالًا واستقرارهم في الحبشة آمنين على دينهم.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أمنا على ديننا",
+            "خير جار"
+          ],
+          "rationale": "يبين اجتماع المهاجرين بالحبشة وأمنهم على دينهم في جوار النجاشي.",
+          "evidence_start": 1650367,
+          "evidence_end": 1650444,
+          "context_start": 1650019,
+          "context_end": 1650451,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8866,
+      "assessment": "supported",
+      "note": "يروي الشعبي زواج علي بأسماء بنت عميس وتفاخر ولديها محمد بن جعفر ومحمد بن أبي بكر.",
+      "topics": [
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "تزوج علي أسماء بنت عميس"
+          ],
+          "rationale": "يثبت زواج علي بن أبي طالب من أسماء بنت عميس أرملة جعفر وأبي بكر واجتماع ابنيها في بيته.",
+          "evidence_start": 1650465,
+          "evidence_end": 1650488,
+          "context_start": 1650451,
+          "context_end": 1650768,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8867,
+      "assessment": "no_clear_topic",
+      "note": "عبارة تفاخر الولدين بأبيهما تمهيدًا لحكم أسماء بنت عميس.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8868,
+      "assessment": "no_clear_topic",
+      "note": "طلب علي من أسماء أن تقضي بين ابنيها في المفاخرة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8869,
+      "assessment": "supported",
+      "note": "تشهد أسماء بنت عميس بأنها لم تر شابًا خيرًا من جعفر ولا كهلًا خيرًا من أبي بكر.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "شابا كان خيرا من جعفر"
+          ],
+          "rationale": "تفضيل أسماء بنت عميس لجعفر بن أبي طالب على سائر من رأت من الشباب، ولأبي بكر من الكهول.",
+          "evidence_start": 1650610,
+          "evidence_end": 1650673,
+          "context_start": 1650451,
+          "context_end": 1650768,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8870,
+      "assessment": "supported",
+      "note": "يصدق علي حكم أسماء في تفضيل جعفر وأبي بكر ويؤكد أنه كان سيمقتها لو حابت له.",
+      "topics": [
+        {
+          "topic": "الصدق",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "ولو قلت غير هذا لمقتك"
+          ],
+          "rationale": "إقرار علي بن أبي طالب بصدق شهادة أسماء في فضل جعفر وأبي بكر وإنكاره المحاباة.",
+          "evidence_start": 1650676,
+          "evidence_end": 1650726,
+          "context_start": 1650451,
+          "context_end": 1650768,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8871,
+      "assessment": "supported",
+      "note": "تثني أسماء على علي بأنه من خيار هذه الثلاثة وإن فضّلت صاحبيه.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "إن ثلاثة أنت أخسهم لخيار"
+          ],
+          "rationale": "تقرير أسماء لفضل الثلاثة: جعفر وأبي بكر وعلي رضي الله عنهم.",
+          "evidence_start": 1650729,
+          "evidence_end": 1650767,
+          "context_start": 1650451,
+          "context_end": 1650768,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8872,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية عبد الله بن جعفر في إكرام علي له.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8873,
+      "assessment": "supported",
+      "note": "يشهد عبد الله بن جعفر بأن عمه عليًا لم يرد له طلبًا سأله إياه بحق جعفر.",
+      "topics": [
+        {
+          "topic": "صلة الرحم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "بحق جعفر"
+          ],
+          "rationale": "يبين وفاء علي بن أبي طالب لأخيه جعفر وبذله العطاء لابنه عبد الله إكرامًا لحقه.",
+          "evidence_start": 1650816,
+          "evidence_end": 1650855,
+          "context_start": 1650768,
+          "context_end": 1650856,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8874,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح إسناد حديث أبي قتادة في غزوة مؤتة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8875,
+      "assessment": "no_clear_topic",
+      "note": "مقدمة الرواي عن قدوم عبد الله بن رباح واجتماع الناس إليه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8876,
+      "assessment": "no_clear_topic",
+      "note": "إحالة السند إلى أبي قتادة رضي الله عنه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8877,
+      "assessment": "supported",
+      "note": "يعقد النبي صلى الله عليه وسلم إمرة جيش مؤتة لزيد بن حارثة ثم جعفر ثم عبد الله بن رواحة.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "جيش الأمراء"
+          ],
+          "rationale": "تنظيم قيادة جيش غزوة مؤتة بتعيين ثلاثة أمراء متعاقبين: زيد فجعفر فابن رواحة.",
+          "evidence_start": 1650992,
+          "evidence_end": 1651105,
+          "context_start": 1650856,
+          "context_end": 1651235,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بعث جيش الأمراء"
+          ],
+          "rationale": "توجيه النبي صلى الله عليه وسلم جيش الأمراء إلى مؤتة وترتيب الإمارة فيه.",
+          "evidence_start": 1651046,
+          "evidence_end": 1651103,
+          "context_start": 1650856,
+          "context_end": 1651235,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8878,
+      "assessment": "no_clear_topic",
+      "note": "بداية استفسار جعفر عن تأمير زيد عليه، موصولة بتتمة الجملة بعد PageV01P208.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8879,
+      "assessment": "no_clear_topic",
+      "note": "تتمة قول جعفر («تستعمل زيدا علي») المتصلة بالسابق.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8880,
+      "assessment": "supported",
+      "note": "يأمر النبي صلى الله عليه وسلم جعفرًا بالمضي ويفوض علم الخيرة إلى الله تعالى.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "امضوا"
+          ],
+          "rationale": "توجيه النبي صلى الله عليه وسلم للمجاهدين بالمضي في البعث والتسليم لقضاء الله.",
+          "evidence_start": 1651195,
+          "evidence_end": 1651234,
+          "context_start": 1650990,
+          "context_end": 1651235,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8881,
+      "assessment": "no_clear_topic",
+      "note": "انتقال سردي لانطلاق الجيش ولبثه في مسيره إلى مؤتة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8882,
+      "assessment": "no_clear_topic",
+      "note": "انتقال تمهيدي لصعود النبي صلى الله عليه وسلم المنبر والنداء العام «الصلاة جامعة» لإعلان خبر مؤتة؛ وليس فيه حكم فقهي في الصلاة.",
+      "topics": [],
+      "existing_hits": [
+        {
+          "hit_id": 835,
+          "decision": "exclude",
+          "reason": "ورود «الصلاة» هنا ضمن النداء العام «الصلاة جامعة» لجمع الناس عند صعود المنبر وإخبارهم بوقعة مؤتة، لا لبيان أحكام العبادات أو الصلاة نفسها."
+        }
+      ]
+    },
+    {
+      "segment_id": 8883,
+      "assessment": "supported",
+      "note": "ينعى النبي صلى الله عليه وسلم من المدينة شهداء مؤتة: زيدًا وجعفرًا وابن رواحة، وتولي خالد الراية.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أخذ اللواء جعفر",
+            "قتل"
+          ],
+          "rationale": "يخبر باستشهاد جعفر بن أبي طالب في مؤتة بعد أخذه اللواء واقتحامه على العدو.",
+          "evidence_start": 1651453,
+          "evidence_end": 1651494,
+          "context_start": 1651271,
+          "context_end": 1651718,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "لقوا العدو",
+            "أخذ اللواء خالد"
+          ],
+          "rationale": "وصف وقعة مؤتة واستشهاد القادة الثلاثة على الترتيب وتولي خالد بن الوليد الراية.",
+          "evidence_start": 1651381,
+          "evidence_end": 1651564,
+          "context_start": 1651271,
+          "context_end": 1651718,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8884,
+      "assessment": "supported",
+      "note": "يبين أن خالدًا لم يكن في قائمة الأمراء المعينين بل تولى القيادة باجتهاده بعد استشهادهم.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هو أمر نفسه"
+          ],
+          "rationale": "يوضح كيفية تولي خالد بن الوليد قيادة جيش مؤتة بعد مقتل الأمراء الثلاثة.",
+          "evidence_start": 1651569,
+          "evidence_end": 1651601,
+          "context_start": 1651353,
+          "context_end": 1651718,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8885,
+      "assessment": "supported",
+      "note": "يدعو النبي صلى الله عليه وسلم لخالد بن الوليد بالنصر ويصفه بأنه سيف من سيوف الله.",
+      "topics": [
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اللهم هو سيف من سيوفك، فانصره"
+          ],
+          "rationale": "دعاء النبي صلى الله عليه وسلم لخالد بن الوليد بالنصر بعد توليه اللواء في مؤتة.",
+          "evidence_start": 1651604,
+          "evidence_end": 1651693,
+          "context_start": 1651353,
+          "context_end": 1651718,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8886,
+      "assessment": "supported",
+      "note": "يثبت تسمية خالد بن الوليد بسيف الله في ذلك اليوم.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سيف الله"
+          ],
+          "rationale": "يبين تاريخ تلقيب خالد بن الوليد بسيف الله ومناسبته في غزوة مؤتة.",
+          "evidence_start": 1651696,
+          "evidence_end": 1651717,
+          "context_start": 1651602,
+          "context_end": 1651718,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8887,
+      "assessment": "supported",
+      "note": "يستنفر النبي صلى الله عليه وسلم المسلمين لإمداد جيش مؤتة وينهاهم عن التخلف.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "انفروا، فامددوا إخوانكم"
+          ],
+          "rationale": "استنفار النبي صلى الله عليه وسلم المسلمين لمدد إخوانهم المقاتلين في مؤتة.",
+          "evidence_start": 1651720,
+          "evidence_end": 1651771,
+          "context_start": 1651718,
+          "context_end": 1651802,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8888,
+      "assessment": "supported",
+      "note": "يبين مسارعة الناس إلى النفير لإمداد إخوانهم رغم شدة الحر.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "نفر الناس في حر شديد"
+          ],
+          "rationale": "استجابة الصحابة للاستنفار إلى الجهاد في شدة الحر.",
+          "evidence_start": 1651774,
+          "evidence_end": 1651801,
+          "context_start": 1651718,
+          "context_end": 1651802,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8889,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح إسناد ابن إسحاق في مشهد اقتحام جعفر يوم مؤتة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8890,
+      "assessment": "no_clear_topic",
+      "note": "تتمة الإسناد وتعريف الراوي الشاهد أنه من بني مرة بن عوف.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8891,
+      "assessment": "supported",
+      "note": "يصف مشهد اقتحام جعفر عن فرسه الشقراء وعقرها وقتاله يوم مؤتة حتى استشهد.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "اقتحم عن فرس له شقراء، فعقرها"
+          ],
+          "rationale": "شجاعة جعفر وثباته يوم مؤتة بعقر فرسه كي لا يفر ولا يأخذها العدو.",
+          "evidence_start": 1651935,
+          "evidence_end": 1651991,
+          "context_start": 1651802,
+          "context_end": 1652161,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "حتى قتل"
+          ],
+          "rationale": "خبر مقتل جعفر بن أبي طالب واستشهاده مقاتلًا يوم مؤتة.",
+          "evidence_start": 1651975,
+          "evidence_end": 1651991,
+          "context_start": 1651802,
+          "context_end": 1652060,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8892,
+      "assessment": "supported",
+      "note": "يذكر ابن إسحاق أن جعفرا أول من عقر فرسه في الإسلام تمهيدًا لرجزه.",
+      "topics": [
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "أول من عقر في الإسلام"
+          ],
+          "rationale": "تسجيل أولية جعفر في عقر الفرس في المعركة لإظهار الاستماتة في القتال.",
+          "evidence_start": 1652015,
+          "evidence_end": 1652040,
+          "context_start": 1651903,
+          "context_end": 1652161,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8893,
+      "assessment": "supported",
+      "note": "البيت الأول من رجز جعفر يوم مؤتة في الشوق إلى الجنة ونعيمها وشرابها.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "يا حبذا الجنة واقترابها"
+          ],
+          "rationale": "تعظيم نعيم الجنة والتشوق إلى قربها وبرد شرابها أثناء الإقدام على القتال.",
+          "evidence_start": 1652062,
+          "evidence_end": 1652107,
+          "context_start": 1651903,
+          "context_end": 1652161,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اقترابها"
+          ],
+          "rationale": "رجز جعفر المعلن إقباله على الشهادة شوقًا إلى الجنة.",
+          "evidence_start": 1652062,
+          "evidence_end": 1652107,
+          "context_start": 1651903,
+          "context_end": 1652161,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز جعفر"
+          ],
+          "rationale": "بيت رجز منظوم منسوب إلى جعفر بن أبي طالب يوم مؤتة.",
+          "evidence_start": 1652062,
+          "evidence_end": 1652107,
+          "context_start": 1651998,
+          "context_end": 1652161,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 836,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الجنة»؛ يُعدّل ليشمل البيت الكامل من رجز جعفر يوم مؤتة الدال على شوقه إلى الجنة."
+        }
+      ]
+    },
+    {
+      "segment_id": 8894,
+      "assessment": "supported",
+      "note": "البيت الثاني من رجز جعفر يوم مؤتة في عزمه على منازلة الروم وضرابهم.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "علي إن لاقيتها ضرابها"
+          ],
+          "rationale": "إقدام جعفر على قتال الروم وإلزام نفسه ضرابهم عند اللقاء.",
+          "evidence_start": 1652110,
+          "evidence_end": 1652160,
+          "context_start": 1651998,
+          "context_end": 1652161,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "رجز جعفر"
+          ],
+          "rationale": "البيت الثاني من رجز جعفر بن أبي طالب في غزوة مؤتة.",
+          "evidence_start": 1652110,
+          "evidence_end": 1652160,
+          "context_start": 1651998,
+          "context_end": 1652161,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8895,
+      "assessment": "no_clear_topic",
+      "note": "إسناد الواقدي في وصف مقتل جعفر وجراحه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8896,
+      "assessment": "supported",
+      "note": "يصف مقتل جعفر بضربة رومي قطعته بنصفين وفي نصفه بضعة وثلاثون جرحًا.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فقطعه بنصفين"
+          ],
+          "rationale": "يصف كيفية مقتل جعفر بن أبي طالب يوم مؤتة وكثرة جراحاته.",
+          "evidence_start": 1652226,
+          "evidence_end": 1652282,
+          "context_start": 1652161,
+          "context_end": 1652283,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8897,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حديث ابن عمر من طريق أبي أويس.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8898,
+      "assessment": "supported",
+      "note": "يروي ابن عمر وجود بضع وتسعين بين طعنة ورمية في مقدم جسد جعفر يوم مؤتة.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فيما أقبل من جسده"
+          ],
+          "rationale": "شهادة ابن عمر على إقدام جعفر وثباته؛ إذ كانت جميع الإصابات التسعينية في مقدم جسده لا في ظهره.",
+          "evidence_start": 1652341,
+          "evidence_end": 1652433,
+          "context_start": 1652283,
+          "context_end": 1652434,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8899,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية أسامة بن زيد الليثي عن ابن عمر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8900,
+      "assessment": "supported",
+      "note": "يروي ابن عمر أنه ضم جعفرا ووجد في مقدم جسده بضعًا وأربعين ضربة وطعنة.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "في مقدم جسده"
+          ],
+          "rationale": "شهادة أخرى عن ابن عمر على إقبال جعفر في القتال دون إدبار.",
+          "evidence_start": 1652485,
+          "evidence_end": 1652572,
+          "context_start": 1652434,
+          "context_end": 1652585,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8901,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية أبي أحمد الزبيري في سؤال النبي عن مقتل جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8902,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النبي صلى الله عليه وسلم عن حال جعفر تمهيدًا لجواب الشاهد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8903,
+      "assessment": "supported",
+      "note": "يروي الشاهد إقدام جعفر بعد طعنه ومشيه في الرمح ليضرب طاعنه حتى ماتا جميعًا.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فمشى إليه في الرمح"
+          ],
+          "rationale": "صورة نادرة لشجاعة جعفر وإقدامه على قاتله وهو مطعون بالرمح.",
+          "evidence_start": 1652689,
+          "evidence_end": 1652753,
+          "context_start": 1652585,
+          "context_end": 1652754,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8904,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حديث ابن عباس في طيران جعفر مع الملائكة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8905,
+      "assessment": "supported",
+      "note": "يبشر النبي صلى الله عليه وسلم أسماء بنت عميس بمرور جعفر مع جبريل وميكائيل وإبلاغه السلام إليها.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "جعفر مع جبريل وميكائيل"
+          ],
+          "rationale": "كرامة ومنقبة عظيمة لجعفر بن أبي طالب بمروره مع جبريل وميكائيل وإقرار النبي صلى الله عليه وسلم بذلك.",
+          "evidence_start": 1652879,
+          "evidence_end": 1652984,
+          "context_start": 1652754,
+          "context_end": 1653196,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8906,
+      "assessment": "supported",
+      "note": "يخبر النبي عن إصابة جعفر بثلاث وسبعين في مقاديمه وقطع يده اليمنى ثم اليسرى وهو يحمل اللواء.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فأخذ اللواء بيده اليمنى، فقطعت، ثم أخذ باليسرى، فقطعت"
+          ],
+          "rationale": "ثبات جعفر في حمل اللواء بكلتا يديه حتى قطعتا وإصابته في مقاديم جسده.",
+          "evidence_start": 1652989,
+          "evidence_end": 1653101,
+          "context_start": 1652754,
+          "context_end": 1653196,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8907,
+      "assessment": "supported",
+      "note": "يبين تعويض الله لجعفر من يديه جناحين يطير بهما مع جبريل وميكائيل في الجنة.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "في الجنة، آكل من ثمارها"
+          ],
+          "rationale": "يصف نعيم جعفر في الجنة وطيرانه مع جبريل وميكائيل وأكله من ثمارها.",
+          "evidence_start": 1653109,
+          "evidence_end": 1653188,
+          "context_start": 1652795,
+          "context_end": 1653196,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "جناحين"
+          ],
+          "rationale": "منقبة تعويض الله جعفرا جناحين في الجنة بدل يديه المقطوعتين.",
+          "evidence_start": 1653109,
+          "evidence_end": 1653171,
+          "context_start": 1652795,
+          "context_end": 1653196,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 837,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الجنة»؛ يُعدّل ليشمل العبارة الكاملة التي تصف طيران جعفر بجناحيه في الجنة وأكله من ثمارها."
+        }
+      ]
+    },
+    {
+      "segment_id": 8908,
+      "assessment": "no_clear_topic",
+      "note": "إسناد مختصر عن أسماء بنت عميس في نعي جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8909,
+      "assessment": "supported",
+      "note": "يدخل النبي صلى الله عليه وسلم على بني جعفر فيشمهم وتذرف عيناه شفقة ورحمة.",
+      "topics": [
+        {
+          "topic": "حسن الخلق",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فدعا بني جعفر",
+            "وذرفت عيناه"
+          ],
+          "rationale": "رحمة النبي صلى الله عليه وسلم وشفقته على أبناء جعفر وبكاؤه حزنًا عليه.",
+          "evidence_start": 1653217,
+          "evidence_end": 1653298,
+          "context_start": 1653196,
+          "context_end": 1653457,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8910,
+      "assessment": "no_clear_topic",
+      "note": "سؤال أسماء بنت عميس للنبي صلى الله عليه وسلم عما بلغه عن جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8911,
+      "assessment": "supported",
+      "note": "يجيب النبي صلى الله عليه وسلم أسماء بنبأ استشهاد جعفر يومئذ.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قتل اليوم"
+          ],
+          "rationale": "إخبار النبي صلى الله عليه وسلم بمقتل جعفر بن أبي طالب في ذلك اليوم.",
+          "evidence_start": 1653342,
+          "evidence_end": 1653365,
+          "context_start": 1653196,
+          "context_end": 1653457,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8912,
+      "assessment": "supported",
+      "note": "يأمر النبي صلى الله عليه وسلم بصنع الطعام لآل جعفر لاشتغالهم بمصابهم.",
+      "topics": [
+        {
+          "topic": "الضيافة والإطعام",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "اصنعوا لآل جعفر طعاما"
+          ],
+          "rationale": "توجيه النبي صلى الله عليه وسلم بمواساة أهل الميت وصنع الطعام لآل جعفر لانشغالهم بالحزن.",
+          "evidence_start": 1653392,
+          "evidence_end": 1653436,
+          "context_start": 1653196,
+          "context_end": 1653457,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8913,
+      "assessment": "no_clear_topic",
+      "note": "إسناد مختصر عن عائشة رضي الله عنها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8914,
+      "assessment": "supported",
+      "note": "تروي عائشة ظهور الحزن في وجه النبي صلى الله عليه وسلم عند بلوغه وفاة جعفر.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "عرفنا في وجه النبي الحزن"
+          ],
+          "rationale": "بيان محبة النبي صلى الله عليه وسلم لجعفر وتأثره الظاهر بنعيه.",
+          "evidence_start": 1653478,
+          "evidence_end": 1653551,
+          "context_start": 1653457,
+          "context_end": 1653552,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8915,
+      "assessment": "no_clear_topic",
+      "note": "إسناد أبي شيبة العبسي عن ابن عباس.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8916,
+      "assessment": "supported",
+      "note": "يروي النبي صلى الله عليه وسلم رؤيته جعفرا ملكًا في الجنة مضرجة قوادمه بالدماء.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "ملكًا في الجنة",
+            "يطير في الجنة"
+          ],
+          "rationale": "وصف منزلة جعفر في الجنة طائرًا مع الملائكة.",
+          "evidence_start": 1653644,
+          "evidence_end": 1653724,
+          "context_start": 1653552,
+          "context_end": 1653727,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "مضرجة قوادمه بالدماء"
+          ],
+          "rationale": "شهادة نبوية بفضل جعفر ومنزلته في الجنة مضرجة قوادمه بالدماء.",
+          "evidence_start": 1653644,
+          "evidence_end": 1653724,
+          "context_start": 1653552,
+          "context_end": 1653727,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 838,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الجنة»؛ يُعدّل ليشمل نص الحديث النبوي كاملًا في وصف جعفر يطير في الجنة."
+        }
+      ]
+    },
+    {
+      "segment_id": 8917,
+      "assessment": "no_clear_topic",
+      "note": "إسناد عبد الله بن جعفر المديني لحديث أبي هريرة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8918,
+      "assessment": "supported",
+      "note": "يروي أبو هريرة مرفوعًا: رأيت جعفرا له جناحان في الجنة.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "له جناحان في الجنة"
+          ],
+          "rationale": "خبر مرفوع في رؤية جعفر ذا جناحين في الجنة.",
+          "evidence_start": 1653798,
+          "evidence_end": 1653829,
+          "context_start": 1653727,
+          "context_end": 1653901,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ذو الجناحين"
+          ],
+          "rationale": "تقرير منقبة الجناحين لجعفر في الجنة من حديث أبي هريرة.",
+          "evidence_start": 1653798,
+          "evidence_end": 1653829,
+          "context_start": 1653727,
+          "context_end": 1653901,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 839,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الجنة»؛ يُعدّل ليشمل المتن النبوي «(رأيت جعفرا له جناحان في الجنة)»."
+        }
+      ]
+    },
+    {
+      "segment_id": 8919,
+      "assessment": "supported",
+      "note": "يشير المؤلف إلى ورود نحو حديث الجناحين عن ابن عباس والبراء عن النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وجاء نحوه"
+          ],
+          "rationale": "توثيق تعدد الصحابة الرواة لحديث الجناحين عن النبي صلى الله عليه وسلم.",
+          "evidence_start": 1653838,
+          "evidence_end": 1653900,
+          "context_start": 1653727,
+          "context_end": 1653901,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8920,
+      "assessment": "supported",
+      "note": "ينقل قولًا في مدة عمر جعفر بن أبي طالب بأنه عاش بضعًا وثلاثين سنة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "عاش بضعا وثلاثين سنة"
+          ],
+          "rationale": "تقييد عمر جعفر بن أبي طالب عند استشهاده بصيغة التمريض «ويقال».",
+          "evidence_start": 1653903,
+          "evidence_end": 1653945,
+          "context_start": 1653901,
+          "context_end": 1653959,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8921,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية الشعبي في قدوم جعفر عند رجوع النبي من خيبر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8922,
+      "assessment": "supported",
+      "note": "يصف التقاء النبي لجعفر عند الرجوع من خيبر وتقبيل بين عينيه وقوله: ما أدري بأيهما أنا أفرح.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ما أدري بأيهما أنا أفرح"
+          ],
+          "rationale": "تعديل فرح النبي صلى الله عليه وسلم بقدوم جعفر مع فتح خيبر وتقبيل بين عينيه.",
+          "evidence_start": 1654008,
+          "evidence_end": 1654189,
+          "context_start": 1653959,
+          "context_end": 1654262,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8923,
+      "assessment": "no_clear_topic",
+      "note": "تحويل إسنادي إلى رواية محمد بن ربيعة عن أجلح.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8924,
+      "assessment": "supported",
+      "note": "يثبت في رواية محمد بن ربيعة تقبيل النبي ما بين عيني جعفر وضمه واعتناقه.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ضمه، واعتنقه"
+          ],
+          "rationale": "زيادة تفصيل في حفاوة النبي صلى الله عليه وسلم بقدوم جعفر من الحبشة.",
+          "evidence_start": 1654228,
+          "evidence_end": 1654261,
+          "context_start": 1653959,
+          "context_end": 1654262,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8925,
+      "assessment": "supported",
+      "note": "ينقل عن ابن إسحاق مؤاخاة النبي صلى الله عليه وسلم بين جعفر ومعاذ بن جبل، وهو خبر متنازع فيه بالفقرة التالية.",
+      "topics": [
+        {
+          "topic": "المؤاخاة بين الصحابة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "آخى بين جعفر ومعاذ"
+          ],
+          "rationale": "يروي عن ابن إسحاق المؤاخاة بين جعفر ومعاذ بن جبل، وقد أنكرها الواقدي في المقطع التالي.",
+          "evidence_start": 1654264,
+          "evidence_end": 1654351,
+          "context_start": 1654262,
+          "context_end": 1654467,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8926,
+      "assessment": "supported",
+      "note": "ينكر الواقدي مؤاخاة جعفر ومعاذ ويؤرخ انقطاع المؤاخاة بنزول آية الميراث قبل بدر وجعفر بالحبشة.",
+      "topics": [
+        {
+          "topic": "المؤاخاة بين الصحابة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فأنكر هذا الواقدي",
+            "انقطعت المؤاخاة"
+          ],
+          "rationale": "نقد الواقدي لرواية المؤاخاة بين جعفر ومعاذ وبيان توقيتها قبل بدر.",
+          "evidence_start": 1654354,
+          "evidence_end": 1654466,
+          "context_start": 1654262,
+          "context_end": 1654467,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        },
+        {
+          "topic": "الميراث والوصية",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "آية الميراث"
+          ],
+          "rationale": "ذكر نزول آية الميراث سببًا في نسخ التوارث بالمؤاخاة بين الصحابة.",
+          "evidence_start": 1654407,
+          "evidence_end": 1654444,
+          "context_start": 1654262,
+          "context_end": 1654467,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8927,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حديث حفص بن غياث عن جعفر الصادق عن الباقر في حضانة ابنة حمزة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8928,
+      "assessment": "supported",
+      "note": "يروي أخذ علي ابنة حمزة وإلقاءها إلى فاطمة واختصام علي وجعفر وزيد في كفالتها.",
+      "topics": [
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "اختصم فيها هو، وجعفر، وزيد"
+          ],
+          "rationale": "نشوء الخصومة القضائية بين علي وجعفر وزيد في أحقية حضانة وكفالة ابنة حمزة.",
+          "evidence_start": 1654510,
+          "evidence_end": 1654625,
+          "context_start": 1654467,
+          "context_end": 1654740,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8929,
+      "assessment": "supported",
+      "note": "يحتج علي بأحقيته في حضانة ابنة حمزة لقرابة العمومة ومبادرته بإخراجها.",
+      "topics": [
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "ابنة عمي، وأنا أخرجتها"
+          ],
+          "rationale": "بيان حجة علي بن أبي طالب في دعوى حضانة ابنة حمزة.",
+          "evidence_start": 1654628,
+          "evidence_end": 1654661,
+          "context_start": 1654508,
+          "context_end": 1654740,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8930,
+      "assessment": "supported",
+      "note": "يحتج جعفر بأحقيته في حضانة ابنة حمزة لاجتماع قرابة العمومة وزواجه من خالتها.",
+      "topics": [
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "وخالتها تحتي"
+          ],
+          "rationale": "بيان حجة جعفر بن أبي طالب في دعوى الحضانة بكون خالة البنت زوجة له.",
+          "evidence_start": 1654664,
+          "evidence_end": 1654698,
+          "context_start": 1654508,
+          "context_end": 1654740,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8931,
+      "assessment": "supported",
+      "note": "يقضي النبي صلى الله عليه وسلم بحضانة ابنة حمزة لجعفر ويقرر قاعدة «الخالة والدة».",
+      "topics": [
+        {
+          "topic": "القضاء",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "فقضى بها لجعفر"
+          ],
+          "rationale": "حكم قضائي نبوي في منازعة الحضانة لصالح جعفر بن أبي طالب.",
+          "evidence_start": 1654701,
+          "evidence_end": 1654739,
+          "context_start": 1654508,
+          "context_end": 1654915,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الخالة والدة"
+          ],
+          "rationale": "تأسيس القاعدة الفقهية النبوية في الحضانة بأن الخالة بمنزلة الأم.",
+          "evidence_start": 1654723,
+          "evidence_end": 1654737,
+          "context_start": 1654508,
+          "context_end": 1654915,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8932,
+      "assessment": "no_clear_topic",
+      "note": "وصف فرح جعفر وحجله حول النبي صلى الله عليه وسلم إثر القضاء له بالحضانة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8933,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النبي صلى الله عليه وسلم عن سبب حجل جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8934,
+      "assessment": "no_clear_topic",
+      "note": "تفسير جعفر بأن ذلك من عادات الحبشة مع ملوكهم عند السرور.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8935,
+      "assessment": "supported",
+      "note": "يبين أن أم ابنة حمزة سلمى بنت عميس وخالتها أسماء بنت عميس زوجة جعفر.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سلمى بنت عميس",
+            "أسماء"
+          ],
+          "rationale": "تبيين صلة القرابة والمصاهرة التي استند إليها القضاء بحضانة ابنة حمزة لجعفر.",
+          "evidence_start": 1654878,
+          "evidence_end": 1654914,
+          "context_start": 1654662,
+          "context_end": 1654915,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8936,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حديث أسامة بن زيد في مشابهة جعفر للنبي صلى الله عليه وسلم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8937,
+      "assessment": "supported",
+      "note": "يروي قول النبي صلى الله عليه وسلم لجعفر: أشبه خلقك خلقي وأشبه خلقك خلقي فأنت مني ومن شجرتي.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أشبه خلقك خلقي"
+          ],
+          "rationale": "إثبات مشابهة جعفر بن أبي طالب لخلقة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1655004,
+          "evidence_end": 1655063,
+          "context_start": 1654915,
+          "context_end": 1655066,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "حسن الخلق",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أشبه خلقك خلقي"
+          ],
+          "rationale": "إثبات مشابهة جعفر بن أبي طالب لخُلُق النبي صلى الله عليه وسلم.",
+          "evidence_start": 1655004,
+          "evidence_end": 1655063,
+          "context_start": 1654915,
+          "context_end": 1655066,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8938,
+      "assessment": "no_clear_topic",
+      "note": "إسناد إسرائيل عن البراء وعلي في حديث الشبه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8939,
+      "assessment": "supported",
+      "note": "يروي حديث البراء وعلي أن النبي صلى الله عليه وسلم قال لجعفر: أشبهت خلقي وخلقي.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أشبهت خلقي وخلقي"
+          ],
+          "rationale": "شهادة نبوية من طريق البراء وعلي بمشابهة جعفر للنبي في الخَلق.",
+          "evidence_start": 1655204,
+          "evidence_end": 1655222,
+          "context_start": 1655066,
+          "context_end": 1655243,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "حسن الخلق",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أشبهت خلقي وخلقي"
+          ],
+          "rationale": "شهادة نبوية من طريق البراء وعلي بمشابهة جعفر للنبي في الخُلق.",
+          "evidence_start": 1655204,
+          "evidence_end": 1655222,
+          "context_start": 1655066,
+          "context_end": 1655243,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8940,
+      "assessment": "no_clear_topic",
+      "note": "إسناد حماد بن سلمة عن ثابت مقرونًا برمز التحويل (ح) إلى السند التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8941,
+      "assessment": "no_clear_topic",
+      "note": "تتمة الإسناد المعطوف من طريق عوف عن محمد.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8942,
+      "assessment": "supported",
+      "note": "يورد متابعة ثابت ومحمد بن سيرين لحديث الشبه النبوي لجعفر.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "قال ذلك لجعفر"
+          ],
+          "rationale": "توثيق متابعة طريقين آخرين لحديث «أشبهت خلقي وخلقي».",
+          "evidence_start": 1655292,
+          "evidence_end": 1655341,
+          "context_start": 1655243,
+          "context_end": 1655342,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8943,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد إسنادي لتحية ابن عمر لعبد الله بن جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8944,
+      "assessment": "supported",
+      "note": "ينقل تحية ابن عمر لعبد الله بن جعفر بلقب أبيه «ابن ذي الجناحين».",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ابن ذي الجناحين"
+          ],
+          "rationale": "اشتهار منقبة جعفر بالطيران في الجناحين حتى صار ابنه يحيى بها.",
+          "evidence_start": 1655405,
+          "evidence_end": 1655435,
+          "context_start": 1655342,
+          "context_end": 1655442,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8945,
+      "assessment": "no_clear_topic",
+      "note": "إسناد القصة المفصلة لأم سلمة وتنبيه المؤلف على مرور بعضها.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8946,
+      "assessment": "supported",
+      "note": "يروي اجتماع قريش على إرسال عمرو بن العاص وعبد الله بن أبي ربيعة بهدايا إلى النجاشي وبطارقته.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "بعثوا عمرو بن العاص",
+            "هدايا"
+          ],
+          "rationale": "تخطيط قريش لاسترداد المهاجرين عبر سفارة محملة بالهدايا للنجاشي وبطارقته.",
+          "evidence_start": 1655564,
+          "evidence_end": 1655685,
+          "context_start": 1655442,
+          "context_end": 1656035,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8947,
+      "assessment": "supported",
+      "note": "ينقل اتهام مبعوثي قريش للمهاجرين بالسفه وابتداع دين جديد ومطالبة الملك بردهم.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فتية منا سفهاء",
+            "لتردهم"
+          ],
+          "rationale": "ينقل ادعاء وفد قريش أمام النجاشي ضد المهاجرين بطلب تسليمهم.",
+          "evidence_start": 1655688,
+          "evidence_end": 1655835,
+          "context_start": 1655562,
+          "context_end": 1656035,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "accusation"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8948,
+      "assessment": "no_clear_topic",
+      "note": "تأييد بطارقة النجاشي لدعوى مبعوثي قريش في سياق الحوار.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8949,
+      "assessment": "supported",
+      "note": "يغضب النجاشي ويرفض تسليم اللاجئين إليه قبل سماع كلامهم وتثبته منهم.",
+      "topics": [
+        {
+          "topic": "العدل",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لا أردهم إليهم حتى أكلمهم"
+          ],
+          "rationale": "عدل النجاشي في سماع الخصمين ورعاية حق المستجير قبل الحكم.",
+          "evidence_start": 1655873,
+          "evidence_end": 1656034,
+          "context_start": 1655686,
+          "context_end": 1656035,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "اختاروا جواري"
+          ],
+          "rationale": "رفض النجاشي تسليم المهاجرين لوفد قريش وحفاظه على جوارهم.",
+          "evidence_start": 1655928,
+          "evidence_end": 1655965,
+          "context_start": 1655686,
+          "context_end": 1656035,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8950,
+      "assessment": "supported",
+      "note": "يفيد باجتماع المهاجرين وتولي جعفر بن أبي طالب التكلم نيابة عنهم أمام النجاشي.",
+      "topics": [
+        {
+          "topic": "الخطابة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الذي يكلمه جعفر بن أبي طالب"
+          ],
+          "rationale": "تقديم المهاجرين لجعفر بن أبي طالب متحدثًا وخطيبًا عنهم في حضرة النجاشي.",
+          "evidence_start": 1656037,
+          "evidence_end": 1656110,
+          "context_start": 1655871,
+          "context_end": 1656382,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8951,
+      "assessment": "no_clear_topic",
+      "note": "استفهام النجاشي عن حقيقة الدين الجديد تمهيدًا لخطبة جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8952,
+      "assessment": "supported",
+      "note": "خطبة جعفر الجامعة في وصف حال الجاهلية وبعثة النبي الصادق الأمين والدعوة إلى التوحيد ومكارم الأخلاق والعبادات.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "نعبد الله وحده"
+          ],
+          "rationale": "الدعوة إلى توحيد الله وترك عبادة الأوثان في خطاب جعفر للنجاشي.",
+          "evidence_start": 1656310,
+          "evidence_end": 1656338,
+          "context_start": 1656111,
+          "context_end": 1656382,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "صلة الرحم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "نصل الرحم",
+            "نحسن الجوار"
+          ],
+          "rationale": "بيان ما أمر به الإسلام من صلة الرحم وحسن الجوار والوفاء والصدق والأمانة.",
+          "evidence_start": 1656284,
+          "evidence_end": 1656366,
+          "context_start": 1656111,
+          "context_end": 1656382,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "ونصلي، ونصوم"
+          ],
+          "rationale": "الإشارة إلى إقامة الصلاة والصيام ضمن أركان الإسلام التي عرضها جعفر.",
+          "evidence_start": 1656368,
+          "evidence_end": 1656380,
+          "context_start": 1656111,
+          "context_end": 1656382,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8953,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النجاشي إن كان معهم شيء من الوحي، مع بدء الجملة المعترضة في دعوة الأساقفة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8954,
+      "assessment": "no_clear_topic",
+      "note": "تتمة الجملة المعترضة بنشر الأساقفة مصاحفهم حول النجاشي بعد PageV01P215.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8955,
+      "assessment": "no_clear_topic",
+      "note": "جواب جعفر الموجز بالإيجاب تمهيدًا لتلاوة سورة مريم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8956,
+      "assessment": "supported",
+      "note": "يقرأ جعفر على النجاشي وأساقفته صدرًا من سورة مريم ({كهيعص}).",
+      "topics": [
+        {
+          "topic": "تلاوة القرآن",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "سورة {كهيعص}"
+          ],
+          "rationale": "تلاوة جعفر بن أبي طالب آيات من أول سورة مريم في مجلس النجاشي.",
+          "evidence_start": 1656509,
+          "evidence_end": 1656542,
+          "context_start": 1656382,
+          "context_end": 1656741,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8957,
+      "assessment": "supported",
+      "note": "يبكي النجاشي وأساقفته عند سماع القرآن الكريم حتى تبتل لحيته ومصاحفهم.",
+      "topics": [
+        {
+          "topic": "البكاء عند سماع القرآن",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "فبكى النجاشي",
+            "أخضل لحيته"
+          ],
+          "rationale": "تأثر النجاشي وأساقفته وبكاؤهم الشديد عند سماع تلاوة جعفر لسورة مريم.",
+          "evidence_start": 1656545,
+          "evidence_end": 1656627,
+          "context_start": 1656507,
+          "context_end": 1656741,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8958,
+      "assessment": "supported",
+      "note": "يعلن النجاشي موافقة القرآن لمشكاة موسى ويرفض تسليم المهاجرين لقريش.",
+      "topics": [
+        {
+          "topic": "الإيمان",
+          "category": "العقيدة",
+          "aliases": [
+            "المشكاة التي جاء بها موسى"
+          ],
+          "rationale": "إقرار النجاشي بأن القرآن يخرج من مشكاة الوحي التي جاء بها موسى عليه السلام.",
+          "evidence_start": 1656630,
+          "evidence_end": 1656678,
+          "context_start": 1656507,
+          "context_end": 1656741,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "لا أردهم عليكم"
+          ],
+          "rationale": "حماية النجاشي للمهاجرين في الحبشة ورده طلب وفد قريش.",
+          "evidence_start": 1656680,
+          "evidence_end": 1656739,
+          "context_start": 1656507,
+          "context_end": 1656741,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8959,
+      "assessment": "no_clear_topic",
+      "note": "خروج المبعوثين من مجلس النجاشي وتمهيد مقالة عمرو بن العاص.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8960,
+      "assessment": "supported",
+      "note": "يعزم عمرو بن العاص على الكيد للمهاجرين عند النجاشي بإثارة قولهم في عيسى عليه السلام.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فذكر له ما يقولون في عيسى"
+          ],
+          "rationale": "تدبير عمرو بن العاص حيلة لإفساد موقف النجاشي من المهاجرين في اليوم التالي.",
+          "evidence_start": 1656771,
+          "evidence_end": 1656836,
+          "context_start": 1656628,
+          "context_end": 1656837,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8961,
+      "assessment": "supported",
+      "note": "ينقل عن شباب نسب علي وجعفر وعقيل من جهة أمهم فاطمة بنت أسد.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فاطمة بنت أسد"
+          ],
+          "rationale": "توثيق أمومة فاطمة بنت أسد بن هاشم لعلي وجعفر وعقيل.",
+          "evidence_start": 1656839,
+          "evidence_end": 1656908,
+          "context_start": 1656837,
+          "context_end": 1656909,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8962,
+      "assessment": "supported",
+      "note": "يروي الواقدي هجرة جعفر بزوجته أسماء بنت عميس وولادة بنيه عبد الله وعون ومحمد بالحبشة.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "هاجر جعفر إلى الحبشة"
+          ],
+          "rationale": "إثبات هجرة جعفر إلى الحبشة مع زوجته أسماء وولادة أبنائه الثلاثة فيها.",
+          "evidence_start": 1656924,
+          "evidence_end": 1656966,
+          "context_start": 1656909,
+          "context_end": 1657012,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "النكاح والأسرة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "فولدت هناك: عبد الله، وعونا، ومحمدا"
+          ],
+          "rationale": "تسمية زوجة جعفر أسماء بنت عميس وأولاده المولودين بأرض الهجرة.",
+          "evidence_start": 1656945,
+          "evidence_end": 1657005,
+          "context_start": 1656909,
+          "context_end": 1657012,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8963,
+      "assessment": "supported",
+      "note": "ينقل عن ابن إسحاق سبق جعفر إلى الإسلام بعد أحد وثلاثين نفسًا.",
+      "topics": [
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أسلم بعد أحد وثلاثين نفسا"
+          ],
+          "rationale": "توثيق مرتبة جعفر بن أبي طالب في السبق المبكر إلى الإسلام.",
+          "evidence_start": 1657014,
+          "evidence_end": 1657066,
+          "context_start": 1657012,
+          "context_end": 1657193,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8964,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية إسماعيل بن أويس في ترتيب أوائل من أسلم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8965,
+      "assessment": "supported",
+      "note": "يبين ترتيب إسلام علي ثم زيد ثم جعفر قبل إسلام أبي بكر في هذه الرواية.",
+      "topics": [
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ثم جعفر"
+          ],
+          "rationale": "إدراج جعفر بن أبي طالب في طليعة السابقين الأوائل إلى الإسلام.",
+          "evidence_start": 1657116,
+          "evidence_end": 1657192,
+          "context_start": 1657012,
+          "context_end": 1657193,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8966,
+      "assessment": "supported",
+      "note": "يروي عن أبي جعفر الباقر أن النبي صلى الله عليه وسلم ضرب لجعفر يوم بدر بسهمه وأجره.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم بدر"
+          ],
+          "rationale": "إلحاق جعفر بأهل بدر في الفضل والسهم رغم كونه في الحبشة حينئذ.",
+          "evidence_start": 1657195,
+          "evidence_end": 1657292,
+          "context_start": 1657193,
+          "context_end": 1657293,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "بسهمه، وأجره"
+          ],
+          "rationale": "إعطاء النبي صلى الله عليه وسلم لجعفر سهمه من غنائم بدر مع أجره.",
+          "evidence_start": 1657216,
+          "evidence_end": 1657291,
+          "context_start": 1657193,
+          "context_end": 1657293,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8967,
+      "assessment": "no_clear_topic",
+      "note": "تصدير تمهيدي («وروي من وجوه») لحديث قدوم جعفر عند فتح خيبر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8968,
+      "assessment": "supported",
+      "note": "يروي قول النبي صلى الله عليه وسلم: لأنا بقدوم جعفر أسر مني بفتح خيبر.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "بقدوم جعفر أسر مني بفتح خيبر"
+          ],
+          "rationale": "بيان عظيم سرور النبي صلى الله عليه وسلم بقدوم جعفر وموازنته بفتح خيبر.",
+          "evidence_start": 1657311,
+          "evidence_end": 1657403,
+          "context_start": 1657293,
+          "context_end": 1657451,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8969,
+      "assessment": "supported",
+      "note": "يورد رواية أخرى في تلقي النبي صلى الله عليه وسلم لجعفر واعتناقه وتقبيله.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "تلقاه، واعتنقه، وقبله"
+          ],
+          "rationale": "توثيق حفاوة النبي صلى الله عليه وسلم باستقبال جعفر عند قدومه.",
+          "evidence_start": 1657418,
+          "evidence_end": 1657450,
+          "context_start": 1657293,
+          "context_end": 1657451,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8970,
+      "assessment": "supported",
+      "note": "يعزو حديث الشبه في الخلق والخلق إلى «الصحيح» من حديث البراء وغيره.",
+      "topics": [
+        {
+          "topic": "صحيح الحديث",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "في (الصحيح)"
+          ],
+          "rationale": "إحالة صريحة لثبوت الحديث في الصحيح عن البراء وغيره.",
+          "evidence_start": 1657453,
+          "evidence_end": 1657488,
+          "context_start": 1657451,
+          "context_end": 1657557,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8971,
+      "assessment": "supported",
+      "note": "يثبت لفظ حديث الصحيح: أشبهت خلقي وخلقي.",
+      "topics": [
+        {
+          "topic": "الصفة الخلقية",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أشبهت خلقي وخلقي"
+          ],
+          "rationale": "شهادة نبوية في الصحيح بمشابهة جعفر للنبي في الخَلق.",
+          "evidence_start": 1657532,
+          "evidence_end": 1657554,
+          "context_start": 1657451,
+          "context_end": 1657557,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "حسن الخلق",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أشبهت خلقي وخلقي"
+          ],
+          "rationale": "شهادة نبوية في الصحيح بمشابهة جعفر للنبي في الخُلق.",
+          "evidence_start": 1657532,
+          "evidence_end": 1657554,
+          "context_start": 1657451,
+          "context_end": 1657557,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8972,
+      "assessment": "no_clear_topic",
+      "note": "إسناد مسند أحمد لقول أبي هريرة في فضل جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8973,
+      "assessment": "supported",
+      "note": "ينقل شهادة أبي هريرة بتفضيل جعفر بعد رسول الله صلى الله عليه وسلم (المقيدة بالجود والكرم في المقطع التالي).",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ما احتذى النعال",
+            "أفضل من جعفر"
+          ],
+          "rationale": "ثناء أبي هريرة على جعفر بن أبي طالب، وقد فُسر بالجود والكرم في المقطع التالي وعُلّل إسناده.",
+          "evidence_start": 1657632,
+          "evidence_end": 1657732,
+          "context_start": 1657557,
+          "context_end": 1657854,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8974,
+      "assessment": "supported",
+      "note": "يفسر عبارة أبي هريرة في تفضيل جعفر بأن المراد بها الجود والكرم.",
+      "topics": [
+        {
+          "topic": "الكرم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الجود والكرم"
+          ],
+          "rationale": "يقيد لفظ الأفضلية في قول أبي هريرة بأن المقصود به جود جعفر وكرمه.",
+          "evidence_start": 1657735,
+          "evidence_end": 1657757,
+          "context_start": 1657630,
+          "context_end": 1657854,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 840,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «الجود»؛ يُعدّل ليشمل عبارة التفسير كاملة «يعني: في الجود والكرم» المرتبطة بحديث أبي هريرة."
+        }
+      ]
+    },
+    {
+      "segment_id": 8975,
+      "assessment": "supported",
+      "note": "يبين علة إسنادية في حديث أبي هريرة السابق من جهة الاختلاف على خالد الحذاء.",
+      "topics": [
+        {
+          "topic": "علل الحديث",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "وله علة"
+          ],
+          "rationale": "كشف علة إسنادية في الحديث السابق باختلاف عبيد الله بن عمرو عن الجماعة على خالد الحذاء.",
+          "evidence_start": 1657760,
+          "evidence_end": 1657853,
+          "context_start": 1657557,
+          "context_end": 1657854,
+          "relation_type": "discussion",
+          "subject_scope": "general_context",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8976,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية ابن عجلان عن المقبري عن أبي هريرة في كرم جعفر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8977,
+      "assessment": "supported",
+      "note": "يحكي أبو هريرة تلقيب جعفر بأبي المساكين وإطعامه إياهم مما في بيته ولو بعكة فيها أثر عسل.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبا المساكين"
+          ],
+          "rationale": "تسمية الصحابة لجعفر «أبا المساكين» لشدة تعاهده للفقراء وإطعامهم.",
+          "evidence_start": 1657900,
+          "evidence_end": 1657927,
+          "context_start": 1657854,
+          "context_end": 1658036,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الكرم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "عكة أثرها عسل"
+          ],
+          "rationale": "بذل جعفر بن أبي طالب للفقراء حتى لو لم يجد إلا عكة عسل فارغة يشقونها فيلعقون أثرها.",
+          "evidence_start": 1657900,
+          "evidence_end": 1658023,
+          "context_start": 1657854,
+          "context_end": 1658036,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "رعاية الفقراء",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أبا المساكين",
+            "يذهب بنا إلى بيته"
+          ],
+          "rationale": "تعاهد جعفر لأهل الصفة والمساكين وإكرامهم في بيته.",
+          "evidence_start": 1657900,
+          "evidence_end": 1658023,
+          "context_start": 1657854,
+          "context_end": 1658036,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1648531,
+        "label": "رِوَايَتُهُ وَالرُّوَاةُ عَنْهُ"
+      },
+      {
+        "at": 1648614,
+        "label": "هِجْرَتُهُ إِلَى الْحَبَشَةِ وَحِوَارُهُ مَعَ النَّجَاشِيِّ"
+      },
+      {
+        "at": 1650451,
+        "label": "مَكَانَتُهُ عِنْدَ أَسْمَاءَ وَعَلِيٍّ"
+      },
+      {
+        "at": 1650856,
+        "label": "غَزْوَةُ مُؤْتَةَ وَاسْتِشْهَادُهُ"
+      },
+      {
+        "at": 1652161,
+        "label": "جِرَاحُهُ يَوْمَ مُؤْتَةَ وَشَجَاعَتُهُ"
+      },
+      {
+        "at": 1652754,
+        "label": "طَيَرَانُهُ فِي الْجَنَّةِ وَحُزْنُ النَّبِيِّ"
+      },
+      {
+        "at": 1653959,
+        "label": "قُدُومُهُ مِنْ خَيْبَرَ وَالْمُؤَاخَاةُ وَحَضَانَةُ ابْنَةِ حَمْزَةَ"
+      },
+      {
+        "at": 1654915,
+        "label": "شَبَهُهُ بِالنَّبِيِّ خَلْقًا وَخُلُقًا"
+      },
+      {
+        "at": 1655442,
+        "label": "قِصَّةُ هِجْرَةِ الْحَبَشَةِ مُفَصَّلَةً"
+      },
+      {
+        "at": 1656837,
+        "label": "أُسْرَتُهُ وَسَبْقُهُ وَجُودُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1649084,
+        "end": 1649094
+      },
+      {
+        "start": 1649157,
+        "end": 1649176
+      },
+      {
+        "start": 1649397,
+        "end": 1649459
+      },
+      {
+        "start": 1650276,
+        "end": 1650362
+      },
+      {
+        "start": 1650617,
+        "end": 1650672
+      },
+      {
+        "start": 1650816,
+        "end": 1650854
+      },
+      {
+        "start": 1651046,
+        "end": 1651103
+      },
+      {
+        "start": 1651200,
+        "end": 1651232
+      },
+      {
+        "start": 1651381,
+        "end": 1651564
+      },
+      {
+        "start": 1651654,
+        "end": 1651691
+      },
+      {
+        "start": 1651728,
+        "end": 1651769
+      },
+      {
+        "start": 1652879,
+        "end": 1652984
+      },
+      {
+        "start": 1652995,
+        "end": 1653193
+      },
+      {
+        "start": 1653347,
+        "end": 1653363
+      },
+      {
+        "start": 1653392,
+        "end": 1653436
+      },
+      {
+        "start": 1653644,
+        "end": 1653724
+      },
+      {
+        "start": 1653798,
+        "end": 1653829
+      },
+      {
+        "start": 1654130,
+        "end": 1654187
+      },
+      {
+        "start": 1654723,
+        "end": 1654737
+      },
+      {
+        "start": 1654807,
+        "end": 1654816
+      },
+      {
+        "start": 1655004,
+        "end": 1655063
+      },
+      {
+        "start": 1655204,
+        "end": 1655222
+      },
+      {
+        "start": 1655405,
+        "end": 1655435
+      },
+      {
+        "start": 1656533,
+        "end": 1656540
+      },
+      {
+        "start": 1657360,
+        "end": 1657397
+      },
+      {
+        "start": 1657532,
+        "end": 1657554
+      },
+      {
+        "start": 1657632,
+        "end": 1657726
+      }
+    ],
+    "poetry": [
+      {
+        "start": 1652060,
+        "end": 1652108
+      },
+      {
+        "start": 1652108,
+        "end": 1652161
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1648097,
+        "end": 1648109
+      },
+      {
+        "start": 1648265,
+        "end": 1648278
+      },
+      {
+        "start": 1648533,
+        "end": 1648547
+      },
+      {
+        "start": 1652019,
+        "end": 1652040
+      },
+      {
+        "start": 1653109,
+        "end": 1653134
+      },
+      {
+        "start": 1654354,
+        "end": 1654371
+      },
+      {
+        "start": 1654724,
+        "end": 1654736
+      },
+      {
+        "start": 1655205,
+        "end": 1655221
+      },
+      {
+        "start": 1655417,
+        "end": 1655435
+      },
+      {
+        "start": 1657741,
+        "end": 1657756
+      },
+      {
+        "start": 1657781,
+        "end": 1657788
+      },
+      {
+        "start": 1657915,
+        "end": 1657927
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1648053,
+        "end": 1648095
+      },
+      {
+        "start": 1648421,
+        "end": 1648430
+      },
+      {
+        "start": 1649088,
+        "end": 1649094
+      },
+      {
+        "start": 1649397,
+        "end": 1649413
+      },
+      {
+        "start": 1650292,
+        "end": 1650315
+      },
+      {
+        "start": 1651027,
+        "end": 1651038
+      },
+      {
+        "start": 1651708,
+        "end": 1651716
+      },
+      {
+        "start": 1652070,
+        "end": 1652075
+      },
+      {
+        "start": 1656533,
+        "end": 1656540
+      },
+      {
+        "start": 1657030,
+        "end": 1657060
+      },
+      {
+        "start": 1657216,
+        "end": 1657264
+      },
+      {
+        "start": 1657744,
+        "end": 1657756
+      }
+    ],
+    "names": [
+      {
+        "start": 1648013,
+        "end": 1648048
+      },
+      {
+        "start": 1648097,
+        "end": 1648109
+      },
+      {
+        "start": 1648151,
+        "end": 1648193
+      },
+      {
+        "start": 1648203,
+        "end": 1648214
+      },
+      {
+        "start": 1648220,
+        "end": 1648235
+      },
+      {
+        "start": 1648248,
+        "end": 1648251
+      },
+      {
+        "start": 1648561,
+        "end": 1648570
+      },
+      {
+        "start": 1648573,
+        "end": 1648586
+      },
+      {
+        "start": 1648589,
+        "end": 1648596
+      },
+      {
+        "start": 1648604,
+        "end": 1648612
+      },
+      {
+        "start": 1648616,
+        "end": 1648630
+      },
+      {
+        "start": 1648635,
+        "end": 1648644
+      },
+      {
+        "start": 1648649,
+        "end": 1648665
+      },
+      {
+        "start": 1648670,
+        "end": 1648679
+      },
+      {
+        "start": 1648729,
+        "end": 1648736
+      },
+      {
+        "start": 1648758,
+        "end": 1648762
+      },
+      {
+        "start": 1648765,
+        "end": 1648773
+      },
+      {
+        "start": 1648776,
+        "end": 1648793
+      },
+      {
+        "start": 1648796,
+        "end": 1648810
+      },
+      {
+        "start": 1648825,
+        "end": 1648838
+      },
+      {
+        "start": 1648841,
+        "end": 1648856
+      },
+      {
+        "start": 1648874,
+        "end": 1648881
+      },
+      {
+        "start": 1649078,
+        "end": 1649082
+      },
+      {
+        "start": 1649289,
+        "end": 1649293
+      },
+      {
+        "start": 1649316,
+        "end": 1649324
+      },
+      {
+        "start": 1649351,
+        "end": 1649359
+      },
+      {
+        "start": 1649372,
+        "end": 1649376
+      },
+      {
+        "start": 1649480,
+        "end": 1649487
+      },
+      {
+        "start": 1649611,
+        "end": 1649615
+      },
+      {
+        "start": 1649778,
+        "end": 1649787
+      },
+      {
+        "start": 1649822,
+        "end": 1649827
+      },
+      {
+        "start": 1649832,
+        "end": 1649838
+      },
+      {
+        "start": 1649843,
+        "end": 1649859
+      },
+      {
+        "start": 1649888,
+        "end": 1649895
+      },
+      {
+        "start": 1649900,
+        "end": 1649913
+      },
+      {
+        "start": 1649918,
+        "end": 1649931
+      },
+      {
+        "start": 1649935,
+        "end": 1649948
+      },
+      {
+        "start": 1649953,
+        "end": 1649959
+      },
+      {
+        "start": 1649964,
+        "end": 1649985
+      },
+      {
+        "start": 1649990,
+        "end": 1649992
+      },
+      {
+        "start": 1650007,
+        "end": 1650011
+      },
+      {
+        "start": 1650457,
+        "end": 1650463
+      },
+      {
+        "start": 1650470,
+        "end": 1650473
+      },
+      {
+        "start": 1650474,
+        "end": 1650488
+      },
+      {
+        "start": 1650505,
+        "end": 1650517
+      },
+      {
+        "start": 1650522,
+        "end": 1650537
+      },
+      {
+        "start": 1650580,
+        "end": 1650583
+      },
+      {
+        "start": 1650588,
+        "end": 1650593
+      },
+      {
+        "start": 1650642,
+        "end": 1650646
+      },
+      {
+        "start": 1650665,
+        "end": 1650672
+      },
+      {
+        "start": 1650681,
+        "end": 1650684
+      },
+      {
+        "start": 1650770,
+        "end": 1650775
+      },
+      {
+        "start": 1650780,
+        "end": 1650786
+      },
+      {
+        "start": 1650791,
+        "end": 1650807
+      },
+      {
+        "start": 1650824,
+        "end": 1650828
+      },
+      {
+        "start": 1650838,
+        "end": 1650842
+      },
+      {
+        "start": 1650858,
+        "end": 1650866
+      },
+      {
+        "start": 1650874,
+        "end": 1650889
+      },
+      {
+        "start": 1650894,
+        "end": 1650906
+      },
+      {
+        "start": 1650925,
+        "end": 1650941
+      },
+      {
+        "start": 1650974,
+        "end": 1650983
+      },
+      {
+        "start": 1651053,
+        "end": 1651056
+      },
+      {
+        "start": 1651071,
+        "end": 1651075
+      },
+      {
+        "start": 1651086,
+        "end": 1651090
+      },
+      {
+        "start": 1651093,
+        "end": 1651102
+      },
+      {
+        "start": 1651113,
+        "end": 1651117
+      },
+      {
+        "start": 1651183,
+        "end": 1651187
+      },
+      {
+        "start": 1651428,
+        "end": 1651431
+      },
+      {
+        "start": 1651467,
+        "end": 1651471
+      },
+      {
+        "start": 1651506,
+        "end": 1651515
+      },
+      {
+        "start": 1651559,
+        "end": 1651563
+      },
+      {
+        "start": 1651708,
+        "end": 1651716
+      },
+      {
+        "start": 1651804,
+        "end": 1651813
+      },
+      {
+        "start": 1651821,
+        "end": 1651833
+      },
+      {
+        "start": 1651920,
+        "end": 1651924
+      },
+      {
+        "start": 1652004,
+        "end": 1652013
+      },
+      {
+        "start": 1652163,
+        "end": 1652170
+      },
+      {
+        "start": 1652178,
+        "end": 1652208
+      },
+      {
+        "start": 1652285,
+        "end": 1652293
+      },
+      {
+        "start": 1652303,
+        "end": 1652311
+      },
+      {
+        "start": 1652316,
+        "end": 1652320
+      },
+      {
+        "start": 1652325,
+        "end": 1652332
+      },
+      {
+        "start": 1652347,
+        "end": 1652352
+      },
+      {
+        "start": 1652436,
+        "end": 1652455
+      },
+      {
+        "start": 1652460,
+        "end": 1652464
+      },
+      {
+        "start": 1652469,
+        "end": 1652476
+      },
+      {
+        "start": 1652490,
+        "end": 1652495
+      },
+      {
+        "start": 1652587,
+        "end": 1652603
+      },
+      {
+        "start": 1652608,
+        "end": 1652620
+      },
+      {
+        "start": 1652671,
+        "end": 1652675
+      },
+      {
+        "start": 1652756,
+        "end": 1652771
+      },
+      {
+        "start": 1652776,
+        "end": 1652780
+      },
+      {
+        "start": 1652785,
+        "end": 1652793
+      },
+      {
+        "start": 1652840,
+        "end": 1652845
+      },
+      {
+        "start": 1652853,
+        "end": 1652861
+      },
+      {
+        "start": 1652883,
+        "end": 1652888
+      },
+      {
+        "start": 1652894,
+        "end": 1652898
+      },
+      {
+        "start": 1652902,
+        "end": 1652907
+      },
+      {
+        "start": 1652909,
+        "end": 1652916
+      },
+      {
+        "start": 1653148,
+        "end": 1653153
+      },
+      {
+        "start": 1653155,
+        "end": 1653162
+      },
+      {
+        "start": 1653202,
+        "end": 1653207
+      },
+      {
+        "start": 1653261,
+        "end": 1653269
+      },
+      {
+        "start": 1653330,
+        "end": 1653334
+      },
+      {
+        "start": 1653401,
+        "end": 1653408
+      },
+      {
+        "start": 1653463,
+        "end": 1653468
+      },
+      {
+        "start": 1653492,
+        "end": 1653496
+      },
+      {
+        "start": 1653554,
+        "end": 1653569
+      },
+      {
+        "start": 1653577,
+        "end": 1653582
+      },
+      {
+        "start": 1653587,
+        "end": 1653591
+      },
+      {
+        "start": 1653596,
+        "end": 1653604
+      },
+      {
+        "start": 1653650,
+        "end": 1653666
+      },
+      {
+        "start": 1653729,
+        "end": 1653753
+      },
+      {
+        "start": 1653758,
+        "end": 1653764
+      },
+      {
+        "start": 1653780,
+        "end": 1653789
+      },
+      {
+        "start": 1653804,
+        "end": 1653809
+      },
+      {
+        "start": 1653851,
+        "end": 1653859
+      },
+      {
+        "start": 1653862,
+        "end": 1653868
+      },
+      {
+        "start": 1653961,
+        "end": 1653977
+      },
+      {
+        "start": 1653982,
+        "end": 1653988
+      },
+      {
+        "start": 1653993,
+        "end": 1653999
+      },
+      {
+        "start": 1654061,
+        "end": 1654065
+      },
+      {
+        "start": 1654164,
+        "end": 1654168
+      },
+      {
+        "start": 1654202,
+        "end": 1654215
+      },
+      {
+        "start": 1654220,
+        "end": 1654224
+      },
+      {
+        "start": 1654268,
+        "end": 1654277
+      },
+      {
+        "start": 1654318,
+        "end": 1654336
+      },
+      {
+        "start": 1654339,
+        "end": 1654350
+      },
+      {
+        "start": 1654364,
+        "end": 1654371
+      },
+      {
+        "start": 1654447,
+        "end": 1654451
+      },
+      {
+        "start": 1654469,
+        "end": 1654480
+      },
+      {
+        "start": 1654485,
+        "end": 1654497
+      },
+      {
+        "start": 1654513,
+        "end": 1654522
+      },
+      {
+        "start": 1654548,
+        "end": 1654551
+      },
+      {
+        "start": 1654571,
+        "end": 1654576
+      },
+      {
+        "start": 1654607,
+        "end": 1654611
+      },
+      {
+        "start": 1654614,
+        "end": 1654617
+      },
+      {
+        "start": 1654633,
+        "end": 1654636
+      },
+      {
+        "start": 1654669,
+        "end": 1654673
+      },
+      {
+        "start": 1654711,
+        "end": 1654715
+      },
+      {
+        "start": 1654747,
+        "end": 1654751
+      },
+      {
+        "start": 1654884,
+        "end": 1654897
+      },
+      {
+        "start": 1654908,
+        "end": 1654913
+      },
+      {
+        "start": 1654917,
+        "end": 1654926
+      },
+      {
+        "start": 1654931,
+        "end": 1654939
+      },
+      {
+        "start": 1654949,
+        "end": 1654969
+      },
+      {
+        "start": 1654998,
+        "end": 1655002
+      },
+      {
+        "start": 1655068,
+        "end": 1655075
+      },
+      {
+        "start": 1655080,
+        "end": 1655089
+      },
+      {
+        "start": 1655094,
+        "end": 1655100
+      },
+      {
+        "start": 1655106,
+        "end": 1655119
+      },
+      {
+        "start": 1655122,
+        "end": 1655134
+      },
+      {
+        "start": 1655141,
+        "end": 1655144
+      },
+      {
+        "start": 1655198,
+        "end": 1655202
+      },
+      {
+        "start": 1655245,
+        "end": 1655257
+      },
+      {
+        "start": 1655262,
+        "end": 1655266
+      },
+      {
+        "start": 1655276,
+        "end": 1655279
+      },
+      {
+        "start": 1655284,
+        "end": 1655288
+      },
+      {
+        "start": 1655331,
+        "end": 1655335
+      },
+      {
+        "start": 1655348,
+        "end": 1655354
+      },
+      {
+        "start": 1655360,
+        "end": 1655367
+      },
+      {
+        "start": 1655380,
+        "end": 1655396
+      },
+      {
+        "start": 1655420,
+        "end": 1655435
+      },
+      {
+        "start": 1655444,
+        "end": 1655453
+      },
+      {
+        "start": 1655458,
+        "end": 1655464
+      },
+      {
+        "start": 1655469,
+        "end": 1655490
+      },
+      {
+        "start": 1655495,
+        "end": 1655502
+      },
+      {
+        "start": 1655530,
+        "end": 1655537
+      },
+      {
+        "start": 1655617,
+        "end": 1655630
+      },
+      {
+        "start": 1655635,
+        "end": 1655656
+      },
+      {
+        "start": 1655988,
+        "end": 1655992
+      },
+      {
+        "start": 1655994,
+        "end": 1656007
+      },
+      {
+        "start": 1656053,
+        "end": 1656060
+      },
+      {
+        "start": 1656091,
+        "end": 1656109
+      },
+      {
+        "start": 1656118,
+        "end": 1656125
+      },
+      {
+        "start": 1656496,
+        "end": 1656500
+      },
+      {
+        "start": 1656560,
+        "end": 1656567
+      },
+      {
+        "start": 1656674,
+        "end": 1656678
+      },
+      {
+        "start": 1656763,
+        "end": 1656767
+      },
+      {
+        "start": 1656826,
+        "end": 1656830
+      },
+      {
+        "start": 1656843,
+        "end": 1656847
+      },
+      {
+        "start": 1656849,
+        "end": 1656852
+      },
+      {
+        "start": 1656855,
+        "end": 1656859
+      },
+      {
+        "start": 1656862,
+        "end": 1656866
+      },
+      {
+        "start": 1656874,
+        "end": 1656907
+      },
+      {
+        "start": 1656915,
+        "end": 1656922
+      },
+      {
+        "start": 1656929,
+        "end": 1656933
+      },
+      {
+        "start": 1656952,
+        "end": 1656966
+      },
+      {
+        "start": 1656982,
+        "end": 1656990
+      },
+      {
+        "start": 1656993,
+        "end": 1656997
+      },
+      {
+        "start": 1657000,
+        "end": 1657005
+      },
+      {
+        "start": 1657019,
+        "end": 1657028
+      },
+      {
+        "start": 1657035,
+        "end": 1657039
+      },
+      {
+        "start": 1657069,
+        "end": 1657084
+      },
+      {
+        "start": 1657100,
+        "end": 1657112
+      },
+      {
+        "start": 1657119,
+        "end": 1657123
+      },
+      {
+        "start": 1657146,
+        "end": 1657149
+      },
+      {
+        "start": 1657154,
+        "end": 1657158
+      },
+      {
+        "start": 1657165,
+        "end": 1657172
+      },
+      {
+        "start": 1657199,
+        "end": 1657214
+      },
+      {
+        "start": 1657260,
+        "end": 1657278
+      },
+      {
+        "start": 1657349,
+        "end": 1657353
+      },
+      {
+        "start": 1657372,
+        "end": 1657376
+      },
+      {
+        "start": 1657474,
+        "end": 1657480
+      },
+      {
+        "start": 1657526,
+        "end": 1657530
+      },
+      {
+        "start": 1657559,
+        "end": 1657563
+      },
+      {
+        "start": 1657571,
+        "end": 1657575
+      },
+      {
+        "start": 1657583,
+        "end": 1657587
+      },
+      {
+        "start": 1657595,
+        "end": 1657599
+      },
+      {
+        "start": 1657604,
+        "end": 1657609
+      },
+      {
+        "start": 1657614,
+        "end": 1657623
+      },
+      {
+        "start": 1657710,
+        "end": 1657726
+      },
+      {
+        "start": 1657775,
+        "end": 1657779
+      },
+      {
+        "start": 1657796,
+        "end": 1657813
+      },
+      {
+        "start": 1657818,
+        "end": 1657822
+      },
+      {
+        "start": 1657827,
+        "end": 1657838
+      },
+      {
+        "start": 1657843,
+        "end": 1657852
+      },
+      {
+        "start": 1657856,
+        "end": 1657865
+      },
+      {
+        "start": 1657870,
+        "end": 1657877
+      },
+      {
+        "start": 1657882,
+        "end": 1657891
+      },
+      {
+        "start": 1657909,
+        "end": 1657914
+      },
+      {
+        "start": 1657915,
+        "end": 1657927
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1648199,
+        "end": 1648202
+      },
+      {
+        "start": 1649309,
+        "end": 1649312
+      },
+      {
+        "start": 1649799,
+        "end": 1649802
+      },
+      {
+        "start": 1649869,
+        "end": 1649872
+      },
+      {
+        "start": 1650445,
+        "end": 1650448
+      },
+      {
+        "start": 1651661,
+        "end": 1651664
+      },
+      {
+        "start": 1651796,
+        "end": 1651799
+      },
+      {
+        "start": 1651980,
+        "end": 1651983
+      },
+      {
+        "start": 1651992,
+        "end": 1651995
+      },
+      {
+        "start": 1652294,
+        "end": 1652297
+      },
+      {
+        "start": 1652428,
+        "end": 1652431
+      },
+      {
+        "start": 1652567,
+        "end": 1652570
+      },
+      {
+        "start": 1652748,
+        "end": 1652751
+      },
+      {
+        "start": 1653189,
+        "end": 1653192
+      },
+      {
+        "start": 1653439,
+        "end": 1653442
+      },
+      {
+        "start": 1653544,
+        "end": 1653547
+      },
+      {
+        "start": 1653720,
+        "end": 1653723
+      },
+      {
+        "start": 1653830,
+        "end": 1653833
+      },
+      {
+        "start": 1654183,
+        "end": 1654186
+      },
+      {
+        "start": 1654858,
+        "end": 1654861
+      },
+      {
+        "start": 1654940,
+        "end": 1654943
+      },
+      {
+        "start": 1655059,
+        "end": 1655062
+      },
+      {
+        "start": 1655151,
+        "end": 1655154
+      },
+      {
+        "start": 1655223,
+        "end": 1655226
+      },
+      {
+        "start": 1655336,
+        "end": 1655339
+      },
+      {
+        "start": 1655436,
+        "end": 1655439
+      },
+      {
+        "start": 1656831,
+        "end": 1656834
+      },
+      {
+        "start": 1657006,
+        "end": 1657009
+      },
+      {
+        "start": 1657061,
+        "end": 1657064
+      },
+      {
+        "start": 1657398,
+        "end": 1657401
+      },
+      {
+        "start": 1657550,
+        "end": 1657553
+      },
+      {
+        "start": 1657727,
+        "end": 1657730
+      },
+      {
+        "start": 1658018,
+        "end": 1658021
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية الثلاث والثلاثون المثبتة بالقرائن النصية إلى الملحق، وأُبقيت أقواس الأقوال النبوية (بما فيها الأقواس المتداخلة) ورمز تحويل الإسناد (ح) وعنوان الكتاب (الصحيح) ظاهرةً في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

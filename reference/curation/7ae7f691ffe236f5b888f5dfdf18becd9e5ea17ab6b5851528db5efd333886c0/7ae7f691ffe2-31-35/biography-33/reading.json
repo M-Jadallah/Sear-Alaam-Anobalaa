@@ -1,0 +1,46 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 33,
+  "source_char_start": 1647874,
+  "source_char_end": 1648004,
+  "reviewer": "سرب تحرير الدفعة ٣١–٣٥",
+  "version": "pilot-reading-v2",
+  "paragraph_groups": [
+    {
+      "start": 1647874,
+      "end": 1647910
+    },
+    {
+      "start": 1647910,
+      "end": 1647946
+    },
+    {
+      "start": 1647946,
+      "end": 1648004
+    }
+  ],
+  "paragraph_notes": [
+    {
+      "start": 1647874,
+      "end": 1647910,
+      "context_start": 1647874,
+      "context_end": 1647946,
+      "reason": "عنوان الترجمة الأصلي منفردًا مع إبقاء مقطع «ول :» حرفيًا كما ورد في المصدر."
+    },
+    {
+      "start": 1647910,
+      "end": 1647946,
+      "context_start": 1647874,
+      "context_end": 1647975,
+      "reason": "يفرد إثبات صحبته وموقفه يوم حنين مع أبيه."
+    },
+    {
+      "start": 1647946,
+      "end": 1648004,
+      "context_start": 1647910,
+      "context_end": 1648004,
+      "reason": "يجمع خبر بقائه إلى وسط خلافة معاوية مع عزوه «قاله: ابن سعد» في فقرة متصلة، وتقع علامة PageV01P205 في ختامها."
+    }
+  ],
+  "criticism": []
+}

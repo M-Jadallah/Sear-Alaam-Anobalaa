@@ -1,0 +1,68 @@
+{
+  "biography_id": 33,
+  "source_ordinal": 33,
+  "heading": "33 - ول : جعفر بن أبي سفيان *",
+  "source_char_start": 1647874,
+  "source_char_end": 1648004,
+  "full_text": "### $ 33 - ول : جعفر بن أبي سفيان *\n# صحبة، وثبت معه هو وأبوه يوم حنين.\n# وعاش إلى وسط خلافة معاوية.\n# قاله: ابن سعد. PageV01P205\n",
+  "segments": [
+    {
+      "id": 8829,
+      "source_id": 1,
+      "section_id": 313,
+      "biography_id": 33,
+      "segment_ordinal": 1,
+      "text_original": "# صحبة، وثبت معه هو وأبوه يوم حنين.\n",
+      "normalized_search_text": "صحبة وثبت معه هو وابوه يوم حنين",
+      "source_char_start": 1647910,
+      "source_char_end": 1647946,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P205"
+    },
+    {
+      "id": 8830,
+      "source_id": 1,
+      "section_id": 313,
+      "biography_id": 33,
+      "segment_ordinal": 2,
+      "text_original": "# وعاش إلى وسط خلافة معاوية.\n",
+      "normalized_search_text": "وعاش الي وسط خلافة معاوية",
+      "source_char_start": 1647946,
+      "source_char_end": 1647975,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P205"
+    },
+    {
+      "id": 8831,
+      "source_id": 1,
+      "section_id": 313,
+      "biography_id": 33,
+      "segment_ordinal": 3,
+      "text_original": "# قاله: ابن سعد. PageV01P205\n",
+      "normalized_search_text": "قاله ابن سعد pagev01p205",
+      "source_char_start": 1647975,
+      "source_char_end": 1648004,
+      "segment_type": "paragraph",
+      "segmentation_status": "candidate",
+      "page_marker": "PageV01P205"
+    }
+  ],
+  "existing_hits": [
+    {
+      "id": 834,
+      "topic_id": 89,
+      "segment_id": 8829,
+      "evidence_text": "صحبة",
+      "source_char_start": 1647912,
+      "source_char_end": 1647916,
+      "matched_phrase": "صحبة",
+      "method": "keyword_candidate",
+      "review_status": "candidate",
+      "confidence": 0.35,
+      "reviewer_note": null
+    }
+  ],
+  "footnote_candidates": []
+}

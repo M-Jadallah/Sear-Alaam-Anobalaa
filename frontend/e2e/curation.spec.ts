@@ -17,7 +17,8 @@ test.beforeEach(async ({ page }) => {
   await page.route('**/api/**', async route => {
     const u = new URL(route.request().url());
     let json: unknown = { items: [], total: 0, page: 1, page_size: 10 };
-    if (u.pathname === '/api/stats') json = { sources: 1, biographies: 7, people: 7, topics: 1, categories: 1, source: { is_synthetic: true } };
+    if (u.pathname === '/api/auth/me') json = { mode: 'local', authenticated: true, username: 'مراجع محلي', csrf: '' };
+    else if (u.pathname === '/api/stats') json = { sources: 1, biographies: 7, people: 7, topics: 1, categories: 1, source: { is_synthetic: true } };
     else if (u.pathname === '/api/curation/batches') json = { items: batches };
     else if (u.pathname === '/api/biographies') json = { items: batches[0].biographies, total: 1, page: 1, page_size: 5 };
     else if (u.pathname === '/api/topics') json = { items: [{ id: 5, name: 'موضوع اصطناعي' }], total: 1, page: 1, page_size: 100 };
@@ -27,9 +28,10 @@ test.beforeEach(async ({ page }) => {
     else if (u.pathname === '/api/search/interpret') json = { method: 'rules', interpretations: [{ id: 'synthetic', label: 'المعنى التجريبي', meaning: 'خبر مصطنع', include_terms: [], exclude_terms: [], topic_ids: [] }] };
     else if (u.pathname === '/api/search/smart') json = { items: [], total: 0, page: 1, page_size: 10, mode: 'lexical_only' };
     else if (u.pathname === '/api/biographies/206') json = { id: 206, heading: 'شخصية مصطنعة سادسة', full_text: raw, source_id: 1, source_char_start: 0, source_char_end: Array.from(raw).length, extraction_status: 'candidate' };
-    else if (u.pathname.endsWith('/reading-view')) json = view;
-    else if (u.pathname.endsWith('/presentation')) json = { available: true, status: 'ready', biography_id: 206, revision: 'synthetic-v1', batch_id: batchId, batch_label: 'دفعة اختبار ثانية', footnote_notice: 'توجد متون حواشٍ ظاهرة في هذا المثال؛ لم تربط بإشاراتها بعد.', reading_view: view, plain_text: formatted, annotations: { headings: [], quotes: [], poetry: [], lists: [], bold: [], keywords: [], names: [], footnotes: [] } };
-    else if (u.pathname.endsWith('/topics')) json = { pilot: false, items: [] };
+    else if (u.pathname.endsWith('/reading-view')) json = u.searchParams.get('mode') === 'raw'
+      ? { text_original: raw, source_char_start: 0, source_char_end: view.source_char_end }
+      : { presentation: { available: true, status: 'ready', biography_id: 206, revision: 'synthetic-v1', batch_id: batchId, batch_label: 'دفعة اختبار ثانية', footnote_notice: 'توجد متون حواشٍ ظاهرة في هذا المثال؛ لم تربط بإشاراتها بعد.', reading_view: view, plain_text: formatted, annotations: { headings: [], quotes: [], poetry: [], lists: [], bold: [], keywords: [], names: [], footnotes: [] } } };
+    else if (u.pathname.endsWith('/topics')) json = { pilot: false, items: [], total: 0, page: 1, page_size: 24 };
     await route.fulfill({ json });
   });
 });

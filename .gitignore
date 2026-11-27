@@ -18,5 +18,11 @@ reference/reading-revisions/**/backups/
 .env
 .env.*
 !.env.example
-deploy/artifacts/
+deploy/artifacts/*
+!deploy/artifacts/models/
+deploy/artifacts/models/*
+!deploy/artifacts/models/.gitkeep
+!deploy/artifacts/semantic/
+deploy/artifacts/semantic/*
+!deploy/artifacts/semantic/.gitkeep
 deploy/test-output/

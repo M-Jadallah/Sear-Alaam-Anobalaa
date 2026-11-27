@@ -7,7 +7,7 @@ import sqlite3
 import pytest
 
 from backend.db import connect
-from backend.pilot import prepare, presentation, validate_document, topic_candidates
+from backend.pilot import prepare, presentation, search_scope, validate_document, topic_candidates
 
 
 @pytest.fixture
@@ -168,3 +168,144 @@ def test_human_approval_log_keeps_canonical_rows_before_and_after(pilot_book,mon
         after=change['after']['canonical_after']
         assert after and any(r['review_status']=='reviewed' for r in after)
         assert all(r['evidence_text']==p['text'][r['source_char_start']:r['source_char_end']] for r in after)
+
+
+def test_generic_rejection_overrides_pilot_approval_across_public_views(pilot_book):
+    from backend.app import create_app
+    from fastapi.testclient import TestClient
+
+    p = pilot_book
+    segment = p["documents"][0]["segments"][0]
+    segment["topics"].append(copy.deepcopy(segment["topics"][0]))
+    prepare(p["database"], p["documents"])
+    with TestClient(create_app(p["database"], p["source"])) as client:
+        proposal = next(row for row in client.get("/api/pilot/reviews").json()["items"]
+                        if row["agent_decision"] == "supported")
+        evidence_url = f"/api/topics/{proposal['topic_id']}/evidence"
+        pilot_url = f"/api/pilot/evidence?topic_id={proposal['topic_id']}&status=reviewed"
+        review_url = f"/api/pilot/reviews/{proposal['id']}"
+        decision = {"decision": "reviewed", "reviewer": "مراجع اصطناعي",
+                    "source_char_start": proposal["source_char_start"] + 2}
+        approval = client.post(review_url, json=decision)
+        assert approval.status_code == 200
+        hits = client.get(evidence_url, params={"status": "reviewed"}).json()
+        assert hits["total"] == 1
+        assert client.get(evidence_url).json()["total"] == 1
+        witness = hits["items"][0]
+        assert witness["pilot_evidence_id"] == proposal["id"]
+        assert witness["id"] == witness["hit_id"] > 0
+        assert witness["evidence_text"] == p["text"][witness["source_char_start"]:witness["source_char_end"]]
+        assert witness["text_original"] == p["text"][witness["context_char_start"]:witness["context_char_end"]]
+        assert client.get(pilot_url).json()["total"] == 1
+        assert client.get("/api/stats").json()["reviewed_topics"] == 1
+        plan = {"topic_mode": "filter", "topic_ids": [proposal["topic_id"]], "reviewed_only": True}
+        assert len(search_scope(p["database"], plan)[1]) == 1
+
+        # A generic reviewer can revise the literal range. The historical
+        # proposal stays in the audit trail but its rationale no longer decorates the edited witness.
+        generic_review = f"/api/reviews/topic-hits/{witness['hit_id']}"
+        changed = client.post(generic_review, json={"review_status": "reviewed", "reviewer": "مراجع ثانٍ",
+                                                    "source_char_start": proposal["source_char_start"] + 3})
+        assert changed.status_code == 200
+        edited = client.get(evidence_url, params={"status": "reviewed"}).json()["items"]
+        assert len(edited) == 1 and edited[0]["origin"] == "canonical"
+        assert client.get(evidence_url).json()["total"] == 1
+        assert client.post(generic_review, json={"review_status": "rejected", "reviewer": "مراجع ثانٍ"}).status_code == 200
+        assert client.get(evidence_url, params={"status": "reviewed"}).json()["total"] == 0
+        assert client.get(evidence_url, params={"status": "rejected"}).json()["total"] == 1
+        assert client.get(pilot_url).json()["total"] == 0
+        assert client.get("/api/stats").json()["reviewed_topics"] == 0
+        assert search_scope(p["database"], plan)[1] == []
+        assert all(group["topic_id"] != proposal["topic_id"] for group in
+                   client.get(f"/api/biographies/{proposal['biography_id']}/topics").json()["items"])
+        audit = client.get("/api/pilot/reviews", params={"status": "rejected", "topic_id": proposal["topic_id"]}).json()
+        assert audit["items"][0]["human_decision"] == "reviewed"
+        assert audit["items"][0]["human_status"] == "rejected"
+    with connect(p["database"]) as db:
+        assert db.execute("SELECT human_status FROM pilot_evidence WHERE id=?", (proposal["id"],)).fetchone()[0] == "reviewed"
+        assert db.execute("SELECT COUNT(*) FROM pilot_events WHERE evidence_id=?", (proposal["id"],)).fetchone()[0] == 1
+
+
+def test_segment_review_preserves_pending_pilot_witness(pilot_book):
+    from backend.app import create_app
+    from fastapi.testclient import TestClient
+
+    p = pilot_book
+    prepare(p["database"], p["documents"])
+    with TestClient(create_app(p["database"], p["source"])) as client:
+        proposal = next(item for item in client.get("/api/pilot/reviews").json()["items"]
+                        if item["agent_decision"] == "supported")
+        response = client.post(f"/api/reviews/segments/{proposal['segment_id']}", json={
+            "source_char_start": proposal["source_char_start"] + 1,
+            "source_char_end": proposal["source_char_end"],
+        })
+        assert response.status_code == 409
+        assert client.post(f"/api/pilot/reviews/{proposal['id']}", json={
+            "decision": "reviewed", "reviewer": "مراجع اصطناعي",
+        }).status_code == 200
+
+
+def test_exact_legacy_pilot_rejection_yields_to_later_generic_reset(pilot_book):
+    from backend.app import create_app
+    from fastapi.testclient import TestClient
+
+    p = pilot_book
+    prepare(p["database"], p["documents"])
+    with connect(p["database"]) as db:
+        hit = db.execute("SELECT * FROM topic_hits ORDER BY id LIMIT 1").fetchone()
+        # Reproduce a stored decision from before canonical rejection was synchronized.
+        db.execute("""UPDATE pilot_evidence SET agent_decision='supported',human_status='rejected'
+                      WHERE original_hit_id=?""", (hit["id"],))
+    evidence_url = f"/api/topics/{hit['topic_id']}/evidence"
+    with TestClient(create_app(p["database"], p["source"])) as client:
+        assert any(item["id"] == hit["id"] for item in
+                   client.get(evidence_url, params={"status": "rejected"}).json()["items"])
+        reset = client.post(f"/api/reviews/topic-hits/{hit['id']}", json={
+            "review_status": "candidate", "reviewer": "مراجع اصطناعي",
+        })
+        assert reset.status_code == 200
+        assert any(item["id"] == hit["id"] for item in
+                   client.get(evidence_url, params={"status": "candidate"}).json()["items"])
+
+
+def test_uncurated_biography_topics_paginate_literal_canonical_witnesses(client):
+    topics = client.get("/api/biographies/2/topics", params={"page_size": 1}).json()
+    assert topics["pilot"] is False
+    assert topics["coverage"]["agent_checked"] == 0
+    assert topics["total"] >= 2
+    assert sum(len(group["evidence"]) for group in topics["items"]) == 1
+    first = topics["items"][0]["evidence"][0]
+    assert first["origin"] == "canonical" and first["method"] == "keyword_candidate"
+    assert first["agent_decision"] is None and first["review_status"] == "candidate"
+    assert first["source_sha256"] and first["source_ordinal"] == 2
+    assert first["page_reference_status"] == "raw_unverified"
+    assert "first_page_marker" in first and first["reading_view"]["blocks"]
+    second = client.get("/api/biographies/2/topics", params={"page_size": 1, "page": 2}).json()
+    assert second["items"][0]["evidence"][0]["id"] != first["id"]
+
+
+def test_duplicate_pilot_witness_shares_rejection_without_losing_proposals(pilot_book):
+    from backend.app import create_app
+    from fastapi.testclient import TestClient
+
+    p = pilot_book
+    segment = p["documents"][0]["segments"][0]
+    segment["topics"].append(copy.deepcopy(segment["topics"][0]))
+    prepare(p["database"], p["documents"])
+    with TestClient(create_app(p["database"], p["source"])) as client:
+        items = [item for item in client.get("/api/pilot/reviews", params={"page_size": 100}).json()["items"]
+                 if item["segment_id"] == segment["segment_id"] and item["agent_decision"] == "supported"]
+        assert len(items) == 2
+        topic_id = items[0]["topic_id"]
+        public = "/api/pilot/evidence"
+        pending_count = client.get(public, params={"topic_id": topic_id}).json()["total"]
+        assert client.post(f"/api/pilot/reviews/{items[0]['id']}", json={
+            "decision": "rejected", "reviewer": "مراجع اصطناعي",
+        }).status_code == 200
+        assert client.get(public, params={"topic_id": topic_id}).json()["total"] == pending_count - 1
+        assert client.post(f"/api/pilot/reviews/{items[1]['id']}", json={
+            "decision": "reviewed", "reviewer": "مراجع اصطناعي",
+        }).status_code == 409
+    with connect(p["database"]) as db:
+        assert db.execute("SELECT COUNT(*) FROM pilot_evidence WHERE id IN (?,?)",
+                          (items[0]["id"], items[1]["id"])).fetchone()[0] == 2

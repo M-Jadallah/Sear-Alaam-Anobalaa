@@ -1,0 +1,28 @@
+{
+  "authoring_sha256": "3d269fde0ae4fb83783c7b4118ee0a404f1a6fd0210cf82c56dd07a00f10fd6d",
+  "reviewer": "مدقق مستقل للدفعتين ٤١–٥٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الـ41 والـ558 كلمة (546 مكتملة، ورمزا التحويل «ح» معلمين uncertain بلا إضافات وتعليل محدد، و10 أرقام غير منطبقة) لترجمة عمرو بن الجموح (44): صحّ ضبط الممنوع من الصرف والأفعال المبنية للمجهول والبيتين الشعريين و4 عناوين تنظيمية، ووُصلت رواية عاصم بن عمر عبر علامة PageV01P253.",
+      "resolved": true
+    },
+    {
+      "note": "دُققت الحواشي الـ13 فنُقلت الإشارات الرقمية التسع وحدها بما فيها (2) و(3) المتداخلتان داخل القول النبوي مع إبقاء القوسين الحاويين للحديث ورمزي «(ح)» ظاهرين، وعُدّل المرشحان 850 و851 ليُحفظ سياق الجنة والشهادة، وتحقق التزام نطاقات الأسماء والكلمات والذهب داخل الترجمة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

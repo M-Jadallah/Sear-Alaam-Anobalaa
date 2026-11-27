@@ -1,4 +1,5 @@
 """Transparent local query hypotheses; not a language model or a claim of fact."""
+from contextlib import closing
 import hashlib
 import re
 from .normalization import normalize_arabic
@@ -48,7 +49,7 @@ def interpret_query(q, db_path):
     has_alternative = bool(re.search(r"(?<!\w)(?:او|اما)(?!\w)", normalized))
     has_negation = bool(re.search(r"(?<!\w)(?:لا|ليس|لم|لن|دون)(?!\w)", normalized))
     dictionary = []
-    with canonical_connection(db_path) as db:
+    with closing(canonical_connection(db_path)) as db:
         for row in db.execute("SELECT id,name,search_terms_csv FROM topics WHERE parent_id IS NOT NULL ORDER BY id"):
             terms = [row["name"], *(row["search_terms_csv"] or "").split(",")]
             from .pilot import has_pilot

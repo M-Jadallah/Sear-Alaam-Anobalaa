@@ -1,0 +1,284 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 21,
+  "source_char_start": 1636137,
+  "source_char_end": 1636699,
+  "reviewer": "مؤلف الدفعة ٢١–٢٥ — Codex",
+  "segments": [
+    {
+      "segment_id": 8650,
+      "assessment": "no_clear_topic",
+      "note": "يستكمل النسب إلى الأوس، وينتهي بتمهيد للاسم الذي يقع بعد علامة الصفحة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8651,
+      "assessment": "no_clear_topic",
+      "note": "عبد الرحمن تمام قول المصدر «واسمه»، وضمير الاسم يعود إلى صاحب الترجمة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8652,
+      "assessment": "supported",
+      "note": "وصفه بالبدري الكبير ثم نسب ذريته إلى موضعين، بلا تفصيل لأخبار الذرية.",
+      "topics": [
+        {
+          "topic": "المدن والأمصار",
+          "category": "التاريخ والمجتمع",
+          "aliases": [],
+          "rationale": "يحدد المصدر موضعي ذريته؛ دلالة الموضعين مقصورة على الذرية.",
+          "evidence_start": 1636280,
+          "evidence_end": 1636304,
+          "context_start": 1636267,
+          "context_end": 1636306,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8653,
+      "assessment": "supported",
+      "note": "يذكر كتابته بالعربية، ثم مشاركة أبي بردة إياه في تكسير أصنام بني حارثة.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "كسر الأصنام"
+          ],
+          "rationale": "الفعل صريح في التكسير، ويشارك صاحبَ الترجمة فيه أبو بردة بن نيار.",
+          "evidence_start": 1636328,
+          "evidence_end": 1636376,
+          "context_start": 1636306,
+          "context_end": 1636378,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8654,
+      "assessment": "supported",
+      "note": "يسمي خنيس بن حذافة طرفًا في مؤاخاة عقدها رسول الله صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الصحبة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "المؤاخاة"
+          ],
+          "rationale": "خبر تعيين طرفي المؤاخاة يثبت موضع العلاقة المنقولة.",
+          "evidence_start": 1636380,
+          "evidence_end": 1636445,
+          "context_start": 1636378,
+          "context_end": 1636447,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8655,
+      "assessment": "supported",
+      "note": "ينتقل من مشاركته في بدر والمشاهد وقتل كعب إلى بعث عمر وعثمان له مصدقًا.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غزوة بدر"
+          ],
+          "rationale": "يذكر بدرًا صراحة ويعمم المشاهد دون أن يسمي هنا كل مشهد.",
+          "evidence_start": 1636449,
+          "evidence_end": 1636466,
+          "context_start": 1636447,
+          "context_end": 1636540,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الزكاة والصدقة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "عمال الصدقة"
+          ],
+          "rationale": "لفظ المصدّق في سياق بعث الخليفتين يدل على العمل في جباية الصدقة دون تحديد مال أو زمن للبعث.",
+          "evidence_start": 1636502,
+          "evidence_end": 1636533,
+          "context_start": 1636447,
+          "context_end": 1636540,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8656,
+      "assessment": "supported",
+      "note": "يسرد ثلاثة محدثين عنه، ويميّز زيدًا الابن وأبا عبس الحفيد من المكنى صاحب الترجمة.",
+      "topics": [
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "حدث عنه"
+          ],
+          "rationale": "يقدم المقطع أسماء من حدّث عنه، بلا إسناد لخبر بعينه.",
+          "evidence_start": 1636542,
+          "evidence_end": 1636614,
+          "context_start": 1636540,
+          "context_end": 1636616,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8657,
+      "assessment": "supported",
+      "note": "يثبت رواية المصدر في مكان الوفاة وزمنها، ومن صلى عليه والعمر وموضع القبر.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [],
+          "rationale": "يجمع موضع الوفاة وزمنها والصلاة والعمر والقبر في خبر واحد من المصدر.",
+          "evidence_start": 1636618,
+          "evidence_end": 1636697,
+          "context_start": 1636616,
+          "context_end": 1636699,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1636306,
+        "label": "مِنْ أَخْبَارِهِ"
+      },
+      {
+        "at": 1636540,
+        "label": "الرُّوَاةُ عَنْهُ وَوَفَاتُهُ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1636280,
+        "end": 1636304
+      },
+      {
+        "start": 1636618,
+        "end": 1636647
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1636319,
+        "end": 1636326
+      },
+      {
+        "start": 1636361,
+        "end": 1636366
+      },
+      {
+        "start": 1636453,
+        "end": 1636457
+      },
+      {
+        "start": 1636528,
+        "end": 1636533
+      },
+      {
+        "start": 1636690,
+        "end": 1636697
+      }
+    ],
+    "names": [
+      {
+        "start": 1636148,
+        "end": 1636177
+      },
+      {
+        "start": 1636192,
+        "end": 1636232
+      },
+      {
+        "start": 1636255,
+        "end": 1636265
+      },
+      {
+        "start": 1636337,
+        "end": 1636353
+      },
+      {
+        "start": 1636384,
+        "end": 1636393
+      },
+      {
+        "start": 1636425,
+        "end": 1636445
+      },
+      {
+        "start": 1636482,
+        "end": 1636495
+      },
+      {
+        "start": 1636507,
+        "end": 1636510
+      },
+      {
+        "start": 1636512,
+        "end": 1636517
+      },
+      {
+        "start": 1636556,
+        "end": 1636559
+      },
+      {
+        "start": 1636569,
+        "end": 1636595
+      },
+      {
+        "start": 1636598,
+        "end": 1636614
+      },
+      {
+        "start": 1636659,
+        "end": 1636664
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1636496,
+        "end": 1636499
+      },
+      {
+        "start": 1636534,
+        "end": 1636537
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي المثبتة بالقرائن النصية إلى الملحق. لم تظهر متون الحواشي داخل الترجمة."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "0be926e788d6813f9e8b7dc0fa659d3bf01d5d9219d0e9f864cc278cee174c33",
+  "reviewer": "مدقق مستقل للدفعتين ٤١–٥٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الـ15 والـ190 كلمة (187 مكتملة، و«يلبس» معلمة uncertain بلا إضافات لترددها بين الجزم يَلْبَسْ والرفع يَلْبَسُ، ورقمان غير منطبقين) لترجمة خالد بن سعيد (48): صحّ ضبط الأعلام المركبة والممنوع من الصرف («صَنْعَاءَ»، «خَيْبَرَ»، «أَجْنَادِينَ»، «أُحَيْحَةَ») والعنوانان التنظيميان، وعُدّل المرشح 855 ليشمل إسناد أم خالد كاملًا مع ربط المقاطع المتصلة وإبقاء الخاتمة المبتورة «وله عدة أولاد منهم:» على no_clear_topic.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

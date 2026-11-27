@@ -19,11 +19,21 @@ test.beforeEach(async ({ page }) => {
   await page.route('**/api/**', async route => {
     const u = new URL(route.request().url());
     let json: unknown = { items: [], total: 0, page: 1, page_size: 10 };
-    if (u.pathname === '/api/stats') json = { sources: 1, biographies: 6, people: 6, topics: 1, categories: 1, reviewed: 0, source: { is_synthetic: true } };
+    if (u.pathname === '/api/auth/me') json = { mode: 'local', authenticated: true, username: 'مراجع محلي', csrf: '' };
+    else if (u.pathname === '/api/stats') json = { sources: 1, biographies: 6, people: 6, topics: 1, categories: 1, reviewed: 0, source: { is_synthetic: true } };
     else if (/\/biographies\/[16]$/.test(u.pathname)) json = { id: Number(u.pathname.split('/').at(-1)), heading: 'شخصية مصطنعة', full_text: raw, source_id: 1, source_char_start: offset, source_char_end: offset + Array.from(raw).length, extraction_status: 'candidate', source: { sha256: 'synthetic' } };
-    else if (u.pathname.endsWith('/reading-view')) json = view;
-    else if (u.pathname.endsWith('/presentation')) json = u.pathname.includes('/6/') ? { available: false, status: 'not_available', biography_id: 6 } : presentation;
+    else if (u.pathname.endsWith('/reading-view')) json = u.searchParams.get('mode') === 'raw'
+      ? { text_original: raw, source_char_start: offset, source_char_end: view.source_char_end }
+      : u.pathname.includes('/6/') ? view : { presentation };
     else if (/\/biographies\/1\/topics$/.test(u.pathname)) json = { pilot: true, coverage: { total: 3, agent_checked: 3, human_checked: 0, uncertain: 0, no_clear_topic: 2 }, items: [{ topic_id: 5, name: 'طلب العلم', dictionary_status: 'proposed_from_text', evidence_count: 1, human_reviewed_count: 0, evidence: [audit] }] };
+    else if (/\/biographies\/6\/topics$/.test(u.pathname)) json = {
+      pilot: false, total: 1, page: 1, page_size: 24,
+      coverage: { total: 0, agent_checked: 0, human_checked: 0, uncertain: 0, no_clear_topic: 0 },
+      items: [{ topic_id: 5, name: 'طلب العلم', evidence_count: 1, human_reviewed_count: 0,
+        evidence: [{ id: 21, topic_id: 5, topic_name: 'طلب العلم', biography_id: 6,
+          origin: 'canonical', method: 'keyword_candidate', review_status: 'candidate',
+          evidence_text: 'العلم نافع', source_char_start: at('العلم نافع'), source_char_end: footnote.start - 1 }] }],
+    };
     else if (u.pathname === '/api/topics') json = { items: [{ id: 5, name: 'طلب العلم' }], total: 1, page: 1, page_size: 100 };
     else if (u.pathname === '/api/pilot/reviews') json = { items: [audit], total: 1, page: 1, page_size: 10 };
     else if (u.pathname === '/api/semantic/status') json = { ready: false, status: 'missing_models', reason: 'بيئة اختبار مصطنعة' };
@@ -60,7 +70,7 @@ test('Pilot rendering preserves literal runs with editorial headings, lists, col
   expect(await page.evaluate(() => navigator.clipboard.readText())).toContain('[عنوان تنظيمي: قول تجريبي]');
   expect(await page.evaluate(() => navigator.clipboard.readText())).toContain('(1)');
   await page.getByRole('button', { name: 'نسخ الأصل الحرفي', exact: true }).click();
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(raw);
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe(raw);
   await page.getByRole('group', { name: 'وضع القراءة' }).getByRole('button', { name: 'النص الأصلي', exact: true }).click();
   expect(await page.getByTestId('original-text').textContent()).toBe(raw);
   expect(errors).toEqual([]);
@@ -80,7 +90,7 @@ test('A witness on a hidden footnote opens and highlights the exact appendix mar
 });
 
 test('A stale presentation explicitly falls back to the source-mapped standard reader', async ({ page }) => {
-  await page.route('**/api/biographies/1/presentation', route => route.fulfill({ json: { available: false, status: 'stale', biography_id: 1, warning: 'تغيرت بصمة المصدر؛ أُوقف التنسيق التجريبي.' } }));
+  await page.route('**/api/biographies/1/reading-view?window=true&mode=formatted*', route => route.fulfill({ json: { ...view, warning: 'تغيرت بصمة المصدر؛ أُوقف التنسيق التجريبي.' } }));
   await page.goto('/reader/1');
   await expect(page.getByTestId('pilot-reader')).toHaveCount(0);
   await expect(page.getByTestId('formatted-text')).toContainText('(1)');
@@ -128,6 +138,8 @@ test('Topic panel distinguishes mentioned people and agent checks from human app
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/reader/1');
   const panel = page.getByRole('region', { name: 'موضوعات الترجمة وشواهدها' });
+  await expect(panel).toHaveCount(0);
+  await page.getByRole('button', { name: 'استعراض موضوعات الترجمة' }).click();
   await expect(panel).toContainText(/فحص الوكلاء: [3٣] من [3٣]/);
   await panel.locator('.pilot-topic-row > summary').click();
   await expect(panel).toContainText('يتصل بشخص مذكور');
@@ -138,6 +150,11 @@ test('Topic panel distinguishes mentioned people and agent checks from human app
   await expect(page.getByTestId('formatted-text')).toBeVisible();
   await expect(page.getByTestId('pilot-reader')).toHaveCount(0);
   await expect(page.getByTestId('formatted-text')).toContainText('(1)');
+  await page.getByRole('button', { name: 'استعراض موضوعات الترجمة' }).click();
+  await expect(panel).toBeVisible();
+  await expect(panel.getByText('فحص الوكلاء', { exact: false })).toHaveCount(0);
+  await panel.locator('.pilot-topic-row > summary').click();
+  await expect(panel).toContainText('اقتراح معجمي');
 });
 
 test('Pilot review requires a human name and posts the explicit edited evidence decision only to the mock', async ({ page }) => {

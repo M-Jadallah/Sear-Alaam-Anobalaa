@@ -33,12 +33,15 @@ const presentation = {
 test.describe('Source-mapped reading v2 with synthetic isolated responses', () => {
   test.beforeEach(async ({ page }) => {
     await page.route('**/api/**', async route => {
-      const path = new URL(route.request().url()).pathname;
+      const url = new URL(route.request().url());
+      const { pathname: path } = url;
       let json: unknown = { items: [], total: 0, page: 1, page_size: 10 };
       if (path === '/api/stats') json = { sources: 1, biographies: 6, people: 6, topics: 0, categories: 0, reviewed: 0, source: { is_synthetic: true } };
       else if (/\/biographies\/[16]$/.test(path)) json = { id: Number(path.split('/').at(-1)), heading: 'شخصية مصطنعة', full_text: raw, source_id: 1, source_char_start: offset, source_char_end: end, extraction_status: 'candidate', source: { sha256: 'synthetic' } };
       else if (path.endsWith('/presentation')) json = path.includes('/6/') ? { available: false, status: 'not_available' } : presentation;
-      else if (path.endsWith('/reading-view')) json = { ...view, blocks: baseBlocks };
+      else if (path.endsWith('/reading-view')) json = url.searchParams.get('mode') === 'raw'
+        ? { text_original: raw, source_char_start: offset, source_char_end: end }
+        : path.includes('/6/') ? { ...view, blocks: baseBlocks } : { presentation };
       else if (path.endsWith('/topics')) json = { pilot: false, items: [] };
       await route.fulfill({ json });
     });
@@ -100,7 +103,7 @@ test.describe('Source-mapped reading v2 with synthetic isolated responses', () =
     await page.getByRole('button', { name: 'نسخ النص مع المرجع', exact: true }).click();
     expect((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toContain(plain);
     await page.getByRole('button', { name: 'نسخ الأصل الحرفي', exact: true }).click();
-    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(raw);
+    await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe(raw);
     await page.getByRole('button', { name: 'النص الأصلي', exact: true }).click();
     expect(await page.getByTestId('original-text').textContent()).toBe(raw);
     await page.getByRole('button', { name: 'قراءة منسّقة', exact: true }).click();
@@ -137,7 +140,9 @@ test.describe('Source-mapped reading v2 with synthetic isolated responses', () =
   });
 
   test('An absent reading overlay keeps the existing pilot renderer and the sixth biography stays on its standard reader', async ({ page }) => {
-    await page.route('**/api/biographies/1/presentation', route => route.fulfill({ json: { ...presentation, presentation_revision: undefined, paragraph_groups: undefined, criticism: undefined } }));
+    await page.route('**/api/biographies/1/reading-view?window=true&mode=formatted*', route => route.fulfill({ json: {
+      presentation: { ...presentation, presentation_revision: undefined, paragraph_groups: undefined, criticism: undefined },
+    } }));
     await page.goto('/reader/1');
     await expect(page.getByTestId('pilot-reader')).not.toHaveClass(/pilot-reading-v2/);
     await expect(page.getByRole('checkbox', { name: 'إبراز عبارات التحقيق', exact: true })).toHaveCount(0);
@@ -153,6 +158,9 @@ test.describe('Source-mapped reading v2 with synthetic isolated responses', () =
       blocks: [...groupedBlocks.slice(0, -1), { ...groupedBlocks.at(-1), source_char_end: end - 1 }, { id: 'technical-final-newline', type: 'paragraph', source_char_start: end - 1, source_char_end: end, runs: [{ type: 'virtual_space', text: ' ', source_char_start: end - 1, source_char_end: end - 1 }] }],
     };
     await page.route('**/api/biographies/1/presentation', route => route.fulfill({ json: { ...presentation, reading_view: technicalView } }));
+    await page.route('**/api/biographies/1/reading-view?window=true&mode=formatted*', route => route.fulfill({ json: {
+      presentation: { ...presentation, reading_view: technicalView },
+    } }));
     await page.goto('/reader/1');
     const reader = page.locator('.pilot-reading-v2');
     await expect(reader).toBeVisible();
@@ -277,7 +285,7 @@ test.describe('Read-only installed five-biography reading overlay', () => {
     await page.getByRole('button', { name: 'نسخ النص مع المرجع', exact: true }).click();
     expect((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toContain(p.plain_text.replace(/\r\n/g, '\n'));
     await page.getByRole('button', { name: 'نسخ الأصل الحرفي', exact: true }).click();
-    expect((await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(original.full_text.replace(/\r\n/g, '\n'));
+    await expect.poll(async () => (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(original.full_text.replace(/\r\n/g, '\n'));
     await page.goto(`/reader/4?start=${criticism.start}&end=${criticism.end}`);
     await useSourceVocalization(page);
     await expect(page.locator('.pilot-body mark').first()).toBeInViewport();

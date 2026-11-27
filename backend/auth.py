@@ -17,7 +17,21 @@ from pydantic import BaseModel, ConfigDict, Field
 
 ACTOR = ContextVar("review_actor", default=None)
 COOKIE = "__Host-siyar_session"
-PUBLIC_POSTS = {"/api/search/interpret", "/api/search/smart"}
+PUBLIC_POSTS = {"/api/search/interpret", "/api/search/smart", "/api/search/lexical-preview"}
+PLACEHOLDER_CREDENTIALS = {
+    "set the administrator username",
+    "set a password of at least 14 characters",
+    "changeme",
+    "change-me",
+    "change_me",
+    "your-password-here",
+    "admin-password-here",
+}
+
+
+def _is_placeholder_credential(value: str) -> bool:
+    cleaned = value.strip()
+    return "${" in value or cleaned.lower() in PLACEHOLDER_CREDENTIALS
 
 
 def reviewer_name(fallback):
@@ -63,8 +77,16 @@ class Auth:
             return
         username = os.environ.get("SIYAR_ADMIN_USERNAME", "").strip()
         password = os.environ.get("SIYAR_ADMIN_PASSWORD", "")
-        if not username or len(username) > 100 or len(password) < 14 or len(password) > 1024:
-            raise ValueError("اضبط اسم المدير وكلمة مرور من 14 إلى 1024 حرفًا في متغيرات Coolify.")
+        if (
+            not username
+            or len(username) > 100
+            or not password.strip()
+            or len(password) < 14
+            or len(password) > 1024
+            or _is_placeholder_credential(username)
+            or _is_placeholder_credential(password)
+        ):
+            raise ValueError("اضبط اسم المدير وكلمة مرور حقيقية غير افتراضية من 14 إلى 1024 حرفًا في متغيرات Coolify.")
         settings.database.parent.mkdir(parents=True, exist_ok=True)
         with closing(self.connect()) as db, db:
             db.executescript("""
@@ -111,11 +133,12 @@ class Auth:
             if write and (request.headers.get("origin") != settings.origin or request.headers.get("sec-fetch-site") == "cross-site"):
                 return JSONResponse({"detail": "مصدر الطلب غير مسموح."}, status_code=403)
             admin_read = path in {"/api/reviews", "/api/review-log", "/api/pilot/reviews", "/api/pilot/coverage"}
-            protected = admin_read or (write and path not in PUBLIC_POSTS and path != "/api/auth/login")
-            current = self.session(request) if protected else None
+            is_logout = write and path == "/api/auth/logout"
+            protected = admin_read or (write and path not in PUBLIC_POSTS and path not in {"/api/auth/login", "/api/auth/logout"})
+            current = self.session(request) if (protected or is_logout) else None
             if protected and not current:
                 return JSONResponse({"detail": "يلزم تسجيل دخول المدير."}, status_code=401)
-            if protected and write and not hmac.compare_digest(request.headers.get("x-csrf-token", ""), current["csrf"]):
+            if (protected or (is_logout and current)) and write and not hmac.compare_digest(request.headers.get("x-csrf-token", ""), current["csrf"]):
                 return JSONResponse({"detail": "رمز حماية الطلب غير صالح؛ أعد تسجيل الدخول."}, status_code=403)
             token = ACTOR.set(current["username"] if current else None)
             try:
@@ -164,8 +187,10 @@ class Auth:
         @router.post("/logout")
         def logout(request: Request):
             if settings.production:
-                with closing(self.connect()) as db, db:
-                    db.execute("DELETE FROM sessions WHERE token_hash=?", (digest(request.cookies.get(COOKIE, "")),))
+                raw = request.cookies.get(COOKIE, "")
+                if raw:
+                    with closing(self.connect()) as db, db:
+                        db.execute("DELETE FROM sessions WHERE token_hash=?", (digest(raw),))
             response = JSONResponse({"authenticated": False})
             response.delete_cookie(COOKIE, secure=True, httponly=True, samesite="strict", path="/")
             return response

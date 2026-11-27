@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "63e4c216469819f9ea7d6377ec8df727cdd2266aab4f98716584ecc51834842c",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع المئة والستة والأربعون والأربع وأربعون مجموعة فقرات والألف والسبعمئة والخمس والثمانون كلمة لترجمة جعفر بن أبي طالب: أُبقيت «ح» في (ح) و«كهيعص» في سورة مريم معلّمتين `uncertain` بلا إضافات، وضُبطت الفواصل والممنوعات من الصرف وأواخر الوصل والمبني للمجهول ورجز مؤتة، ومُيّزت اتهامات وفد قريش (`accusation`) وإنكار الواقدي للمؤاخاة (`criticism`/`contested`)، واستُبعد المرشح 835 («الصلاة جامعة») مع تعديل 836–840، ونُقلت الإشارات الـ33 مع حفظ أقواس الأحاديث و(الصحيح) و(ح) ظاهرة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

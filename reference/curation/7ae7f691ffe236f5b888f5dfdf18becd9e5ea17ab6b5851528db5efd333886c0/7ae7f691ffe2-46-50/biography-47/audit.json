@@ -1,0 +1,24 @@
+{
+  "authoring_sha256": "a0e27348359f7c0c2c574de33e6db1c59b4e0b890d1589b0d4a4d9dbd8639c2a",
+  "reviewer": "مدقق مستقل للدفعتين ٤١–٥٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "قوبلت المقاطع الستة والـ72 كلمة (70 مكتملة ورقمان غير منطبقين) لترجمة عبد الله بن الحارث (47): صحّ ضبط «فَغُيِّرَ، فَرَوَوْا» وعنوانها التنظيمي، ووُصل قول التمريض «وقد قيل: إنه قال فيه...» بنقد ابن سعد «كذا أورد ابن سعد هذا بلا إسناد» في مجموعة فقرة واحدة، وعُدّل المرشح 854 مع حفظ التبويب النقدي وإبقاء القوسين الخارجيين للقول ظاهرين عند نقل الحاشية (2).",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

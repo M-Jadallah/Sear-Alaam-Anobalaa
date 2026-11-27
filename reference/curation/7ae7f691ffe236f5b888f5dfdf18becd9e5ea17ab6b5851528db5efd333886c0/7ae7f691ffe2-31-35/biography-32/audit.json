@@ -1,0 +1,28 @@
+{
+  "authoring_sha256": "95e73ab4c23ad9aecc9919bc837c66bb5a4de37f16a2fae88c846f007dd5df12",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "عُثر في المراجعة الأولى على اقتطاع «لنبي» [1645580, 1645584) داخل كلمة «للنبي» في `presentation.names`؛ أعاده المؤلف إلى الكلمة الكاملة «للنبي» [1645579, 1645584)، وتحقق المدقق من سلامة جميع حدود الأسماء والكلمات المحورية والإبراز والشعر بعد التعديل.",
+      "resolved": true
+    },
+    {
+      "note": "قوبلت المقاطع الاثنان والأربعون وثلاثون مجموعة فقرات والأربعمئة والواحد والسبعون كلمة لترجمة أبي سفيان بن الحارث: صُححت قراءة «يُشَبَّهُونَ بِالنَّبِيِّ» و«حَتَّى تُكْرَهَ الصَّلَاةُ» والممنوعات من الصرف ووصل الأبيات الشعرية الـ14 على قافيتها، واستُبعد المرشح 832 («الجنة») في لقب «سيد فتيان أهل الجنة» مع تعديل 829 و830 و831 و833، ونُقلت الحواشي التسع دون مساس بأقواس الأحاديث المحيطة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

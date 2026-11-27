@@ -1,0 +1,1201 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 44,
+  "source_char_start": 1683035,
+  "source_char_end": 1686095,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "segments": [
+    {
+      "segment_id": 9338,
+      "assessment": "supported",
+      "note": "يكمل نسب عمرو بن الجموح إلى الخزرج، مع نسبه السلمي الغنمي وتسمية أبنائه وبناته.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السلمي",
+            "الغنمي",
+            "والد معاذ"
+          ],
+          "rationale": "يفصل عمود نسبه الخزرجي السلمي وذكر أولاده معاذ ومعوذ وخلاد وعبد الرحمن وهند.",
+          "evidence_start": 1683089,
+          "evidence_end": 1683261,
+          "context_start": 1683087,
+          "context_end": 1683274,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9339,
+      "assessment": "supported",
+      "note": "إسناد رواية ثابت البناني عن عكرمة لقصة إسلام عمرو بن الجموح.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ثابت البناني",
+            "عكرمة"
+          ],
+          "rationale": "سند القصة من طريق ثابت البناني عن عكرمة.",
+          "evidence_start": 1683276,
+          "evidence_end": 1683308,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "description",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9340,
+      "assessment": "supported",
+      "note": "قدوم مصعب بن عمير إلى المدينة داعيًا ومعلّمًا، واستفسار عمرو بن الجموح عما جاؤوا به.",
+      "topics": [
+        {
+          "topic": "التعليم والتدريس",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "يعلم الناس"
+          ],
+          "rationale": "يبين قدوم مصعب بن عمير إلى المدينة لتعليم الناس الإسلام.",
+          "evidence_start": 1683311,
+          "evidence_end": 1683346,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9341,
+      "assessment": "supported",
+      "note": "عرض الدعاة على عمرو أن يسمعوه القرآن.",
+      "topics": [
+        {
+          "topic": "تلاوة القرآن",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "فأسمعناك القرآن"
+          ],
+          "rationale": "الدعوة إلى سماع القرآن الكريم وسيلةً للتعريف بالإسلام.",
+          "evidence_start": 1683406,
+          "evidence_end": 1683436,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9342,
+      "assessment": "no_clear_topic",
+      "note": "موافقة حوارية مقتضبة («قال: نعم.») ممهدة لتلاوة القرآن.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9343,
+      "assessment": "supported",
+      "note": "قراءة صدر من سورة يوسف على عمرو بن الجموح وذكر سيادته في بني سلمة وحاجته إلى مشاورة قومه.",
+      "topics": [
+        {
+          "topic": "تلاوة القرآن",
+          "category": "القرآن وعلومه",
+          "aliases": [
+            "سورة يوسف"
+          ],
+          "rationale": "تلاوة صدر من سورة يوسف في سياق دعوة عمرو بن الجموح إلى الإسلام.",
+          "evidence_start": 1683451,
+          "evidence_end": 1683473,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سيد بني سلمة"
+          ],
+          "rationale": "إثبات مكانة عمرو بن الجموح وسيادته في بني سلمة.",
+          "evidence_start": 1683510,
+          "evidence_end": 1683530,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9344,
+      "assessment": "supported",
+      "note": "دخول عمرو على صنمه مناف ومخاطبته إياه مستنصرًا به أمام دعوة القوم.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "مناف"
+          ],
+          "rationale": "يكشف حال تعلّق عمرو قبل إسلامه بصنمه مناف ومراجعته إياه تمهيدًا لبيان بطلانه.",
+          "evidence_start": 1683541,
+          "evidence_end": 1683628,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9345,
+      "assessment": "no_clear_topic",
+      "note": "تقليد عمرو السيف للصنم وأخذ أهله السيف؛ حلقة سردية داخل قصة إبطال الصنم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9346,
+      "assessment": "supported",
+      "note": "رجوع عمرو وتأنيبه الصنم بعجزه عن دفع الضر عن نفسه، وظهور الشك في نفعه.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "أين السيف يا مناف"
+          ],
+          "rationale": "سخرية عمرو من عجز الصنم عن حماية سيفه، وهو تمهيد لتهيئه لترك عبادته.",
+          "evidence_start": 1683697,
+          "evidence_end": 1683782,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9347,
+      "assessment": "no_clear_topic",
+      "note": "وصية عمرو لأهله بحفظ الصنم قبل ذهابه إلى ماله؛ حلقة تمهيدية لما يليه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9348,
+      "assessment": "supported",
+      "note": "كسر أهله للصنم مناف وربطه مع كلب ميت وإلقاؤه في بئر إبطالًا لعبادته.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "فكسروه"
+          ],
+          "rationale": "إقدام أهله على كسر الصنم مناف وإهانته بربطه بكلب ميت وإلقائه في بئر.",
+          "evidence_start": 1683845,
+          "evidence_end": 1683892,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9349,
+      "assessment": "no_clear_topic",
+      "note": "سؤال حواري عند عودة عمرو («كيف أنتم؟»).",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9350,
+      "assessment": "supported",
+      "note": "تصريح أهله بتطهير بيوتهم من الرجس (الصنم) عقب كسره.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "طهر الله بيوتنا من الرجس"
+          ],
+          "rationale": "تسمية الصنم رجسًا وإعلان تطهير البيوت منه توحيدًا.",
+          "evidence_start": 1683944,
+          "evidence_end": 1683969,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9351,
+      "assessment": "no_clear_topic",
+      "note": "عتاب عمرو لأهله على صنيعهم في الصنم قبل معاينته في البئر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9352,
+      "assessment": "no_clear_topic",
+      "note": "إرشادهم إياه للنظر إلى الصنم داخل البئر.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9353,
+      "assessment": "no_clear_topic",
+      "note": "إشراف عمرو على البئر وجمعه قومه ومخاطبته إياهم تمهيدًا لإعلان إسلامه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9354,
+      "assessment": "no_clear_topic",
+      "note": "إقرار قومه بسيادته واستجابتهم له.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9355,
+      "assessment": "supported",
+      "note": "إشهاد عمرو قومه على إيمانه بما أنزل على النبي محمد صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الإيمان",
+          "category": "العقيدة",
+          "aliases": [
+            "آمنت بما أنزل على محمد"
+          ],
+          "rationale": "إعلان عمرو بن الجموح إسلامه وإيمانه علنًا أمام قومه بعد تبين عجز الصنم.",
+          "evidence_start": 1684158,
+          "evidence_end": 1684196,
+          "context_start": 1683274,
+          "context_end": 1684197,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9356,
+      "assessment": "supported",
+      "note": "تحريض النبي صلى الله عليه وسلم للمسلمين يوم أحد على القتال إلى جنة عرضها السماوات والأرض.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم أحد"
+          ],
+          "rationale": "موقف الترغيب النبوي للصحابة يوم أحد.",
+          "evidence_start": 1684204,
+          "evidence_end": 1684317,
+          "context_start": 1684197,
+          "context_end": 1684393,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "جنة عرضها السماوات والأرض"
+          ],
+          "rationale": "استنهاض الصحابة لطلب الجنة المعدة للمتقين.",
+          "evidence_start": 1684259,
+          "evidence_end": 1684316,
+          "context_start": 1684197,
+          "context_end": 1684393,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9357,
+      "assessment": "supported",
+      "note": "قيام عمرو وهو أعرج وقسمه ليدخلن الجنة بعرجته؛ ويُعدّل المرشح السابق ليشمل القول كاملًا.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "لأقحزن عليها في الجنة"
+          ],
+          "rationale": "يمين عمرو بن الجموح على الوثوب إلى الجنة بعرجته يوم أحد استجابةً لدعوة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1684343,
+          "evidence_end": 1684375,
+          "context_start": 1684197,
+          "context_end": 1684393,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "فقام وهو أعرج"
+          ],
+          "rationale": "إقدامه رغم عرجه ابتغاء الشهادة ودخول الجنة.",
+          "evidence_start": 1684322,
+          "evidence_end": 1684375,
+          "context_start": 1684197,
+          "context_end": 1684393,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 850,
+          "decision": "modify",
+          "reason": "وردت لفظة «الجنة» في يمين عمرو بن الجموح يوم أحد «والله لأقحزن (2) عليها في الجنة»؛ يُعدّل ليشمل العبارة الكاملة الدالة على الشوق إلى الجنة وطلب الشهادة."
+        }
+      ]
+    },
+    {
+      "segment_id": 9358,
+      "assessment": "supported",
+      "note": "قتال عمرو بن الجموح يوم أحد حتى استشهاده.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فقاتل حتى قتل"
+          ],
+          "rationale": "خاتمة رواية عكرمة بإثبات قتال عمرو بن الجموح واستشهاده يوم أحد.",
+          "evidence_start": 1684378,
+          "evidence_end": 1684392,
+          "context_start": 1684197,
+          "context_end": 1684393,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "حتى قتل"
+          ],
+          "rationale": "بيان استشهاده يوم أحد.",
+          "evidence_start": 1684378,
+          "evidence_end": 1684392,
+          "context_start": 1684197,
+          "context_end": 1684393,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9359,
+      "assessment": "supported",
+      "note": "رواية عاصم بن عمر حول تأخر إسلام عمرو وامتلاك صنمه مناف وتربص فتيان بني سلمة به ليلاً.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "صنم يقال له: مناف"
+          ],
+          "rationale": "يمهد برواية عاصم بن عمر لبيان قصة إسلام عمرو بعد إهانة فتيان بني سلمة لصنمه.",
+          "evidence_start": 1684412,
+          "evidence_end": 1684514,
+          "context_start": 1684393,
+          "context_end": 1684691,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9360,
+      "assessment": "supported",
+      "note": "طرح فتيان بني سلمة لصنم عمرو منكّسًا في أنتن حفرة.",
+      "topics": [
+        {
+          "topic": "تكسير الأصنام",
+          "category": "العقيدة",
+          "aliases": [
+            "يطرحونه في أنتن حفرة"
+          ],
+          "rationale": "فعل فتيان بني سلمة في تحقير الصنم وإظهار عجزه لصاحبه.",
+          "evidence_start": 1684550,
+          "evidence_end": 1684594,
+          "context_start": 1684393,
+          "context_end": 1684691,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9361,
+      "assessment": "supported",
+      "note": "غسل عمرو للصنم وتطييبه ثم تبصّره في أمره وإسلامه حين تكرر إلقاؤه.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "فأبصر عمرو شأنه، وأسلم"
+          ],
+          "rationale": "انتهاء الفتنة بتفكر عمرو في عجز الصنم عن دفع الأذى عن نفسه ودخوله في الإسلام.",
+          "evidence_start": 1684667,
+          "evidence_end": 1684690,
+          "context_start": 1684393,
+          "context_end": 1684691,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9362,
+      "assessment": "no_clear_topic",
+      "note": "جملة تقديمية نثرية قبل إيراد أبيات عمرو بن الجموح.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9363,
+      "assessment": "supported",
+      "note": "البيت الأول من شعر عمرو بن الجموح في البراءة من عبادة الصنم بعد ربطه بالكلب في بئر.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "والله لو كنت إلها لم تكن"
+          ],
+          "rationale": "نظم عمرو بن الجموح بيتًا في هجاء صنمه والاستدلال الشعري على بطلان ألوهيته.",
+          "evidence_start": 1684714,
+          "evidence_end": 1684766,
+          "context_start": 1684691,
+          "context_end": 1684823,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [
+            "لو كنت إلها لم تكن"
+          ],
+          "rationale": "احتجاج على انتفاء الألوهية عن المخلوق العاجز.",
+          "evidence_start": 1684714,
+          "evidence_end": 1684766,
+          "context_start": 1684691,
+          "context_end": 1684823,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9364,
+      "assessment": "supported",
+      "note": "البيت الثاني من شعر عمرو بن الجموح في إعلان مفارقته الصنم وتبين غبنه فيه.",
+      "topics": [
+        {
+          "topic": "الشعر والأدب",
+          "category": "العلم والتعلم",
+          "aliases": [
+            "أف لمثواك إلها مستدن"
+          ],
+          "rationale": "تتمة الأبيات الشعرية المنقولة عن عمرو بن الجموح في البراءة من الصنم.",
+          "evidence_start": 1684769,
+          "evidence_end": 1684818,
+          "context_start": 1684691,
+          "context_end": 1684823,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9365,
+      "assessment": "supported",
+      "note": "اجتماع ثلاثة أسانيد مقرونة برمزي التحويل «(ح)» إلى قول النبي صلى الله عليه وسلم لبني سلمة.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "عمرو بن دينار",
+            "حبيب بن أبي ثابت",
+            "ابن المنكدر"
+          ],
+          "rationale": "يسوق ثلاثة طرق مقرونة برمز التحويل «(ح)» للحديث النبوي عن سيادة عمرو بن الجموح.",
+          "evidence_start": 1684825,
+          "evidence_end": 1684937,
+          "context_start": 1684823,
+          "context_end": 1685123,
+          "relation_type": "description",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9366,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح الحوار النبوي بسؤال النبي صلى الله عليه وسلم لبني سلمة عن سيدهم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9367,
+      "assessment": "no_clear_topic",
+      "note": "جواب بني سلمة بتسمية الجد بن قيس مع وصفه بالبخل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9368,
+      "assessment": "supported",
+      "note": "ذم النبي صلى الله عليه وسلم للبخل وتسميته عمرو بن الجموح سيدًا لبني سلمة، مع الحاشيتين (2) و(3) داخل قوسي القول.",
+      "topics": [
+        {
+          "topic": "الكرم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "وأي داء أدوى من البخل"
+          ],
+          "rationale": "ذم البخل بوصفه أشد الأدواء وتقديم الجواد المسود عمرو بن الجموح عليه.",
+          "evidence_start": 1685048,
+          "evidence_end": 1685120,
+          "context_start": 1684823,
+          "context_end": 1685123,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سيدكم الجعد الأبيض: عمرو بن الجموح"
+          ],
+          "rationale": "تزكية نبوية صريحة بتسيد عمرو بن الجموح على بني سلمة ووصفه بالجعد الأبيض.",
+          "evidence_start": 1685079,
+          "evidence_end": 1685113,
+          "context_start": 1684823,
+          "context_end": 1685123,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9369,
+      "assessment": "supported",
+      "note": "رواية الواقدي عن تخلف عمرو عن بدر لعرجه ومنع بنيه له من الخروج يوم أحد لعذره.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "لم يشهد بدرا",
+            "يوم أحد"
+          ],
+          "rationale": "بيان عذر عرجه في عدم شهوده بدرًا ومحاولته الخروج يوم أحد.",
+          "evidence_start": 1685138,
+          "evidence_end": 1685212,
+          "context_start": 1685123,
+          "context_end": 1685335,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9370,
+      "assessment": "no_clear_topic",
+      "note": "انتقال سردي يصف شكوى عمرو بنيه إلى رسول الله صلى الله عليه وسلم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9371,
+      "assessment": "supported",
+      "note": "إذن النبي صلى الله عليه وسلم لبني عمرو بألا يمنعوه من الخروج رجاء أن يرزقه الله الشهادة.",
+      "topics": [
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "لعل الله يرزقه الشهادة"
+          ],
+          "rationale": "تقرير رجاء الشهادة لعمرو بن الجموح وإذنه له بالخروج يوم أحد رغم العرج.",
+          "evidence_start": 1685267,
+          "evidence_end": 1685314,
+          "context_start": 1685123,
+          "context_end": 1685335,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9372,
+      "assessment": "supported",
+      "note": "شهادة زوجته هند بأخذه درقته ودعائه «اللهم لا تردني»، واستشهاده هو وابنه خلاد.",
+      "topics": [
+        {
+          "topic": "الدعاء بالشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اللهم لا تردني"
+          ],
+          "rationale": "دعاء عمرو بن الجموح عند خروجه لأحد بأن لا يُرد إلى أهله وأن يرزق الشهادة.",
+          "evidence_start": 1685414,
+          "evidence_end": 1685438,
+          "context_start": 1685335,
+          "context_end": 1685460,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فقتل هو وابنه خلاد"
+          ],
+          "rationale": "توثيق مقتل عمرو بن الجموح وابنه خلاد يوم أحد.",
+          "evidence_start": 1685440,
+          "evidence_end": 1685459,
+          "context_start": 1685335,
+          "context_end": 1685460,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9373,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح إسناد رواية إسرائيل عن سعيد بن مسروق عن أبي الضحى.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9374,
+      "assessment": "supported",
+      "note": "عتاب عمرو بنيه على منعه من بدر وقسمه على دخول الجنة؛ ويُعدّل المرشح السابق ليشمل القول كاملًا.",
+      "topics": [
+        {
+          "topic": "الجنة والنار",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "منعتموني الجنة",
+            "لأدخلن الجنة"
+          ],
+          "rationale": "قسم عمرو بن الجموح على طلب الجنة بالشهادة تعويضًا عن فوات بدر.",
+          "evidence_start": 1685534,
+          "evidence_end": 1685593,
+          "context_start": 1685460,
+          "context_end": 1685682,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "لأدخلن الجنة"
+          ],
+          "rationale": "عزمه الصادق على نيل الشهادة في سبيل الله يوم أحد.",
+          "evidence_start": 1685563,
+          "evidence_end": 1685593,
+          "context_start": 1685460,
+          "context_end": 1685682,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 851,
+          "decision": "modify",
+          "reason": "وردت لفظة «الجنة» في قول عمرو بن الجموح لبنيه «أنتم منعتموني الجنة يوم بدر، والله لئن بقيت لأدخلن الجنة»؛ يُعدّل ليشمل القول كاملًا الدال على طلب الشهادة والجنة."
+        }
+      ]
+    },
+    {
+      "segment_id": 9375,
+      "assessment": "supported",
+      "note": "شهادة عمر بن الخطاب لعمرو بن الجموح يوم أحد ووجوده في الرعيل الأول.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الرعيل الأول"
+          ],
+          "rationale": "اهتمام عمر بن الخطاب بتفقده يوم أحد ووجوده في الطليعة الأولى من المقاتلين.",
+          "evidence_start": 1685596,
+          "evidence_end": 1685675,
+          "context_start": 1685460,
+          "context_end": 1685682,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "في الرعيل الأول"
+          ],
+          "rationale": "دليل على تقدمه الصفوف يوم أحد رغم عرجه.",
+          "evidence_start": 1685650,
+          "evidence_end": 1685675,
+          "context_start": 1685460,
+          "context_end": 1685682,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9376,
+      "assessment": "supported",
+      "note": "خبر مالك في تكفين عمرو بن الجموح وعبد الله بن عمرو بن حرام في كفن واحد.",
+      "topics": [
+        {
+          "topic": "التكفين",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "كفن واحد"
+          ],
+          "rationale": "توثيق تكفين الشهيدين عمرو بن الجموح وعبد الله بن عمرو بن حرام في كفن واحد.",
+          "evidence_start": 1685694,
+          "evidence_end": 1685739,
+          "context_start": 1685682,
+          "context_end": 1685740,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9377,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح بلاغ مالك عن عبد الله بن عبد الرحمن بن أبي صعصعة لقصة نبش القبرين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9378,
+      "assessment": "supported",
+      "note": "قصة نبش قبر عمرو بن الجموح وابن حرام بعد 46 سنة بسبب السيل ووجود جسديهما غضين ورجوع يد الجريح إلى جرحه.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "لم يتغيرا",
+            "ست وأربعون سنة"
+          ],
+          "rationale": "كرامة الشهيدين عمرو بن الجموح وابن حرام ببقاء جسديهما دون تغير بعد ست وأربعين سنة من أحد.",
+          "evidence_start": 1685886,
+          "evidence_end": 1686074,
+          "context_start": 1685740,
+          "context_end": 1686095,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1683274,
+        "label": "قِصَّةُ إِسْلَامِهِ وَاسْتِشْهَادُهُ مِنْ طَرِيقِ عِكْرِمَةَ"
+      },
+      {
+        "at": 1684393,
+        "label": "قِصَّةُ إِسْلَامِهِ وَشِعْرُهُ مِنْ رِوَايَةِ عَاصِمِ بْنِ عُمَرَ"
+      },
+      {
+        "at": 1684823,
+        "label": "سِيَادَتُهُ فِي بَنِي سَلِمَةَ"
+      },
+      {
+        "at": 1685123,
+        "label": "خُرُوجُهُ إِلَى أُحُدٍ وَمَقْتَلُهُ وَفَضْلُهُ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1684258,
+        "end": 1684317
+      },
+      {
+        "start": 1684979,
+        "end": 1685003
+      },
+      {
+        "start": 1685048,
+        "end": 1685120
+      },
+      {
+        "start": 1685267,
+        "end": 1685314
+      }
+    ],
+    "poetry": [
+      {
+        "start": 1684712,
+        "end": 1684823
+      }
+    ],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1684158,
+        "end": 1684196
+      },
+      {
+        "start": 1684343,
+        "end": 1684375
+      },
+      {
+        "start": 1685079,
+        "end": 1685113
+      },
+      {
+        "start": 1685886,
+        "end": 1685920
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1683515,
+        "end": 1683529
+      },
+      {
+        "start": 1683550,
+        "end": 1683554
+      },
+      {
+        "start": 1684213,
+        "end": 1684220
+      },
+      {
+        "start": 1684331,
+        "end": 1684335
+      },
+      {
+        "start": 1684366,
+        "end": 1684374
+      },
+      {
+        "start": 1684684,
+        "end": 1684689
+      },
+      {
+        "start": 1685306,
+        "end": 1685313
+      },
+      {
+        "start": 1685663,
+        "end": 1685675
+      },
+      {
+        "start": 1685730,
+        "end": 1685738
+      },
+      {
+        "start": 1686060,
+        "end": 1686074
+      }
+    ],
+    "names": [
+      {
+        "start": 1683046,
+        "end": 1683082
+      },
+      {
+        "start": 1683211,
+        "end": 1683215
+      },
+      {
+        "start": 1683218,
+        "end": 1683222
+      },
+      {
+        "start": 1683225,
+        "end": 1683229
+      },
+      {
+        "start": 1683244,
+        "end": 1683254
+      },
+      {
+        "start": 1683257,
+        "end": 1683260
+      },
+      {
+        "start": 1683280,
+        "end": 1683292
+      },
+      {
+        "start": 1683297,
+        "end": 1683302
+      },
+      {
+        "start": 1683315,
+        "end": 1683327
+      },
+      {
+        "start": 1683358,
+        "end": 1683372
+      },
+      {
+        "start": 1683469,
+        "end": 1683473
+      },
+      {
+        "start": 1683480,
+        "end": 1683484
+      },
+      {
+        "start": 1684191,
+        "end": 1684195
+      },
+      {
+        "start": 1684226,
+        "end": 1684235
+      },
+      {
+        "start": 1684399,
+        "end": 1684410
+      },
+      {
+        "start": 1684421,
+        "end": 1684435
+      },
+      {
+        "start": 1684607,
+        "end": 1684611
+      },
+      {
+        "start": 1684673,
+        "end": 1684677
+      },
+      {
+        "start": 1684830,
+        "end": 1684842
+      },
+      {
+        "start": 1684847,
+        "end": 1684860
+      },
+      {
+        "start": 1684868,
+        "end": 1684880
+      },
+      {
+        "start": 1684885,
+        "end": 1684903
+      },
+      {
+        "start": 1684911,
+        "end": 1684920
+      },
+      {
+        "start": 1684925,
+        "end": 1684936
+      },
+      {
+        "start": 1684943,
+        "end": 1684952
+      },
+      {
+        "start": 1685015,
+        "end": 1685026
+      },
+      {
+        "start": 1685099,
+        "end": 1685113
+      },
+      {
+        "start": 1685129,
+        "end": 1685136
+      },
+      {
+        "start": 1685220,
+        "end": 1685229
+      },
+      {
+        "start": 1685349,
+        "end": 1685352
+      },
+      {
+        "start": 1685357,
+        "end": 1685381
+      },
+      {
+        "start": 1685454,
+        "end": 1685458
+      },
+      {
+        "start": 1685462,
+        "end": 1685469
+      },
+      {
+        "start": 1685474,
+        "end": 1685487
+      },
+      {
+        "start": 1685492,
+        "end": 1685501
+      },
+      {
+        "start": 1685508,
+        "end": 1685522
+      },
+      {
+        "start": 1685618,
+        "end": 1685621
+      },
+      {
+        "start": 1685688,
+        "end": 1685692
+      },
+      {
+        "start": 1685702,
+        "end": 1685726
+      },
+      {
+        "start": 1685742,
+        "end": 1685746
+      },
+      {
+        "start": 1685751,
+        "end": 1685786
+      },
+      {
+        "start": 1685803,
+        "end": 1685817
+      },
+      {
+        "start": 1685820,
+        "end": 1685828
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1683111,
+        "end": 1683114
+      },
+      {
+        "start": 1683555,
+        "end": 1683558
+      },
+      {
+        "start": 1684356,
+        "end": 1684359
+      },
+      {
+        "start": 1684819,
+        "end": 1684822
+      },
+      {
+        "start": 1685075,
+        "end": 1685078
+      },
+      {
+        "start": 1685116,
+        "end": 1685119
+      },
+      {
+        "start": 1685315,
+        "end": 1685318
+      },
+      {
+        "start": 1685676,
+        "end": 1685679
+      },
+      {
+        "start": 1686075,
+        "end": 1686078
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية المثبتة بالقرائن النصية وتسلسلها مع علامات الصفحات إلى الملحق، وأُبقيت الأقواس التفسيرية وألفاظ القول النبوي ورموز تحويل الإسناد «(ح)» وأسماء الكتب ظاهرة في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

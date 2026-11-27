@@ -1,0 +1,61 @@
+{
+  "version": "curation-batch-v2",
+  "batch_id": "7ae7f691ffe2-26-30",
+  "source_id": 1,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "start_ordinal": 26,
+  "end_ordinal": 30,
+  "curator": "سرب تحرير الدفعة ٢٦–٣٠",
+  "biographies": [
+    {
+      "id": 26,
+      "source_ordinal": 26,
+      "heading": "26 - البراء بن مالك بن النضر بن ضمضم الأنصاري *",
+      "source_char_start": 1640338,
+      "source_char_end": 1642554,
+      "status": "pending",
+      "directory": "biography-26",
+      "baseline_sha256": "c835382212962667f38c30d9ddbeab5a702ea3f9b56f0eeeda443b8b137800d6"
+    },
+    {
+      "id": 27,
+      "source_ordinal": 27,
+      "heading": "27 - نوفل بن الحارث بن عبد المطلب الهاشمي *",
+      "source_char_start": 1642554,
+      "source_char_end": 1643161,
+      "status": "pending",
+      "directory": "biography-27",
+      "baseline_sha256": "81a939eba9da538753a79906faa65880aa812a6c9802bdbf343b0acea1b7850f"
+    },
+    {
+      "id": 28,
+      "source_ordinal": 28,
+      "heading": "28 - الحارث بن نوفل بن الحارث الهاشمي **",
+      "source_char_start": 1643161,
+      "source_char_end": 1643404,
+      "status": "pending",
+      "directory": "biography-28",
+      "baseline_sha256": "f8f21164aad5b3ad9b9aaa396d662bc6c963eaf631a0c095288a570b85a68d21"
+    },
+    {
+      "id": 29,
+      "source_ordinal": 29,
+      "heading": "29 - عبد الله بن الحارث بن نوفل الهاشمي * (ع)",
+      "source_char_start": 1643404,
+      "source_char_end": 1644564,
+      "status": "pending",
+      "directory": "biography-29",
+      "baseline_sha256": "13c2ce3cb382f4d3a98663d537015b7dec3cd988e03b50255c8423848a37673f"
+    },
+    {
+      "id": 30,
+      "source_ordinal": 30,
+      "heading": "30 - عبد الله بن عبد الله بن الحارث بن نوفل الهاشمي * (خ، م)",
+      "source_char_start": 1644564,
+      "source_char_end": 1644977,
+      "status": "pending",
+      "directory": "biography-30",
+      "baseline_sha256": "b2f783d42f2d502ca1702b53aeb199e55c50dc91687edc0cb56ad9a6f2b8f433"
+    }
+  ]
+}

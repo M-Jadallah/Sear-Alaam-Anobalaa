@@ -22,7 +22,9 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements-production.txt
-      - run: python -m pip install -r requirements-production.txt
+      - run: |
+          python -m pip install -r requirements-production.txt
+          python -m pip check
       - run: python -m backend.deployment init
       - id: assets
         env:

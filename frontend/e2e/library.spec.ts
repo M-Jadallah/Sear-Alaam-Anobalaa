@@ -46,10 +46,14 @@ test('Arabic search normalization preserves literal evidence and links to exact 
   expect(await page.locator('.evidence .quote').first().textContent()).toBe(first.text_original);
   await expect(page.locator('.evidence').first()).toContainText('مرشّح');
   await page.locator('.evidence').first().getByRole('link', { name: 'اقرأ السياق' }).click();
-  const reader = await (await request.get(`/api/${first.biography_id ? 'biographies' : 'sections'}/${first.biography_id ?? first.section_id}`)).json();
+  const readerPath = `/api/${first.biography_id ? 'biographies' : 'sections'}/${first.biography_id ?? first.section_id}`;
+  const reader = await (await request.get(readerPath)).json();
+  const rawWindow = await (await request.get(readerPath + '/reading-view', {
+    params: { window: 'true', mode: 'raw', at: first.source_char_start, through: first.source_char_end },
+  })).json();
   await page.getByRole('group', { name: 'وضع القراءة' }).getByRole('button', { name: 'النص الأصلي', exact: true }).click();
   await expect(page.getByTestId('original-text')).toBeVisible();
-  expect(await page.getByTestId('original-text').textContent()).toBe(reader.full_text);
+  expect(await page.getByTestId('original-text').textContent()).toBe(rawWindow.text_original);
   const literal = Array.from(reader.full_text as string).slice(first.source_char_start - reader.source_char_start, first.source_char_end - reader.source_char_start).join('');
   expect(literal).toBe(first.text_original);
   expect(await page.getByTestId('original-text').locator('mark').textContent()).toBe(literal);
@@ -69,6 +73,56 @@ test('Arabic search normalization preserves literal evidence and links to exact 
     });
   });
   await page.screenshot({ path: path.join(evidenceDirectory, 'reader-desktop.png'), fullPage: false });
+});
+
+test('A late witness in a long biography loads its source window directly on mobile', async ({ page, request, context }) => {
+  const detailUrl = '/api/biographies/1865';
+  const viewUrl = detailUrl + '/reading-view';
+  const original = await (await request.get(detailUrl)).json();
+  test.skip(!original.full_text || original.source?.sha256 !== '7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0', 'The source-backed long biography is unavailable.');
+  const nearEnd = original.source_char_end - 1200;
+  const window = await (await request.get(viewUrl, { params: { window: 'true', at: nearEnd } })).json();
+  const witness = window.blocks.flatMap((block: { runs: unknown[] }) => block.runs)
+    .find((run: { type: string; text: string; source_char_start: number }) =>
+      run.type === 'text' && run.source_char_start > nearEnd && /^[\p{L}\p{M}]+/u.test(run.text)) as { text: string; source_char_start: number };
+  expect(witness).toBeTruthy();
+  const literal = witness.text.match(/^[\p{L}\p{M}]+/u)![0];
+  const start = witness.source_char_start;
+  const end = start + Array.from(literal).length;
+  const calls: URL[] = [];
+  page.on('request', call => {
+    const url = new URL(call.url());
+    if (url.pathname.startsWith(detailUrl)) calls.push(url);
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(`/reader/1865?start=${start}&end=${end}`);
+  const mark = page.locator('.reader-content mark');
+  await expect(mark).toHaveText(literal);
+  await expect(mark).toBeInViewport();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  expect(calls.every(url => (
+    url.pathname === detailUrl && url.searchParams.get('include_text') === 'false'
+  ) || (
+    url.pathname === viewUrl && url.searchParams.get('window') === 'true'
+      && url.searchParams.get('mode') === 'formatted' && url.searchParams.get('at') === String(start)
+  ))).toBe(true);
+  const navigation = page.getByRole('navigation', { name: 'أجزاء النص قبل القراءة' });
+  const formatting = page.getByRole('group', { name: 'وضع القراءة' });
+  await formatting.getByRole('button', { name: 'النص الأصلي', exact: true }).click();
+  await expect(page.getByTestId('original-text').locator('mark')).toHaveText(literal);
+  expect((await page.getByTestId('original-text').textContent())!.length).toBeLessThan(original.full_text.length / 10);
+  await page.getByRole('button', { name: 'نسخ الأصل الحرفي' }).click();
+  await expect.poll(async () => (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, '\n')).toBe(original.full_text.replace(/\r\n/g, '\n'));
+  await navigation.getByRole('link', { name: 'الجزء السابق' }).click();
+  await expect(page).toHaveURL(new RegExp(`start=${start}&end=${end}&at=${window.window.previous_at}$`));
+  await expect(page.getByTestId('original-text')).toBeVisible();
+  await expect(mark).toHaveCount(0);
+  await navigation.getByRole('link', { name: 'الجزء التالي' }).click();
+  await expect(mark).toHaveText(literal);
+  await page.getByRole('button', { name: 'استعراض موضوعات الترجمة' }).click();
+  await expect(page.getByRole('region', { name: 'موضوعات الترجمة وشواهدها' })).toBeVisible();
+  expect(calls.some(url => url.pathname === detailUrl + '/topics')).toBe(true);
 });
 
 test('All dictionary topics and proposed additions are reachable with status filtering', async ({ page, request }) => {
@@ -119,7 +173,7 @@ test('Person view separates original biography from mentions and exposes indepen
   const person = people.items[0];
   const detail = await (await request.get(`/api/people/${person.id}`)).json();
   await page.goto(`/people/${person.id}`);
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText(person.canonical_name);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(person.display_name ?? person.canonical_name);
   await expect(page.getByRole('heading', { name: 'الترجمة الأصلية', exact: true })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'ذكره في تراجم أخرى', exact: true })).toBeVisible();
   await expect(page.locator('.bio-row')).toHaveCount(detail.biographies.length);

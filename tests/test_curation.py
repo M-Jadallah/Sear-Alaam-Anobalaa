@@ -222,13 +222,35 @@ def test_status_reports_actual_resume_gates_and_coverage(library):
     assert curation.status_batch(batch,db_path=library["db"],source_path=library["source"])["phase"]=="qa_ready"
 
 
-def test_body_text_ranges_stay_visible_and_unsupported_links_fail(library):
+def test_linked_footnotes_require_recorded_marker_body_and_reason(library):
     batch=exported(library);author(batch)
     path=batch/"biography-6/footnotes.json";ledger=curation._read_json(path)
     source=curation._read_json(batch/"biography-6/source.json")
     ledger.update(bodies_status="linked",body_ranges=[{"start":source["segments"][0]["source_char_start"],"end":source["segments"][0]["source_char_end"]}])
     write(path,ledger)
-    with pytest.raises(ValueError,match="غير مدعوم"):curation.validate_batch(batch,db_path=library["db"],source_path=library["source"])
+    with pytest.raises(ValueError,match="روابط صريحة"):curation.validate_batch(batch,db_path=library["db"],source_path=library["source"])
+
+    folder = path.parent
+    marker = ledger["candidates"][0]
+    marker.update(decision="verified_marker", reason="موضع اختباري للتحقق من ربط العلامة")
+    body = source["segments"][1]
+    ledger["body_ranges"] = [{"start": body["source_char_start"], "end": body["source_char_end"]}]
+    ledger["links"] = [{"marker_start": marker["start"], "marker_end": marker["end"],
+                       "body_start": body["source_char_start"], "body_end": body["source_char_end"],
+                       "reason": "رابط مصطنع في اختبار النقل الحرفي"}]
+    write(path, ledger)
+    pilot = curation._read_json(folder/"pilot.json")
+    pilot["presentation"]["footnotes"] = [{"start": marker["start"], "end": marker["end"]}]
+    write(folder/"pilot.json", pilot)
+    manifest = curation._read_json(batch/"manifest.json")
+    audit = curation._read_json(folder/"audit.json")
+    audit["authoring_sha256"] = curation.authoring_digest(curation._bundle(batch, manifest["biographies"][0]))
+    write(folder/"audit.json", audit)
+    proof = curation.preview_batch(batch, db_path=library["db"], source_path=library["source"])
+    result = presentation(proof["database"], 6)
+    assert result["annotations"]["footnotes"][0]["body_start"] == body["source_char_start"]
+    assert result["annotations"]["footnotes"][0]["body_end"] == body["source_char_end"]
+    assert body["text_original"].removeprefix("# ").split(" PageV")[0] in result["plain_text"]
 
 
 def legacy_draft(batch):
@@ -355,6 +377,18 @@ def test_v2_rejects_structural_cut_inside_original_diacritic_cluster(library):
 def test_v2_editorial_headings_require_reviewed_vocalization(library):
     batch=exported(library);author(batch)
     folder=batch/"biography-6";pilot=curation._read_json(folder/"pilot.json");reading=curation._read_json(folder/"reading.json")
-    pilot["presentation"]["headings"]=[{"at":reading["paragraph_groups"][1]["start"],"label":"عنوان بلا حركات"}]
+    pilot["presentation"]["headings"]=[{"at":reading["paragraph_groups"][1]["start"],"label":"بِدايَة خَبر طَويل"}]
     write(folder/"pilot.json",pilot)
     with pytest.raises(ValueError,match="عنوان تنظيمي"):curation.validate_batch(batch,db_path=library["db"],source_path=library["source"],require_audit=False)
+
+
+@pytest.mark.parametrize("check_name", ["word_endings", "compound_names", "inflection_ambiguity"])
+def test_v2_requires_independent_linguistic_audit_gates(library, check_name):
+    batch = exported(library)
+    author(batch)
+    audit_path = batch / "biography-6" / "audit.json"
+    audit = curation._read_json(audit_path)
+    audit["checks"][check_name] = False
+    write(audit_path, audit)
+    with pytest.raises(ValueError, match="غير مكتمل"):
+        curation.validate_batch(batch, db_path=library["db"], source_path=library["source"])

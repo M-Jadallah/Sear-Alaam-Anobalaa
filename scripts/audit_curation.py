@@ -15,10 +15,13 @@ from backend.pilot import presentation
 from scripts.audit_reading import table_hash
 
 CANONICAL = ("sources", "page_markers", "people", "source_sections", "biographies", "person_aliases",
-             "segments", "person_mentions", "mention_candidates", "topic_hits", "review_log")
+             "segments", "person_mentions", "mention_candidates", "topic_hits", "review_log",
+             "person_identity_links")
 PREVIOUS = ("pilot_documents", "pilot_coverage", "pilot_evidence", "pilot_events", "pilot_topic_aliases",
-            "pilot_reading_overlays", "topics", "curation_batches", "curation_batch_members", "curation_diacritics")
-SCOPED = ("pilot_documents", "pilot_coverage", "pilot_evidence", "pilot_reading_overlays", "curation_diacritics")
+            "pilot_reading_overlays", "topics", "curation_batches", "curation_batch_members", "curation_diacritics",
+            "curation_footnote_links")
+SCOPED = ("pilot_documents", "pilot_coverage", "pilot_evidence", "pilot_reading_overlays", "curation_diacritics",
+          "curation_footnote_links")
 
 
 def readonly(path):
@@ -30,6 +33,13 @@ def readonly(path):
 
 def has_table(db, name):
     return db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)).fetchone() is not None
+
+
+def canonical_hash(db, table):
+    if table == "person_identity_links" and not has_table(db, table):
+        # A legacy library without the identity migration has no recorded links.
+        return {"rows": 0, "sha256": hashlib.sha256(b"").hexdigest()}
+    return table_hash(db, table)
 
 
 def rows_by_key(db, table):
@@ -49,7 +59,7 @@ def audit(database, baseline, biography_ids, source_path=None):
     with closing(readonly(database)) as db, closing(readonly(baseline)) as before:
         canonical = {}
         for table in CANONICAL:
-            a, b = table_hash(before, table), table_hash(db, table)
+            a, b = canonical_hash(before, table), canonical_hash(db, table)
             canonical[table] = {"before": a, "after": b, "unchanged": a == b}
         previous, scoped = {}, {}
         for table in PREVIOUS:

@@ -21,15 +21,13 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from .db import DEFAULT_DB, ROOT, connect
 from .normalization import normalize_arabic, fts_query
-from .reading import build_reading_view
+from .reading import build_reading_view, enrich_reading_views
+from .references import reference_row
+from .topic_witnesses import PILOT_WITNESSES, has_pilot, witness_cte
 
 VERSION = "five-biography-pilot-v1"
 DATA_DIR = ROOT / "reference" / "pilot"
 _SOURCE_TEXTS = OrderedDict()
-
-
-def has_pilot(db):
-    return db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='pilot_documents'").fetchone() is not None
 
 
 def _digest(value):
@@ -219,9 +217,18 @@ def presentation(db_path, biography_id):
         document = json.loads(row["payload"])
         annotations = document["presentation"]
         text, offset = row["full_text"], row["source_char_start"]
+        links = {}
+        if db.execute("SELECT 1 FROM sqlite_master WHERE name='curation_footnote_links'").fetchone():
+            links = {item["marker_start"]: item for item in db.execute(
+                "SELECT * FROM curation_footnote_links WHERE biography_id=? AND source_sha256=? AND revision=?",
+                (biography_id, row["sha256"], row["revision"]),
+            )}
         for note in annotations.get("footnotes", []):
             note["raw"] = text[note["start"]-offset:note["end"]-offset]
             note["context"] = text[max(0,note["start"]-offset-55):min(len(text),note["end"]-offset+55)]
+            link = links.get(note["start"])
+            if link and link["marker_end"] == note["end"] and offset <= link["body_start"] < link["body_end"] <= row["source_char_end"]:
+                note.update(body_start=link["body_start"], body_end=link["body_end"])
         view = build_reading_view(text, offset, starts_at_line_start=True)
         result = {"available": True, "status": "ready", "revision": row["revision"], "source_sha256": row["sha256"], "source_id": row["source_id"], "biography_id": biography_id,
                 "source_char_start": offset, "source_char_end": row["source_char_end"], "annotations": annotations, "reading_view": view, "plain_text": presentation_plain_text(view, annotations)}
@@ -268,19 +275,59 @@ def presentation_plain_text(view, annotations):
             output.append(paragraph)
     if notes:
         output.append("[ملحق إشارات الحواشي: " + annotations.get("footnote_notice", "متونها المقابلة غير موجودة في العينة") + "]")
-        output.extend(f"{note['raw']} · [{note['start']}, {note['end']}) · {note['context']}" for note in notes)
+        for note in notes:
+            entry = f"{note['raw']} · [{note['start']}, {note['end']}) · {note['context']}"
+            if "body_start" in note:
+                entry += f" · متن الحاشية [{note['body_start']}, {note['body_end']})"
+            output.append(entry)
     return "\n\n".join(output)
 
 
 def _serialize(db, row):
     item = dict(row)
+    if "witness_status" in item:
+        item["human_status"] = item.pop("witness_status")
     if "topic_name" not in item:
         item["topic_name"] = db.execute("SELECT name FROM topics WHERE id=?", (item["topic_id"],)).fetchone()[0]
     item["evidence_text"] = _literal(db,item["source_id"],item["source_char_start"],item["source_char_end"])
     item["context_text"] = _literal(db,item["source_id"],item["context_char_start"],item["context_char_end"])
     item['reading_view']=build_reading_view(item['evidence_text'],item['source_char_start'],starts_at_line_start=_literal(db,item['source_id'],max(0,item['source_char_start']-1),item['source_char_start'])=='\n')
-    item["reader_url"] = f"/reader/{item['biography_id']}?start={item['context_char_start']}&end={item['context_char_end']}"
-    return item
+    item["reader_url"] = f"/reader/{item['biography_id']}?start={item['source_char_start']}&end={item['source_char_end']}"
+    return reference_row(db, item)
+
+
+WITNESS_DETAILS = """
+SELECT w.*, COALESCE(w.hit_id,-w.pilot_evidence_id) id, t.name topic_name,t.dictionary_status,
+       s.section_id,s.text_original,s.source_char_start context_char_start, s.source_char_end context_char_end,
+       COALESCE(b.heading,sc.heading) heading,b.subject_person_id,h.evidence_text,h.matched_phrase,
+       h.confidence,h.reviewer_note,h.method
+  FROM topic_witnesses w
+  JOIN topics t ON t.id=w.topic_id
+  JOIN segments s ON s.id=w.segment_id
+  JOIN source_sections sc ON sc.id=s.section_id
+  LEFT JOIN biographies b ON b.id=w.biography_id
+  LEFT JOIN topic_hits h ON h.id=w.hit_id
+"""
+
+
+def enrich_witnesses(db, items):
+    for item in items:
+        pilot_id = item["pilot_evidence_id"]
+        item["origin"] = "editorial" if pilot_id is not None else "canonical"
+        item["human_status"] = "pending" if item["review_status"] == "candidate" else item["review_status"]
+        if pilot_id is None:
+            item["agent_decision"] = None
+            continue
+        proposal = _serialize(db, db.execute("SELECT * FROM pilot_evidence WHERE id=?", (pilot_id,)).fetchone())
+        item.update({key: proposal[key] for key in (
+            "evidence_text", "context_text", "context_char_start", "context_char_end",
+            "rationale", "relation_type", "subject_scope", "stance", "agent_decision",
+            "reading_view", "reader_url",
+        )})
+        item.update(method="topic_candidate", text_original=item["context_text"],
+                    topic_audit_id=pilot_id, topic_review_status=item["human_status"],
+                    explanation=item["rationale"])
+    return items
 
 
 def pilot_revision(db):
@@ -296,26 +343,28 @@ def topic_candidates(db_path, query, plan, limit=100):
         if not valid:
             return []
         args = list(valid)
-        conditions = ["e.biography_id IN (" + ",".join("?" for _ in valid) + ")", "e.human_status!='rejected'", "e.agent_decision!='exclude'", "(e.agent_decision='supported' OR e.human_status='reviewed')"]
+        conditions = ["e.biography_id IN (" + ",".join("?" for _ in valid) + ")", "e.duplicate_rank=1"]
         if plan.get("reviewed_only"):
-            conditions.append("e.human_status='reviewed'")
+            conditions.append("e.witness_status='reviewed'")
         topic_ids = plan.get("topic_ids", [])
         if topic_ids:
             conditions.append("e.topic_id IN (" + ",".join("?" for _ in topic_ids) + ")")
             args.extend(topic_ids)
-            sql = "SELECT e.*,b.heading,b.section_id FROM pilot_evidence e JOIN biographies b ON b.id=e.biography_id WHERE " + " AND ".join(conditions) + " ORDER BY (e.human_status='reviewed') DESC,e.id LIMIT ?"
+            sql = "SELECT e.*,b.heading,b.section_id FROM public_pilot_witnesses e JOIN biographies b ON b.id=e.biography_id WHERE " + " AND ".join(conditions) + " ORDER BY (e.witness_status='reviewed') DESC,e.id LIMIT ?"
         else:
             if not query:
                 return []
             conditions.append("pilot_topics_fts MATCH ?")
             args.append(query)
-            sql = "SELECT e.*,b.heading,b.section_id FROM pilot_topics_fts f JOIN pilot_evidence e ON e.id=f.evidence_id JOIN biographies b ON b.id=e.biography_id WHERE " + " AND ".join(conditions) + " ORDER BY bm25(pilot_topics_fts,0,4,1) LIMIT ?"
+            sql = "SELECT e.*,b.heading,b.section_id FROM pilot_topics_fts f JOIN public_pilot_witnesses e ON e.id=f.evidence_id JOIN biographies b ON b.id=e.biography_id WHERE " + " AND ".join(conditions) + " ORDER BY bm25(pilot_topics_fts,0,4,1) LIMIT ?"
         args.append(limit)
         result=[]
-        for row in db.execute(sql,args):
+        for row in db.execute("WITH " + PILOT_WITNESSES + sql,args):
             item=_serialize(db,row)
             # Retrieval returns the full qualifying context, preserving criticism.
-            item.update(topic_audit_id=item["id"], source_char_start=item["context_char_start"],source_char_end=item["context_char_end"],clean_text=build_reading_view(item["context_text"],item["context_char_start"])["plain_text"],topic_review_status=item["human_status"])
+            item.update(topic_audit_id=item["id"], topic_witness_start=item["source_char_start"],
+                        topic_witness_end=item["source_char_end"], source_char_start=item["context_char_start"],
+                        source_char_end=item["context_char_end"],clean_text=build_reading_view(item["context_text"],item["context_char_start"])["plain_text"],topic_review_status=item["human_status"])
             result.append(item)
         return result
 
@@ -326,19 +375,21 @@ def search_scope(db_path, plan):
         biographies = _scope_biographies(db,plan,_valid_documents(db)) if plan.get("pilot_only") or plan.get("batch_id") else None
         spans = None
         if plan.get("reviewed_only") or plan.get("topic_mode") == "filter":
-            spans=[]
+            conditions = ["w.review_status='reviewed'" if plan.get("reviewed_only")
+                          else "(w.review_status='reviewed' OR w.pilot_evidence_id IS NOT NULL)"]
+            args = []
+            if plan.get("topic_mode") == "filter":
+                args = plan.get("topic_ids", [])
+                if not args:
+                    return biographies, []
+                conditions.append("w.topic_id IN (" + ",".join("?" for _ in args) + ")")
             if has_pilot(db):
-                valid=_valid_documents(db)
-                for row in db.execute("SELECT * FROM pilot_evidence WHERE human_status!='rejected' AND agent_decision!='exclude' AND (agent_decision='supported' OR human_status='reviewed')"):
-                    if row["biography_id"] not in valid or (plan.get("reviewed_only") and row["human_status"]!='reviewed'):
-                        continue
-                    if plan.get("topic_mode") == "filter" and (not plan.get("topic_ids") or row["topic_id"] not in plan["topic_ids"]):
-                        continue
-                    spans.append((row["source_id"],row["context_char_start"],row["context_char_end"]))
-            for row in db.execute("SELECT h.*,s.source_id FROM topic_hits h JOIN segments s ON s.id=h.segment_id WHERE h.review_status='reviewed'"):
-                if plan.get("topic_mode") == "filter" and (not plan.get("topic_ids") or row["topic_id"] not in plan["topic_ids"]):
-                    continue
-                spans.append((row["source_id"],row["source_char_start"],row["source_char_end"]))
+                select = """SELECT DISTINCT w.source_id,COALESCE(e.context_char_start,w.source_char_start),
+                            COALESCE(e.context_char_end,w.source_char_end)
+                            FROM topic_witnesses w LEFT JOIN pilot_evidence e ON e.id=w.pilot_evidence_id"""
+            else:
+                select = "SELECT DISTINCT w.source_id,w.source_char_start,w.source_char_end FROM topic_witnesses w"
+            spans = [tuple(row) for row in db.execute(witness_cte(db) + select + " WHERE " + " AND ".join(conditions), args)]
         return biographies,spans
 
 
@@ -379,20 +430,35 @@ def pilot_router(db_path):
         return presentation(db_path,biography_id)
 
     @router.get("/api/biographies/{biography_id}/topics")
-    def get_topics(biography_id:int):
+    def get_topics(biography_id:int,page:int=Query(1,ge=1),page_size:int=Query(24,ge=1,le=100)):
         with closing(connect(db_path)) as db:
             if not db.execute("SELECT 1 FROM biographies WHERE id=?",(biography_id,)).fetchone():raise HTTPException(404,"الترجمة غير موجودة")
             coverage={"total":0,"agent_checked":0,"human_checked":0,"uncertain":0,"no_clear_topic":0}
-            if biography_id not in _valid_documents(db):return {"items":[],"coverage":coverage,"pilot":False}
-            for row in db.execute("SELECT * FROM pilot_coverage WHERE biography_id=?",(biography_id,)):
-                coverage["total"]+=1;coverage["agent_checked"]+=1;coverage["human_checked"]+=row["human_checked"]
-                if row["assessment"] in ("uncertain","no_clear_topic"):coverage[row["assessment"]]+=1
+            curated=biography_id in _valid_documents(db)
+            if curated:
+                for row in db.execute("SELECT * FROM pilot_coverage WHERE biography_id=?",(biography_id,)):
+                    coverage["total"]+=1;coverage["agent_checked"]+=1;coverage["human_checked"]+=row["human_checked"]
+                    if row["assessment"] in ("uncertain","no_clear_topic"):coverage[row["assessment"]]+=1
+            prefix = witness_cte(db)
+            where = " WHERE w.biography_id=? AND w.review_status!='rejected'"
+            rows = db.execute(prefix + WITNESS_DETAILS + where +
+                              " ORDER BY t.name,w.source_char_start,w.source_char_end LIMIT ? OFFSET ?",
+                              (biography_id,page_size,(page-1)*page_size))
+            items = enrich_witnesses(db, [dict(row) for row in rows])
+            canonical = [item for item in items if item.get("pilot_evidence_id") is None]
+            if canonical:
+                for item in canonical:
+                    reference_row(db, item)
+                enrich_reading_views(db, {"items": canonical})
+            total = db.execute(prefix + "SELECT COUNT(*) FROM topic_witnesses w" + where,(biography_id,)).fetchone()[0]
             topics={}
-            for row in db.execute("SELECT e.*,t.name topic_name,t.dictionary_status FROM pilot_evidence e JOIN topics t ON t.id=e.topic_id WHERE e.biography_id=? AND e.human_status!='rejected' AND e.agent_decision!='exclude' AND (e.agent_decision='supported' OR e.human_status='reviewed') ORDER BY t.name,e.id",(biography_id,)):
-                item=_serialize(db,row)
+            for item in items:
                 group=topics.setdefault(item["topic_id"],{"topic_id":item["topic_id"],"name":item["topic_name"],"dictionary_status":item["dictionary_status"],"evidence_count":0,"human_reviewed_count":0,"evidence":[]})
-                group["evidence"].append(item);group["evidence_count"]+=item["agent_decision"]=="supported" and item["human_status"]!='rejected';group["human_reviewed_count"]+=item["human_status"]=='reviewed'
-            return {"items":list(topics.values()),"coverage":coverage,"pilot":True}
+                group["evidence"].append(item)
+                group["evidence_count"]+=1
+                group["human_reviewed_count"]+=item["review_status"]=='reviewed'
+            return {"items":list(topics.values()),"coverage":coverage,"pilot":curated,
+                    "total":total,"page":page,"page_size":page_size}
 
     @router.get("/api/pilot/reviews")
     def reviews(biography_id:int|None=None,topic_id:int|None=None,batch_id:str|None=None,eligible_only:bool=False,status:Literal["all","pending","reviewed","rejected"]="pending",page:int=Query(1,ge=1),page_size:int=Query(20,ge=1,le=100)):
@@ -405,11 +471,14 @@ def pilot_router(db_path):
             conditions=["e.biography_id IN ("+",".join("?" for _ in valid)+")"];args=list(valid)
             if biography_id is not None:conditions.append("e.biography_id=?");args.append(biography_id)
             if topic_id is not None:conditions.append('e.topic_id=?');args.append(topic_id)
-            if eligible_only:conditions.extend(["e.human_status!='rejected'","e.agent_decision!='exclude'","(e.agent_decision='supported' OR e.human_status='reviewed')"])
-            if status!="all":conditions.append("e.human_status=?");args.append(status)
-            sql=" FROM pilot_evidence e JOIN topics t ON t.id=e.topic_id WHERE "+" AND ".join(conditions)
-            total=db.execute("SELECT COUNT(*)"+sql,args).fetchone()[0]
-            rows=db.execute("SELECT e.*,t.name topic_name"+sql+" ORDER BY e.id LIMIT ? OFFSET ?",(*args,page_size,(page-1)*page_size))
+            if eligible_only:conditions.append("e.duplicate_rank=1")
+            if status!="all":conditions.append("e.witness_status=?");args.append(status)
+            if status=="pending" and not eligible_only:conditions.append("e.human_decision='pending' AND e.scope_active=1")
+            table = "public_pilot_witnesses" if eligible_only else "pilot_witnesses"
+            sql=" FROM "+table+" e JOIN topics t ON t.id=e.topic_id WHERE "+" AND ".join(conditions)
+            prefix = "WITH " + PILOT_WITNESSES
+            total=db.execute(prefix+"SELECT COUNT(*)"+sql,args).fetchone()[0]
+            rows=db.execute(prefix+"SELECT e.*,t.name topic_name"+sql+" ORDER BY e.id LIMIT ? OFFSET ?",(*args,page_size,(page-1)*page_size))
             return {"items":[_serialize(db,row) for row in rows],"total":total,"page":page,"page_size":page_size}
 
     @router.get('/api/pilot/evidence')
@@ -459,6 +528,7 @@ def pilot_router(db_path):
     def review(evidence_id:int,payload:PilotReview):
         with closing(connect(db_path)) as db,db:
             if not has_pilot(db):raise HTTPException(404,"لا توجد تجربة معدة")
+            db.execute("BEGIN IMMEDIATE")
             before=db.execute("SELECT * FROM pilot_evidence WHERE id=?",(evidence_id,)).fetchone()
             if not before:raise HTTPException(404,"الشاهد غير موجود")
             before=dict(before)
@@ -468,6 +538,9 @@ def pilot_router(db_path):
                 except ValueError as error:raise HTTPException(422,str(error))
                 if before['biography_id'] not in scope:raise HTTPException(422,'الشاهد خارج الدفعة المحددة')
             if before["human_status"]!='pending':raise HTTPException(409,"سبق اتخاذ قرار في هذا الاقتراح؛ لا يستبدل قرار بشري تلقائيًا")
+            state=db.execute("WITH "+PILOT_WITNESSES+" SELECT witness_status,scope_active FROM pilot_witnesses WHERE id=?",(evidence_id,)).fetchone()
+            if not state:raise HTTPException(409,"بصمة المصدر تغيرت")
+            if not state["scope_active"] or state["witness_status"]!='pending':raise HTTPException(409,"سبق اتخاذ قرار بشري في الشاهد المرتبط")
             if not reviewer_name(payload.reviewer).strip():raise HTTPException(422,"اسم المراجع مطلوب")
             a=payload.source_char_start if payload.source_char_start is not None else before["source_char_start"]
             b=payload.source_char_end if payload.source_char_end is not None else before["source_char_end"]
@@ -478,21 +551,28 @@ def pilot_router(db_path):
             canonical_sql='SELECT * FROM topic_hits WHERE id=? OR (segment_id=? AND topic_id=?) ORDER BY id'
             canonical_args=(before['original_hit_id'],before['segment_id'],topic)
             canonical_before=[dict(r) for r in db.execute(canonical_sql,canonical_args)]
+            exact=db.execute("""SELECT * FROM topic_hits WHERE segment_id=? AND topic_id=?
+                                AND source_char_start=? AND source_char_end=?""",
+                             (before["segment_id"],before["topic_id"],before["source_char_start"],before["source_char_end"])).fetchone()
+            if before["agent_decision"]!='exclude' and exact and exact["review_status"]!='candidate':
+                raise HTTPException(409,"سبق اتخاذ قرار بشري في الشاهد المرتبط")
             if payload.decision=='reviewed':
                 old=db.execute("SELECT * FROM topic_hits WHERE id=?",(before["original_hit_id"],)).fetchone() if before["original_hit_id"] else None
-                if old and old["review_status"]=='reviewed':raise HTTPException(409,"الوسم الأصلي معتمد بشريًا؛ احتفظنا به دون استبدال")
+                if old and old["review_status"]!='candidate':raise HTTPException(409,"سبق اتخاذ قرار بشري في الوسم الأصلي")
                 if old and topic!=old['topic_id'] and before['agent_decision']!='exclude':
                     db.execute("UPDATE topic_hits SET review_status='rejected',reviewer_note=? WHERE id=?",('استبدل المراجع البشري الموضوع في اقتراح التجربة. '+payload.note,old['id']))
                 if before["agent_decision"]=='exclude':
                     if old:db.execute("UPDATE topic_hits SET review_status='rejected',reviewer_note=? WHERE id=?",(payload.note,old["id"]))
                 else:
                     existing=db.execute("SELECT * FROM topic_hits WHERE segment_id=? AND topic_id=?",(before["segment_id"],topic)).fetchone()
-                    if existing and existing["review_status"]=='reviewed':raise HTTPException(409,"يوجد وسم معتمد؛ لم نستبدله")
+                    if existing and existing["review_status"]!='candidate':raise HTTPException(409,"سبق اتخاذ قرار بشري في الوسم المرتبط")
                     literal=_literal(db,before["source_id"],a,b)
                     if existing:
                         db.execute("UPDATE topic_hits SET evidence_text=?,source_char_start=?,source_char_end=?,review_status='reviewed',reviewer_note=? WHERE id=?",(literal,a,b,payload.note,existing["id"]))
                     else:
                         db.execute("INSERT INTO topic_hits(topic_id,segment_id,evidence_text,source_char_start,source_char_end,method,review_status,reviewer_note) VALUES (?,?,?,?,?,'manual','reviewed',?)",(topic,before["segment_id"],literal,a,b,payload.note))
+            elif before["agent_decision"]!='exclude' and exact and (topic,a,b)==(before["topic_id"],before["source_char_start"],before["source_char_end"]):
+                db.execute("UPDATE topic_hits SET review_status='rejected',reviewer_note=? WHERE id=?",(payload.note,exact["id"]))
             db.execute("UPDATE pilot_evidence SET human_status=?,human_reviewer=?,human_note=?,topic_id=?,source_char_start=?,source_char_end=?,context_char_start=MIN(context_char_start,?),context_char_end=MAX(context_char_end,?),updated_at=CURRENT_TIMESTAMP WHERE id=?",(payload.decision,reviewer_name(payload.reviewer),payload.note,topic,a,b,a,b,evidence_id))
             after=dict(db.execute("SELECT * FROM pilot_evidence WHERE id=?",(evidence_id,)).fetchone())
             after['canonical_before']=canonical_before

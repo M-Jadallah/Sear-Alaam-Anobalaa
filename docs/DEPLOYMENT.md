@@ -1,16 +1,19 @@
 # النشر على Coolify — VPS بذاكرة 2GB
 
-الرابط المعتمد: https://sear-alaam-anobalaa.jadallah.work
+الرابط الافتراضي: `https://sear-alaam-anobalaa.jadallah.work` (قابل للتخصيص عبر `SIYAR_PUBLIC_ORIGIN`).
 
-## مسار الإصدار
+## مسارا النشر المعتمدان (Coolify Managed Compose Mode)
 
-`main` هو مصدر الشيفرة. يبني GitHub Actions الواجهة والنماذج والفهرسين وصور Linux/AMD64، ويفحص الحاويات بقيود الإنتاج. بعد نجاح الاختبارات فقط ينشر صور GHCR الخاصة وينشئ تحديثًا متقدمًا لفرع `production`، وفيه `docker-compose.yml` ببصمات صور ثابتة و`deploy/release.json` بتقرير الإصدار. ملف Compose على `main` يحتوي علامة `unreleased` عمدًا؛ لا تنشر فرع main.
+يُدار النشر في Coolify بوضع **Docker Compose المُدار (Raw Compose = معطّل، وهو الوضع الافتراضي)**. لا يحتوي ملف Compose على `name:` علوي أو ملصقات Traefik يدوية أو مراجع YAML (`x-*`/`<<:`) أو صيغة `:?` لتوافق محلل Coolify؛ يضبط Coolify الشبكة وشهادات TLS والتوجيه لخدمة `web` على المنفذ `8080`. اسم خدمة الواجهة الخلفية الداخلي هو `siyar-api` لمنع تصادم أسماء DNS مع التطبيقات الأخرى.
 
-تعتمد عملية البناء على حصة GitHub Actions والتخزين المتاحين للحساب. لا يستعمل التطبيق أي API مدفوعة أو مفتاح استدلال. إعداد النماذج والفهرسة الأول طويل، وله ذاكرة مخبأة بحسب بصمات المدخلات. فشل البناء أو التقييم يمنع تحديث فرع الإنتاج.
+| المسار | الفرع والملف | البحث الدلالي ONNX | البناء على VPS | الملاءمة |
+|---|---|---|---|---|
+| **1. نشر مباشر من `main`** | الفرع `main` · `/docker-compose.yml` | معطّل/غير مضمّن (بحث لفظي وذكي لفظي فوري، وتدهور آمن لـ`/api/ready`) | يبني `siyar-api` و`web` على VPS | تشغيل فوري دون انتظار سجل GHCR؛ يتطلب **swap ≥ 2GiB** على VPS ذي 2GB RAM أثناء بناء `web` بـVite/Node |
+| **2. نشر الإنتاج الكامل (موصى به)** | الفرع `production` · يُولّد من `deploy/docker-compose.release.yml` ببصمات `@sha256:` ثابتة | كامل دون إنترنت (`arabic-retrieval-v1`: الفهرسان السياقي والفقرات + الصرف) | **صفر بناء على VPS**؛ سحب صور جاهزة فقط | الأفضل لـVPS بذاكرة 2GB: اجتاز بوابة 80% للأسئلة الوصفية واختبار الحاويات |
 
-يدعم التشغيل اليدوي للـworkflow خيار `prepare_only`: يختبر الشيفرة ويجهز أصول Linux ويحفظها في cache، ثم يتوقف دون صور أو تحديث production. يستخدم النشر الملف `arabic-retrieval-v1`، وقد اجتاز بوابة 80% واختبار الحاويات والنسخ والاستعادة. النشر الخاص على GHCR ما زال معلقًا؛ الحالة الدقيقة في [تقرير التحقق](DEPLOYMENT_QA.md). تفاصيل الأصول وإصداراتها في [إشعارات النماذج](MODEL_NOTICES.md).
+لا يستعمل التطبيق أي API مدفوعة أو مفتاح استدلال في أي من المسارين. تعتمد مهمة البناء الآلي في GitHub Actions على حصة Actions وذاكرة التخزين المخبأ؛ فشل الاختبارات أو التقييم أو بوابة الخصوصية يمنع تحديث فرع `production`. يدعم التشغيل اليدوي خيار `prepare_only` لتجهيز الأصول وتخزينها في cache دون دفع صور. تفاصيل النماذج ورخصها في [إشعارات النماذج](MODEL_NOTICES.md)، والحالة المقاسة في [تقرير التحقق](DEPLOYMENT_QA.md).
 
-لإعادة بناء فهارس هذا الملف على جهاز Linux خارج VPS، بعد توفير الاعتماديات التي يثبتها workflow ولقطة قاعدة البيانات الصحيحة:
+لإعادة بناء الفهارس الدلالية على جهاز Linux خارج VPS:
 
 ```sh
 SIYAR_MODEL_PROFILE=arabic-retrieval-v1 \
@@ -20,55 +23,89 @@ python -m backend.semantic prepare --runtime onnx-portable \
   --directory deploy/artifacts/semantic --batch-size 16
 ```
 
-يبقى المصدر وقاعدة المراجعات محفوظين؛ ينتج الأمر فهرسين وصيغًا صرفية مشتقة وبصماتها. متجهات الملف العربي ذات 768 بعدًا تحفظ في mmap من بايتات موقعة، ويحسب التشابه على دفعات صغيرة. تحافظ نوافذ النص على محول التقسيم السابق المثبت، وتستخدم النماذج العربية النص الكامل دون بادئة E5 أو بتر.
+## المسار 1: النشر المباشر من `main` على Coolify
 
-## إعداد أول مرة
+1. تحقق من إشارة سجل A للدومين إلى VPS (وأزل أي سجل AAAA لا يعمل). على VPS بذاكرة 2GB تأكد من وجود ملف swap (≥ 2GiB) لتغطية ذروة بناء `web` (Node/Vite).
+2. في Coolify أنشئ موردًا جديدًا من نوع **Docker Compose** مرتبطًا بالمستودع `M-Jadallah/Sear-Alaam-Anobalaa` على الفرع `main`، مع `Base Directory = /` و`Docker Compose Location = /docker-compose.yml`، وأبقِ **Raw Compose = معطّل (OFF)**.
+3. من إعدادات الخدمة `web` في واجهة Coolify عيّن الدومين المطلوب (مثل `https://sear-alaam-anobalaa.jadallah.work:8080` أو المنفذ الداخلي `8080`).
+4. أضف متغيرات البيئة في Coolify (ولا تضعها في Git أبدًا):
+   - `SIYAR_ADMIN_USERNAME`: اسم المدير.
+   - `SIYAR_ADMIN_PASSWORD`: كلمة مرور بين 14 و1024 حرفًا (يرفض التطبيق القيم الناقصة أو النصوص الافتراضية).
+   - `SIYAR_PUBLIC_ORIGIN` *(اختياري إذا طابق الدومين الافتراضي)*: أصل HTTPS الكامل المطابق لدومين Coolify دون شرطة أخيرة، مثل `https://sear-alaam-anobalaa.jadallah.work`. يقرأ فحص صحة `siyar-api` و`nginx` اسم المضيف ديناميكيًا من هذا المتغير.
+5. انشر التطبيق. تفك خدمة `init` حزمة `deploy/seed` إلى وحدة `siyar-library-data` مرة واحدة ثم تبدأ `siyar-api` و`web` و`backup`. افتح `/api/ready` ثم `/login`. في هذا المسار يعيد `/api/ready` الحالة `200` مع `semantic_ready: false` ويعمل البحث اللفظي والمعاينة اللفظية بالكامل دون إنترنت.
 
-**شرط قبل رفع صور التطبيق:** يجب أن توجد حزمتا `sear-alaam-anobalaa-api` و`sear-alaam-anobalaa-web` بخصوصية `private`. يتوقف workflow قبل أعمال الإصدار إذا كانتا عامتين أو غائبتين. تختبر مهمة `registry-bootstrap.yml` الإنشاء بصور فارغة بلا بيانات التطبيق، وتسحب صورتها إن كانت عامة؛ ليست إصدارًا قابلًا للتشغيل. أظهرت محاولة الحساب الحالية إنشاءً عامًا حتى للصورة الفارغة، فتحتاج معالجة GHCR قبل إعادة الإصدار. لا تغيّر شرط الخصوصية لتجاوز الحارس.
+## المسار 2: التهيئة الخاصة لـGHCR ثم النشر الكامل من `production`
 
-1. تحقق من أن سجل A للدومين يشير إلى VPS، وأزل أي سجل AAAA لا يشير إلى IPv6 عامل. يجب أن يصل المنفذان 80 و443 إلى Traefik. إعداد Coolify المفترض هو شبكة `coolify`، ومدخلا `http` و`https`، ومحلل شهادات `letsencrypt`.
-2. انتظر نجاح workflow وظهور فرع `production`. اربط المستودع `M-Jadallah/Sear-Alaam-Anobalaa` عبر GitHub App، واختر الفرع `production`. رؤية المستودع مستقلة عن شرط خصوصية الصور.
-3. اختر Docker Compose، وBase Directory يساوي `/`، وموقع الملف `/docker-compose.yml`. فعّل **Raw Compose / deploy file as-is**. لا تضف دومينًا ثانيًا في شاشة Domains؛ ملصقات Traefik مضمنة في الملف. لا تفعّل معاينات PR لهذه الحزمة ذات التخزين والدومين الثابتين.
-4. في **Servers → السيرفر → Registries** سجّل الدخول إلى `ghcr.io` باسم حساب يملك صلاحية الصور، وبرمز PAT classic بصلاحية `read:packages` فقط. إذن قراءة Git لا يغني عن إذن سجل الصور.
-5. أضف متغيري التشغيل `SIYAR_ADMIN_USERNAME` و`SIYAR_ADMIN_PASSWORD`؛ كلمة المرور 14 حرفًا على الأقل. لا تضعهما في Git أو ملف Compose أو لقطات السجل.
-6. فعّل Auto Deploy لفرع production وانشره. تهيئ خدمة init البيانات ثم تبدأ API والواجهة والنسخ. افتح `/api/ready` ثم `/api/semantic/status`؛ الجاهزية الدلالية تشمل الفهرسين. ادخل من `/login`.
+**شرط قبل رفع صور التطبيق:** يجب أن توجد حزمتا `sear-alaam-anobalaa-api` و`sear-alaam-anobalaa-web` على `ghcr.io/m-jadallah/...` بخصوصية `private` وبحظر مؤكد للسحب المجهول (`401`/`403`). ترفض `publish_release.py` و`deploy.yml` الدفع إذا كانت أي حزمة مفقودة أو عامة، وتعيد التحقق من الخصوصية والسحب المجهول بعد الدفع قبل تحديث `production`. **لا تُلغى بوابة الخصوصية لتجاوز العائق.**
 
-تغيير كلمة مرور المدير في Coolify وإعادة تشغيل API يحدث التجزئة ويلغي الجلسات السابقة. مدة الجلسة ثماني ساعات. تُسجل قرارات المراجعة باسم الحساب المصادق عليه، مهما كان الاسم المرسل في جسم الطلب.
+> **سبب فشل المحاولات السابقة والحل المعتمد:** المستودع `M-Jadallah/Sear-Alaam-Anobalaa` عام تحت حساب شخصي (`users/M-Jadallah`). إنشاء حزمة GHCR جديدة باستخدام `GITHUB_TOKEN` أو بوجود `LABEL org.opencontainers.image.source` يربطها تلقائيًا بالمستودع العام فتُنشأ بخصوصية `public` (ولا تسمح GitHub بإعادة حزمة عامة إلى `private` ولا توفر REST API لتعديل الخصوصية). لذلك أُزيل `LABEL org.opencontainers.image.source` من ملفات Docker و`registry-bootstrap.yml`، وتُنشأ الحزمتان أول مرة **غير مرتبطتين** عبر رمز PAT كلاسيكي مستقل:
 
-مراجع: [Compose وRaw mode](https://coolify.io/docs/applications/builds/docker-compose)، [Traefik](https://coolify.io/docs/core/networking/proxy/traefik/overview)، [صلاحيات GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry).
+1. أنشئ رمز **Personal Access Token (classic)** من حساب `M-Jadallah` بصلاحيات `write:packages` و`read:packages` و`delete:packages` فقط، واحفظه في أسرار المستودع باسم `GHCR_BOOTSTRAP_TOKEN`.
+2. شغّل مهمة GitHub Actions اليدوية **`Bootstrap private unlinked GHCR packages using empty images`** (`.github/workflows/registry-bootstrap.yml`). تدفع المهمة صورة `FROM scratch` فارغة بلا بيانات تطبيق وبدون ملصق `org.opencontainers.image.source`، وتتحقق من `visibility == "private"` وحظر السحب المجهول (وتسحب الصورة تلقائيًا إن لم تتحقق الخصوصية).
+3. في واجهة GitHub (خطوة واحدة لكل حزمة):
+   - افتح `https://github.com/users/M-Jadallah/packages/container/sear-alaam-anobalaa-api/settings` و`.../sear-alaam-anobalaa-web/settings`.
+   - من **Manage Actions access → Add Repository** أضف `M-Jadallah/Sear-Alaam-Anobalaa` بصلاحية **Write** (أو **Admin** لتفعيل التنظيف التلقائي للإصدارات الأقدم من آخر إصدارين).
+   - **لا تفعّل** خيار *"Inherit access from source repository"* ولا تغيّر الرؤية إلى Public.
+   - *(اختياري)* يمكنك أيضًا حفظ رمز PAT كلاسيكي بصلاحيات الحزم في سر المستودع `GHCR_TOKEN`؛ تستخدم المهام `secrets.GHCR_TOKEN || secrets.GITHUB_TOKEN`.
+4. شغّل مهمة `Verify, build and publish Coolify release` (`.github/workflows/deploy.yml`) وانتظر نجاحها وإنشاء/تحديث فرع `production` (يقرأ `scripts/publish_release.py` القالب `deploy/docker-compose.release.yml` ويولّد `docker-compose.yml` ببصمات `@sha256:` ثابتة مع `deploy/release.json`).
+5. في Coolify:
+   - في **Servers → السيرفر → Registries** سجّل الدخول إلى `ghcr.io` باسم `M-Jadallah` وبرمز PAT كلاسيكي بصلاحية **`read:packages` فقط**.
+   - اربط المورد بفرع `production`، مع `/docker-compose.yml` و**Raw Compose = معطّل (OFF)**، واضبط الدومين لخدمة `web` (منفذ `8080`) ومتغيرات `SIYAR_ADMIN_USERNAME` و`SIYAR_ADMIN_PASSWORD` و`SIYAR_PUBLIC_ORIGIN`، ثم فعّل Auto Deploy لفرع `production`.
+   - بعد التشغيل افتح `/api/ready` ثم `/api/semantic/status` وتأكد من جاهزية الفهرسين الدلاليين، وادخل من `/login`.
 
-## البيانات والحدود التشغيلية
+تغيير كلمة مرور المدير في Coolify وإعادة تشغيل `siyar-api` يحدث التجزئة ويلغي الجلسات السابقة (مدة الجلسة 8 ساعات، وتسجّل قرارات المراجعة باسم الحساب المصادق عليه).
 
-المصدر محفوظ حرفيًا وبصمته `7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0`. الحزمة الأولية في `deploy/seed` لقطة SQLite متسقة، مضغوطة ومقسمة إلى أجزاء 20MiB، ومعها بصمات الصفوف والأجزاء. تتضمن 5943 ترجمة و129006 مقاطع وأربع دفعات منشورة و10 سجلات لتاريخ تصحيح القراءة. سجلات التأليف والاختبارات في reference لا تعني اعتمادًا بشريًا.
+مراجع: [Coolify Docker Compose](https://coolify.io/docs/applications/builds/docker-compose)، [صلاحيات GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry).
 
-التهيئة تفك الحزمة إلى وحدة `siyar-library-data` مرة واحدة. القاعدة الموجودة لا تستبدل عند التحديث ولو احتوت مراجعات أحدث من الحزمة. تجري نسخة قبل تهيئة المخطط في عمليات النشر التالية. وحدة `siyar-library-backups` مستقلة. حذف التطبيق مع اختيار حذف وحدات التخزين، أو `docker compose down -v`، يحذف البيانات؛ أمر down العادي لا يحذفها.
+## البيانات وميزانية الموارد
 
-النماذج والفهارس ملفات ثابتة داخل صورة API، ولا تُنزل أثناء البحث. تغيير حدود المقاطع بالمراجعة قد يجعل فهرس الفقرات قديمًا؛ تعرض الواجهة حالته ولا تدعي جاهزيته. لإعادة بنائه صدّر نسخة متسقة حديثة من الإنتاج، وابنِ منها حزمة إصدار جديدة خارج VPS. لا تستبدل قاعدة السيرفر بحزمة أقدم؛ تحقق من تطابق بصمة المصدر ومراجعة التقسيم قبل اعتماد الفهرس الجديد. تجري ترحيلات المحتوى مستقلّة مع حفظ سجلات المراجعات.
+المصدر محفوظ حرفيًا وبصمته `7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0` (5943 ترجمة و129006 مقاطع). حزمة التهيئة `deploy/seed` (`siyar-seed-v1`) لقطة SQLite متسقة بحجم `319,201,280` بايت وبصمة `2ca69dd7b3ab4439deb5b1bf237c6d70c62ff5af54c07b522bc48219d3c1c6f3`، مضغوطة ومقسّمة إلى **5 أجزاء** لا يتجاوز الواحد 20MiB (`part000`–`part003` بحجم `20,971,520` بايت و`part004` بحجم `9,192,562` بايت؛ المجموع `93,078,642` بايت)، مع جرد كامل لـ**28 جدولًا** (`table_inventory`) يشمل **50 ترجمة محرّرة في 10 دفعات (1–50)** و1099 شاهدًا موضوعيًا و2636 سجل تغطية و1038 مرادفًا و15 توضيح عنوان وجدول `curation_footnote_links` والفهارس اللفظية الجاهزة (الإصدار `2`: 129006 صفًا في `lexical_segments_fts` و6850 في `lexical_bridges_fts`) بحيث يبدأ `init` دون إعادة بناء FTS5.
 
-الميزانية: API وعامل الاستدلال معًا 1024MiB، والواجهة 64MiB، والنسخ 96MiB. عامل استدلال واحد وخيط CPU واحد، مع ثلاثة طلبات منتظرة؛ الطلب الخامس يرفض بـ429، والمهلة 60 ثانية. التخزين المؤقت حتى 64 استعلامًا لمدة 15 دقيقة، بسقف تقديري 64MiB لكائنات النتائج. تتساوى حدود RAM وRAM+swap للحاويات. يجمع الملف العربي حتى 40 مرشحًا لكل قناة من النص والصيغ الصرفية والسياق والفقرات (160 كحد أعلى)، ثم يزيل التداخل بعد إعادة الترتيب. تُحد قراءة SQLite المتزامنة بمعالجين، والاتصالات المتزامنة بـ16، لأن قراءة المصدر تجلب نصه إلى الذاكرة. توجد حدود إضافية لمحاولات الدخول والبحث والقراءة العامة في nginx. افحص الاستخدام الفعلي لـCoolify والتطبيقات الأخرى؛ لا تساوي حدود الحاويات ضمانًا لتوفر الذاكرة على المضيف.
+تفك خدمة `init` الحزمة إلى وحدة `siyar-library-data` مرة واحدة فقط، ولا تستبدل قاعدة قائمة ولو حوت مراجعات أحدث، وتأخذ نسخة `before-migration` قبل ترحيل المخطط. لا تنشئ `siyar-api` في وضع الإنتاج قاعدة فارغة عند غياب الملف كي لا تعطل `init`. حذف التطبيق مع اختيار حذف الوحدات، أو `docker compose down -v`، يحذف البيانات؛ أمر `down` العادي يحفظها.
+
+ميزانية الحاويات المحدّثة على VPS بذاكرة 2GB (بحد RAM = RAM+swap لكل حاوية):
+
+| الخدمة | حد الذاكرة | حد المعالج | `/tmp` | ملاحظة تشغيلية |
+|---|---:|---:|---:|---|
+| `init` | **512MiB** | 0.5 CPU | 32MiB | حاوية تشغيل لمرة واحدة (`restart: 'no'`) وتنتهي قبل بدء `siyar-api` (صفر ذاكرة مستمرة) |
+| `siyar-api` | **1024MiB** | 1.0 CPU | 32MiB | `pids_limit: 96`، عامل استدلال واحد وخيط CPU واحد، 3 طلبات منتظرة، 429 للخامس، مهلة 60 ثانية، وحد 2 خيط لقراءة SQLite و16 اتصالًا متزامنًا |
+| `web` | **64MiB** | 0.1 CPU | 16MiB | `nginx/nginx-unprivileged`، `client_max_body_size 256k`، حدود سرعة `login`/`semantic`/`public`، وتخزين مؤقت محدّد للاستجابات |
+| `backup` | **128MiB** | 0.25 CPU | 32MiB | ضغط gzip متدفق بتفريغ ذاكرة القرص كل 16MiB ومهلة لقطة 300 ثانية |
+
+مجموع الحاويات المستمرة عند الذروة النظرية = `1024 + 64 + 128 = 1216MiB` (أقل من سقف القبول `1229MiB`). افحص دومًا استخدام Coolify والتطبيقات الأخرى على المضيف نفسه؛ حدود الحاويات لا تضمن وحدها هامش الذاكرة الحرة على المضيف.
 
 ## النسخ والاستعادة والرجوع
 
-تبدأ نسخة يومية بعد جاهزية API ثم تتكرر كل 24 ساعة. تُضغط لقطة SQLite Backup API بمستوى gzip 3 صريح، مع مهلة 120 ثانية للقطة وقفل مستقل لتسلسل النسخ الدوري واليدوي. الاحتفاظ بثلاث يومية وواحدة قبل المهاجرة لكل قاعدة. تحفظ جلسات المدير في `auth.sqlite3` مستقلًا. تفتح أداة النسخ المكتبة للقراءة فقط؛ وحدة `/state` قابلة للكتابة لملفات SQLite WAL/SHM المساندة. تثبت الكتابة على دفعات لتقييد ذاكرة ملفات القرص في خدمة 96MiB. هذه نسخ على نفس VPS؛ تعطل القرص الكامل يحتاج نسخة خارجية لا تشملها هذه الحزمة.
+تبدأ النسخة اليومية بعد جاهزية `siyar-api` وتتكرر كل 24 ساعة بمهلة لقطة 300 ثانية وضغط gzip مستوى 3 مع تفريغ دوري لذاكرة القرص، وقفل تنسيق مستقل `.backup-coordination.sqlite3`، واستعادة تلقائية بتباطؤ تدريجي عند الأخطاء العابرة وإغلاق آمن عند `SIGTERM`. يُحتفظ بـ3 نسخ يومية ونسخة `before-migration` واحدة لكل قاعدة (`library` و`auth`). هذه النسخ محلية على نفس VPS ولا تغني عن نسخة خارجية.
 
-في Terminal خدمة backup لنسخة فورية:
+في Terminal خدمة `backup` لنسخة فورية:
 
 ```sh
 python -m backend.deployment backup --folder /backups
 ```
 
-للتحقق من نسخة مستعادة إلى ملف جديد، دون استبدال القاعدة الحية:
+للتحقق الصارم واستعادة نسخة مع بيانها `.sqlite3.gz.manifest.json` إلى ملف جديد:
 
 ```sh
-python -m backend.deployment restore --archive /backups/library-daily-TIMESTAMP.sqlite3.gz --db /backups/restored.sqlite3
+python -m backend.deployment restore --require-manifest --archive /backups/library-daily-TIMESTAMP.sqlite3.gz --db /backups/restored.sqlite3
+python -m backend.deployment inventory --db /backups/restored.sqlite3
 python -m backend.deployment verify --db /backups/restored.sqlite3
 ```
 
-استعادة الإنتاج إجراء صيانة: أوقف API وbackup، احتفظ بالقاعدة الحالية وملفي WAL وSHM بعد الإيقاف، تحقق من النسخة المستعادة ثم ثبّتها بصلاحيات UID/GID 10001 وأعد التشغيل. لا تنسخ SQLite وحده أثناء الكتابة في WAL. استعادة auth القديمة تعيد بيانات جلساتها؛ أبطل الجلسات بتغيير كلمة المدير بعد الاستعادة.
+### استعادة محلية على Windows PowerShell دون إعادة الاستيراد
 
-للرجوع البرمجي انشر commit الإصدار السابق من `production` عبر Coolify. يبقى التخزين الحالي والمراجعات محفوظين. ترحيلات النشر التلقائي إضافية ومتوافقة؛ الترحيل الهدام يحتاج صيانة منفصلة. لا تعد باستمرار الخدمة دون انقطاع خلال إعادة إنشاء حاويات Compose.
+```powershell
+$env:SIYAR_DB = (Resolve-Path 'data/library.sqlite3').Path
+python -m backend.deployment backup --folder ./data/backups
 
-احتفظ بصورة الإصدار الحالي والسابق فقط بعد التأكد من نشر الجديد. تنظيف صور VPS يتم بمعرفات صور هذا التطبيق وحدها بعد فحص `docker image ls` ومقارنتها ببصمتي الإصدارين. لا تستخدم `docker system prune` أو تنظيفًا شاملًا على سيرفر يستضيف تطبيقات أخرى. قبل التحديث افحص `df -h` وتأكد أن مساحة سحب الجديد والنسخة المضغوطة متاحة مع بقاء 2GiB فارغة؛ قد تحتاج حذف إصدارات هذا التطبيق الأقدم فقط.
+$archive = './data/backups/library-daily-TIMESTAMP.sqlite3.gz'
+$restored = Join-Path $PWD 'data/restored-library.sqlite3'
+python -m backend.deployment restore --require-manifest --archive $archive --db $restored
+python -m backend.deployment inventory --db $restored
+$env:SIYAR_DB = $restored
+```
+
+لاستعادة قاعدة الإنتاج: أوقف `siyar-api` و`backup`، احتفظ بالقاعدة الحالية وملفي WAL/SHM، تحقق من النسخة المستعادة ثم ثبّتها بملكية **`UID/GID 10001:10001`** وأعد التشغيل. للرجوع البرمجي انشر الـcommit السابق من فرع `production` عبر Coolify دون مساس بوحدات التخزين. لا تستخدم `docker system prune` على سيرفر مشترك؛ احذف صور هذا التطبيق الأقدم من آخر إصدارين فقط وتأكد من بقاء 2GiB فارغة على القرص قبل التحديث.
 
 ## الاختبار وما لا يقاس عن بعد
 
@@ -78,15 +115,13 @@ python -m backend.deployment verify --db /backups/restored.sqlite3
 python -m pytest -q
 npm --prefix frontend ci
 npm --prefix frontend run build
-npm --prefix frontend run test:e2e -- production-auth.spec.ts
+SIYAR_E2E_SKIP_WEBSERVER=1 npm --prefix frontend run test:e2e -- production-auth.spec.ts
 ```
 
-أُنشئ اختبار الواجهة بـPlaywright وHTTPS على قاعدة مؤقتة عند غياب جلسة متصفح للاختبار، وأتيحت لاحقًا جلسة Edge لمتابعة سجل Actions. لا يكتب الاختبار إلى مكتبة المستخدم. يختبر CI أيضًا حاويات فعلية بلا اتصال خارجي من API، وحدود الذاكرة، والشواهد، والدخول، وإعادة الإنشاء، والنسخ والاستعادة. ملفات الأدلة في artifact باسم deployment-verification.
+يفحص `scripts/container_qa.py` حاويات Linux فعلية معزولة على شبكة داخلية لـ`siyar-api`، والمسار الحقيقي عبر `web` (nginx) للـSPA و`/api/live` و`/api/ready` وحماية `Host` والبحث اللفظي والهجين والدخول/الخروج وحمولات >32KiB، وحدود الذاكرة وcgroup، وإعادة الإنشاء، والنسخ والاستعادة الصارمة بـ`require_manifest=True`، وسلامة بنية `docker-compose.yml`. ملفات الأدلة تحفظ في artifact باسم `deployment-verification`.
 
-أداة `backend.production_probe` تختبر الاعتماد الإداري داخل وحدات CI المؤقتة فقط، وتتطلب علامة `SIYAR_DISPOSABLE_QA` التي تضيفها أداة الحاويات إلى نسخة الاختبار. يحمي الحارس بيانات المراجعات عند تشغيل أمر الاختبار في بيئة عادية.
-
-اختبار VPS النهائي يحتاج صلاحية وصول إليه: قياس OOM وإعادة التشغيل، وp95 الدافئ ≤30 ثانية، وهامش RAM لا يقل عن 200MiB، وHTTPS الفعلي، ثم إعادة تشغيل VPS والرجوع لإصدار سابق. لا يُعلن اكتمال هذا القياس من نجاح CI وحده.
+تتطلب أداة `backend.production_probe` علامة `SIYAR_DISPOSABLE_QA=1` ولا تعمل على قاعدة الإنتاج. قياس VPS النهائي (هامش RAM ≥ 200MiB مع Coolify، صفر OOM، وp95 ≤ 30 ثانية، وإعادة التشغيل والرجوع) يلزم إجراؤه على VPS الفعلي بعد النشر.
 
 ## المصدر والحقوق
 
-تعرض صفحة المصدر هوية نص OpenITI والطبعة وحدود التغطية والنقص المعروف. توثق [إرشادات OpenITI](https://github.com/OpenITI/documentation/blob/master/index.md) رخصة CC BY-NC-SA 4.0؛ يجب إظهار الإسناد والرابط والتنبيه إلى الإضافات التحريرية. لا تنقل رخصة البيانات تلقائيًا إلى جميع شيفرة التطبيق، ولا تجعلها إثباتًا مستقلًا لحقوق الطبعة والتحقيق. لا يسجَّل في قاعدة المصدر أن إذن نشر الطبعة قد تحقق إذا لم يوثق ذلك بالفعل.
+تعرض صفحة المصدر هوية نص OpenITI والطبعة وحدود التغطية والنقص المعروف. توثق [إرشادات OpenITI](https://github.com/OpenITI/documentation/blob/master/index.md) رخصة CC BY-NC-SA 4.0 مع وجوب الإسناد والرابط والتنبيه إلى الإضافات التحريرية، ولا تنقل رخصة البيانات تلقائيًا إلى شيفرة التطبيق أو تثبت حقوق الطبعة المحققة.

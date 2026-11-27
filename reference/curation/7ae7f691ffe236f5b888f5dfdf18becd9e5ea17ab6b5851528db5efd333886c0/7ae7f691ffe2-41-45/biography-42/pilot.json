@@ -1,0 +1,90 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 42,
+  "source_char_start": 1682830,
+  "source_char_end": 1682950,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "segments": [
+    {
+      "segment_id": 9335,
+      "assessment": "supported",
+      "note": "يفيد بشهود معوذ بدرًا مع أخويه معاذ وخلاد، مع استدراك المصنف بأن ابن إسحاق لم يذكره وتوقفه بقوله «فالله أعلم».",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد بدرا"
+          ],
+          "rationale": "يذكر شهوده غزوة بدر مع أخويه معاذ وخلاد، لكنه مقيّد بالاستدراك النقدي بعدم ذكر ابن إسحاق له.",
+          "evidence_start": 1682884,
+          "evidence_end": 1682912,
+          "context_start": 1682882,
+          "context_end": 1682950,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        },
+        {
+          "topic": "التثبت في الأخبار",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "لم يذكره ابن إسحاق",
+            "فالله أعلم"
+          ],
+          "rationale": "يسجل استدراك المصنف بإغفال ابن إسحاق لاسمه في البدريين وتوقفه بقوله «فالله أعلم».",
+          "evidence_start": 1682914,
+          "evidence_end": 1682949,
+          "context_start": 1682882,
+          "context_end": 1682950,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1682914,
+        "end": 1682949
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1682908,
+        "end": 1682912
+      },
+      {
+        "start": 1682918,
+        "end": 1682936
+      }
+    ],
+    "names": [
+      {
+        "start": 1682841,
+        "end": 1682879
+      },
+      {
+        "start": 1682897,
+        "end": 1682901
+      },
+      {
+        "start": 1682903,
+        "end": 1682907
+      },
+      {
+        "start": 1682927,
+        "end": 1682936
+      }
+    ],
+    "footnotes": [],
+    "footnote_notice": "لم ترد إشارات حواشٍ رقمية أو متون حواشٍ داخل هذه الترجمة؛ وبقيت علامات العنوان الأصلية ظاهرة في موضعها."
+  }
+}

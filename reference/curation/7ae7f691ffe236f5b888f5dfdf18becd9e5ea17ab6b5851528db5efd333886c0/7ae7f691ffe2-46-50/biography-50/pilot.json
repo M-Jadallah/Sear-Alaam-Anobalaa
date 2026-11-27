@@ -1,0 +1,257 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 50,
+  "source_char_start": 1690830,
+  "source_char_end": 1691318,
+  "reviewer": "سرب تحرير الدفعة ٤٦–٥٠",
+  "segments": [
+    {
+      "segment_id": 9433,
+      "assessment": "supported",
+      "note": "يثبت هجرتي عمرو بن سعيد إلى الحبشة ثم إلى المدينة، ويبدأ إحالة حديثه في «مسند الإمام أحمد» المتممة في المقطع التالي.",
+      "topics": [
+        {
+          "topic": "الهجرة إلى الحبشة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "له هجرتان"
+          ],
+          "rationale": "يثبت هجرة عمرو بن سعيد بن العاص إلى الحبشة ثم إلى المدينة.",
+          "evidence_start": 1690875,
+          "evidence_end": 1690912,
+          "context_start": 1690873,
+          "context_end": 1690963,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "مسند الإمام أحمد"
+          ],
+          "rationale": "يشير إلى روايته للحديث في «مسند الإمام أحمد» الذي يتمم اسمه المقطع التالي.",
+          "evidence_start": 1690914,
+          "evidence_end": 1690938,
+          "context_start": 1690873,
+          "context_end": 1690963,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9434,
+      "assessment": "no_clear_topic",
+      "note": "تتمة اسم الكتاب «(مسند الإمام أحمد)» بعد علامة الصفحة PageV01P261، وهو جزء متصل بالمقطع ٩٤٣٣.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9435,
+      "assessment": "supported",
+      "note": "يروي استشهاد عمرو بن سعيد يوم اليرموك، مع حكاية الخلاف «ويقال: يوم أجنادين»، مع أخويه خالد وأبان.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "يوم اليرموك",
+            "يوم أجنادين"
+          ],
+          "rationale": "يذكر استشهاد عمرو بن سعيد مع أخويه مع إثبات الاختلاف بين يوم اليرموك والقول الآخر يوم أجنادين.",
+          "evidence_start": 1690965,
+          "evidence_end": 1691015,
+          "context_start": 1690963,
+          "context_end": 1691035,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9436,
+      "assessment": "no_clear_topic",
+      "note": "مطلع رواية عمرو بن سعيد الأشدق عن أعمامه في المقاطع التالية ٩٤٣٧–٩٤٣٩.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9437,
+      "assessment": "supported",
+      "note": "يروي رجوع الإخوة الثلاثة (خالد وأبان وعمرو) عن أعمالهم وولاياتهم حين بلغهم موت النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "التنحي عن الولاية",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "رجعوا عن أعمالهم"
+          ],
+          "rationale": "يذكر استعفاء خالد وأبان وعمرو بني سعيد عن أعمالهم بعد وفاة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1691066,
+          "evidence_end": 1691162,
+          "context_start": 1691035,
+          "context_end": 1691318,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "القضاء والولايات",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "عمال رسول الله"
+          ],
+          "rationale": "يتعلق الخبر بأعمالهم وولاياتهم التي عادوا عنها بعد وفاة النبي صلى الله عليه وسلم.",
+          "evidence_start": 1691098,
+          "evidence_end": 1691114,
+          "context_start": 1691035,
+          "context_end": 1691318,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9438,
+      "assessment": "supported",
+      "note": "قول أبي بكر الصديق لعمال رسول الله: «ما أحد أحق بالعمل من عمال رسول الله» وأمرهم بالرجوع إلى أعمالهم.",
+      "topics": [
+        {
+          "topic": "الخلافة والسياسة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "عمال رسول الله",
+            "أبو بكر"
+          ],
+          "rationale": "ينقل سياسة الخليفة أبي بكر الصديق في إبقاء عمال رسول الله صلى الله عليه وسلم على ولاياتهم؛ والقول منسوب إلى أبي بكر.",
+          "evidence_start": 1691165,
+          "evidence_end": 1691264,
+          "context_start": 1691035,
+          "context_end": 1691318,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9439,
+      "assessment": "supported",
+      "note": "امتناعهم عن العودة إلى الولايات وخروجهم إلى الشام وقتلهم شهداء.",
+      "topics": [
+        {
+          "topic": "طلب الشهادة",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "فأبوا وخرجوا إلى الشام"
+          ],
+          "rationale": "يبين إيثارهم الخروج للجهاد بالشام على البقاء في الولايات حتى قتلوا.",
+          "evidence_start": 1691267,
+          "evidence_end": 1691298,
+          "context_start": 1691035,
+          "context_end": 1691318,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "فقتلوا"
+          ],
+          "rationale": "يذكر مقتل بني سعيد في الشام.",
+          "evidence_start": 1691292,
+          "evidence_end": 1691317,
+          "context_start": 1691035,
+          "context_end": 1691318,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1691035,
+        "label": "تَنَحِّيهِمْ عَنِ الْوِلَايَةِ وَخُرُوجُهُمْ إِلَى الشَّامِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1691179,
+        "end": 1691264
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1691179,
+        "end": 1691214
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1690875,
+        "end": 1690884
+      },
+      {
+        "start": 1690972,
+        "end": 1690983
+      },
+      {
+        "start": 1691098,
+        "end": 1691114
+      }
+    ],
+    "names": [
+      {
+        "start": 1690841,
+        "end": 1690869
+      },
+      {
+        "start": 1691043,
+        "end": 1691062
+      },
+      {
+        "start": 1691077,
+        "end": 1691082
+      },
+      {
+        "start": 1691085,
+        "end": 1691090
+      },
+      {
+        "start": 1691093,
+        "end": 1691097
+      },
+      {
+        "start": 1691129,
+        "end": 1691140
+      },
+      {
+        "start": 1691170,
+        "end": 1691177
+      },
+      {
+        "start": 1691205,
+        "end": 1691214
+      }
+    ],
+    "footnotes": [],
+    "footnote_notice": "لا توجد مرشحات حواشٍ أو متون حواشٍ داخل هذه الترجمة، وبقي اسم الكتاب «(مسند الإمام أحمد)» ظاهرًا في المتن."
+  }
+}

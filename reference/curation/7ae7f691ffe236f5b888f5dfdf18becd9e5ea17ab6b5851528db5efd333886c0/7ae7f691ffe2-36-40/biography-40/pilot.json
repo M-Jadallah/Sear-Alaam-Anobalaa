@@ -1,0 +1,742 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 40,
+  "source_char_start": 1678393,
+  "source_char_end": 1680499,
+  "reviewer": "سرب تحرير الدفعة ٣٦–٤٠",
+  "segments": [
+    {
+      "segment_id": 9277,
+      "assessment": "supported",
+      "note": "يتمم نسب خبيب بن عدي إلى جحجبا الأنصاري وينعته بالشهيد.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "ابن جحجبا",
+            "الشهيد"
+          ],
+          "rationale": "ينسب خبيبًا إلى بني جحجبا الأنصاري ويصفه بالشهيد.",
+          "evidence_start": 1678446,
+          "evidence_end": 1678472,
+          "context_start": 1678393,
+          "context_end": 1678474,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9278,
+      "assessment": "supported",
+      "note": "ملخص ابن سعد لمشاهد خبيب: شهوده أحدًا وبعث الرجيع والأسر والبيع والقتل والصلب بالتنعيم.",
+      "topics": [
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد أحدا"
+          ],
+          "rationale": "يثبت شهوده غزوة أحد.",
+          "evidence_start": 1678497,
+          "evidence_end": 1678505,
+          "context_start": 1678474,
+          "context_end": 1678752,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الجهاد",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "بعث الرجيع"
+          ],
+          "rationale": "بيان خروجه في البعث الذي أرسله النبي صلى الله عليه وسلم وغدر بني لحيان بهم بالرجيع.",
+          "evidence_start": 1678508,
+          "evidence_end": 1678593,
+          "context_start": 1678474,
+          "context_end": 1678752,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قتل بالتنعيم",
+            "الصلب"
+          ],
+          "rationale": "يذكر أسر خبيب وزيد بن الدثنة وبيعهما بمكة وقتلهما وصلبهما بالتنعيم.",
+          "evidence_start": 1678627,
+          "evidence_end": 1678745,
+          "context_start": 1678474,
+          "context_end": 1678752,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9279,
+      "assessment": "no_clear_topic",
+      "note": "إسناد رواية مسلمة بن جندب عن الحارث بن البرصاء؛ يمهد للخبر التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9280,
+      "assessment": "supported",
+      "note": "رواية الحارث بن البرصاء في خروجهم بخبيب إلى الحل لقتله وطلبه صلاة ركعتين.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "دعوني أصلي ركعتين"
+          ],
+          "rationale": "استئذان خبيب لأداء صلاة ركعتين قبل قتله.",
+          "evidence_start": 1678858,
+          "evidence_end": 1678877,
+          "context_start": 1678752,
+          "context_end": 1678950,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9281,
+      "assessment": "supported",
+      "note": "بيان علة تخفيف الركعتين دفعًا لتهمة الجزع، ثم دعاؤه على قاتليه «اللهم أحصهم عددا».",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لولا أن تظنوا أن ذلك جزع لزدت"
+          ],
+          "rationale": "ثبات جأشه عند القتل وتخفيفه الصلاة لئلا يظن المشركون به جزعًا.",
+          "evidence_start": 1678901,
+          "evidence_end": 1678930,
+          "context_start": 1678752,
+          "context_end": 1679011,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اللهم أحصهم عددا"
+          ],
+          "rationale": "دعاء خبيب على من خرجوا لقتله.",
+          "evidence_start": 1678932,
+          "evidence_end": 1678948,
+          "context_start": 1678752,
+          "context_end": 1679011,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9282,
+      "assessment": "no_clear_topic",
+      "note": "تعليق الحارث بن البرصاء على حضوره المشهد وهيبته من دعاء خبيب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9283,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ابن إسحاق عن عاصم بن عمر، وهو مفتتح القصة المطولة لخبيب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9284,
+      "assessment": "supported",
+      "note": "غدر عضل والقارة بخبيب وأصحابه بالرجيع والقدوم به ويزيد بن الدثنة وشراء خبيب، متصلاً بصفحة PageV01P247.",
+      "topics": [
+        {
+          "topic": "المحن والسجون",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غدر عضل والقارة",
+            "الرجيع",
+            "ابتاعه"
+          ],
+          "rationale": "يصف الغدر بأسرى الرجيع واقتيادهم وأسر خبيب وشراءه للقتل.",
+          "evidence_start": 1679058,
+          "evidence_end": 1679143,
+          "context_start": 1679011,
+          "context_end": 1679243,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9285,
+      "assessment": "no_clear_topic",
+      "note": "تتمة جملة «فابتاعه» السابقة بذكر المشتري حجير بن أبي إهاب لعقبة بن الحارث ليقتله بأبيه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9286,
+      "assessment": "no_clear_topic",
+      "note": "تمهيد مشهد التنعيم ونصب الخشبة قبل طلب خبيب الصلاة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9287,
+      "assessment": "supported",
+      "note": "طلب خبيب من قريش أن يدعوه يركع ركعتين قبل صلبه بالتنعيم.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "أركع ركعتين"
+          ],
+          "rationale": "طلبه أداء ركعتين عند خروجه للقتل.",
+          "evidence_start": 1679323,
+          "evidence_end": 1679353,
+          "context_start": 1679243,
+          "context_end": 1679484,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9288,
+      "assessment": "no_clear_topic",
+      "note": "جوابهم بالموافقة «فقالوا: دونك.» ضمن الحوار المتصل عن صلاته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9289,
+      "assessment": "supported",
+      "note": "صلاة خبيب وبيان سبب عدم الاستكثار من الصلاة لئلا يتوهموا طوله جزعًا؛ سياق عبادي صحيح للمرشح 846.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الصلاة",
+            "لاستكثرت من الصلاة"
+          ],
+          "rationale": "أداء الصلاة عند القتل ورغبته في الاستكثار منها لولا خشية ظن الجزع.",
+          "evidence_start": 1679373,
+          "evidence_end": 1679447,
+          "context_start": 1679321,
+          "context_end": 1679484,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 846,
+          "decision": "modify",
+          "reason": "اقتصر المرشح الآلي على لفظ «الصلاة» المفرد؛ يُعدّل ليشمل العبارة الكاملة الدالة على صلاته عند القتل وتعليل تخفيفها."
+        }
+      ]
+    },
+    {
+      "segment_id": 9290,
+      "assessment": "supported",
+      "note": "النص على أولية خبيب في سن الصلاة عند القتل؛ سياق تأسيس شرعي/عبادي صحيح للمرشح 847.",
+      "topics": [
+        {
+          "topic": "العبادات",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "سن الصلاة عند القتل"
+          ],
+          "rationale": "تأصيل أن خبيب بن عدي أول من سن الصلاة عند القتل.",
+          "evidence_start": 1679451,
+          "evidence_end": 1679482,
+          "context_start": 1679321,
+          "context_end": 1679484,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 847,
+          "decision": "modify",
+          "reason": "اقتصر المرشح الآلي على لفظ «الصلاة»؛ يُعدّل ليشمل الجملة الكاملة «فكان أول من سن الصلاة عند القتل»."
+        }
+      ]
+    },
+    {
+      "segment_id": 9291,
+      "assessment": "supported",
+      "note": "رفعه على خشبته ودعاؤه على قريش وإبلاغ الرسالة إلى النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "اللهم أحصهم عددا",
+            "واقتلهم بددا"
+          ],
+          "rationale": "نص دعائه المأثور على قاتليه ومناجاته الله عند رفعه على الخشبة.",
+          "evidence_start": 1679512,
+          "evidence_end": 1679624,
+          "context_start": 1679484,
+          "context_end": 1679787,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9292,
+      "assessment": "supported",
+      "note": "شهادة معاوية بإلقاء أبي سفيان إياه إلى الأرض خوفًا من دعوة خبيب.",
+      "topics": [
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "فرقا من دعوة خبيب"
+          ],
+          "rationale": "بيان رهبة أبي سفيان من استجابة دعوة خبيب حين دعا عليهم.",
+          "evidence_start": 1679666,
+          "evidence_end": 1679717,
+          "context_start": 1679484,
+          "context_end": 1679787,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9293,
+      "assessment": "no_clear_topic",
+      "note": "تفسير معتقدهم في أن الاضطجاع يصرف الدعوة، وهو تعقيب مكمل لحكاية أبي سفيان.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9294,
+      "assessment": "no_clear_topic",
+      "note": "إسناد ابن إسحاق إلى عقبة بن الحارث؛ يمهد لشهادته في كيفية قتل خبيب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9295,
+      "assessment": "supported",
+      "note": "شهادة عقبة بن الحارث بصغره عن مباشرة القتل وأخذ أبي ميسرة العبدري بيده لقتل خبيب بالحربة.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قتله بالحربة"
+          ],
+          "rationale": "يفصل كيفية قتل خبيب بالحربة على يد أبي ميسرة العبدري وعقبة بن الحارث.",
+          "evidence_start": 1679907,
+          "evidence_end": 1679997,
+          "context_start": 1679787,
+          "context_end": 1680006,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9296,
+      "assessment": "no_clear_topic",
+      "note": "إسناد عبد الله بن إدريس عن عمرو بن عثمان بن موهب؛ يمهد لوصية خبيب في محبسه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9297,
+      "assessment": "no_clear_topic",
+      "note": "استفتاح طلب خبيب من موهب وهو أسير عنده؛ ينقطع شطره عبر PageV01P248 إلى المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9298,
+      "assessment": "supported",
+      "note": "ثلاث خصال طلبها خبيب في أسره: الماء العذب، واجتناب ما ذبح على النصب، وإعلامه قبل قتله.",
+      "topics": [
+        {
+          "topic": "الورع",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "تجنبني ما ذبح على النصب"
+          ],
+          "rationale": "احترازه في أسره من أكل ما ذبح على النصب للأوثان.",
+          "evidence_start": 1680179,
+          "evidence_end": 1680206,
+          "context_start": 1680006,
+          "context_end": 1680242,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "المحن والسجون",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "أسر خبيب",
+            "جعلوه عندي"
+          ],
+          "rationale": "يصور أحوال أسره ومطالبه الثلاثة من الآسرين قبل القتل.",
+          "evidence_start": 1680155,
+          "evidence_end": 1680235,
+          "context_start": 1680006,
+          "context_end": 1680242,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9299,
+      "assessment": "supported",
+      "note": "إسناد ماوية مولاة حجير مع بيان حبس خبيب في بيتها وتحديثها بعد إسلامها.",
+      "topics": [
+        {
+          "topic": "المحن والسجون",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "حبس في بيتها"
+          ],
+          "rationale": "يثبت حبس خبيب بن عدي أسيرًا في بيت ماوية قبل قتله.",
+          "evidence_start": 1680296,
+          "evidence_end": 1680320,
+          "context_start": 1680242,
+          "context_end": 1680499,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9300,
+      "assessment": "supported",
+      "note": "شهادة ماوية بكرامة خبيب في محبسه: أكله من قطف عنب في غير أوانه، وطلبه موسى يستحد بها.",
+      "topics": [
+        {
+          "topic": "المناقب والفضائل",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قطف عنب",
+            "كرامة خبيب"
+          ],
+          "rationale": "كرامة ظاهرة لخبيب في الأسر بإطعامه قطف عنب ولا حبة عنب في الأرض حينئذ.",
+          "evidence_start": 1680400,
+          "evidence_end": 1680467,
+          "context_start": 1680242,
+          "context_end": 1680499,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1678752,
+        "label": "رِوَايَةُ الْحَارِثِ بْنِ الْبَرْصَاءِ فِي صَلَاتِهِ وَدُعَائِهِ"
+      },
+      {
+        "at": 1679011,
+        "label": "رِوَايَةُ ابْنِ إِسْحَاقَ فِي مَقْتَلِهِ وَسُنَّةِ الصَّلَاةِ"
+      },
+      {
+        "at": 1680006,
+        "label": "مَطَالِبُهُ فِي الْأَسْرِ وَكَرَامَتُهُ عِنْدَ مَاوِيَةَ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1678858,
+        "end": 1678878
+      },
+      {
+        "start": 1678901,
+        "end": 1678949
+      },
+      {
+        "start": 1679323,
+        "end": 1679354
+      },
+      {
+        "start": 1679387,
+        "end": 1679448
+      },
+      {
+        "start": 1679512,
+        "end": 1679625
+      },
+      {
+        "start": 1679860,
+        "end": 1680005
+      },
+      {
+        "start": 1680131,
+        "end": 1680241
+      },
+      {
+        "start": 1680355,
+        "end": 1680498
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1679451,
+        "end": 1679482
+      },
+      {
+        "start": 1679512,
+        "end": 1679624
+      },
+      {
+        "start": 1680400,
+        "end": 1680467
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1678576,
+        "end": 1678583
+      },
+      {
+        "start": 1678737,
+        "end": 1678745
+      },
+      {
+        "start": 1679342,
+        "end": 1679353
+      },
+      {
+        "start": 1679456,
+        "end": 1679482
+      },
+      {
+        "start": 1679708,
+        "end": 1679717
+      },
+      {
+        "start": 1680408,
+        "end": 1680415
+      }
+    ],
+    "names": [
+      {
+        "start": 1678404,
+        "end": 1678441
+      },
+      {
+        "start": 1678450,
+        "end": 1678464
+      },
+      {
+        "start": 1678482,
+        "end": 1678489
+      },
+      {
+        "start": 1678522,
+        "end": 1678527
+      },
+      {
+        "start": 1678634,
+        "end": 1678639
+      },
+      {
+        "start": 1678642,
+        "end": 1678655
+      },
+      {
+        "start": 1678691,
+        "end": 1678696
+      },
+      {
+        "start": 1678758,
+        "end": 1678771
+      },
+      {
+        "start": 1678776,
+        "end": 1678793
+      },
+      {
+        "start": 1678807,
+        "end": 1678811
+      },
+      {
+        "start": 1678956,
+        "end": 1678962
+      },
+      {
+        "start": 1679013,
+        "end": 1679022
+      },
+      {
+        "start": 1679027,
+        "end": 1679038
+      },
+      {
+        "start": 1679075,
+        "end": 1679079
+      },
+      {
+        "start": 1679107,
+        "end": 1679123
+      },
+      {
+        "start": 1679130,
+        "end": 1679134
+      },
+      {
+        "start": 1679158,
+        "end": 1679174
+      },
+      {
+        "start": 1679176,
+        "end": 1679180
+      },
+      {
+        "start": 1679191,
+        "end": 1679205
+      },
+      {
+        "start": 1679216,
+        "end": 1679220
+      },
+      {
+        "start": 1679638,
+        "end": 1679644
+      },
+      {
+        "start": 1679671,
+        "end": 1679680
+      },
+      {
+        "start": 1679713,
+        "end": 1679717
+      },
+      {
+        "start": 1679793,
+        "end": 1679802
+      },
+      {
+        "start": 1679811,
+        "end": 1679823
+      },
+      {
+        "start": 1679837,
+        "end": 1679851
+      },
+      {
+        "start": 1679916,
+        "end": 1679935
+      },
+      {
+        "start": 1680008,
+        "end": 1680025
+      },
+      {
+        "start": 1680033,
+        "end": 1680054
+      },
+      {
+        "start": 1680061,
+        "end": 1680075
+      },
+      {
+        "start": 1680090,
+        "end": 1680094
+      },
+      {
+        "start": 1680103,
+        "end": 1680107
+      },
+      {
+        "start": 1680244,
+        "end": 1680253
+      },
+      {
+        "start": 1680261,
+        "end": 1680273
+      },
+      {
+        "start": 1680278,
+        "end": 1680294
+      },
+      {
+        "start": 1680301,
+        "end": 1680305
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1678746,
+        "end": 1678749
+      },
+      {
+        "start": 1679735,
+        "end": 1679738
+      },
+      {
+        "start": 1680000,
+        "end": 1680003
+      },
+      {
+        "start": 1680236,
+        "end": 1680239
+      },
+      {
+        "start": 1680493,
+        "end": 1680496
+      }
+    ],
+    "footnote_notice": "نُقلت الإشارات الرقمية الخمس المثبتة بالقرائن النصية إلى الملحق، ولا توجد أقواس تفسيرية أو إشارات ملتبسة أخرى. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

@@ -1,0 +1,1053 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 41,
+  "source_char_start": 1680499,
+  "source_char_end": 1682830,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "segments": [
+    {
+      "segment_id": 9301,
+      "assessment": "supported",
+      "note": "يذكر نسب معاذ الخزرجي السلمي المدني، وشهوده بدرًا والعقبة، ولقبه «قاتل أبي جهل».",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الخزرجي",
+            "السلمي",
+            "المدني",
+            "البدري",
+            "العقبي"
+          ],
+          "rationale": "يثبت أنسابه القبلية والمكانية ومناقبه التعريفية.",
+          "evidence_start": 1680553,
+          "evidence_end": 1680607,
+          "context_start": 1680551,
+          "context_end": 1680608,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9302,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح إسناد من قول جرير بن حازم ممهد للرواية التالية عن ابن إسحاق؛ لا موضوع مستقلًا فيه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9303,
+      "assessment": "supported",
+      "note": "يروي عن ابن إسحاق نسب معاذ الكامل في بني سلمة وشهوده غزوة بدر.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "بنو سلمة"
+          ],
+          "rationale": "يسوق سلسلة نسب معاذ بن عمرو بن الجموح إلى كعب بن سلمة.",
+          "evidence_start": 1680644,
+          "evidence_end": 1680712,
+          "context_start": 1680608,
+          "context_end": 1680736,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد بدرا"
+          ],
+          "rationale": "يثبت شهود معاذ غزوة بدر الكبرى من رواية ابن إسحاق.",
+          "evidence_start": 1680714,
+          "evidence_end": 1680722,
+          "context_start": 1680608,
+          "context_end": 1680736,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9304,
+      "assessment": "supported",
+      "note": "يفيد برواية ابن عباس عنه، وبقائه حيًا إلى أواخر خلافة عمر؛ ويُعدّل المرشح السابق ليشمل اسم الراوي.",
+      "topics": [
+        {
+          "topic": "التلاميذ",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "روى عنه",
+            "ابن عباس"
+          ],
+          "rationale": "يذكر أن عبد الله بن عباس روى عن معاذ بن عمرو، بدل اقتصار المرشح القديم على «روى عنه».",
+          "evidence_start": 1680738,
+          "evidence_end": 1680755,
+          "context_start": 1680736,
+          "context_end": 1680783,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "عاش إلى أواخر خلافة عمر"
+          ],
+          "rationale": "يحدد امتداد حياته إلى أواخر خلافة عمر بن الخطاب رضي الله عنه.",
+          "evidence_start": 1680757,
+          "evidence_end": 1680781,
+          "context_start": 1680736,
+          "context_end": 1680783,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 848,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على لفظ «روى عنه» المفرد؛ يُعدّل ليشمل عبارة الراوي عنه كاملة «روى عنه: ابن عباس»."
+        }
+      ]
+    },
+    {
+      "segment_id": 9305,
+      "assessment": "supported",
+      "note": "يسوق إسناد رواية الصحيحين عن عبد الرحمن بن عوف لقصة مقتل أبي جهل.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "الصحيحين",
+            "يوسف بن الماجشون"
+          ],
+          "rationale": "يبين مخرج الرواية في الصحيحين وسلسلة إسنادها إلى عبد الرحمن بن عوف.",
+          "evidence_start": 1680785,
+          "evidence_end": 1680895,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "description",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9306,
+      "assessment": "supported",
+      "note": "وصف عبد الرحمن بن عوف لموقفه في الصف يوم بدر بين غلامين من الأنصار.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم بدر",
+            "الأنصار"
+          ],
+          "rationale": "يصور اصطفاف المقاتلين يوم بدر ووجود الغلامين الأنصاريين بجانب عبد الرحمن بن عوف.",
+          "evidence_start": 1680904,
+          "evidence_end": 1680985,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "event",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9307,
+      "assessment": "no_clear_topic",
+      "note": "سؤال تمهيدي في الحوار من أحد الغلامين لعبد الرحمن بن عوف عن معرفة أبي جهل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9308,
+      "assessment": "no_clear_topic",
+      "note": "جواب مختصر في سياق الحوار تمهيدًا لبيان مقصد الغلام.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9309,
+      "assessment": "supported",
+      "note": "يظهر عزم الغلام الأنصاري على قتل أبي جهل غيرةً لرسول الله صلى الله عليه وسلم لما بلغه من سبه له.",
+      "topics": [
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "يسب رسول الله"
+          ],
+          "rationale": "ينطلق الغلام لطلب أبي جهل غيرةً ونصرةً للنبي صلى الله عليه وسلم عند سماعه بسبه.",
+          "evidence_start": 1681093,
+          "evidence_end": 1681207,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "لا يفارق سوادي سواده"
+          ],
+          "rationale": "يعاهد على ملازمة عدوه حتى يموت أعجلهما من غير تردد رغم حداثة سنه.",
+          "evidence_start": 1681138,
+          "evidence_end": 1681207,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9310,
+      "assessment": "no_clear_topic",
+      "note": "تعجب عبد الرحمن بن عوف من عزم الغلام؛ مقطع ربط داخل القصة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9311,
+      "assessment": "supported",
+      "note": "إعلان الغلام الثاني مثل عزم الأول، ثم إشارة عبد الرحمن بن عوف إلى أبي جهل في الميدان.",
+      "topics": [
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فقال مثلها"
+          ],
+          "rationale": "تأكيد الغلام الآخر مثل قول الأول في نصرة النبي صلى الله عليه وسلم ومقارعة أبي جهل.",
+          "evidence_start": 1681225,
+          "evidence_end": 1681249,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9312,
+      "assessment": "no_clear_topic",
+      "note": "إشارة حوارية قصيرة داخل سياق المعركة («ألا تريان؟ هذا صاحبكما.»).",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9313,
+      "assessment": "supported",
+      "note": "يصف مبادرة معاذ بن عمرو ومعاذ بن عفراء إلى أبي جهل بسيفيهما وقتله، ثم انصرافهما لإخبار النبي صلى الله عليه وسلم.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "فابتدراه بسيفيهما"
+          ],
+          "rationale": "يوثق واقعة قتل أبي جهل يوم بدر على يد الغلامين معاذ بن عمرو ومعاذ بن عفراء.",
+          "evidence_start": 1681344,
+          "evidence_end": 1681424,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9314,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النبي صلى الله عليه وسلم لهما («أيكما قتله؟») تمهيدًا للفصل في قضية السلب.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9315,
+      "assessment": "no_clear_topic",
+      "note": "جواب الغلامين بدعوى كل منهما قتله داخل مجلس الحكم النبوي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9316,
+      "assessment": "no_clear_topic",
+      "note": "سؤال النبي صلى الله عليه وسلم عن مسح السيفين لتحقيق القرائن.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9317,
+      "assessment": "no_clear_topic",
+      "note": "جواب الغلامين بالنفي تمهيدًا للنظر في السيفين.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9318,
+      "assessment": "supported",
+      "note": "حكم النبي صلى الله عليه وسلم باشتراكهما في قتل أبي جهل بعد فحص السيفين.",
+      "topics": [
+        {
+          "topic": "القضاء",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "فنظر في السيفين",
+            "كلاكما قتله"
+          ],
+          "rationale": "إجراء النبي صلى الله عليه وسلم البينة بفحص السيفين والحكم باشتراكهما في القتل.",
+          "evidence_start": 1681522,
+          "evidence_end": 1681558,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9319,
+      "assessment": "supported",
+      "note": "قضاء النبي صلى الله عليه وسلم بسلب أبي جهل لمعاذ بن عمرو وتسمية شريكه معاذ بن عفراء.",
+      "topics": [
+        {
+          "topic": "السلب والغنائم",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "قضى بسلبه"
+          ],
+          "rationale": "بيان قضاء النبي صلى الله عليه وسلم بسلب القتيل لمعاذ بن عمرو في غزوة بدر.",
+          "evidence_start": 1681563,
+          "evidence_end": 1681587,
+          "context_start": 1680783,
+          "context_end": 1681619,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9320,
+      "assessment": "no_clear_topic",
+      "note": "مفتتح إسناد لرواية معاذ بن عمرو الشخصية لقصة مبارزته أبا جهل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9321,
+      "assessment": "supported",
+      "note": "وصف معاذ بن عمرو قصده أبا جهل يوم بدر وضربه إياه وقطع قدمه بنصف ساقه.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "يوم بدر",
+            "قطعت قدمه"
+          ],
+          "rationale": "يحكي معاذ إقدامه على أبي جهل يوم بدر وقطعه قدمه بنصف ساقه.",
+          "evidence_start": 1681646,
+          "evidence_end": 1681731,
+          "context_start": 1681619,
+          "context_end": 1681946,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9322,
+      "assessment": "supported",
+      "note": "وصف إصابة عكرمة بن أبي جهل لعاتق معاذ وطرح يده معلقة بجلدة مع استمراره في القتال عبر علامة PageV01P250.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فطرح يدي",
+            "بقيت معلقة بجلدة"
+          ],
+          "rationale": "يبين ثبات معاذ رغم بتر عاتقه وبقاء يده معلقة بجلدة بجنبه في خضم المعركة.",
+          "evidence_start": 1681734,
+          "evidence_end": 1681809,
+          "context_start": 1681619,
+          "context_end": 1681946,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9323,
+      "assessment": "supported",
+      "note": "إتمام وصف ثبات معاذ في القتال عامة يومه وهو يسحب يده المقطوعة خلفه؛ ويُستبعد تصنيف المرشح السابق «الفتن والحروب».",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "فقاتلت عامة يومي"
+          ],
+          "rationale": "يثبت مواصلة معاذ القتال سائر يوم بدر وهو يسحب يده المقطوعة خلفه.",
+          "evidence_start": 1681833,
+          "evidence_end": 1681882,
+          "context_start": 1681619,
+          "context_end": 1681946,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "القتال"
+          ],
+          "rationale": "يصف استمرار القتال في غزوة بدر رغم الجراح البالغة.",
+          "evidence_start": 1681833,
+          "evidence_end": 1681882,
+          "context_start": 1681619,
+          "context_end": 1681946,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 849,
+          "decision": "exclude",
+          "reason": "لفظ «القتال» في «وأجهضني عنها القتال، فقاتلت عامة يومي» يصف قتال معاذ بن عمرو في غزوة بدر لا فتنة داخلية؛ الموضوع المناسب هو «غزوة بدر» و«الشجاعة» لا «الفتن والحروب»."
+        }
+      ]
+    },
+    {
+      "segment_id": 9324,
+      "assessment": "supported",
+      "note": "طرح معاذ يده المعلقة بقدمه حين آذته في القتال، وفيه إشارة الحاشية (1).",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "وضعت قدمي عليها"
+          ],
+          "rationale": "يصور إقدامه الشديد بتخلصه من يده المعلقة ليستمر في القتال.",
+          "evidence_start": 1681885,
+          "evidence_end": 1681939,
+          "context_start": 1681619,
+          "context_end": 1681946,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9325,
+      "assessment": "supported",
+      "note": "تعليق المصنف الذهبي بإكبار شجاعة معاذ ومقارنتها بمن يجزع من خدش بسهم.",
+      "topics": [
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "هذه -والله- الشجاعة"
+          ],
+          "rationale": "تقرير صريح من المصنف بوصف فعل معاذ بالشجاعة البالغة.",
+          "evidence_start": 1681948,
+          "evidence_end": 1682012,
+          "context_start": 1681946,
+          "context_end": 1682076,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9326,
+      "assessment": "supported",
+      "note": "عزو القصة إلى ابن إسحاق وذكر بقاء معاذ بن عمرو حيًا بعد ذلك إلى خلافة عثمان.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "عاش بعد ذلك إلى زمن عثمان"
+          ],
+          "rationale": "يبين تأخر حياته بعد غزوة بدر إلى خلافة عثمان رضي الله عنه، مقابل ما ورد في المقطع 4 من بقائه إلى أواخر خلافة عمر.",
+          "evidence_start": 1682046,
+          "evidence_end": 1682075,
+          "context_start": 1681946,
+          "context_end": 1682076,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9327,
+      "assessment": "supported",
+      "note": "ذكر مرور معوذ بن عفراء بأبي جهل وضربه حتى أثبته وتركه وبه رمق؛ منسوب إلى معوذ المذكور في الترجمة.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "معوذ بن عفراء"
+          ],
+          "rationale": "يوثق مشاركة معوذ بن عفراء في إثبات أبي جهل جريحًا يوم بدر.",
+          "evidence_start": 1682083,
+          "evidence_end": 1682142,
+          "context_start": 1682076,
+          "context_end": 1682280,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9328,
+      "assessment": "supported",
+      "note": "خبر استشهاد معوذ بن عفراء يوم بدر واستشهاد أخيه عوف قبله وبيان نسبهما.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قتل معوذ",
+            "قتل أخوه عوف"
+          ],
+          "rationale": "يروي استشهاد معوذ بن عفراء وأخيه عوف ابني الحارث بن رفاعة الزرقي يوم بدر.",
+          "evidence_start": 1682145,
+          "evidence_end": 1682222,
+          "context_start": 1682076,
+          "context_end": 1682280,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "قاتل معوذ حتى قتل"
+          ],
+          "rationale": "يؤرخ استشهاد معوذ بن عفراء وأخيه عوف في غزوة بدر.",
+          "evidence_start": 1682145,
+          "evidence_end": 1682185,
+          "context_start": 1682076,
+          "context_end": 1682280,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9329,
+      "assessment": "supported",
+      "note": "مرور عبد الله بن مسعود بأبي جهل وتوبيخه ثم احتزاز رأسه يوم بدر.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "ابن مسعود",
+            "احتز رأسه"
+          ],
+          "rationale": "يكمل قصة مصرع أبي جهل يوم بدر على يد ابن مسعود.",
+          "evidence_start": 1682225,
+          "evidence_end": 1682279,
+          "context_start": 1682076,
+          "context_end": 1682280,
+          "relation_type": "event",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9330,
+      "assessment": "supported",
+      "note": "سياق إسناد حديث رشدين بن سعد عن أبي منصور عن عمرو بن الجموح والد معاذ.",
+      "topics": [
+        {
+          "topic": "الإسناد",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "رشدين بن سعد",
+            "أبو منصور"
+          ],
+          "rationale": "يسوق سلسلة الإسناد الطويلة إلى عمرو بن الجموح، وسينقدها المصنف في المقاطع 32–34.",
+          "evidence_start": 1682282,
+          "evidence_end": 1682531,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "description",
+          "subject_scope": "mentioned_person",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9331,
+      "assessment": "supported",
+      "note": "متن الحديث القدسي في محبة الله للذاكرين؛ وموقفه موضع نزاع ونقد إسنادي في المقاطع التالية 32–34.",
+      "topics": [
+        {
+          "topic": "الذكر",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "يذكرون بذكري",
+            "أذكر بذكرهم"
+          ],
+          "rationale": "حديث قدسي في فضل الذكر المتبادل بين العبد وربه، مع تعقيب المصنف بنقد إسناده وضعف رشدين وانقطاعه.",
+          "evidence_start": 1682587,
+          "evidence_end": 1682677,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "contested"
+        },
+        {
+          "topic": "محبة الله",
+          "category": "القلب والسلوك",
+          "aliases": [
+            "أوليائي",
+            "أحبائي"
+          ],
+          "rationale": "يرد فيه ذكر أولياء الله وأحبائه من خلقه، مع بقاء نقد السند اللاحق مرتبطًا به.",
+          "evidence_start": 1682606,
+          "evidence_end": 1682644,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "saying",
+          "subject_scope": "mentioned_person",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9332,
+      "assessment": "supported",
+      "note": "تصريح الذهبي بتفرد رشدين بن سعد بالحديث وتضعيفه.",
+      "topics": [
+        {
+          "topic": "الجرح والتعديل",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "تفرد به: رشدين",
+            "ضعيف"
+          ],
+          "rationale": "تضعيف صريح للراوي رشدين بن سعد وتفرده بهذا الإسناد.",
+          "evidence_start": 1682701,
+          "evidence_end": 1682726,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9333,
+      "assessment": "supported",
+      "note": "تنبيه المصنف إلى أن الحديث منسوب إلى الأب عمرو بن الجموح لا إلى صاحب الترجمة معاذ.",
+      "topics": [
+        {
+          "topic": "علل الحديث",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "ليس هذا الحديث لصاحب الترجمة"
+          ],
+          "rationale": "تصحيح نسبة المتن إلى الأب لا إلى صاحب الترجمة في مساق علل الإسناد.",
+          "evidence_start": 1682729,
+          "evidence_end": 1682769,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "criticism"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9334,
+      "assessment": "supported",
+      "note": "تشكيك المصنف في سماع أبي منصور من عمرو بن الجموح لكون عمرو استشهد يوم أحد.",
+      "topics": [
+        {
+          "topic": "علل الحديث",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "فكيف يسمع منه"
+          ],
+          "rationale": "كشف انقطاع الإسناد لأن عمرو بن الجموح استشهد يوم أحد قبل زمن سماع أبي منصور.",
+          "evidence_start": 1682772,
+          "evidence_end": 1682829,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "discussion",
+          "subject_scope": "mentioned_person",
+          "stance": "criticism"
+        },
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "قتل يوم أحد"
+          ],
+          "rationale": "يستشهد بقتل عمرو بن الجموح يوم أحد في سياق نقد السند.",
+          "evidence_start": 1682783,
+          "evidence_end": 1682802,
+          "context_start": 1682280,
+          "context_end": 1682830,
+          "relation_type": "passing",
+          "subject_scope": "mentioned_person",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1680783,
+        "label": "مَقْتَلُ أَبِي جَهْلٍ فِي الصَّحِيحَيْنِ"
+      },
+      {
+        "at": 1681619,
+        "label": "رِوَايَةُ مُعَاذٍ لِقِصَّتِهِ مَعَ أَبِي جَهْلٍ"
+      },
+      {
+        "at": 1682280,
+        "label": "حَدِيثُ وَالِدِهِ وَنَقْدُ إِسْنَادِهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1681093,
+        "end": 1681207
+      },
+      {
+        "start": 1681433,
+        "end": 1681446
+      },
+      {
+        "start": 1681485,
+        "end": 1681505
+      },
+      {
+        "start": 1681545,
+        "end": 1681558
+      },
+      {
+        "start": 1682586,
+        "end": 1682678
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1680594,
+        "end": 1680606
+      },
+      {
+        "start": 1680714,
+        "end": 1680722
+      },
+      {
+        "start": 1681563,
+        "end": 1681587
+      },
+      {
+        "start": 1681948,
+        "end": 1681967
+      },
+      {
+        "start": 1682701,
+        "end": 1682726
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1680714,
+        "end": 1680722
+      },
+      {
+        "start": 1680914,
+        "end": 1680921
+      },
+      {
+        "start": 1681568,
+        "end": 1681573
+      },
+      {
+        "start": 1681846,
+        "end": 1681862
+      },
+      {
+        "start": 1681960,
+        "end": 1681967
+      },
+      {
+        "start": 1682701,
+        "end": 1682708
+      },
+      {
+        "start": 1682721,
+        "end": 1682725
+      },
+      {
+        "start": 1682791,
+        "end": 1682802
+      }
+    ],
+    "names": [
+      {
+        "start": 1680510,
+        "end": 1680548
+      },
+      {
+        "start": 1680599,
+        "end": 1680606
+      },
+      {
+        "start": 1680614,
+        "end": 1680626
+      },
+      {
+        "start": 1680633,
+        "end": 1680642
+      },
+      {
+        "start": 1680644,
+        "end": 1680712
+      },
+      {
+        "start": 1680747,
+        "end": 1680755
+      },
+      {
+        "start": 1680778,
+        "end": 1680781
+      },
+      {
+        "start": 1680808,
+        "end": 1680824
+      },
+      {
+        "start": 1680833,
+        "end": 1680848
+      },
+      {
+        "start": 1680859,
+        "end": 1680878
+      },
+      {
+        "start": 1681054,
+        "end": 1681061
+      },
+      {
+        "start": 1681107,
+        "end": 1681116
+      },
+      {
+        "start": 1681276,
+        "end": 1681283
+      },
+      {
+        "start": 1681387,
+        "end": 1681392
+      },
+      {
+        "start": 1681575,
+        "end": 1681587
+      },
+      {
+        "start": 1681599,
+        "end": 1681612
+      },
+      {
+        "start": 1681625,
+        "end": 1681637
+      },
+      {
+        "start": 1681651,
+        "end": 1681658
+      },
+      {
+        "start": 1681746,
+        "end": 1681762
+      },
+      {
+        "start": 1682029,
+        "end": 1682038
+      },
+      {
+        "start": 1682069,
+        "end": 1682074
+      },
+      {
+        "start": 1682088,
+        "end": 1682095
+      },
+      {
+        "start": 1682096,
+        "end": 1682109
+      },
+      {
+        "start": 1682153,
+        "end": 1682157
+      },
+      {
+        "start": 1682177,
+        "end": 1682180
+      },
+      {
+        "start": 1682197,
+        "end": 1682221
+      },
+      {
+        "start": 1682231,
+        "end": 1682240
+      },
+      {
+        "start": 1682242,
+        "end": 1682249
+      },
+      {
+        "start": 1682289,
+        "end": 1682302
+      },
+      {
+        "start": 1682307,
+        "end": 1682323
+      },
+      {
+        "start": 1682332,
+        "end": 1682339
+      },
+      {
+        "start": 1682345,
+        "end": 1682355
+      },
+      {
+        "start": 1682363,
+        "end": 1682377
+      },
+      {
+        "start": 1682385,
+        "end": 1682396
+      },
+      {
+        "start": 1682404,
+        "end": 1682419
+      },
+      {
+        "start": 1682429,
+        "end": 1682441
+      },
+      {
+        "start": 1682446,
+        "end": 1682472
+      },
+      {
+        "start": 1682477,
+        "end": 1682486
+      },
+      {
+        "start": 1682511,
+        "end": 1682525
+      },
+      {
+        "start": 1682542,
+        "end": 1682551
+      },
+      {
+        "start": 1682710,
+        "end": 1682715
+      },
+      {
+        "start": 1682786,
+        "end": 1682790
+      },
+      {
+        "start": 1682818,
+        "end": 1682827
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1681260,
+        "end": 1681263
+      },
+      {
+        "start": 1681613,
+        "end": 1681616
+      },
+      {
+        "start": 1681940,
+        "end": 1681943
+      },
+      {
+        "start": 1682679,
+        "end": 1682682
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي الرقمية المثبتة بالقرائن النصية وتسلسلها مع علامات الصفحات إلى الملحق، وأُبقيت الأقواس التفسيرية وألفاظ القول النبوي ورموز تحويل الإسناد «(ح)» وأسماء الكتب ظاهرة في المتن. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

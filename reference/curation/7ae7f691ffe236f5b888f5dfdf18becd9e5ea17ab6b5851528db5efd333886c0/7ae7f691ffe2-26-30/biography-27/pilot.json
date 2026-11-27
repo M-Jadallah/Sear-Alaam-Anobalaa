@@ -1,0 +1,371 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 27,
+  "source_char_start": 1642554,
+  "source_char_end": 1643161,
+  "reviewer": "سرب تحرير الدفعة ٢٦–٣٠",
+  "segments": [
+    {
+      "segment_id": 8745,
+      "assessment": "supported",
+      "note": "يعرّف بنسب نوفل إلى عمه الحارث بن عبد المطلب الهاشمي وكنيته «أبو الحارث» وأخوته لأبي سفيان، وفيه إشارة الحاشية (1).",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "أبو الحارث",
+            "الهاشمي"
+          ],
+          "rationale": "يثبت نسبه وكونه ابن عم النبي صلى الله عليه وسلم وكنيته «أبو الحارث» وأخوته لأبي سفيان.",
+          "evidence_start": 1642606,
+          "evidence_end": 1642716,
+          "context_start": 1642604,
+          "context_end": 1642717,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8746,
+      "assessment": "no_clear_topic",
+      "note": "جملة تعريفية تقارن سن نوفل بسن عمه العباس بن عبد المطلب، ولا تستقل بموضوع فهرسي منفصل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8747,
+      "assessment": "supported",
+      "note": "يروي حضوره بدرًا في صف المشركين وأسره وفداء عمه العباس له، ثم إسلامه وهجرته عام الخندق.",
+      "topics": [
+        {
+          "topic": "الفتن والحروب",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "غزوة بدر",
+            "فداء الأسرى"
+          ],
+          "rationale": "يثبت حضور نوفل بدرًا مع المشركين ووقوعه في الأسر ثم فداء عمه العباس له.",
+          "evidence_start": 1642749,
+          "evidence_end": 1642793,
+          "context_start": 1642747,
+          "context_end": 1642824,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الهجرة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "الهجرة عام الخندق"
+          ],
+          "rationale": "ينص على إسلامه ثم هجرته إلى المدينة عام الخندق.",
+          "evidence_start": 1642795,
+          "evidence_end": 1642823,
+          "context_start": 1642747,
+          "context_end": 1642824,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8748,
+      "assessment": "supported",
+      "note": "ينقل بصيغة «وقيل» مؤاخاة النبي صلى الله عليه وسلم بينه وبين العباس وصحبتهما المتصافية في الجاهلية.",
+      "topics": [
+        {
+          "topic": "المؤاخاة",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "المؤاخاة بين الصحابة"
+          ],
+          "rationale": "ينقل بصيغة «وقيل» مؤاخاة النبي صلى الله عليه وسلم بين نوفل والعباس.",
+          "evidence_start": 1642826,
+          "evidence_end": 1642879,
+          "context_start": 1642824,
+          "context_end": 1642922,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الصحبة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "شراكة وتصافٍ"
+          ],
+          "rationale": "يثبت أنهما كانا شريكين متصافيين في الجاهلية في سياق ذكر المؤاخاة بينهما.",
+          "evidence_start": 1642881,
+          "evidence_end": 1642921,
+          "context_start": 1642824,
+          "context_end": 1642922,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8749,
+      "assessment": "supported",
+      "note": "يذكر شهوده بيعة الرضوان وإعانته رسول الله يوم حنين بثلاثة آلاف رمح وثباته معه، ثم نفي المصنف علمه برواية له.",
+      "topics": [
+        {
+          "topic": "نصرة النبي",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "بيعة الرضوان",
+            "يوم حنين"
+          ],
+          "rationale": "يثبت شهوده بيعة الرضوان ونصرته للنبي صلى الله عليه وسلم يوم حنين بالعدة والثبات.",
+          "evidence_start": 1642924,
+          "evidence_end": 1643026,
+          "context_start": 1642922,
+          "context_end": 1643074,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الكرم",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "ثلاثة آلاف رمح",
+            "البذل في الجهاد"
+          ],
+          "rationale": "يدل على البذل الواسع في نصرة النبي بإمداد الجيش بثلاثة آلاف رمح يوم حنين.",
+          "evidence_start": 1642947,
+          "evidence_end": 1643010,
+          "context_start": 1642922,
+          "context_end": 1643074,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الشجاعة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "الثبات يوم حنين"
+          ],
+          "rationale": "يثبت ثباته مع رسول الله صلى الله عليه وسلم يوم حنين.",
+          "evidence_start": 1643012,
+          "evidence_end": 1643026,
+          "context_start": 1642922,
+          "context_end": 1643074,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الرواية والسماع",
+          "category": "الحديث وعلومه",
+          "aliases": [
+            "نفي الرواية"
+          ],
+          "rationale": "نفي صريح من المصنف لعلمه برواية أو ذكر زائد لصاحب الترجمة، ولذا حُدد وضع العبارة منفيًا.",
+          "evidence_start": 1643028,
+          "evidence_end": 1643073,
+          "context_start": 1642922,
+          "context_end": 1643074,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "negated"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8750,
+      "assessment": "supported",
+      "note": "يعرض القول الأول في سنة وفاة نوفل (سنة عشرين) بصيغة «قيل»، ويقابله القول بسنة خمس عشرة في المقطع التالي.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سنة عشرين"
+          ],
+          "rationale": "ينقل قولًا في وفاته سنة عشرين بصيغة «قيل»، يقابله القول الآخر بسنة خمس عشرة دون ترجيح.",
+          "evidence_start": 1643076,
+          "evidence_end": 1643095,
+          "context_start": 1643074,
+          "context_end": 1643122,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 821,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على «مات سنة» من غير السنة ولا صيغة «قيل»؛ يُعدّل ليشمل العبارة الكاملة «قيل: مات سنة عشرين.» مع وسمه متنازعًا عليه أمام القول المقابل."
+        }
+      ]
+    },
+    {
+      "segment_id": 8751,
+      "assessment": "supported",
+      "note": "يعرض القول الثاني المقابل في سنة وفاته (سنة خمس عشرة) بصيغة «وقيل».",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "سنة خمس عشرة"
+          ],
+          "rationale": "ينقل قولًا مقابلًا في وفاته سنة خمس عشرة في مقابل القول بسنة عشرين.",
+          "evidence_start": 1643098,
+          "evidence_end": 1643121,
+          "context_start": 1643074,
+          "context_end": 1643122,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 822,
+          "decision": "modify",
+          "reason": "اقتصر المرشح السابق على «مات سنة» دون السنة وصيغة النقل؛ يُعدّل ليشمل العبارة الكاملة «وقيل: مات سنة خمس عشرة.» مع إبقاء وضعه متنازعًا عليه."
+        }
+      ]
+    },
+    {
+      "segment_id": 8752,
+      "assessment": "no_clear_topic",
+      "note": "جملة ختامية تفيد تقدمه في السن بين بني هاشم في زمانه، ولا تستقل بموضوع منفصل.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8753,
+      "assessment": "no_clear_topic",
+      "note": "سطر انتقال نسبي («وابنه:») يمهد لترجمة ابنه الحارث بن نوفل، وليس فيه موضوع مستقل.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1642747,
+        "label": "إِسْلَامُهُ وَمَشَاهِدُهُ وَحَالُ رِوَايَتِهِ"
+      },
+      {
+        "at": 1643074,
+        "label": "الْخِلَافُ فِي سَنَةِ وَفَاتِهِ وَخَاتِمَتُهُ"
+      }
+    ],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1642771,
+        "end": 1642793
+      },
+      {
+        "start": 1642948,
+        "end": 1643026
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1642810,
+        "end": 1642822
+      },
+      {
+        "start": 1642933,
+        "end": 1642945
+      },
+      {
+        "start": 1642984,
+        "end": 1642992
+      },
+      {
+        "start": 1642996,
+        "end": 1643010
+      },
+      {
+        "start": 1643029,
+        "end": 1643054
+      },
+      {
+        "start": 1643081,
+        "end": 1643094
+      },
+      {
+        "start": 1643104,
+        "end": 1643120
+      }
+    ],
+    "names": [
+      {
+        "start": 1642565,
+        "end": 1642601
+      },
+      {
+        "start": 1642613,
+        "end": 1642622
+      },
+      {
+        "start": 1642644,
+        "end": 1642672
+      },
+      {
+        "start": 1642676,
+        "end": 1642686
+      },
+      {
+        "start": 1642700,
+        "end": 1642715
+      },
+      {
+        "start": 1642723,
+        "end": 1642727
+      },
+      {
+        "start": 1642739,
+        "end": 1642745
+      },
+      {
+        "start": 1642787,
+        "end": 1642793
+      },
+      {
+        "start": 1642836,
+        "end": 1642841
+      },
+      {
+        "start": 1642873,
+        "end": 1642879
+      },
+      {
+        "start": 1642928,
+        "end": 1642932
+      },
+      {
+        "start": 1642953,
+        "end": 1642962
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1642696,
+        "end": 1642699
+      }
+    ],
+    "footnote_notice": "نُقلت إشارة الحاشية الرقمية المثبتة بالقرائن النصية إلى الملحق. لم تظهر متون الحواشي داخل هذه الترجمة."
+  }
+}

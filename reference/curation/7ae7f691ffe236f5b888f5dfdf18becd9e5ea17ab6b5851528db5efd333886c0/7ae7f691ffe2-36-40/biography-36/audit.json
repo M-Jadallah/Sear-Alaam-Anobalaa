@@ -1,0 +1,28 @@
+{
+  "authoring_sha256": "8de2fbb7425bdbfd0726629edbfef9a1ac720809fc959e083a75ea22a01334df",
+  "reviewer": "مدقق مستقل للدفعتين ٣١–٤٠ — Swarm Auditor",
+  "all_segments_checked": true,
+  "all_footnotes_checked": true,
+  "findings": [
+    {
+      "note": "عُثر في المراجعة الأولى على ضبط «حكما» في المقطع 3 («الذي ينزل حكما مقسطا») بصيغة «حُكْمًا»؛ صححها المؤلف إلى «حَكَمًا مُقْسِطًا» وأُعيد فحص السياق بعد التعديل.",
+      "resolved": true
+    },
+    {
+      "note": "قوبلت المقاطع المئة والأربعة والسبع والعشرون مجموعة فقرات والألف والثلاثمئة والأربع والخمسون كلمة لترجمة زيد بن حارثة: أُبقيت «فقرب» و«السفرة» معلّمتين `uncertain` بلا إضافات لتردد الفاعل/المبني للمجهول، وحُفظ نقد الذهبي لحديث زيد بن عمرو ونقل اختلاف صفة زيد وتحسين الترمذي وإسناد الجارية في التحقيق، وعُدّل المرشحان 842 و843 لبشارة الجنة، ونُقلت الإشارات الـ28 مع حفظ أقواس الأقوال و(سبع مائة) و(المسند) ظاهرة.",
+      "resolved": true
+    }
+  ],
+  "checks": {
+    "source_coverage": true,
+    "paragraphs": true,
+    "criticism_context": true,
+    "topic_evidence": true,
+    "negative_cases": true,
+    "diacritics": true,
+    "paragraph_context": true,
+    "word_endings": true,
+    "compound_names": true,
+    "inflection_ambiguity": true
+  }
+}

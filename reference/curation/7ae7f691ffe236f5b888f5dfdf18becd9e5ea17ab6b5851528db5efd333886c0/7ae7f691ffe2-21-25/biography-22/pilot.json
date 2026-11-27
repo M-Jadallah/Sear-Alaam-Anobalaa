@@ -1,0 +1,517 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 22,
+  "source_char_start": 1636699,
+  "source_char_end": 1638188,
+  "reviewer": "مؤلف الدفعة ٢١–٢٥ — Codex",
+  "segments": [
+    {
+      "segment_id": 8658,
+      "assessment": "supported",
+      "note": "ينقل عن جماعة قولًا يجعل أبا الهيثم من بلي وحليفًا لبني عبد الأشهل.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "الحلف والنسب"
+          ],
+          "rationale": "ينسب هذا القول إلى جماعة ويقابله قول ابن عمارة في السياق نفسه.",
+          "evidence_start": 1636762,
+          "evidence_end": 1636825,
+          "context_start": 1636760,
+          "context_end": 1637058,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8659,
+      "assessment": "supported",
+      "note": "ينقل ابن عمارة قولًا آخر يجعله من صميم الأوس؛ يسبق تفصيل سلسلة النسب عنده.",
+      "topics": [
+        {
+          "topic": "الكنية والنسبة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "النسب الأوسي"
+          ],
+          "rationale": "القول لابن عمارة، ويقابل في السياق نسبة الجماعة إلى بلي مع الحلف.",
+          "evidence_start": 1636896,
+          "evidence_end": 1636918,
+          "context_start": 1636760,
+          "context_end": 1637058,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8660,
+      "assessment": "no_clear_topic",
+      "note": "يفصل قول ابن عمارة في نسب أبي الهيثم إلى الأوس، ويكمل الخبر الذي بدأ في المقطع السابق.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8661,
+      "assessment": "no_clear_topic",
+      "note": "يعود «جشم المذكور» إلى الاسم السابق في النسب، ويربط به جهة الأم.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8662,
+      "assessment": "supported",
+      "note": "ينسب إلى الواقدي خبر كراهة أبي الهيثم للأصنام وقوله بالتوحيد، ويدخل أسعد بن زرارة في القول.",
+      "topics": [
+        {
+          "topic": "التوحيد",
+          "category": "العقيدة",
+          "aliases": [],
+          "rationale": "كراهة الأصنام والقول بالتوحيد واردان في نقل الواقدي وفيه اشتراك أسعد في القول.",
+          "evidence_start": 1637073,
+          "evidence_end": 1637159,
+          "context_start": 1637058,
+          "context_end": 1637346,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8663,
+      "assessment": "supported",
+      "note": "الضمير المثنى يعود إلى أبي الهيثم وأسعد، والخبر في سبقهما إلى الإسلام من الأنصار بمكة.",
+      "topics": [
+        {
+          "topic": "السبق إلى الإسلام",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "السابقون من الأنصار"
+          ],
+          "rationale": "الاسم المثنى يرد إلى أبي الهيثم وأسعد في السياق.",
+          "evidence_start": 1637163,
+          "evidence_end": 1637206,
+          "context_start": 1637058,
+          "context_end": 1637346,
+          "relation_type": "description",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8664,
+      "assessment": "no_clear_topic",
+      "note": "يعرض عدة أعداد في أخبار اللقاء والعقبة؛ يُحفظ اختلافها بلا تسوية.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8665,
+      "assessment": "supported",
+      "note": "يذكر المؤاخاة بين أبي الهيثم وعثمان بن مظعون، بصيغة خبر مستقل عن أعداد أهل العقبة.",
+      "topics": [
+        {
+          "topic": "الصحبة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "المؤاخاة"
+          ],
+          "rationale": "يذكر فعل المؤاخاة والطرف الثاني بالاسم.",
+          "evidence_start": 1637348,
+          "evidence_end": 1637407,
+          "context_start": 1637346,
+          "context_end": 1637409,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8666,
+      "assessment": "supported",
+      "note": "يذكر بدرًا والمشاهد ثم البعث إلى خيبر خارصًا بعد ابن رواحة.",
+      "topics": [
+        {
+          "topic": "الزكاة والصدقة",
+          "category": "الفقه وأصوله",
+          "aliases": [
+            "الخرص"
+          ],
+          "rationale": "يصف بعثه إلى خيبر خارصًا، ويعقبه خبر عن تجدد البعث والامتناع.",
+          "evidence_start": 1637430,
+          "evidence_end": 1637505,
+          "context_start": 1637409,
+          "context_end": 1637691,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8667,
+      "assessment": "no_clear_topic",
+      "note": "اسم محمد بن يحيى بن حبان هو صدر خبر الخرص الآتي، وليس خبرًا قائمًا بذاته.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8668,
+      "assessment": "no_clear_topic",
+      "note": "يقابل الخبر بعث النبي له بالخرص ببعث أبي بكر وامتناع أبي الهيثم، يعقبه قول صاحب الترجمة.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8669,
+      "assessment": "supported",
+      "note": "يحكي جواب صاحب الترجمة عن دعاء النبي له عند رجوعه من الخرص، وبه يتصل سبب الامتناع في الرواية.",
+      "topics": [
+        {
+          "topic": "الدعاء",
+          "category": "القلب والسلوك",
+          "aliases": [],
+          "rationale": "ينقل صاحب الترجمة دعاء النبي له عند عودته من الخرص ضمن بيان موقفه من البعث الثاني.",
+          "evidence_start": 1637627,
+          "evidence_end": 1637689,
+          "context_start": 1637507,
+          "context_end": 1637691,
+          "relation_type": "saying",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8670,
+      "assessment": "no_clear_topic",
+      "note": "ينقل عن صالح بن كيسان توقيت الوفاة بخلافة عمر، ثم يعقبه قول أكثر تحديدًا.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8671,
+      "assessment": "supported",
+      "note": "ينقل سنة عشرين عن قائل غير مسمى، ويتلوه ترجيح الواقدي على رواية صفين.",
+      "topics": [
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [],
+          "rationale": "سنة عشرين قول منقول بلا تسمية هنا، ويظهر ترجيح الواقدي وخبر صفين في السياق.",
+          "evidence_start": 1637772,
+          "evidence_end": 1637786,
+          "context_start": 1637691,
+          "context_end": 1637848,
+          "relation_type": "discussion",
+          "subject_scope": "biography_subject",
+          "stance": "contested"
+        }
+      ],
+      "existing_hits": [
+        {
+          "hit_id": 818,
+          "decision": "modify",
+          "reason": "تدل المطابقة على خبر الوفاة، ويُستكمل القدر الدال بلفظ «عشرين» مع إظهار قول صالح وترجيح الواقدي ورواية صفين."
+        }
+      ]
+    },
+    {
+      "segment_id": 8672,
+      "assessment": "no_clear_topic",
+      "note": "يرجح الواقدي رواية الوفاة المتقدمة ويقابلها بخبر قتله بصفين؛ الترجيح منسوب إليه.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8673,
+      "assessment": "no_clear_topic",
+      "note": "يسرد سند «المستشار مؤتمن» إلى أبي الهيثم. أسماء السند تنتهي عنده، والمتن في المقطع التالي.",
+      "topics": [],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 8674,
+      "assessment": "supported",
+      "note": "يثبت النص لفظ الحديث بين قوسين، ويقع الرقم بعد القوس الختامي. يختلف نطاق المتن عن نطاق الرقم.",
+      "topics": [
+        {
+          "topic": "الأمانة",
+          "category": "الأخلاق والآداب",
+          "aliases": [
+            "أمانة المستشار"
+          ],
+          "rationale": "لفظ مرفوع في أمانة المستشار، وصاحب الترجمة راويه في السند المذكور.",
+          "evidence_start": 1638152,
+          "evidence_end": 1638166,
+          "context_start": 1637848,
+          "context_end": 1638188,
+          "relation_type": "saying",
+          "subject_scope": "general_context",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [
+      {
+        "at": 1637058,
+        "label": "إِسْلَامُهُ وَأَخْبَارُهُ"
+      },
+      {
+        "at": 1637691,
+        "label": "الْخِلَافُ فِي وَفَاتِهِ"
+      },
+      {
+        "at": 1637848,
+        "label": "حَدِيثٌ مِنْ رِوَايَتِهِ"
+      }
+    ],
+    "quotes": [
+      {
+        "start": 1636896,
+        "end": 1636918
+      },
+      {
+        "start": 1637627,
+        "end": 1637689
+      },
+      {
+        "start": 1638152,
+        "end": 1638166
+      }
+    ],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1636909,
+        "end": 1636918
+      },
+      {
+        "start": 1637683,
+        "end": 1637689
+      },
+      {
+        "start": 1637733,
+        "end": 1637745
+      },
+      {
+        "start": 1637777,
+        "end": 1637786
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1637093,
+        "end": 1637100
+      },
+      {
+        "start": 1637133,
+        "end": 1637141
+      },
+      {
+        "start": 1637302,
+        "end": 1637315
+      },
+      {
+        "start": 1637415,
+        "end": 1637419
+      },
+      {
+        "start": 1637482,
+        "end": 1637487
+      },
+      {
+        "start": 1637587,
+        "end": 1637592
+      },
+      {
+        "start": 1638152,
+        "end": 1638166
+      }
+    ],
+    "names": [
+      {
+        "start": 1636710,
+        "end": 1636721
+      },
+      {
+        "start": 1636722,
+        "end": 1636757
+      },
+      {
+        "start": 1636762,
+        "end": 1636804
+      },
+      {
+        "start": 1636860,
+        "end": 1636894
+      },
+      {
+        "start": 1636933,
+        "end": 1637029
+      },
+      {
+        "start": 1637064,
+        "end": 1637071
+      },
+      {
+        "start": 1637077,
+        "end": 1637087
+      },
+      {
+        "start": 1637146,
+        "end": 1637159
+      },
+      {
+        "start": 1637239,
+        "end": 1637248
+      },
+      {
+        "start": 1637352,
+        "end": 1637361
+      },
+      {
+        "start": 1637393,
+        "end": 1637407
+      },
+      {
+        "start": 1637436,
+        "end": 1637445
+      },
+      {
+        "start": 1637496,
+        "end": 1637505
+      },
+      {
+        "start": 1637513,
+        "end": 1637533
+      },
+      {
+        "start": 1637540,
+        "end": 1637550
+      },
+      {
+        "start": 1637556,
+        "end": 1637565
+      },
+      {
+        "start": 1637602,
+        "end": 1637611
+      },
+      {
+        "start": 1637645,
+        "end": 1637654
+      },
+      {
+        "start": 1637697,
+        "end": 1637710
+      },
+      {
+        "start": 1637722,
+        "end": 1637732
+      },
+      {
+        "start": 1637742,
+        "end": 1637745
+      },
+      {
+        "start": 1637794,
+        "end": 1637801
+      },
+      {
+        "start": 1637843,
+        "end": 1637846
+      },
+      {
+        "start": 1637857,
+        "end": 1637861
+      },
+      {
+        "start": 1637870,
+        "end": 1637880
+      },
+      {
+        "start": 1637889,
+        "end": 1637897
+      },
+      {
+        "start": 1637906,
+        "end": 1637924
+      },
+      {
+        "start": 1637933,
+        "end": 1637950
+      },
+      {
+        "start": 1637959,
+        "end": 1637967
+      },
+      {
+        "start": 1637975,
+        "end": 1637986
+      },
+      {
+        "start": 1637996,
+        "end": 1638015
+      },
+      {
+        "start": 1638023,
+        "end": 1638042
+      },
+      {
+        "start": 1638050,
+        "end": 1638069
+      },
+      {
+        "start": 1638074,
+        "end": 1638082
+      },
+      {
+        "start": 1638087,
+        "end": 1638108
+      },
+      {
+        "start": 1638115,
+        "end": 1638124
+      }
+    ],
+    "footnotes": [
+      {
+        "start": 1637340,
+        "end": 1637343
+      },
+      {
+        "start": 1637476,
+        "end": 1637479
+      },
+      {
+        "start": 1637488,
+        "end": 1637491
+      },
+      {
+        "start": 1638168,
+        "end": 1638171
+      }
+    ],
+    "footnote_notice": "نُقلت إشارات الحواشي المثبتة بالقرائن النصية إلى الملحق. لم تظهر متون الحواشي داخل الترجمة."
+  }
+}

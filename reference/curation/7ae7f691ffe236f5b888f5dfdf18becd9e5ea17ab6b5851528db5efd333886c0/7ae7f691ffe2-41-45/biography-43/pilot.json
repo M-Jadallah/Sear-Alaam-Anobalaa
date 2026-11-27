@@ -1,0 +1,99 @@
+{
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "biography_id": 43,
+  "source_char_start": 1682950,
+  "source_char_end": 1683035,
+  "reviewer": "سرب تحرير الدفعة ٤١–٤٥",
+  "segments": [
+    {
+      "segment_id": 9336,
+      "assessment": "supported",
+      "note": "يفيد بشهود خلاد بن عمرو غزوة بدر واستشهاده يوم أحد.",
+      "topics": [
+        {
+          "topic": "غزوة بدر",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "شهد بدرا"
+          ],
+          "rationale": "يثبت شهود خلاد بن عمرو غزوة بدر.",
+          "evidence_start": 1682998,
+          "evidence_end": 1683006,
+          "context_start": 1682996,
+          "context_end": 1683025,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "غزوة أحد",
+          "category": "التاريخ والمجتمع",
+          "aliases": [
+            "استشهد يوم أحد"
+          ],
+          "rationale": "يثبت مشاركة خلاد بن عمرو واستشهاده في غزوة أحد.",
+          "evidence_start": 1683008,
+          "evidence_end": 1683023,
+          "context_start": 1682996,
+          "context_end": 1683025,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        },
+        {
+          "topic": "الوفاة",
+          "category": "التراجم والرجال",
+          "aliases": [
+            "استشهد يوم أحد"
+          ],
+          "rationale": "يؤرخ وفاة خلاد بن عمرو شهيدًا في يوم أحد.",
+          "evidence_start": 1683008,
+          "evidence_end": 1683023,
+          "context_start": 1682996,
+          "context_end": 1683025,
+          "relation_type": "event",
+          "subject_scope": "biography_subject",
+          "stance": "reported"
+        }
+      ],
+      "existing_hits": []
+    },
+    {
+      "segment_id": 9337,
+      "assessment": "no_clear_topic",
+      "note": "عبارة انتقال نصية مفتوحة («وأبوهم:») في تقسيم OpenITI تمهد لترجمة والدهم عمرو بن الجموح (الترجمة 44)؛ لا تتضمن مادة موضوعية مستقلة.",
+      "topics": [],
+      "existing_hits": []
+    }
+  ],
+  "presentation": {
+    "headings": [],
+    "quotes": [],
+    "poetry": [],
+    "lists": [],
+    "bold": [
+      {
+        "start": 1683008,
+        "end": 1683023
+      }
+    ],
+    "keywords": [
+      {
+        "start": 1683002,
+        "end": 1683006
+      },
+      {
+        "start": 1683009,
+        "end": 1683023
+      }
+    ],
+    "names": [
+      {
+        "start": 1682961,
+        "end": 1682992
+      }
+    ],
+    "footnotes": [],
+    "footnote_notice": "لم ترد إشارات حواشٍ رقمية أو متون حواشٍ داخل هذه الترجمة؛ وبقيت علامات العنوان الأصلية ظاهرة في موضعها."
+  }
+}

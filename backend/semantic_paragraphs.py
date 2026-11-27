@@ -6,6 +6,7 @@ published. No gold-query-specific passage, expansion, or model is used.
 """
 from __future__ import annotations
 import argparse
+from contextlib import closing
 import json
 import os
 from pathlib import Path
@@ -23,7 +24,7 @@ def _directory(semantic_dir=None):
 
 
 def paragraph_configuration(db_path, base_status):
-    with base.canonical_connection(db_path) as db:
+    with closing(base.canonical_connection(db_path)) as db:
         segment_revision=db.execute("SELECT COALESCE(MAX(id),0) FROM review_log WHERE entity_type='segment'").fetchone()[0]
     return {"version": PARAGRAPH_VERSION, "base_index_fingerprint": base_status.get("base_index_fingerprint", base_status["fingerprint"]),
             "configuration": base.index_configuration(db_path), "model_fingerprint": base_status["model_fingerprint"],
@@ -115,7 +116,7 @@ def prepare_paragraphs(db_path=base.DEFAULT_DB, semantic_dir=None, batch_size=64
         canonical_count = 0
         if not done:
             db.execute("DELETE FROM windows"); db.execute("DELETE FROM windows_fts")
-            with base.canonical_connection(db_path) as source:
+            with closing(base.canonical_connection(db_path)) as source:
                 source_rows = source.execute("SELECT s.*,src.sha256,COALESCE(b.heading,sc.heading) heading FROM segments s JOIN sources src ON src.id=s.source_id JOIN source_sections sc ON sc.id=s.section_id LEFT JOIN biographies b ON b.id=s.biography_id ORDER BY s.id")
                 count = 0
                 for segment in source_rows:

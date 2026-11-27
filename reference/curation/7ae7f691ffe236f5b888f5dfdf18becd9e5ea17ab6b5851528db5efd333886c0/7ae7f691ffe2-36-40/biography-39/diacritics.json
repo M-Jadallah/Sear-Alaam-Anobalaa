@@ -1,0 +1,7036 @@
+{
+  "version": "curation-diacritics-v1",
+  "biography_id": 39,
+  "source_sha256": "7ae7f691ffe236f5b888f5dfdf18becd9e5ea17ab6b5851528db5efd333886c0",
+  "source_char_start": 1676569,
+  "source_char_end": 1678393,
+  "reviewer": "سرب تحرير الدفعة ٣٦–٤٠",
+  "insertions": [
+    {
+      "at": 1676581,
+      "base_start": 1676580,
+      "marks": "َ"
+    },
+    {
+      "at": 1676582,
+      "base_start": 1676581,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676585,
+      "base_start": 1676584,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676586,
+      "base_start": 1676585,
+      "marks": "َ"
+    },
+    {
+      "at": 1676588,
+      "base_start": 1676587,
+      "marks": "َ"
+    },
+    {
+      "at": 1676589,
+      "base_start": 1676588,
+      "marks": "َ"
+    },
+    {
+      "at": 1676592,
+      "base_start": 1676591,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676593,
+      "base_start": 1676592,
+      "marks": "َ"
+    },
+    {
+      "at": 1676594,
+      "base_start": 1676593,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676595,
+      "base_start": 1676594,
+      "marks": "َ"
+    },
+    {
+      "at": 1676597,
+      "base_start": 1676596,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676598,
+      "base_start": 1676597,
+      "marks": "ُّ"
+    },
+    {
+      "at": 1676600,
+      "base_start": 1676599,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676601,
+      "base_start": 1676600,
+      "marks": "َ"
+    },
+    {
+      "at": 1676603,
+      "base_start": 1676602,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676605,
+      "base_start": 1676604,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676606,
+      "base_start": 1676605,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676608,
+      "base_start": 1676607,
+      "marks": "َ"
+    },
+    {
+      "at": 1676609,
+      "base_start": 1676608,
+      "marks": "َ"
+    },
+    {
+      "at": 1676610,
+      "base_start": 1676609,
+      "marks": "َ"
+    },
+    {
+      "at": 1676611,
+      "base_start": 1676610,
+      "marks": "َ"
+    },
+    {
+      "at": 1676613,
+      "base_start": 1676612,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676614,
+      "base_start": 1676613,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676616,
+      "base_start": 1676615,
+      "marks": "َ"
+    },
+    {
+      "at": 1676617,
+      "base_start": 1676616,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676618,
+      "base_start": 1676617,
+      "marks": "َ"
+    },
+    {
+      "at": 1676620,
+      "base_start": 1676619,
+      "marks": "َ"
+    },
+    {
+      "at": 1676627,
+      "base_start": 1676626,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676628,
+      "base_start": 1676627,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676630,
+      "base_start": 1676629,
+      "marks": "َ"
+    },
+    {
+      "at": 1676631,
+      "base_start": 1676630,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676632,
+      "base_start": 1676631,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676634,
+      "base_start": 1676633,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676635,
+      "base_start": 1676634,
+      "marks": "ٍّ"
+    },
+    {
+      "at": 1676637,
+      "base_start": 1676636,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676638,
+      "base_start": 1676637,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676640,
+      "base_start": 1676639,
+      "marks": "َ"
+    },
+    {
+      "at": 1676641,
+      "base_start": 1676640,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676642,
+      "base_start": 1676641,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1676646,
+      "base_start": 1676645,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676648,
+      "base_start": 1676647,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676649,
+      "base_start": 1676648,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676650,
+      "base_start": 1676649,
+      "marks": "ُّ"
+    },
+    {
+      "at": 1676655,
+      "base_start": 1676654,
+      "marks": "َ"
+    },
+    {
+      "at": 1676657,
+      "base_start": 1676656,
+      "marks": "َ"
+    },
+    {
+      "at": 1676659,
+      "base_start": 1676658,
+      "marks": "َ"
+    },
+    {
+      "at": 1676660,
+      "base_start": 1676659,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676661,
+      "base_start": 1676660,
+      "marks": "َ"
+    },
+    {
+      "at": 1676663,
+      "base_start": 1676662,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676664,
+      "base_start": 1676663,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676665,
+      "base_start": 1676664,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1676667,
+      "base_start": 1676666,
+      "marks": "َ"
+    },
+    {
+      "at": 1676668,
+      "base_start": 1676667,
+      "marks": "َ"
+    },
+    {
+      "at": 1676669,
+      "base_start": 1676668,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676670,
+      "base_start": 1676669,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676672,
+      "base_start": 1676671,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676673,
+      "base_start": 1676672,
+      "marks": "َ"
+    },
+    {
+      "at": 1676675,
+      "base_start": 1676674,
+      "marks": "َ"
+    },
+    {
+      "at": 1676676,
+      "base_start": 1676675,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1676678,
+      "base_start": 1676677,
+      "marks": "َ"
+    },
+    {
+      "at": 1676679,
+      "base_start": 1676678,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676680,
+      "base_start": 1676679,
+      "marks": "َ"
+    },
+    {
+      "at": 1676682,
+      "base_start": 1676681,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676687,
+      "base_start": 1676686,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676688,
+      "base_start": 1676687,
+      "marks": "َ"
+    },
+    {
+      "at": 1676690,
+      "base_start": 1676689,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676694,
+      "base_start": 1676693,
+      "marks": "َ"
+    },
+    {
+      "at": 1676699,
+      "base_start": 1676698,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676700,
+      "base_start": 1676699,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676701,
+      "base_start": 1676700,
+      "marks": "ُّ"
+    },
+    {
+      "at": 1676704,
+      "base_start": 1676703,
+      "marks": "َ"
+    },
+    {
+      "at": 1676705,
+      "base_start": 1676704,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676710,
+      "base_start": 1676709,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676711,
+      "base_start": 1676710,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676713,
+      "base_start": 1676712,
+      "marks": "َ"
+    },
+    {
+      "at": 1676714,
+      "base_start": 1676713,
+      "marks": "َ"
+    },
+    {
+      "at": 1676715,
+      "base_start": 1676714,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676716,
+      "base_start": 1676715,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676718,
+      "base_start": 1676717,
+      "marks": "َ"
+    },
+    {
+      "at": 1676719,
+      "base_start": 1676718,
+      "marks": "َ"
+    },
+    {
+      "at": 1676720,
+      "base_start": 1676719,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676721,
+      "base_start": 1676720,
+      "marks": "َ"
+    },
+    {
+      "at": 1676724,
+      "base_start": 1676723,
+      "marks": "َ"
+    },
+    {
+      "at": 1676725,
+      "base_start": 1676724,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676726,
+      "base_start": 1676725,
+      "marks": "َ"
+    },
+    {
+      "at": 1676727,
+      "base_start": 1676726,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676729,
+      "base_start": 1676728,
+      "marks": "َ"
+    },
+    {
+      "at": 1676730,
+      "base_start": 1676729,
+      "marks": "َ"
+    },
+    {
+      "at": 1676731,
+      "base_start": 1676730,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676732,
+      "base_start": 1676731,
+      "marks": "َ"
+    },
+    {
+      "at": 1676734,
+      "base_start": 1676733,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676735,
+      "base_start": 1676734,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676736,
+      "base_start": 1676735,
+      "marks": "َ"
+    },
+    {
+      "at": 1676737,
+      "base_start": 1676736,
+      "marks": "َ"
+    },
+    {
+      "at": 1676739,
+      "base_start": 1676738,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676740,
+      "base_start": 1676739,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676742,
+      "base_start": 1676741,
+      "marks": "َ"
+    },
+    {
+      "at": 1676743,
+      "base_start": 1676742,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676744,
+      "base_start": 1676743,
+      "marks": "َ"
+    },
+    {
+      "at": 1676746,
+      "base_start": 1676745,
+      "marks": "َ"
+    },
+    {
+      "at": 1676751,
+      "base_start": 1676750,
+      "marks": "َ"
+    },
+    {
+      "at": 1676753,
+      "base_start": 1676752,
+      "marks": "َ"
+    },
+    {
+      "at": 1676756,
+      "base_start": 1676755,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676757,
+      "base_start": 1676756,
+      "marks": "َ"
+    },
+    {
+      "at": 1676759,
+      "base_start": 1676758,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676760,
+      "base_start": 1676759,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676761,
+      "base_start": 1676760,
+      "marks": "ُّ"
+    },
+    {
+      "at": 1676764,
+      "base_start": 1676763,
+      "marks": "َ"
+    },
+    {
+      "at": 1676765,
+      "base_start": 1676764,
+      "marks": "َ"
+    },
+    {
+      "at": 1676766,
+      "base_start": 1676765,
+      "marks": "َ"
+    },
+    {
+      "at": 1676768,
+      "base_start": 1676767,
+      "marks": "َ"
+    },
+    {
+      "at": 1676769,
+      "base_start": 1676768,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676772,
+      "base_start": 1676771,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676773,
+      "base_start": 1676772,
+      "marks": "َ"
+    },
+    {
+      "at": 1676775,
+      "base_start": 1676774,
+      "marks": "َ"
+    },
+    {
+      "at": 1676776,
+      "base_start": 1676775,
+      "marks": "َ"
+    },
+    {
+      "at": 1676778,
+      "base_start": 1676777,
+      "marks": "َ"
+    },
+    {
+      "at": 1676779,
+      "base_start": 1676778,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676780,
+      "base_start": 1676779,
+      "marks": "َ"
+    },
+    {
+      "at": 1676782,
+      "base_start": 1676781,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676783,
+      "base_start": 1676782,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676784,
+      "base_start": 1676783,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1676786,
+      "base_start": 1676785,
+      "marks": "َ"
+    },
+    {
+      "at": 1676787,
+      "base_start": 1676786,
+      "marks": "َ"
+    },
+    {
+      "at": 1676791,
+      "base_start": 1676790,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676792,
+      "base_start": 1676791,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676793,
+      "base_start": 1676792,
+      "marks": "ِّ"
+    },
+    {
+      "at": 1676796,
+      "base_start": 1676795,
+      "marks": "َ"
+    },
+    {
+      "at": 1676797,
+      "base_start": 1676796,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676802,
+      "base_start": 1676801,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676803,
+      "base_start": 1676802,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676805,
+      "base_start": 1676804,
+      "marks": "َ"
+    },
+    {
+      "at": 1676806,
+      "base_start": 1676805,
+      "marks": "َ"
+    },
+    {
+      "at": 1676807,
+      "base_start": 1676806,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676808,
+      "base_start": 1676807,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676810,
+      "base_start": 1676809,
+      "marks": "َ"
+    },
+    {
+      "at": 1676811,
+      "base_start": 1676810,
+      "marks": "َ"
+    },
+    {
+      "at": 1676812,
+      "base_start": 1676811,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676813,
+      "base_start": 1676812,
+      "marks": "َ"
+    },
+    {
+      "at": 1676818,
+      "base_start": 1676817,
+      "marks": "َ"
+    },
+    {
+      "at": 1676819,
+      "base_start": 1676818,
+      "marks": "َ"
+    },
+    {
+      "at": 1676821,
+      "base_start": 1676820,
+      "marks": "َ"
+    },
+    {
+      "at": 1676822,
+      "base_start": 1676821,
+      "marks": "َ"
+    },
+    {
+      "at": 1676823,
+      "base_start": 1676822,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676825,
+      "base_start": 1676824,
+      "marks": "َ"
+    },
+    {
+      "at": 1676826,
+      "base_start": 1676825,
+      "marks": "َ"
+    },
+    {
+      "at": 1676830,
+      "base_start": 1676829,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676831,
+      "base_start": 1676830,
+      "marks": "َ"
+    },
+    {
+      "at": 1676832,
+      "base_start": 1676831,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676833,
+      "base_start": 1676832,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676838,
+      "base_start": 1676837,
+      "marks": "َ"
+    },
+    {
+      "at": 1676839,
+      "base_start": 1676838,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676840,
+      "base_start": 1676839,
+      "marks": "َ"
+    },
+    {
+      "at": 1676842,
+      "base_start": 1676841,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676843,
+      "base_start": 1676842,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676844,
+      "base_start": 1676843,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676846,
+      "base_start": 1676845,
+      "marks": "َ"
+    },
+    {
+      "at": 1676848,
+      "base_start": 1676847,
+      "marks": "َ"
+    },
+    {
+      "at": 1676849,
+      "base_start": 1676848,
+      "marks": "َ"
+    },
+    {
+      "at": 1676851,
+      "base_start": 1676850,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676854,
+      "base_start": 1676853,
+      "marks": "َ"
+    },
+    {
+      "at": 1676855,
+      "base_start": 1676854,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676856,
+      "base_start": 1676855,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676858,
+      "base_start": 1676857,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676859,
+      "base_start": 1676858,
+      "marks": "َ"
+    },
+    {
+      "at": 1676860,
+      "base_start": 1676859,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676861,
+      "base_start": 1676860,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676862,
+      "base_start": 1676861,
+      "marks": "َ"
+    },
+    {
+      "at": 1676863,
+      "base_start": 1676862,
+      "marks": "َ"
+    },
+    {
+      "at": 1676866,
+      "base_start": 1676865,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676867,
+      "base_start": 1676866,
+      "marks": "َ"
+    },
+    {
+      "at": 1676868,
+      "base_start": 1676867,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676870,
+      "base_start": 1676869,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676873,
+      "base_start": 1676872,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676874,
+      "base_start": 1676873,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676877,
+      "base_start": 1676876,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676878,
+      "base_start": 1676877,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676879,
+      "base_start": 1676878,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676880,
+      "base_start": 1676879,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676881,
+      "base_start": 1676880,
+      "marks": "َ"
+    },
+    {
+      "at": 1676883,
+      "base_start": 1676882,
+      "marks": "َ"
+    },
+    {
+      "at": 1676884,
+      "base_start": 1676883,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676885,
+      "base_start": 1676884,
+      "marks": "َ"
+    },
+    {
+      "at": 1676886,
+      "base_start": 1676885,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676887,
+      "base_start": 1676886,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1676897,
+      "base_start": 1676896,
+      "marks": "َ"
+    },
+    {
+      "at": 1676899,
+      "base_start": 1676898,
+      "marks": "َ"
+    },
+    {
+      "at": 1676901,
+      "base_start": 1676900,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676902,
+      "base_start": 1676901,
+      "marks": "َ"
+    },
+    {
+      "at": 1676903,
+      "base_start": 1676902,
+      "marks": "َّ"
+    },
+    {
+      "at": 1676904,
+      "base_start": 1676903,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676906,
+      "base_start": 1676905,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676907,
+      "base_start": 1676906,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676909,
+      "base_start": 1676908,
+      "marks": "َ"
+    },
+    {
+      "at": 1676910,
+      "base_start": 1676909,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676911,
+      "base_start": 1676910,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1676914,
+      "base_start": 1676913,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676915,
+      "base_start": 1676914,
+      "marks": "َ"
+    },
+    {
+      "at": 1676916,
+      "base_start": 1676915,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676919,
+      "base_start": 1676918,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676920,
+      "base_start": 1676919,
+      "marks": "َ"
+    },
+    {
+      "at": 1676922,
+      "base_start": 1676921,
+      "marks": "َ"
+    },
+    {
+      "at": 1676923,
+      "base_start": 1676922,
+      "marks": "َ"
+    },
+    {
+      "at": 1676925,
+      "base_start": 1676924,
+      "marks": "َ"
+    },
+    {
+      "at": 1676926,
+      "base_start": 1676925,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676927,
+      "base_start": 1676926,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1676929,
+      "base_start": 1676928,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676931,
+      "base_start": 1676930,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676932,
+      "base_start": 1676931,
+      "marks": "َ"
+    },
+    {
+      "at": 1676933,
+      "base_start": 1676932,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676935,
+      "base_start": 1676934,
+      "marks": "َ"
+    },
+    {
+      "at": 1676936,
+      "base_start": 1676935,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676938,
+      "base_start": 1676937,
+      "marks": "َ"
+    },
+    {
+      "at": 1676939,
+      "base_start": 1676938,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676940,
+      "base_start": 1676939,
+      "marks": "َ"
+    },
+    {
+      "at": 1676941,
+      "base_start": 1676940,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676942,
+      "base_start": 1676941,
+      "marks": "َ"
+    },
+    {
+      "at": 1676944,
+      "base_start": 1676943,
+      "marks": "َ"
+    },
+    {
+      "at": 1676946,
+      "base_start": 1676945,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676947,
+      "base_start": 1676946,
+      "marks": "َ"
+    },
+    {
+      "at": 1676951,
+      "base_start": 1676950,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676952,
+      "base_start": 1676951,
+      "marks": "َ"
+    },
+    {
+      "at": 1676953,
+      "base_start": 1676952,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676954,
+      "base_start": 1676953,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676959,
+      "base_start": 1676958,
+      "marks": "َ"
+    },
+    {
+      "at": 1676960,
+      "base_start": 1676959,
+      "marks": "َ"
+    },
+    {
+      "at": 1676962,
+      "base_start": 1676961,
+      "marks": "َ"
+    },
+    {
+      "at": 1676964,
+      "base_start": 1676963,
+      "marks": "َ"
+    },
+    {
+      "at": 1676965,
+      "base_start": 1676964,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676966,
+      "base_start": 1676965,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676968,
+      "base_start": 1676967,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676969,
+      "base_start": 1676968,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676971,
+      "base_start": 1676970,
+      "marks": "َ"
+    },
+    {
+      "at": 1676972,
+      "base_start": 1676971,
+      "marks": "ْ"
+    },
+    {
+      "at": 1676973,
+      "base_start": 1676972,
+      "marks": "َ"
+    },
+    {
+      "at": 1676974,
+      "base_start": 1676973,
+      "marks": "َ"
+    },
+    {
+      "at": 1676977,
+      "base_start": 1676976,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676978,
+      "base_start": 1676977,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676979,
+      "base_start": 1676978,
+      "marks": "َ"
+    },
+    {
+      "at": 1676981,
+      "base_start": 1676980,
+      "marks": "َ"
+    },
+    {
+      "at": 1676982,
+      "base_start": 1676981,
+      "marks": "َ"
+    },
+    {
+      "at": 1676985,
+      "base_start": 1676984,
+      "marks": "َ"
+    },
+    {
+      "at": 1676986,
+      "base_start": 1676985,
+      "marks": "ِ"
+    },
+    {
+      "at": 1676989,
+      "base_start": 1676988,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676990,
+      "base_start": 1676989,
+      "marks": "َ"
+    },
+    {
+      "at": 1676992,
+      "base_start": 1676991,
+      "marks": "َ"
+    },
+    {
+      "at": 1676993,
+      "base_start": 1676992,
+      "marks": "َ"
+    },
+    {
+      "at": 1676995,
+      "base_start": 1676994,
+      "marks": "َ"
+    },
+    {
+      "at": 1676996,
+      "base_start": 1676995,
+      "marks": "ُ"
+    },
+    {
+      "at": 1676997,
+      "base_start": 1676996,
+      "marks": "َ"
+    },
+    {
+      "at": 1676999,
+      "base_start": 1676998,
+      "marks": "َ"
+    },
+    {
+      "at": 1677000,
+      "base_start": 1676999,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677002,
+      "base_start": 1677001,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1677005,
+      "base_start": 1677004,
+      "marks": "َ"
+    },
+    {
+      "at": 1677006,
+      "base_start": 1677005,
+      "marks": "َ"
+    },
+    {
+      "at": 1677008,
+      "base_start": 1677007,
+      "marks": "َ"
+    },
+    {
+      "at": 1677010,
+      "base_start": 1677009,
+      "marks": "َ"
+    },
+    {
+      "at": 1677011,
+      "base_start": 1677010,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677012,
+      "base_start": 1677011,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677013,
+      "base_start": 1677012,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677015,
+      "base_start": 1677014,
+      "marks": "َ"
+    },
+    {
+      "at": 1677016,
+      "base_start": 1677015,
+      "marks": "َ"
+    },
+    {
+      "at": 1677017,
+      "base_start": 1677016,
+      "marks": "َ"
+    },
+    {
+      "at": 1677018,
+      "base_start": 1677017,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677019,
+      "base_start": 1677018,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677024,
+      "base_start": 1677023,
+      "marks": "َ"
+    },
+    {
+      "at": 1677025,
+      "base_start": 1677024,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677027,
+      "base_start": 1677026,
+      "marks": "َ"
+    },
+    {
+      "at": 1677029,
+      "base_start": 1677028,
+      "marks": "َ"
+    },
+    {
+      "at": 1677030,
+      "base_start": 1677029,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677033,
+      "base_start": 1677032,
+      "marks": "َ"
+    },
+    {
+      "at": 1677036,
+      "base_start": 1677035,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677037,
+      "base_start": 1677036,
+      "marks": "َ"
+    },
+    {
+      "at": 1677038,
+      "base_start": 1677037,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677039,
+      "base_start": 1677038,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677040,
+      "base_start": 1677039,
+      "marks": "َ"
+    },
+    {
+      "at": 1677042,
+      "base_start": 1677041,
+      "marks": "َ"
+    },
+    {
+      "at": 1677043,
+      "base_start": 1677042,
+      "marks": "َ"
+    },
+    {
+      "at": 1677044,
+      "base_start": 1677043,
+      "marks": "َ"
+    },
+    {
+      "at": 1677045,
+      "base_start": 1677044,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677046,
+      "base_start": 1677045,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677051,
+      "base_start": 1677050,
+      "marks": "َ"
+    },
+    {
+      "at": 1677052,
+      "base_start": 1677051,
+      "marks": "َ"
+    },
+    {
+      "at": 1677054,
+      "base_start": 1677053,
+      "marks": "َ"
+    },
+    {
+      "at": 1677057,
+      "base_start": 1677056,
+      "marks": "َ"
+    },
+    {
+      "at": 1677060,
+      "base_start": 1677059,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677061,
+      "base_start": 1677060,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677063,
+      "base_start": 1677062,
+      "marks": "َ"
+    },
+    {
+      "at": 1677064,
+      "base_start": 1677063,
+      "marks": "َ"
+    },
+    {
+      "at": 1677065,
+      "base_start": 1677064,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677067,
+      "base_start": 1677066,
+      "marks": "َ"
+    },
+    {
+      "at": 1677068,
+      "base_start": 1677067,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677069,
+      "base_start": 1677068,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1677071,
+      "base_start": 1677070,
+      "marks": "َ"
+    },
+    {
+      "at": 1677072,
+      "base_start": 1677071,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677073,
+      "base_start": 1677072,
+      "marks": "َ"
+    },
+    {
+      "at": 1677074,
+      "base_start": 1677073,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677076,
+      "base_start": 1677075,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677077,
+      "base_start": 1677076,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677078,
+      "base_start": 1677077,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677081,
+      "base_start": 1677080,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677082,
+      "base_start": 1677081,
+      "marks": "َ"
+    },
+    {
+      "at": 1677085,
+      "base_start": 1677084,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677086,
+      "base_start": 1677085,
+      "marks": "َ"
+    },
+    {
+      "at": 1677087,
+      "base_start": 1677086,
+      "marks": "َ"
+    },
+    {
+      "at": 1677088,
+      "base_start": 1677087,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677089,
+      "base_start": 1677088,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677092,
+      "base_start": 1677091,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677093,
+      "base_start": 1677092,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677094,
+      "base_start": 1677093,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677096,
+      "base_start": 1677095,
+      "marks": "َ"
+    },
+    {
+      "at": 1677099,
+      "base_start": 1677098,
+      "marks": "َ"
+    },
+    {
+      "at": 1677100,
+      "base_start": 1677099,
+      "marks": "َ"
+    },
+    {
+      "at": 1677101,
+      "base_start": 1677100,
+      "marks": "َ"
+    },
+    {
+      "at": 1677102,
+      "base_start": 1677101,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677103,
+      "base_start": 1677102,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677105,
+      "base_start": 1677104,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677107,
+      "base_start": 1677106,
+      "marks": "َ"
+    },
+    {
+      "at": 1677110,
+      "base_start": 1677109,
+      "marks": "َ"
+    },
+    {
+      "at": 1677113,
+      "base_start": 1677112,
+      "marks": "َ"
+    },
+    {
+      "at": 1677114,
+      "base_start": 1677113,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677115,
+      "base_start": 1677114,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677117,
+      "base_start": 1677116,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677123,
+      "base_start": 1677122,
+      "marks": "َ"
+    },
+    {
+      "at": 1677125,
+      "base_start": 1677124,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677126,
+      "base_start": 1677125,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677127,
+      "base_start": 1677126,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677128,
+      "base_start": 1677127,
+      "marks": "َ"
+    },
+    {
+      "at": 1677131,
+      "base_start": 1677130,
+      "marks": "َ"
+    },
+    {
+      "at": 1677132,
+      "base_start": 1677131,
+      "marks": "َ"
+    },
+    {
+      "at": 1677134,
+      "base_start": 1677133,
+      "marks": "َ"
+    },
+    {
+      "at": 1677136,
+      "base_start": 1677135,
+      "marks": "َ"
+    },
+    {
+      "at": 1677137,
+      "base_start": 1677136,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677138,
+      "base_start": 1677137,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677141,
+      "base_start": 1677140,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677142,
+      "base_start": 1677141,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677143,
+      "base_start": 1677142,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677144,
+      "base_start": 1677143,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677145,
+      "base_start": 1677144,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677146,
+      "base_start": 1677145,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677148,
+      "base_start": 1677147,
+      "marks": "َ"
+    },
+    {
+      "at": 1677150,
+      "base_start": 1677149,
+      "marks": "َ"
+    },
+    {
+      "at": 1677151,
+      "base_start": 1677150,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677153,
+      "base_start": 1677152,
+      "marks": "ً"
+    },
+    {
+      "at": 1677176,
+      "base_start": 1677175,
+      "marks": "َ"
+    },
+    {
+      "at": 1677177,
+      "base_start": 1677176,
+      "marks": "َ"
+    },
+    {
+      "at": 1677178,
+      "base_start": 1677177,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677180,
+      "base_start": 1677179,
+      "marks": "َ"
+    },
+    {
+      "at": 1677181,
+      "base_start": 1677180,
+      "marks": "َ"
+    },
+    {
+      "at": 1677182,
+      "base_start": 1677181,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677184,
+      "base_start": 1677183,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677185,
+      "base_start": 1677184,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677187,
+      "base_start": 1677186,
+      "marks": "َ"
+    },
+    {
+      "at": 1677189,
+      "base_start": 1677188,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677190,
+      "base_start": 1677189,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1677193,
+      "base_start": 1677192,
+      "marks": "َ"
+    },
+    {
+      "at": 1677195,
+      "base_start": 1677194,
+      "marks": "َ"
+    },
+    {
+      "at": 1677200,
+      "base_start": 1677199,
+      "marks": "َ"
+    },
+    {
+      "at": 1677201,
+      "base_start": 1677200,
+      "marks": "َ"
+    },
+    {
+      "at": 1677204,
+      "base_start": 1677203,
+      "marks": "َ"
+    },
+    {
+      "at": 1677205,
+      "base_start": 1677204,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677208,
+      "base_start": 1677207,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677209,
+      "base_start": 1677208,
+      "marks": "َ"
+    },
+    {
+      "at": 1677211,
+      "base_start": 1677210,
+      "marks": "َ"
+    },
+    {
+      "at": 1677212,
+      "base_start": 1677211,
+      "marks": "َ"
+    },
+    {
+      "at": 1677214,
+      "base_start": 1677213,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677215,
+      "base_start": 1677214,
+      "marks": "َ"
+    },
+    {
+      "at": 1677216,
+      "base_start": 1677215,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677217,
+      "base_start": 1677216,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677218,
+      "base_start": 1677217,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677220,
+      "base_start": 1677219,
+      "marks": "َ"
+    },
+    {
+      "at": 1677221,
+      "base_start": 1677220,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677222,
+      "base_start": 1677221,
+      "marks": "َ"
+    },
+    {
+      "at": 1677225,
+      "base_start": 1677224,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677226,
+      "base_start": 1677225,
+      "marks": "َ"
+    },
+    {
+      "at": 1677227,
+      "base_start": 1677226,
+      "marks": "َ"
+    },
+    {
+      "at": 1677229,
+      "base_start": 1677228,
+      "marks": "َ"
+    },
+    {
+      "at": 1677230,
+      "base_start": 1677229,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677232,
+      "base_start": 1677231,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677233,
+      "base_start": 1677232,
+      "marks": "َ"
+    },
+    {
+      "at": 1677236,
+      "base_start": 1677235,
+      "marks": "َ"
+    },
+    {
+      "at": 1677238,
+      "base_start": 1677237,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677239,
+      "base_start": 1677238,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677242,
+      "base_start": 1677241,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677243,
+      "base_start": 1677242,
+      "marks": "َ"
+    },
+    {
+      "at": 1677244,
+      "base_start": 1677243,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677246,
+      "base_start": 1677245,
+      "marks": "َ"
+    },
+    {
+      "at": 1677247,
+      "base_start": 1677246,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677250,
+      "base_start": 1677249,
+      "marks": "َ"
+    },
+    {
+      "at": 1677252,
+      "base_start": 1677251,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677253,
+      "base_start": 1677252,
+      "marks": "َ"
+    },
+    {
+      "at": 1677254,
+      "base_start": 1677253,
+      "marks": "َ"
+    },
+    {
+      "at": 1677255,
+      "base_start": 1677254,
+      "marks": "َ"
+    },
+    {
+      "at": 1677256,
+      "base_start": 1677255,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677258,
+      "base_start": 1677257,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677259,
+      "base_start": 1677258,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677260,
+      "base_start": 1677259,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677261,
+      "base_start": 1677260,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677264,
+      "base_start": 1677263,
+      "marks": "َ"
+    },
+    {
+      "at": 1677265,
+      "base_start": 1677264,
+      "marks": "َ"
+    },
+    {
+      "at": 1677267,
+      "base_start": 1677266,
+      "marks": "َ"
+    },
+    {
+      "at": 1677268,
+      "base_start": 1677267,
+      "marks": "َ"
+    },
+    {
+      "at": 1677272,
+      "base_start": 1677271,
+      "marks": "َ"
+    },
+    {
+      "at": 1677273,
+      "base_start": 1677272,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677274,
+      "base_start": 1677273,
+      "marks": "َ"
+    },
+    {
+      "at": 1677276,
+      "base_start": 1677275,
+      "marks": "َ"
+    },
+    {
+      "at": 1677277,
+      "base_start": 1677276,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677278,
+      "base_start": 1677277,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677280,
+      "base_start": 1677279,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677284,
+      "base_start": 1677283,
+      "marks": "ِّ"
+    },
+    {
+      "at": 1677285,
+      "base_start": 1677284,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677286,
+      "base_start": 1677285,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677288,
+      "base_start": 1677287,
+      "marks": "َ"
+    },
+    {
+      "at": 1677289,
+      "base_start": 1677288,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677292,
+      "base_start": 1677291,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677293,
+      "base_start": 1677292,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677294,
+      "base_start": 1677293,
+      "marks": "َ"
+    },
+    {
+      "at": 1677297,
+      "base_start": 1677296,
+      "marks": "َ"
+    },
+    {
+      "at": 1677298,
+      "base_start": 1677297,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677299,
+      "base_start": 1677298,
+      "marks": "َ"
+    },
+    {
+      "at": 1677303,
+      "base_start": 1677302,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677304,
+      "base_start": 1677303,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677306,
+      "base_start": 1677305,
+      "marks": "َ"
+    },
+    {
+      "at": 1677307,
+      "base_start": 1677306,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677308,
+      "base_start": 1677307,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677319,
+      "base_start": 1677318,
+      "marks": "َ"
+    },
+    {
+      "at": 1677320,
+      "base_start": 1677319,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677322,
+      "base_start": 1677321,
+      "marks": "َ"
+    },
+    {
+      "at": 1677325,
+      "base_start": 1677324,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677326,
+      "base_start": 1677325,
+      "marks": "َ"
+    },
+    {
+      "at": 1677328,
+      "base_start": 1677327,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677329,
+      "base_start": 1677328,
+      "marks": "َ"
+    },
+    {
+      "at": 1677331,
+      "base_start": 1677330,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677333,
+      "base_start": 1677332,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677334,
+      "base_start": 1677333,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677336,
+      "base_start": 1677335,
+      "marks": "َ"
+    },
+    {
+      "at": 1677337,
+      "base_start": 1677336,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677338,
+      "base_start": 1677337,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677340,
+      "base_start": 1677339,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677341,
+      "base_start": 1677340,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677343,
+      "base_start": 1677342,
+      "marks": "َ"
+    },
+    {
+      "at": 1677344,
+      "base_start": 1677343,
+      "marks": "َ"
+    },
+    {
+      "at": 1677345,
+      "base_start": 1677344,
+      "marks": "َ"
+    },
+    {
+      "at": 1677346,
+      "base_start": 1677345,
+      "marks": "َ"
+    },
+    {
+      "at": 1677351,
+      "base_start": 1677350,
+      "marks": "َ"
+    },
+    {
+      "at": 1677353,
+      "base_start": 1677352,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677354,
+      "base_start": 1677353,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677356,
+      "base_start": 1677355,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677357,
+      "base_start": 1677356,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677359,
+      "base_start": 1677358,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677361,
+      "base_start": 1677360,
+      "marks": "َ"
+    },
+    {
+      "at": 1677365,
+      "base_start": 1677364,
+      "marks": "َ"
+    },
+    {
+      "at": 1677366,
+      "base_start": 1677365,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677368,
+      "base_start": 1677367,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677369,
+      "base_start": 1677368,
+      "marks": "َ"
+    },
+    {
+      "at": 1677370,
+      "base_start": 1677369,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677371,
+      "base_start": 1677370,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677373,
+      "base_start": 1677372,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677374,
+      "base_start": 1677373,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677376,
+      "base_start": 1677375,
+      "marks": "َ"
+    },
+    {
+      "at": 1677377,
+      "base_start": 1677376,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677380,
+      "base_start": 1677379,
+      "marks": "َ"
+    },
+    {
+      "at": 1677382,
+      "base_start": 1677381,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677383,
+      "base_start": 1677382,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1677386,
+      "base_start": 1677385,
+      "marks": "َ"
+    },
+    {
+      "at": 1677387,
+      "base_start": 1677386,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677389,
+      "base_start": 1677388,
+      "marks": "َ"
+    },
+    {
+      "at": 1677390,
+      "base_start": 1677389,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677392,
+      "base_start": 1677391,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677395,
+      "base_start": 1677394,
+      "marks": "َ"
+    },
+    {
+      "at": 1677396,
+      "base_start": 1677395,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677398,
+      "base_start": 1677397,
+      "marks": "َ"
+    },
+    {
+      "at": 1677399,
+      "base_start": 1677398,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677402,
+      "base_start": 1677401,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677403,
+      "base_start": 1677402,
+      "marks": "َ"
+    },
+    {
+      "at": 1677404,
+      "base_start": 1677403,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677405,
+      "base_start": 1677404,
+      "marks": "َ"
+    },
+    {
+      "at": 1677406,
+      "base_start": 1677405,
+      "marks": "َ"
+    },
+    {
+      "at": 1677416,
+      "base_start": 1677415,
+      "marks": "َ"
+    },
+    {
+      "at": 1677418,
+      "base_start": 1677417,
+      "marks": "َ"
+    },
+    {
+      "at": 1677423,
+      "base_start": 1677422,
+      "marks": "َ"
+    },
+    {
+      "at": 1677424,
+      "base_start": 1677423,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677427,
+      "base_start": 1677426,
+      "marks": "َ"
+    },
+    {
+      "at": 1677428,
+      "base_start": 1677427,
+      "marks": "َ"
+    },
+    {
+      "at": 1677429,
+      "base_start": 1677428,
+      "marks": "َ"
+    },
+    {
+      "at": 1677430,
+      "base_start": 1677429,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677433,
+      "base_start": 1677432,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677434,
+      "base_start": 1677433,
+      "marks": "َ"
+    },
+    {
+      "at": 1677435,
+      "base_start": 1677434,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677436,
+      "base_start": 1677435,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677438,
+      "base_start": 1677437,
+      "marks": "َ"
+    },
+    {
+      "at": 1677439,
+      "base_start": 1677438,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677440,
+      "base_start": 1677439,
+      "marks": "َ"
+    },
+    {
+      "at": 1677442,
+      "base_start": 1677441,
+      "marks": "َ"
+    },
+    {
+      "at": 1677443,
+      "base_start": 1677442,
+      "marks": "َ"
+    },
+    {
+      "at": 1677448,
+      "base_start": 1677447,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677449,
+      "base_start": 1677448,
+      "marks": "َ"
+    },
+    {
+      "at": 1677450,
+      "base_start": 1677449,
+      "marks": "َ"
+    },
+    {
+      "at": 1677451,
+      "base_start": 1677450,
+      "marks": "َ"
+    },
+    {
+      "at": 1677453,
+      "base_start": 1677452,
+      "marks": "َ"
+    },
+    {
+      "at": 1677454,
+      "base_start": 1677453,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677455,
+      "base_start": 1677454,
+      "marks": "َ"
+    },
+    {
+      "at": 1677457,
+      "base_start": 1677456,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677459,
+      "base_start": 1677458,
+      "marks": "َ"
+    },
+    {
+      "at": 1677460,
+      "base_start": 1677459,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677462,
+      "base_start": 1677461,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677466,
+      "base_start": 1677465,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677467,
+      "base_start": 1677466,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677470,
+      "base_start": 1677469,
+      "marks": "َ"
+    },
+    {
+      "at": 1677471,
+      "base_start": 1677470,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677476,
+      "base_start": 1677475,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677477,
+      "base_start": 1677476,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677479,
+      "base_start": 1677478,
+      "marks": "َ"
+    },
+    {
+      "at": 1677480,
+      "base_start": 1677479,
+      "marks": "َ"
+    },
+    {
+      "at": 1677481,
+      "base_start": 1677480,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677482,
+      "base_start": 1677481,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677484,
+      "base_start": 1677483,
+      "marks": "َ"
+    },
+    {
+      "at": 1677485,
+      "base_start": 1677484,
+      "marks": "َ"
+    },
+    {
+      "at": 1677486,
+      "base_start": 1677485,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677487,
+      "base_start": 1677486,
+      "marks": "َ"
+    },
+    {
+      "at": 1677492,
+      "base_start": 1677491,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677493,
+      "base_start": 1677492,
+      "marks": "َ"
+    },
+    {
+      "at": 1677494,
+      "base_start": 1677493,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677496,
+      "base_start": 1677495,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677497,
+      "base_start": 1677496,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677498,
+      "base_start": 1677497,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677501,
+      "base_start": 1677500,
+      "marks": "َ"
+    },
+    {
+      "at": 1677502,
+      "base_start": 1677501,
+      "marks": "َ"
+    },
+    {
+      "at": 1677503,
+      "base_start": 1677502,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677504,
+      "base_start": 1677503,
+      "marks": "َ"
+    },
+    {
+      "at": 1677505,
+      "base_start": 1677504,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677507,
+      "base_start": 1677506,
+      "marks": "َ"
+    },
+    {
+      "at": 1677509,
+      "base_start": 1677508,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677510,
+      "base_start": 1677509,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1677512,
+      "base_start": 1677511,
+      "marks": "َ"
+    },
+    {
+      "at": 1677515,
+      "base_start": 1677514,
+      "marks": "َ"
+    },
+    {
+      "at": 1677516,
+      "base_start": 1677515,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677517,
+      "base_start": 1677516,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677518,
+      "base_start": 1677517,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677521,
+      "base_start": 1677520,
+      "marks": "َ"
+    },
+    {
+      "at": 1677522,
+      "base_start": 1677521,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677523,
+      "base_start": 1677522,
+      "marks": "َ"
+    },
+    {
+      "at": 1677525,
+      "base_start": 1677524,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677527,
+      "base_start": 1677526,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677528,
+      "base_start": 1677527,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677530,
+      "base_start": 1677529,
+      "marks": "َ"
+    },
+    {
+      "at": 1677531,
+      "base_start": 1677530,
+      "marks": "َ"
+    },
+    {
+      "at": 1677532,
+      "base_start": 1677531,
+      "marks": "َ"
+    },
+    {
+      "at": 1677533,
+      "base_start": 1677532,
+      "marks": "َ"
+    },
+    {
+      "at": 1677535,
+      "base_start": 1677534,
+      "marks": "َ"
+    },
+    {
+      "at": 1677536,
+      "base_start": 1677535,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677539,
+      "base_start": 1677538,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677540,
+      "base_start": 1677539,
+      "marks": "َ"
+    },
+    {
+      "at": 1677542,
+      "base_start": 1677541,
+      "marks": "َ"
+    },
+    {
+      "at": 1677543,
+      "base_start": 1677542,
+      "marks": "َ"
+    },
+    {
+      "at": 1677545,
+      "base_start": 1677544,
+      "marks": "َ"
+    },
+    {
+      "at": 1677547,
+      "base_start": 1677546,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677548,
+      "base_start": 1677547,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1677550,
+      "base_start": 1677549,
+      "marks": "َ"
+    },
+    {
+      "at": 1677553,
+      "base_start": 1677552,
+      "marks": "َ"
+    },
+    {
+      "at": 1677554,
+      "base_start": 1677553,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677555,
+      "base_start": 1677554,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677556,
+      "base_start": 1677555,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677566,
+      "base_start": 1677565,
+      "marks": "َ"
+    },
+    {
+      "at": 1677567,
+      "base_start": 1677566,
+      "marks": "َ"
+    },
+    {
+      "at": 1677569,
+      "base_start": 1677568,
+      "marks": "َ"
+    },
+    {
+      "at": 1677571,
+      "base_start": 1677570,
+      "marks": "َ"
+    },
+    {
+      "at": 1677572,
+      "base_start": 1677571,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677574,
+      "base_start": 1677573,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677578,
+      "base_start": 1677577,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677579,
+      "base_start": 1677578,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677582,
+      "base_start": 1677581,
+      "marks": "َ"
+    },
+    {
+      "at": 1677583,
+      "base_start": 1677582,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677588,
+      "base_start": 1677587,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677589,
+      "base_start": 1677588,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677591,
+      "base_start": 1677590,
+      "marks": "َ"
+    },
+    {
+      "at": 1677592,
+      "base_start": 1677591,
+      "marks": "َ"
+    },
+    {
+      "at": 1677593,
+      "base_start": 1677592,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677594,
+      "base_start": 1677593,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677596,
+      "base_start": 1677595,
+      "marks": "َ"
+    },
+    {
+      "at": 1677597,
+      "base_start": 1677596,
+      "marks": "َ"
+    },
+    {
+      "at": 1677598,
+      "base_start": 1677597,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677599,
+      "base_start": 1677598,
+      "marks": "َ"
+    },
+    {
+      "at": 1677602,
+      "base_start": 1677601,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677604,
+      "base_start": 1677603,
+      "marks": "َ"
+    },
+    {
+      "at": 1677606,
+      "base_start": 1677605,
+      "marks": "َ"
+    },
+    {
+      "at": 1677607,
+      "base_start": 1677606,
+      "marks": "َ"
+    },
+    {
+      "at": 1677610,
+      "base_start": 1677609,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677611,
+      "base_start": 1677610,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677613,
+      "base_start": 1677612,
+      "marks": "َ"
+    },
+    {
+      "at": 1677614,
+      "base_start": 1677613,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677615,
+      "base_start": 1677614,
+      "marks": "َ"
+    },
+    {
+      "at": 1677620,
+      "base_start": 1677619,
+      "marks": "َ"
+    },
+    {
+      "at": 1677621,
+      "base_start": 1677620,
+      "marks": "َ"
+    },
+    {
+      "at": 1677622,
+      "base_start": 1677621,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677624,
+      "base_start": 1677623,
+      "marks": "َ"
+    },
+    {
+      "at": 1677625,
+      "base_start": 1677624,
+      "marks": "َ"
+    },
+    {
+      "at": 1677626,
+      "base_start": 1677625,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677627,
+      "base_start": 1677626,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677628,
+      "base_start": 1677627,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677631,
+      "base_start": 1677630,
+      "marks": "َ"
+    },
+    {
+      "at": 1677632,
+      "base_start": 1677631,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677633,
+      "base_start": 1677632,
+      "marks": "َ"
+    },
+    {
+      "at": 1677637,
+      "base_start": 1677636,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677638,
+      "base_start": 1677637,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677639,
+      "base_start": 1677638,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1677641,
+      "base_start": 1677640,
+      "marks": "َ"
+    },
+    {
+      "at": 1677642,
+      "base_start": 1677641,
+      "marks": "َ"
+    },
+    {
+      "at": 1677645,
+      "base_start": 1677644,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677649,
+      "base_start": 1677648,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677650,
+      "base_start": 1677649,
+      "marks": "َ"
+    },
+    {
+      "at": 1677651,
+      "base_start": 1677650,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677652,
+      "base_start": 1677651,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677654,
+      "base_start": 1677653,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677655,
+      "base_start": 1677654,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677656,
+      "base_start": 1677655,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677659,
+      "base_start": 1677658,
+      "marks": "َ"
+    },
+    {
+      "at": 1677660,
+      "base_start": 1677659,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677661,
+      "base_start": 1677660,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677663,
+      "base_start": 1677662,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1677665,
+      "base_start": 1677664,
+      "marks": "َ"
+    },
+    {
+      "at": 1677666,
+      "base_start": 1677665,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677667,
+      "base_start": 1677666,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677669,
+      "base_start": 1677668,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677670,
+      "base_start": 1677669,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677671,
+      "base_start": 1677670,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677673,
+      "base_start": 1677672,
+      "marks": "َ"
+    },
+    {
+      "at": 1677675,
+      "base_start": 1677674,
+      "marks": "َ"
+    },
+    {
+      "at": 1677676,
+      "base_start": 1677675,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677678,
+      "base_start": 1677677,
+      "marks": "َ"
+    },
+    {
+      "at": 1677679,
+      "base_start": 1677678,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677681,
+      "base_start": 1677680,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677685,
+      "base_start": 1677684,
+      "marks": "َ"
+    },
+    {
+      "at": 1677686,
+      "base_start": 1677685,
+      "marks": "َ"
+    },
+    {
+      "at": 1677687,
+      "base_start": 1677686,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677688,
+      "base_start": 1677687,
+      "marks": "َ"
+    },
+    {
+      "at": 1677689,
+      "base_start": 1677688,
+      "marks": "َ"
+    },
+    {
+      "at": 1677691,
+      "base_start": 1677690,
+      "marks": "َ"
+    },
+    {
+      "at": 1677692,
+      "base_start": 1677691,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677694,
+      "base_start": 1677693,
+      "marks": "َ"
+    },
+    {
+      "at": 1677695,
+      "base_start": 1677694,
+      "marks": "َ"
+    },
+    {
+      "at": 1677697,
+      "base_start": 1677696,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677709,
+      "base_start": 1677708,
+      "marks": "َ"
+    },
+    {
+      "at": 1677710,
+      "base_start": 1677709,
+      "marks": "َ"
+    },
+    {
+      "at": 1677712,
+      "base_start": 1677711,
+      "marks": "َ"
+    },
+    {
+      "at": 1677714,
+      "base_start": 1677713,
+      "marks": "َ"
+    },
+    {
+      "at": 1677715,
+      "base_start": 1677714,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677716,
+      "base_start": 1677715,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677718,
+      "base_start": 1677717,
+      "marks": "َ"
+    },
+    {
+      "at": 1677719,
+      "base_start": 1677718,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677722,
+      "base_start": 1677721,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677723,
+      "base_start": 1677722,
+      "marks": "َ"
+    },
+    {
+      "at": 1677725,
+      "base_start": 1677724,
+      "marks": "َ"
+    },
+    {
+      "at": 1677726,
+      "base_start": 1677725,
+      "marks": "َ"
+    },
+    {
+      "at": 1677728,
+      "base_start": 1677727,
+      "marks": "َ"
+    },
+    {
+      "at": 1677729,
+      "base_start": 1677728,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677730,
+      "base_start": 1677729,
+      "marks": "َ"
+    },
+    {
+      "at": 1677732,
+      "base_start": 1677731,
+      "marks": "َ"
+    },
+    {
+      "at": 1677733,
+      "base_start": 1677732,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677735,
+      "base_start": 1677734,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1677740,
+      "base_start": 1677739,
+      "marks": "َ"
+    },
+    {
+      "at": 1677741,
+      "base_start": 1677740,
+      "marks": "َ"
+    },
+    {
+      "at": 1677742,
+      "base_start": 1677741,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677743,
+      "base_start": 1677742,
+      "marks": "َ"
+    },
+    {
+      "at": 1677745,
+      "base_start": 1677744,
+      "marks": "َ"
+    },
+    {
+      "at": 1677746,
+      "base_start": 1677745,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677750,
+      "base_start": 1677749,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677751,
+      "base_start": 1677750,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677752,
+      "base_start": 1677751,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677755,
+      "base_start": 1677754,
+      "marks": "َ"
+    },
+    {
+      "at": 1677756,
+      "base_start": 1677755,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677761,
+      "base_start": 1677760,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677762,
+      "base_start": 1677761,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677764,
+      "base_start": 1677763,
+      "marks": "َ"
+    },
+    {
+      "at": 1677765,
+      "base_start": 1677764,
+      "marks": "َ"
+    },
+    {
+      "at": 1677766,
+      "base_start": 1677765,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677767,
+      "base_start": 1677766,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677769,
+      "base_start": 1677768,
+      "marks": "َ"
+    },
+    {
+      "at": 1677770,
+      "base_start": 1677769,
+      "marks": "َ"
+    },
+    {
+      "at": 1677771,
+      "base_start": 1677770,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677772,
+      "base_start": 1677771,
+      "marks": "َ"
+    },
+    {
+      "at": 1677775,
+      "base_start": 1677774,
+      "marks": "َ"
+    },
+    {
+      "at": 1677776,
+      "base_start": 1677775,
+      "marks": "َ"
+    },
+    {
+      "at": 1677777,
+      "base_start": 1677776,
+      "marks": "َ"
+    },
+    {
+      "at": 1677779,
+      "base_start": 1677778,
+      "marks": "َ"
+    },
+    {
+      "at": 1677780,
+      "base_start": 1677779,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677781,
+      "base_start": 1677780,
+      "marks": "َ"
+    },
+    {
+      "at": 1677785,
+      "base_start": 1677784,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677786,
+      "base_start": 1677785,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677787,
+      "base_start": 1677786,
+      "marks": "َ"
+    },
+    {
+      "at": 1677789,
+      "base_start": 1677788,
+      "marks": "َ"
+    },
+    {
+      "at": 1677790,
+      "base_start": 1677789,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677793,
+      "base_start": 1677792,
+      "marks": "َ"
+    },
+    {
+      "at": 1677795,
+      "base_start": 1677794,
+      "marks": "َ"
+    },
+    {
+      "at": 1677799,
+      "base_start": 1677798,
+      "marks": "َ"
+    },
+    {
+      "at": 1677800,
+      "base_start": 1677799,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677802,
+      "base_start": 1677801,
+      "marks": "َ"
+    },
+    {
+      "at": 1677803,
+      "base_start": 1677802,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677804,
+      "base_start": 1677803,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677805,
+      "base_start": 1677804,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677807,
+      "base_start": 1677806,
+      "marks": "َ"
+    },
+    {
+      "at": 1677808,
+      "base_start": 1677807,
+      "marks": "َ"
+    },
+    {
+      "at": 1677815,
+      "base_start": 1677814,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677816,
+      "base_start": 1677815,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677817,
+      "base_start": 1677816,
+      "marks": "َ"
+    },
+    {
+      "at": 1677819,
+      "base_start": 1677818,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677820,
+      "base_start": 1677819,
+      "marks": "َ"
+    },
+    {
+      "at": 1677821,
+      "base_start": 1677820,
+      "marks": "ِّ"
+    },
+    {
+      "at": 1677822,
+      "base_start": 1677821,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677830,
+      "base_start": 1677829,
+      "marks": "َ"
+    },
+    {
+      "at": 1677831,
+      "base_start": 1677830,
+      "marks": "َ"
+    },
+    {
+      "at": 1677832,
+      "base_start": 1677831,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677833,
+      "base_start": 1677832,
+      "marks": "َ"
+    },
+    {
+      "at": 1677834,
+      "base_start": 1677833,
+      "marks": "َ"
+    },
+    {
+      "at": 1677838,
+      "base_start": 1677837,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677840,
+      "base_start": 1677839,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677842,
+      "base_start": 1677841,
+      "marks": "َ"
+    },
+    {
+      "at": 1677843,
+      "base_start": 1677842,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677844,
+      "base_start": 1677843,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677849,
+      "base_start": 1677848,
+      "marks": "َ"
+    },
+    {
+      "at": 1677850,
+      "base_start": 1677849,
+      "marks": "َ"
+    },
+    {
+      "at": 1677852,
+      "base_start": 1677851,
+      "marks": "َ"
+    },
+    {
+      "at": 1677854,
+      "base_start": 1677853,
+      "marks": "َ"
+    },
+    {
+      "at": 1677855,
+      "base_start": 1677854,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677858,
+      "base_start": 1677857,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677859,
+      "base_start": 1677858,
+      "marks": "َ"
+    },
+    {
+      "at": 1677861,
+      "base_start": 1677860,
+      "marks": "َ"
+    },
+    {
+      "at": 1677862,
+      "base_start": 1677861,
+      "marks": "َ"
+    },
+    {
+      "at": 1677865,
+      "base_start": 1677864,
+      "marks": "َ"
+    },
+    {
+      "at": 1677866,
+      "base_start": 1677865,
+      "marks": "َ"
+    },
+    {
+      "at": 1677869,
+      "base_start": 1677868,
+      "marks": "َ"
+    },
+    {
+      "at": 1677870,
+      "base_start": 1677869,
+      "marks": "ُّ"
+    },
+    {
+      "at": 1677871,
+      "base_start": 1677870,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677873,
+      "base_start": 1677872,
+      "marks": "َ"
+    },
+    {
+      "at": 1677876,
+      "base_start": 1677875,
+      "marks": "َ"
+    },
+    {
+      "at": 1677877,
+      "base_start": 1677876,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677879,
+      "base_start": 1677878,
+      "marks": "َ"
+    },
+    {
+      "at": 1677883,
+      "base_start": 1677882,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677884,
+      "base_start": 1677883,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677889,
+      "base_start": 1677888,
+      "marks": "َ"
+    },
+    {
+      "at": 1677891,
+      "base_start": 1677890,
+      "marks": "َ"
+    },
+    {
+      "at": 1677895,
+      "base_start": 1677894,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677896,
+      "base_start": 1677895,
+      "marks": "َ"
+    },
+    {
+      "at": 1677898,
+      "base_start": 1677897,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677899,
+      "base_start": 1677898,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677901,
+      "base_start": 1677900,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677902,
+      "base_start": 1677901,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677904,
+      "base_start": 1677903,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677907,
+      "base_start": 1677906,
+      "marks": "َ"
+    },
+    {
+      "at": 1677908,
+      "base_start": 1677907,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677910,
+      "base_start": 1677909,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677914,
+      "base_start": 1677913,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677915,
+      "base_start": 1677914,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677917,
+      "base_start": 1677916,
+      "marks": "َ"
+    },
+    {
+      "at": 1677918,
+      "base_start": 1677917,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677921,
+      "base_start": 1677920,
+      "marks": "َ"
+    },
+    {
+      "at": 1677922,
+      "base_start": 1677921,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677923,
+      "base_start": 1677922,
+      "marks": "َ"
+    },
+    {
+      "at": 1677924,
+      "base_start": 1677923,
+      "marks": "َ"
+    },
+    {
+      "at": 1677928,
+      "base_start": 1677927,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677929,
+      "base_start": 1677928,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677931,
+      "base_start": 1677930,
+      "marks": "َ"
+    },
+    {
+      "at": 1677932,
+      "base_start": 1677931,
+      "marks": "َ"
+    },
+    {
+      "at": 1677933,
+      "base_start": 1677932,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677934,
+      "base_start": 1677933,
+      "marks": "َ"
+    },
+    {
+      "at": 1677937,
+      "base_start": 1677936,
+      "marks": "َ"
+    },
+    {
+      "at": 1677938,
+      "base_start": 1677937,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677940,
+      "base_start": 1677939,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677941,
+      "base_start": 1677940,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677942,
+      "base_start": 1677941,
+      "marks": "َ"
+    },
+    {
+      "at": 1677943,
+      "base_start": 1677942,
+      "marks": "َ"
+    },
+    {
+      "at": 1677950,
+      "base_start": 1677949,
+      "marks": "َ"
+    },
+    {
+      "at": 1677951,
+      "base_start": 1677950,
+      "marks": "َ"
+    },
+    {
+      "at": 1677952,
+      "base_start": 1677951,
+      "marks": "َ"
+    },
+    {
+      "at": 1677953,
+      "base_start": 1677952,
+      "marks": "َ"
+    },
+    {
+      "at": 1677954,
+      "base_start": 1677953,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677956,
+      "base_start": 1677955,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677957,
+      "base_start": 1677956,
+      "marks": "َ"
+    },
+    {
+      "at": 1677958,
+      "base_start": 1677957,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677959,
+      "base_start": 1677958,
+      "marks": "َ"
+    },
+    {
+      "at": 1677963,
+      "base_start": 1677962,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677964,
+      "base_start": 1677963,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677965,
+      "base_start": 1677964,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677970,
+      "base_start": 1677969,
+      "marks": "َ"
+    },
+    {
+      "at": 1677971,
+      "base_start": 1677970,
+      "marks": "َ"
+    },
+    {
+      "at": 1677972,
+      "base_start": 1677971,
+      "marks": "َّ"
+    },
+    {
+      "at": 1677975,
+      "base_start": 1677974,
+      "marks": "َ"
+    },
+    {
+      "at": 1677977,
+      "base_start": 1677976,
+      "marks": "َ"
+    },
+    {
+      "at": 1677979,
+      "base_start": 1677978,
+      "marks": "َ"
+    },
+    {
+      "at": 1677980,
+      "base_start": 1677979,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677981,
+      "base_start": 1677980,
+      "marks": "َ"
+    },
+    {
+      "at": 1677984,
+      "base_start": 1677983,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677985,
+      "base_start": 1677984,
+      "marks": "َ"
+    },
+    {
+      "at": 1677986,
+      "base_start": 1677985,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677988,
+      "base_start": 1677987,
+      "marks": "َ"
+    },
+    {
+      "at": 1677989,
+      "base_start": 1677988,
+      "marks": "ِ"
+    },
+    {
+      "at": 1677991,
+      "base_start": 1677990,
+      "marks": "َ"
+    },
+    {
+      "at": 1677992,
+      "base_start": 1677991,
+      "marks": "ْ"
+    },
+    {
+      "at": 1677993,
+      "base_start": 1677992,
+      "marks": "َ"
+    },
+    {
+      "at": 1677995,
+      "base_start": 1677994,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677996,
+      "base_start": 1677995,
+      "marks": "ُ"
+    },
+    {
+      "at": 1677997,
+      "base_start": 1677996,
+      "marks": "ٍ"
+    },
+    {
+      "at": 1678000,
+      "base_start": 1677999,
+      "marks": "َ"
+    },
+    {
+      "at": 1678001,
+      "base_start": 1678000,
+      "marks": "َ"
+    },
+    {
+      "at": 1678002,
+      "base_start": 1678001,
+      "marks": "َ"
+    },
+    {
+      "at": 1678004,
+      "base_start": 1678003,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678005,
+      "base_start": 1678004,
+      "marks": "َ"
+    },
+    {
+      "at": 1678006,
+      "base_start": 1678005,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678007,
+      "base_start": 1678006,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678008,
+      "base_start": 1678007,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678010,
+      "base_start": 1678009,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678011,
+      "base_start": 1678010,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678012,
+      "base_start": 1678011,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678013,
+      "base_start": 1678012,
+      "marks": "ً"
+    },
+    {
+      "at": 1678016,
+      "base_start": 1678015,
+      "marks": "َ"
+    },
+    {
+      "at": 1678017,
+      "base_start": 1678016,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678018,
+      "base_start": 1678017,
+      "marks": "َ"
+    },
+    {
+      "at": 1678020,
+      "base_start": 1678019,
+      "marks": "َ"
+    },
+    {
+      "at": 1678021,
+      "base_start": 1678020,
+      "marks": "َ"
+    },
+    {
+      "at": 1678022,
+      "base_start": 1678021,
+      "marks": "َ"
+    },
+    {
+      "at": 1678023,
+      "base_start": 1678022,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678024,
+      "base_start": 1678023,
+      "marks": "َ"
+    },
+    {
+      "at": 1678025,
+      "base_start": 1678024,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678028,
+      "base_start": 1678027,
+      "marks": "َ"
+    },
+    {
+      "at": 1678031,
+      "base_start": 1678030,
+      "marks": "َ"
+    },
+    {
+      "at": 1678032,
+      "base_start": 1678031,
+      "marks": "َ"
+    },
+    {
+      "at": 1678033,
+      "base_start": 1678032,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678034,
+      "base_start": 1678033,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678036,
+      "base_start": 1678035,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678037,
+      "base_start": 1678036,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678042,
+      "base_start": 1678041,
+      "marks": "َ"
+    },
+    {
+      "at": 1678043,
+      "base_start": 1678042,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678045,
+      "base_start": 1678044,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1678047,
+      "base_start": 1678046,
+      "marks": "َ"
+    },
+    {
+      "at": 1678048,
+      "base_start": 1678047,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678049,
+      "base_start": 1678048,
+      "marks": "َ"
+    },
+    {
+      "at": 1678051,
+      "base_start": 1678050,
+      "marks": "َ"
+    },
+    {
+      "at": 1678052,
+      "base_start": 1678051,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1678054,
+      "base_start": 1678053,
+      "marks": "َ"
+    },
+    {
+      "at": 1678055,
+      "base_start": 1678054,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678056,
+      "base_start": 1678055,
+      "marks": "َ"
+    },
+    {
+      "at": 1678058,
+      "base_start": 1678057,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678060,
+      "base_start": 1678059,
+      "marks": "َ"
+    },
+    {
+      "at": 1678061,
+      "base_start": 1678060,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678063,
+      "base_start": 1678062,
+      "marks": "َ"
+    },
+    {
+      "at": 1678064,
+      "base_start": 1678063,
+      "marks": "َ"
+    },
+    {
+      "at": 1678065,
+      "base_start": 1678064,
+      "marks": "َ"
+    },
+    {
+      "at": 1678067,
+      "base_start": 1678066,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678068,
+      "base_start": 1678067,
+      "marks": "َ"
+    },
+    {
+      "at": 1678071,
+      "base_start": 1678070,
+      "marks": "َ"
+    },
+    {
+      "at": 1678072,
+      "base_start": 1678071,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678073,
+      "base_start": 1678072,
+      "marks": "َ"
+    },
+    {
+      "at": 1678074,
+      "base_start": 1678073,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678077,
+      "base_start": 1678076,
+      "marks": "َ"
+    },
+    {
+      "at": 1678078,
+      "base_start": 1678077,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678079,
+      "base_start": 1678078,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678080,
+      "base_start": 1678079,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678082,
+      "base_start": 1678081,
+      "marks": "َ"
+    },
+    {
+      "at": 1678083,
+      "base_start": 1678082,
+      "marks": "َ"
+    },
+    {
+      "at": 1678084,
+      "base_start": 1678083,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678085,
+      "base_start": 1678084,
+      "marks": "َ"
+    },
+    {
+      "at": 1678086,
+      "base_start": 1678085,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678087,
+      "base_start": 1678086,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678090,
+      "base_start": 1678089,
+      "marks": "َ"
+    },
+    {
+      "at": 1678091,
+      "base_start": 1678090,
+      "marks": "َ"
+    },
+    {
+      "at": 1678092,
+      "base_start": 1678091,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678094,
+      "base_start": 1678093,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678111,
+      "base_start": 1678110,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678112,
+      "base_start": 1678111,
+      "marks": "ِّ"
+    },
+    {
+      "at": 1678116,
+      "base_start": 1678115,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678117,
+      "base_start": 1678116,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678118,
+      "base_start": 1678117,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1678120,
+      "base_start": 1678119,
+      "marks": "َ"
+    },
+    {
+      "at": 1678122,
+      "base_start": 1678121,
+      "marks": "َ"
+    },
+    {
+      "at": 1678123,
+      "base_start": 1678122,
+      "marks": "َ"
+    },
+    {
+      "at": 1678124,
+      "base_start": 1678123,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678127,
+      "base_start": 1678126,
+      "marks": "َ"
+    },
+    {
+      "at": 1678128,
+      "base_start": 1678127,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678130,
+      "base_start": 1678129,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678137,
+      "base_start": 1678136,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678138,
+      "base_start": 1678137,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678140,
+      "base_start": 1678139,
+      "marks": "َ"
+    },
+    {
+      "at": 1678141,
+      "base_start": 1678140,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678142,
+      "base_start": 1678141,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678144,
+      "base_start": 1678143,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678147,
+      "base_start": 1678146,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678148,
+      "base_start": 1678147,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678149,
+      "base_start": 1678148,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678151,
+      "base_start": 1678150,
+      "marks": "َ"
+    },
+    {
+      "at": 1678152,
+      "base_start": 1678151,
+      "marks": "َ"
+    },
+    {
+      "at": 1678157,
+      "base_start": 1678156,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678158,
+      "base_start": 1678157,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678160,
+      "base_start": 1678159,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678164,
+      "base_start": 1678163,
+      "marks": "َ"
+    },
+    {
+      "at": 1678165,
+      "base_start": 1678164,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678167,
+      "base_start": 1678166,
+      "marks": "َ"
+    },
+    {
+      "at": 1678170,
+      "base_start": 1678169,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678171,
+      "base_start": 1678170,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678173,
+      "base_start": 1678172,
+      "marks": "َ"
+    },
+    {
+      "at": 1678177,
+      "base_start": 1678176,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678178,
+      "base_start": 1678177,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678179,
+      "base_start": 1678178,
+      "marks": "َ"
+    },
+    {
+      "at": 1678181,
+      "base_start": 1678180,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678185,
+      "base_start": 1678184,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678186,
+      "base_start": 1678185,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678187,
+      "base_start": 1678186,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678189,
+      "base_start": 1678188,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678195,
+      "base_start": 1678194,
+      "marks": "َ"
+    },
+    {
+      "at": 1678196,
+      "base_start": 1678195,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678197,
+      "base_start": 1678196,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678198,
+      "base_start": 1678197,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678200,
+      "base_start": 1678199,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678201,
+      "base_start": 1678200,
+      "marks": "َ"
+    },
+    {
+      "at": 1678202,
+      "base_start": 1678201,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678203,
+      "base_start": 1678202,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678207,
+      "base_start": 1678206,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678208,
+      "base_start": 1678207,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678210,
+      "base_start": 1678209,
+      "marks": "َ"
+    },
+    {
+      "at": 1678213,
+      "base_start": 1678212,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678214,
+      "base_start": 1678213,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678216,
+      "base_start": 1678215,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678220,
+      "base_start": 1678219,
+      "marks": "َ"
+    },
+    {
+      "at": 1678222,
+      "base_start": 1678221,
+      "marks": "َ"
+    },
+    {
+      "at": 1678225,
+      "base_start": 1678224,
+      "marks": "َ"
+    },
+    {
+      "at": 1678226,
+      "base_start": 1678225,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678228,
+      "base_start": 1678227,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678230,
+      "base_start": 1678229,
+      "marks": "َ"
+    },
+    {
+      "at": 1678231,
+      "base_start": 1678230,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678233,
+      "base_start": 1678232,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678237,
+      "base_start": 1678236,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678238,
+      "base_start": 1678237,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678241,
+      "base_start": 1678240,
+      "marks": "َ"
+    },
+    {
+      "at": 1678242,
+      "base_start": 1678241,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678247,
+      "base_start": 1678246,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678248,
+      "base_start": 1678247,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678250,
+      "base_start": 1678249,
+      "marks": "َ"
+    },
+    {
+      "at": 1678251,
+      "base_start": 1678250,
+      "marks": "َ"
+    },
+    {
+      "at": 1678252,
+      "base_start": 1678251,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678253,
+      "base_start": 1678252,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678255,
+      "base_start": 1678254,
+      "marks": "َ"
+    },
+    {
+      "at": 1678256,
+      "base_start": 1678255,
+      "marks": "َ"
+    },
+    {
+      "at": 1678257,
+      "base_start": 1678256,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678258,
+      "base_start": 1678257,
+      "marks": "َ"
+    },
+    {
+      "at": 1678263,
+      "base_start": 1678262,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678264,
+      "base_start": 1678263,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678265,
+      "base_start": 1678264,
+      "marks": "َ"
+    },
+    {
+      "at": 1678268,
+      "base_start": 1678267,
+      "marks": "َ"
+    },
+    {
+      "at": 1678269,
+      "base_start": 1678268,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678270,
+      "base_start": 1678269,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678271,
+      "base_start": 1678270,
+      "marks": "َ"
+    },
+    {
+      "at": 1678272,
+      "base_start": 1678271,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1678278,
+      "base_start": 1678277,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678279,
+      "base_start": 1678278,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678280,
+      "base_start": 1678279,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678281,
+      "base_start": 1678280,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678282,
+      "base_start": 1678281,
+      "marks": "َ"
+    },
+    {
+      "at": 1678287,
+      "base_start": 1678286,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678288,
+      "base_start": 1678287,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678292,
+      "base_start": 1678291,
+      "marks": "َ"
+    },
+    {
+      "at": 1678293,
+      "base_start": 1678292,
+      "marks": "َ"
+    },
+    {
+      "at": 1678294,
+      "base_start": 1678293,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678296,
+      "base_start": 1678295,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678297,
+      "base_start": 1678296,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678299,
+      "base_start": 1678298,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678300,
+      "base_start": 1678299,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678303,
+      "base_start": 1678302,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678306,
+      "base_start": 1678305,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678307,
+      "base_start": 1678306,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678308,
+      "base_start": 1678307,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678314,
+      "base_start": 1678313,
+      "marks": "َ"
+    },
+    {
+      "at": 1678315,
+      "base_start": 1678314,
+      "marks": "َ"
+    },
+    {
+      "at": 1678319,
+      "base_start": 1678318,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678320,
+      "base_start": 1678319,
+      "marks": "َ"
+    },
+    {
+      "at": 1678321,
+      "base_start": 1678320,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678322,
+      "base_start": 1678321,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678323,
+      "base_start": 1678322,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678334,
+      "base_start": 1678333,
+      "marks": "َ"
+    },
+    {
+      "at": 1678335,
+      "base_start": 1678334,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678336,
+      "base_start": 1678335,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678337,
+      "base_start": 1678336,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678339,
+      "base_start": 1678338,
+      "marks": "َ"
+    },
+    {
+      "at": 1678340,
+      "base_start": 1678339,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678343,
+      "base_start": 1678342,
+      "marks": "ُ"
+    },
+    {
+      "at": 1678344,
+      "base_start": 1678343,
+      "marks": "َ"
+    },
+    {
+      "at": 1678346,
+      "base_start": 1678345,
+      "marks": "َ"
+    },
+    {
+      "at": 1678347,
+      "base_start": 1678346,
+      "marks": "َ"
+    },
+    {
+      "at": 1678349,
+      "base_start": 1678348,
+      "marks": "َ"
+    },
+    {
+      "at": 1678350,
+      "base_start": 1678349,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678351,
+      "base_start": 1678350,
+      "marks": "ٌ"
+    },
+    {
+      "at": 1678353,
+      "base_start": 1678352,
+      "marks": "َ"
+    },
+    {
+      "at": 1678354,
+      "base_start": 1678353,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678356,
+      "base_start": 1678355,
+      "marks": "َ"
+    },
+    {
+      "at": 1678357,
+      "base_start": 1678356,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678358,
+      "base_start": 1678357,
+      "marks": "َّ"
+    },
+    {
+      "at": 1678360,
+      "base_start": 1678359,
+      "marks": "َ"
+    },
+    {
+      "at": 1678363,
+      "base_start": 1678362,
+      "marks": "َ"
+    },
+    {
+      "at": 1678364,
+      "base_start": 1678363,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678365,
+      "base_start": 1678364,
+      "marks": "ِ"
+    },
+    {
+      "at": 1678368,
+      "base_start": 1678367,
+      "marks": "َ"
+    },
+    {
+      "at": 1678369,
+      "base_start": 1678368,
+      "marks": "ْ"
+    },
+    {
+      "at": 1678371,
+      "base_start": 1678370,
+      "marks": "َ"
+    },
+    {
+      "at": 1678372,
+      "base_start": 1678371,
+      "marks": "َ"
+    },
+    {
+      "at": 1678373,
+      "base_start": 1678372,
+      "marks": "َ"
+    },
+    {
+      "at": 1678374,
+      "base_start": 1678373,
+      "marks": "ُ"
+    }
+  ],
+  "words": [
+    {
+      "start": 1676575,
+      "end": 1676577,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1676580,
+      "end": 1676583,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676584,
+      "end": 1676589,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676590,
+      "end": 1676598,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676599,
+      "end": 1676603,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676604,
+      "end": 1676606,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676607,
+      "end": 1676611,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676612,
+      "end": 1676614,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676615,
+      "end": 1676620,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676625,
+      "end": 1676628,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676629,
+      "end": 1676632,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676633,
+      "end": 1676635,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676636,
+      "end": 1676638,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676639,
+      "end": 1676642,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676643,
+      "end": 1676650,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676654,
+      "end": 1676657,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676658,
+      "end": 1676661,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676662,
+      "end": 1676665,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676666,
+      "end": 1676670,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676671,
+      "end": 1676676,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676677,
+      "end": 1676682,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676686,
+      "end": 1676690,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676692,
+      "end": 1676695,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676696,
+      "end": 1676701,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676703,
+      "end": 1676706,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676707,
+      "end": 1676711,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676712,
+      "end": 1676716,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676717,
+      "end": 1676721,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676723,
+      "end": 1676727,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676728,
+      "end": 1676732,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676733,
+      "end": 1676737,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676738,
+      "end": 1676740,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676741,
+      "end": 1676746,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676750,
+      "end": 1676753,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676754,
+      "end": 1676761,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676763,
+      "end": 1676766,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676767,
+      "end": 1676770,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676771,
+      "end": 1676776,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676777,
+      "end": 1676780,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676781,
+      "end": 1676784,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676785,
+      "end": 1676787,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676788,
+      "end": 1676793,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676795,
+      "end": 1676798,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676799,
+      "end": 1676803,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676804,
+      "end": 1676808,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676809,
+      "end": 1676813,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676817,
+      "end": 1676823,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676824,
+      "end": 1676827,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676828,
+      "end": 1676833,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676837,
+      "end": 1676840,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676841,
+      "end": 1676844,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676845,
+      "end": 1676849,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676850,
+      "end": 1676852,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676853,
+      "end": 1676856,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676857,
+      "end": 1676863,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676864,
+      "end": 1676870,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676872,
+      "end": 1676874,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676875,
+      "end": 1676881,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676882,
+      "end": 1676887,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676889,
+      "end": 1676890,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1676896,
+      "end": 1676899,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676900,
+      "end": 1676904,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676905,
+      "end": 1676907,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676908,
+      "end": 1676911,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676913,
+      "end": 1676917,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676918,
+      "end": 1676923,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676924,
+      "end": 1676927,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676928,
+      "end": 1676936,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676937,
+      "end": 1676944,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676945,
+      "end": 1676948,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676949,
+      "end": 1676954,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676958,
+      "end": 1676962,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676963,
+      "end": 1676966,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676967,
+      "end": 1676969,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676970,
+      "end": 1676974,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676976,
+      "end": 1676979,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676980,
+      "end": 1676983,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676984,
+      "end": 1676987,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676988,
+      "end": 1676993,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676994,
+      "end": 1676997,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1676998,
+      "end": 1677002,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677004,
+      "end": 1677008,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677009,
+      "end": 1677013,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677014,
+      "end": 1677019,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677023,
+      "end": 1677027,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677028,
+      "end": 1677030,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677032,
+      "end": 1677034,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677035,
+      "end": 1677040,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677041,
+      "end": 1677046,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677050,
+      "end": 1677054,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677056,
+      "end": 1677058,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677059,
+      "end": 1677061,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677062,
+      "end": 1677065,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677066,
+      "end": 1677069,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677070,
+      "end": 1677074,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677075,
+      "end": 1677079,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677080,
+      "end": 1677082,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677083,
+      "end": 1677089,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677091,
+      "end": 1677094,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677095,
+      "end": 1677097,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677098,
+      "end": 1677103,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677104,
+      "end": 1677108,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677109,
+      "end": 1677111,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677112,
+      "end": 1677118,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677122,
+      "end": 1677129,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677130,
+      "end": 1677134,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677135,
+      "end": 1677139,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677140,
+      "end": 1677148,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677149,
+      "end": 1677154,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677156,
+      "end": 1677157,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1677175,
+      "end": 1677178,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677179,
+      "end": 1677182,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677183,
+      "end": 1677185,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677186,
+      "end": 1677190,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677192,
+      "end": 1677195,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677199,
+      "end": 1677202,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677203,
+      "end": 1677206,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677207,
+      "end": 1677212,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677213,
+      "end": 1677218,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677219,
+      "end": 1677222,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677223,
+      "end": 1677230,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677231,
+      "end": 1677234,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677235,
+      "end": 1677239,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677240,
+      "end": 1677247,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677249,
+      "end": 1677256,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677257,
+      "end": 1677261,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677263,
+      "end": 1677268,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677271,
+      "end": 1677274,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677275,
+      "end": 1677280,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677281,
+      "end": 1677286,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677287,
+      "end": 1677290,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677291,
+      "end": 1677294,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677296,
+      "end": 1677299,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677300,
+      "end": 1677304,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677305,
+      "end": 1677308,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677310,
+      "end": 1677311,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1677318,
+      "end": 1677322,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677324,
+      "end": 1677326,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677327,
+      "end": 1677331,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677332,
+      "end": 1677334,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677335,
+      "end": 1677338,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677339,
+      "end": 1677341,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677342,
+      "end": 1677346,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677350,
+      "end": 1677354,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677355,
+      "end": 1677357,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677358,
+      "end": 1677362,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677364,
+      "end": 1677366,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677367,
+      "end": 1677371,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677372,
+      "end": 1677374,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677375,
+      "end": 1677378,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677379,
+      "end": 1677383,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677385,
+      "end": 1677387,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677388,
+      "end": 1677392,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677394,
+      "end": 1677396,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677397,
+      "end": 1677400,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677401,
+      "end": 1677406,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677415,
+      "end": 1677418,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677422,
+      "end": 1677425,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677426,
+      "end": 1677430,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677431,
+      "end": 1677436,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677437,
+      "end": 1677444,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677446,
+      "end": 1677451,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677452,
+      "end": 1677457,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677458,
+      "end": 1677462,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677463,
+      "end": 1677467,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677469,
+      "end": 1677472,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677473,
+      "end": 1677477,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677478,
+      "end": 1677482,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677483,
+      "end": 1677487,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677491,
+      "end": 1677498,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677500,
+      "end": 1677505,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677506,
+      "end": 1677510,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677511,
+      "end": 1677513,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677514,
+      "end": 1677518,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677520,
+      "end": 1677525,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677526,
+      "end": 1677528,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677529,
+      "end": 1677533,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677534,
+      "end": 1677537,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677538,
+      "end": 1677543,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677544,
+      "end": 1677548,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677549,
+      "end": 1677551,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677552,
+      "end": 1677556,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677558,
+      "end": 1677559,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1677565,
+      "end": 1677569,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677570,
+      "end": 1677574,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677575,
+      "end": 1677579,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677581,
+      "end": 1677584,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677585,
+      "end": 1677589,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677590,
+      "end": 1677594,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677595,
+      "end": 1677599,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677601,
+      "end": 1677604,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677605,
+      "end": 1677608,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677609,
+      "end": 1677616,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677619,
+      "end": 1677622,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677623,
+      "end": 1677629,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677630,
+      "end": 1677633,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677636,
+      "end": 1677639,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677640,
+      "end": 1677643,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677644,
+      "end": 1677646,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677647,
+      "end": 1677652,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677653,
+      "end": 1677657,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677658,
+      "end": 1677663,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677664,
+      "end": 1677667,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677668,
+      "end": 1677673,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677674,
+      "end": 1677676,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677677,
+      "end": 1677682,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677684,
+      "end": 1677689,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677690,
+      "end": 1677692,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677693,
+      "end": 1677698,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677700,
+      "end": 1677701,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1677708,
+      "end": 1677712,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677713,
+      "end": 1677716,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677717,
+      "end": 1677720,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677721,
+      "end": 1677726,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677727,
+      "end": 1677730,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677731,
+      "end": 1677735,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677739,
+      "end": 1677743,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677744,
+      "end": 1677746,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677747,
+      "end": 1677752,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677754,
+      "end": 1677757,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677758,
+      "end": 1677762,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677763,
+      "end": 1677767,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677768,
+      "end": 1677772,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677774,
+      "end": 1677777,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677778,
+      "end": 1677781,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677782,
+      "end": 1677787,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677788,
+      "end": 1677791,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677792,
+      "end": 1677795,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677798,
+      "end": 1677800,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677801,
+      "end": 1677805,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677806,
+      "end": 1677809,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677812,
+      "end": 1677817,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677818,
+      "end": 1677822,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677829,
+      "end": 1677834,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677835,
+      "end": 1677840,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677841,
+      "end": 1677844,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677848,
+      "end": 1677852,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677853,
+      "end": 1677856,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677857,
+      "end": 1677862,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677864,
+      "end": 1677867,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677868,
+      "end": 1677871,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677872,
+      "end": 1677874,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677875,
+      "end": 1677879,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677880,
+      "end": 1677884,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677888,
+      "end": 1677891,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677894,
+      "end": 1677899,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677900,
+      "end": 1677902,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677903,
+      "end": 1677905,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677906,
+      "end": 1677910,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677911,
+      "end": 1677915,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677916,
+      "end": 1677919,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677920,
+      "end": 1677924,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677925,
+      "end": 1677929,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677930,
+      "end": 1677934,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677936,
+      "end": 1677938,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677939,
+      "end": 1677943,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677949,
+      "end": 1677954,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677955,
+      "end": 1677959,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677960,
+      "end": 1677965,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677969,
+      "end": 1677973,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677974,
+      "end": 1677977,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677978,
+      "end": 1677981,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677982,
+      "end": 1677989,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677990,
+      "end": 1677993,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677994,
+      "end": 1677997,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1677999,
+      "end": 1678002,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678003,
+      "end": 1678008,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678009,
+      "end": 1678014,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678015,
+      "end": 1678018,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678019,
+      "end": 1678025,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678027,
+      "end": 1678029,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678030,
+      "end": 1678034,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678035,
+      "end": 1678038,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678041,
+      "end": 1678045,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678046,
+      "end": 1678052,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678053,
+      "end": 1678058,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678059,
+      "end": 1678061,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678062,
+      "end": 1678065,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678066,
+      "end": 1678069,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678070,
+      "end": 1678074,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678076,
+      "end": 1678080,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678081,
+      "end": 1678087,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678089,
+      "end": 1678094,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678110,
+      "end": 1678113,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678114,
+      "end": 1678118,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678119,
+      "end": 1678125,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678126,
+      "end": 1678131,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678136,
+      "end": 1678138,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678139,
+      "end": 1678142,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678143,
+      "end": 1678149,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678150,
+      "end": 1678153,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678154,
+      "end": 1678160,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678163,
+      "end": 1678165,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678166,
+      "end": 1678168,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678169,
+      "end": 1678173,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678174,
+      "end": 1678179,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678180,
+      "end": 1678182,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678183,
+      "end": 1678189,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678194,
+      "end": 1678198,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678199,
+      "end": 1678203,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678204,
+      "end": 1678208,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678209,
+      "end": 1678216,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678219,
+      "end": 1678222,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678224,
+      "end": 1678228,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678229,
+      "end": 1678233,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678234,
+      "end": 1678238,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678240,
+      "end": 1678243,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678244,
+      "end": 1678248,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678249,
+      "end": 1678253,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678254,
+      "end": 1678258,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678262,
+      "end": 1678266,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678267,
+      "end": 1678272,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678274,
+      "end": 1678275,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1678277,
+      "end": 1678283,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678284,
+      "end": 1678288,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678291,
+      "end": 1678297,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678298,
+      "end": 1678301,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678302,
+      "end": 1678304,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678305,
+      "end": 1678308,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678310,
+      "end": 1678311,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1678313,
+      "end": 1678316,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678317,
+      "end": 1678323,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678325,
+      "end": 1678326,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    },
+    {
+      "start": 1678333,
+      "end": 1678337,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678338,
+      "end": 1678341,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678342,
+      "end": 1678347,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678348,
+      "end": 1678351,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678352,
+      "end": 1678354,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678355,
+      "end": 1678358,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678359,
+      "end": 1678361,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678362,
+      "end": 1678366,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678367,
+      "end": 1678369,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678370,
+      "end": 1678374,
+      "status": "complete",
+      "reason": ""
+    },
+    {
+      "start": 1678376,
+      "end": 1678377,
+      "status": "not_applicable",
+      "reason": "عدد أو رمز/لفظ غير عربي؛ محفوظ حرفيًا."
+    }
+  ]
+}

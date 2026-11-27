@@ -1,22 +1,17 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { Copy } from 'lucide-react';
 import type { ReadingBlock, ReadingRun, ReadingView } from './api';
 import { number } from './api';
-import { FormattedText } from './formatted-text';
+import { FormattedText, PageReference, citationFor } from './formatted-text';
+import { Evidence, Pagination } from './components';
+import { scopeLabels, stanceLabels } from './topic-labels';
 import { clusterText, diacriticsByBase, sourceClusters, usableDiacritics } from './diacritics-text';
 import type { AddedDiacritic, PilotAnnotations, PilotPresentation, PilotTopics, SourceCriticism, SourceRange, TopicAudit } from './pilot-types';
 
 const overlaps = (a: SourceRange, start: number, end: number) => a.start < end && a.end > start;
 const covers = (ranges: SourceRange[], start: number, end: number) => ranges.some(a => a.start <= start && a.end >= end);
-
-function PageRun({ run }: { run: ReadingRun }) {
-  const [open, setOpen] = useState(false);
-  return <span className="page-anchor" data-source-start={run.source_char_start} data-source-end={run.source_char_end}>
-    <button type="button" className="page-reference-button" aria-label={`إحالة ${run.text}`} aria-expanded={open} onClick={() => setOpen(!open)} onKeyDown={e => { if (e.key === 'Escape') setOpen(false); }}><bdi>{run.is_unknown ? 'صفحة غير محددة' : run.text}</bdi></button>
-    {open && <span className="page-popover" role="note"><bdi>{run.raw_marker ?? run.text}</bdi><br />{run.is_unknown ? 'علامة صفرية؛ لا تعيّن صفحة.' : 'علامة OpenITI خام، غير محققة طباعيًا.'}</span>}
-  </span>;
-}
 
 const NO_CRITICISM: SourceCriticism[] = [];
 interface InlineProps { run: ReadingRun; from: number; to: number; annotations: PilotAnnotations; criticism: SourceCriticism[]; inlineQuotes: boolean; start?: number; end?: number }
@@ -24,7 +19,7 @@ function Inline({ run, from, to, annotations, criticism, inlineQuotes, start, en
   if (run.type === 'annotation') return null;
   if (run.type === 'virtual_space') return run.source_char_start >= from && run.source_char_start < to ? <>{run.text}</> : null;
   if (run.source_char_end <= from || run.source_char_start >= to) return null;
-  if (run.type === 'page') return run.source_char_start >= from && run.source_char_start < to ? <PageRun run={run} /> : null;
+  if (run.type === 'page') return run.source_char_start >= from && run.source_char_start < to ? <PageReference run={run} start={start} end={end} /> : null;
   const a = Math.max(from, run.source_char_start), b = Math.min(to, run.source_char_end);
   const cuts = new Set([a, b]);
   for (const r of [...annotations.names, ...annotations.keywords, ...annotations.bold, ...annotations.footnotes, ...criticism, ...(inlineQuotes ? annotations.quotes : [])]) {
@@ -189,31 +184,73 @@ export function PilotReader({ presentation, view, start, end, showAddedDiacritic
         <span className="pilot-footnote-raw">{start !== undefined && end !== undefined && overlaps(note, start, end) ? <>{Array.from(note.raw).slice(0, Math.max(0, start - note.start)).join('')}<mark data-source-start={Math.max(start, note.start)} data-source-end={Math.min(end, note.end)}>{Array.from(note.raw).slice(Math.max(0, start - note.start), Math.min(note.end - note.start, end - note.start)).join('')}</mark>{Array.from(note.raw).slice(Math.min(note.end - note.start, end - note.start)).join('')}</> : note.raw}</span>
         <span className="pilot-footnote-context">{note.context}</span>
         <button type="button" className="text-link" onClick={() => revealNote(note)}>موضع الإشارة في المتن</button>
+        {note.body_start !== undefined && note.body_end !== undefined &&
+          <Link className="text-link" to={`/reader/${presentation.biography_id}?start=${note.body_start}&end=${note.body_end}`}>افتح متن الحاشية الموثق</Link>}
       </li>)}</ol>
     </details>
   </div>;
 }
 
 export const relationLabels: Record<string, string> = { event: 'موقف', saying: 'قول', description: 'وصف', discussion: 'مناقشة', passing: 'ذكر عابر' };
-export const scopeLabels: Record<string, string> = { biography_subject: 'يتصل بصاحب الترجمة', mentioned_person: 'يتصل بشخص مذكور', general_context: 'سياق عام داخل الترجمة' };
-export const stanceLabels: Record<string, string> = { reported: 'خبر منقول', negated: 'عبارة منفية', accusation: 'اتهام منقول', contested: 'قول مختلف فيه', criticism: 'نقد رواية' };
 export function AuditEvidence({ item }: { item: TopicAudit }) {
+  const [copied, setCopied] = useState(false);
+  const [copyError, setCopyError] = useState(false);
+  const crossed = Boolean(item.page_marker_crossed || (item.first_page_marker && item.last_page_marker && item.first_page_marker !== item.last_page_marker));
   return <div className="pilot-topic-evidence">
     <div className="pilot-audit-meta"><span className={`status ${item.human_status === 'reviewed' ? 'approved' : ''}`}>{item.human_status === 'reviewed' ? (item.agent_decision === 'exclude' ? 'استبعاد معتمد بشريًا' : 'معتمد بشريًا') : item.human_status === 'rejected' ? 'توصية الوكيل مرفوضة بشريًا' : 'فحص نصي بواسطة وكيل — بانتظار اعتمادك'}</span><span>{relationLabels[item.relation_type] ?? item.relation_type} · {scopeLabels[item.subject_scope] ?? item.subject_scope} · {stanceLabels[item.stance] ?? item.stance}</span></div>
     <blockquote dir="rtl">{item.reading_view ? <FormattedText view={item.reading_view} /> : item.evidence_text}</blockquote>
     <p className="small">سبب الربط: {item.rationale}</p>
     {item.context_text && item.context_text !== item.evidence_text && <details className="context-details"><summary>السياق المتصل للشاهد ونقده إن ورد</summary><pre className="original-text">{item.context_text}</pre></details>}
-    <Link className="text-link" to={`/reader/${item.biography_id}?start=${item.context_char_start ?? item.source_char_start}&end=${item.context_char_end ?? item.source_char_end}`}>اقرأ الشاهد في سياقه</Link>
+    <div className="evidence-footer">
+      <div className="reference">
+        {item.source_id !== undefined && <span>مصدر {number(item.source_id)}</span>}
+        {item.source_sha256 && <span title={item.source_sha256}>SHA-256 <bdi>{item.source_sha256.slice(0, 12)}</bdi></span>}
+        {item.source_ordinal !== undefined && <span>ترتيب الترجمة {number(item.source_ordinal)}</span>}
+        <span>نطاق الشاهد: <bdi>[{item.source_char_start}, {item.source_char_end})</bdi></span>
+        {crossed ? (
+          <span><bdi>{item.first_page_marker ?? 'غير محددة'}</bdi> إلى <bdi>{item.last_page_marker ?? 'غير محددة'}</bdi> · يعبر نطاق صفحة، غير محقق طباعيًا</span>
+        ) : (item.first_page_marker ?? item.page_marker) ? (
+          <span><bdi>{item.first_page_marker ?? item.page_marker}</bdi> · إحالة غير محققة طباعيًا</span>
+        ) : (
+          <span>الصفحة غير محققة</span>
+        )}
+      </div>
+      <div className="actions">
+        <Link className="text-link" to={`/reader/${item.biography_id}?start=${item.source_char_start}&end=${item.source_char_end}`}>اقرأ الشاهد في سياقه</Link>
+        <button
+          type="button"
+          className="icon-button"
+          aria-label="نسخ الشاهد المنسق مع المرجع"
+          title={copyError ? 'تعذر النسخ في هذا المتصفح' : copied ? 'تم النسخ' : 'نسخ الشاهد المنسق مع المرجع'}
+          onClick={async () => {
+            try {
+              await navigator.clipboard.writeText(`${item.reading_view?.plain_text ?? item.evidence_text}\n\n${citationFor(item)}`);
+              setCopied(true);
+              setTimeout(() => setCopied(false), 1800);
+            } catch {
+              setCopyError(true);
+            }
+          }}
+        >
+          <Copy size={17} />
+        </button>
+      </div>
+    </div>
   </div>;
 }
-export function PilotTopicsPanel({ data, biographyId }: { data: PilotTopics; biographyId: number }) {
-  if (!data.pilot) return null;
-  const topics = data.items.map(topic => ({ ...topic, evidence: topic.evidence.filter(item => item.agent_decision !== 'exclude' && item.human_status !== 'rejected' && (item.agent_decision === 'supported' || item.human_status === 'reviewed')) })).filter(topic => topic.evidence.length > 0);
+export function PilotTopicsPanel({ data, biographyId, page, setPage }: { data: PilotTopics; biographyId: number; page: number; setPage: (page: number) => void }) {
   return <section className="panel pilot-topics" aria-label="موضوعات الترجمة وشواهدها">
-    <div className="panel-title"><h2>موضوعات وردت داخل الترجمة</h2><Link className="text-link" to={`/pilot/reviews?biography_id=${biographyId}`}>مراجعة مقترحات العينة</Link></div>
-    <p className="muted small">صلة الموضوع بمقطع لا تعني أنه وصف لصاحب الترجمة. المقترحات النصية مستقلة عن الاعتماد البشري.</p>
-    <p className="small">فحص الوكلاء: {number(data.coverage.agent_checked)} من {number(data.coverage.total)} مقطعًا · مراجعة بشرية: {number(data.coverage.human_checked)} · دلالة غير محسومة: {number(data.coverage.uncertain)} · لا موضوع واضح: {number(data.coverage.no_clear_topic)}</p>
-    {topics.map(topic => <details key={topic.topic_id} className="pilot-topic-row"><summary>{topic.name} <span className="muted small">{number(topic.evidence.length)} شواهد · {number(topic.evidence.filter(item => item.human_status === 'reviewed').length)} معتمدًا بشريًا</span></summary>{topic.dictionary_status?.includes('proposed') && <p className="small muted">موضوع مقترح يحتاج مراجعة.</p>}{topic.evidence.map(item => <AuditEvidence key={item.id} item={item} />)}</details>)}
-    {!topics.length && <p>لم تُنشر مقترحات موضوعية مدعومة لهذه الترجمة بعد.</p>}
+    <div className="panel-title"><h2>موضوعات وردت داخل الترجمة</h2>{data.pilot && <Link className="text-link" to={`/pilot/reviews?biography_id=${biographyId}`}>مراجعة مقترحات العينة</Link>}</div>
+    <p className="muted small">الشواهد مرتبطة بمقاطع محددة داخل الترجمة. تظهر حالة المراجعة لكل شاهد.</p>
+    {data.pilot && <p className="small">فحص الوكلاء: {number(data.coverage.agent_checked)} من {number(data.coverage.total)} مقطعًا · مراجعة بشرية: {number(data.coverage.human_checked)} · دلالة غير محسومة: {number(data.coverage.uncertain)} · لا موضوع واضح: {number(data.coverage.no_clear_topic)}</p>}
+    {data.items.map(topic => <details key={topic.topic_id} className="pilot-topic-row">
+      <summary>{topic.name} <span className="muted small">{number(topic.evidence_count)} شواهد · {number(topic.human_reviewed_count)} معتمدًا بشريًا</span></summary>
+      {topic.dictionary_status?.includes('proposed') && <p className="small muted">موضوع مقترح يحتاج مراجعة.</p>}
+      {topic.evidence.map(item => item.origin === 'canonical'
+        ? <Evidence key={item.id} item={item} />
+        : <AuditEvidence key={item.id} item={item} />)}
+    </details>)}
+    {!data.items.length && <p>لا توجد شواهد مفهرسة لهذه الترجمة.</p>}
+    <Pagination data={data} page={page} setPage={setPage} />
   </section>;
 }
