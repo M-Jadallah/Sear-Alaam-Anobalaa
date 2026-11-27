@@ -107,25 +107,26 @@ def build_qa_compose(template_path, api_image, web_image, network, public_origin
     web = services["web"]
     web["image"] = web_image
     web["ports"] = ["127.0.0.1:18080:8080"]
+    web.pop("labels", None)
     # Attach web to a disposable external bridge network so 127.0.0.1:18080 is
     # reachable from the CI runner while init/siyar-api/backup remain strictly on
     # the internal 'private' network with zero Internet access.
     web_networks = web.get("networks")
     if isinstance(web_networks, dict):
-        web_networks = dict(web_networks)
+        web_networks = {k: v for k, v in web_networks.items() if k != "coolify"}
         web_networks["qa_ingress"] = {}
     else:
-        net_list = list(web_networks or ["private"])
+        net_list = [n for n in (web_networks or ["private"]) if n != "coolify"]
         if "private" not in net_list:
             net_list.append("private")
         if "qa_ingress" not in net_list:
             net_list.append("qa_ingress")
         web_networks = net_list
     web["networks"] = web_networks
-    networks = dict(data.get("networks") or {})
-    networks["private"] = {"internal": True}
-    networks["qa_ingress"] = {"external": True, "name": network}
-    data["networks"] = networks
+    data["networks"] = {
+        "private": {"internal": True},
+        "qa_ingress": {"external": True, "name": network},
+    }
     data["volumes"] = {
         "library": {"name": network + "-data"},
         "backups": {"name": network + "-backups"},

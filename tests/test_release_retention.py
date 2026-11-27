@@ -163,7 +163,7 @@ def test_release_compose_template_invariants_and_render_stamps_all_digests():
     template_path = ROOT / "deploy" / "docker-compose.release.yml"
     template_text = template_path.read_text(encoding="utf-8")
     assert ":?" not in template_text
-    assert "traefik." not in template_text.lower()
+    assert "traefik.http." not in template_text.lower()
     for line in template_text.splitlines():
         stripped = line.lstrip()
         if stripped.startswith("#"):
@@ -180,6 +180,12 @@ def test_release_compose_template_invariants_and_render_stamps_all_digests():
     for name, service in services.items():
         assert "build" not in service, f"Release template service {name} must not define build:"
         assert "image" in service
+        if name == "web":
+            assert service["networks"] == ["private", "coolify"]
+            assert service["labels"] == ["traefik.docker.network=coolify"]
+        else:
+            assert service["networks"] == ["private"]
+    assert parsed["networks"] == {"private": {"internal": True}, "coolify": {"external": True, "name": "coolify"}}
     assert template_text.count("ghcr.io/m-jadallah/sear-alaam-anobalaa-api:unreleased") == 3
     assert template_text.count("ghcr.io/m-jadallah/sear-alaam-anobalaa-web:unreleased") == 1
 
@@ -252,7 +258,10 @@ def test_container_qa_build_qa_compose_strips_coolify_keys_and_isolates_siyar_ap
     web = services["web"]
     assert web["image"] == "siyar-qa-web:local"
     assert web["ports"] == ["127.0.0.1:18080:8080"]
+    assert "labels" not in web
+    assert "coolify" not in web["networks"]
     assert set(web["networks"]) == {"private", "qa_ingress"}
+    assert "coolify" not in spec["networks"]
     assert spec["networks"]["private"] == {"internal": True}
     assert spec["networks"]["qa_ingress"] == {"external": True, "name": "siyar-qa-abc123"}
     assert spec["volumes"] == {

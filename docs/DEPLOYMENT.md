@@ -4,7 +4,7 @@
 
 ## مسارا النشر المعتمدان (Coolify Managed Compose Mode)
 
-يُدار النشر في Coolify بوضع **Docker Compose المُدار (Raw Compose = معطّل، وهو الوضع الافتراضي)**. لا يحتوي ملف Compose على `name:` علوي أو ملصقات Traefik يدوية أو مراجع YAML (`x-*`/`<<:`) أو صيغة `:?` لتوافق محلل Coolify؛ يضبط Coolify الشبكة وشهادات TLS والتوجيه لخدمة `web` على المنفذ `8080`. اسم خدمة الواجهة الخلفية الداخلي هو `siyar-api` لمنع تصادم أسماء DNS مع التطبيقات الأخرى.
+يُدار النشر في Coolify بوضع **Docker Compose المُدار (Raw Compose = معطّل، وهو الوضع الافتراضي)**. لا يحتوي ملف Compose على `name:` علوي أو ملصقات موجهات Traefik اليدوية (`traefik.http.*`) أو مراجع YAML (`x-*`/`<<:`) أو صيغة `:?` لتوافق محلل Coolify؛ تتصل خدمة `web` وحدها بشبكة `coolify` الخارجية إلى جانب `private` مع تثبيت `traefik.docker.network=coolify` حتى يصل وكيل Traefik إلى منفذ `8080` دون أن يختار الشبكة الداخلية، بينما تبقى خدمات `init` و`siyar-api` و`backup` معزولة تمامًا داخل الشبكة الداخلية `private`. اسم خدمة الواجهة الخلفية الداخلي هو `siyar-api` لمنع تصادم أسماء DNS مع التطبيقات الأخرى.
 
 | المسار | الفرع والملف | البحث الدلالي ONNX | البناء على VPS | الملاءمة |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ python -m backend.semantic prepare --runtime onnx-portable \
 
 1. تحقق من إشارة سجل A للدومين إلى VPS (وأزل أي سجل AAAA لا يعمل). على VPS بذاكرة 2GB تأكد من وجود ملف swap (≥ 2GiB) لتغطية ذروة بناء `web` (Node/Vite).
 2. في Coolify أنشئ موردًا جديدًا من نوع **Docker Compose** مرتبطًا بالمستودع `M-Jadallah/Sear-Alaam-Anobalaa` على الفرع `main`، مع `Base Directory = /` و`Docker Compose Location = /docker-compose.yml`، وأبقِ **Raw Compose = معطّل (OFF)**.
-3. من إعدادات الخدمة `web` في واجهة Coolify عيّن الدومين المطلوب (مثل `https://sear-alaam-anobalaa.jadallah.work:8080` أو المنفذ الداخلي `8080`).
+3. من إعدادات الخدمة `web` في واجهة Coolify (حقل **Domains for `web`**) عيّن الدومين مع المنفذ الداخلي `:8080` صراحةً (مثل `https://sear-alaam-anobalaa.jadallah.work:8080`) ليوجه Traefik الطلبات إلى منفذ nginx الداخلي `8080` بينما يزور المستخدمون الدومين قياسيًا دون `:8080`.
 4. أضف متغيرات البيئة في Coolify (ولا تضعها في Git أبدًا):
    - `SIYAR_ADMIN_USERNAME`: اسم المدير.
    - `SIYAR_ADMIN_PASSWORD`: كلمة مرور بين 14 و1024 حرفًا (يرفض التطبيق القيم الناقصة أو النصوص الافتراضية).

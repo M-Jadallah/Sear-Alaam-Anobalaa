@@ -119,8 +119,11 @@ services:
         condition: service_healthy
     networks:
       - private
+      - coolify
     expose:
       - '8080'
+    labels:
+      - traefik.docker.network=coolify
     restart: unless-stopped
     mem_limit: 64m
     memswap_limit: 64m
@@ -206,3 +209,6 @@ volumes:
 networks:
   private:
     internal: true
+  coolify:
+    external: true
+    name: coolify

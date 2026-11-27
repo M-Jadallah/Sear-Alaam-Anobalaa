@@ -293,7 +293,7 @@ def test_root_compose_coolify_managed_invariants_and_dynamic_healthcheck():
     compose_text = (root / "docker-compose.yml").read_text(encoding="utf-8")
     assert ":unreleased" not in compose_text
     assert ":?" not in compose_text
-    assert "traefik." not in compose_text.lower()
+    assert "traefik.http." not in compose_text.lower()
     for line in compose_text.splitlines():
         stripped = line.lstrip()
         if stripped.startswith("#"):
@@ -316,7 +316,11 @@ def test_root_compose_coolify_managed_invariants_and_dynamic_healthcheck():
         assert service["read_only"] is True
         assert "no-new-privileges:true" in service["security_opt"]
         assert "ALL" in service["cap_drop"]
-        assert service["networks"] == ["private"]
+        if name == "web":
+            assert service["networks"] == ["private", "coolify"]
+            assert service["labels"] == ["traefik.docker.network=coolify"]
+        else:
+            assert service["networks"] == ["private"]
 
     assert services["init"]["mem_limit"] == "512m"
     assert services["siyar-api"]["mem_limit"] == "1024m"
@@ -327,7 +331,7 @@ def test_root_compose_coolify_managed_invariants_and_dynamic_healthcheck():
     assert services["backup"]["stop_grace_period"] == "30s"
     assert data["volumes"]["library"]["name"] == "siyar-library-data"
     assert data["volumes"]["backups"]["name"] == "siyar-library-backups"
-    assert data["networks"] == {"private": {"internal": True}}
+    assert data["networks"] == {"private": {"internal": True}, "coolify": {"external": True, "name": "coolify"}}
 
     hc_cmd = services["siyar-api"]["healthcheck"]["test"]
     assert hc_cmd[:3] == ["CMD", "python", "-c"]
