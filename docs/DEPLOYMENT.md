@@ -69,7 +69,7 @@ python -m backend.semantic prepare --runtime onnx-portable \
 |---|---:|---:|---:|---|
 | `init` | **512MiB** | 0.5 CPU | 32MiB | حاوية تشغيل لمرة واحدة (`restart: 'no'`) وتنتهي قبل بدء `siyar-api` (صفر ذاكرة مستمرة) |
 | `siyar-api` | **1024MiB** | 1.0 CPU | 32MiB | `pids_limit: 96`، عامل استدلال واحد وخيط CPU واحد، 3 طلبات منتظرة، 429 للخامس، مهلة 60 ثانية، وحد 2 خيط لقراءة SQLite و16 اتصالًا متزامنًا |
-| `web` | **64MiB** | 0.1 CPU | 16MiB | `nginx/nginx-unprivileged`، `client_max_body_size 256k`، حدود سرعة `login`/`semantic`/`public`، وتخزين مؤقت محدّد للاستجابات |
+| `web` | **64MiB** | 0.1 CPU | 16MiB | `nginxinc/nginx-unprivileged`، `client_max_body_size 256k`، حدود سرعة `login`/`semantic`/`public`، وتخزين مؤقت محدّد للاستجابات |
 | `backup` | **128MiB** | 0.25 CPU | 32MiB | ضغط gzip متدفق بتفريغ ذاكرة القرص كل 16MiB ومهلة لقطة 300 ثانية |
 
 مجموع الحاويات المستمرة عند الذروة النظرية = `1024 + 64 + 128 = 1216MiB` (أقل من سقف القبول `1229MiB`). افحص دومًا استخدام Coolify والتطبيقات الأخرى على المضيف نفسه؛ حدود الحاويات لا تضمن وحدها هامش الذاكرة الحرة على المضيف.

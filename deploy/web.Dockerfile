@@ -4,7 +4,7 @@ COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
 COPY frontend ./
 RUN npm run build
-FROM nginx/nginx-unprivileged:1.28-alpine
+FROM nginxinc/nginx-unprivileged:1.28-alpine
 COPY deploy/nginx.conf /etc/nginx/nginx.conf
 COPY deploy/proxy_params /etc/nginx/proxy_params_siyar
 COPY --from=build /src/dist /usr/share/nginx/html

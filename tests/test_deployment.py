@@ -379,8 +379,8 @@ def test_dockerfiles_and_nginx_config_invariants():
             for src in tokens:
                 assert (root / src).exists(), f"Missing Dockerfile COPY source: {src}"
 
-    assert "FROM nginx/nginx-unprivileged:1.28-alpine" in web_df
-    assert "nginxinc/nginx-unprivileged" not in web_df
+    assert "FROM nginxinc/nginx-unprivileged:1.28-alpine" in web_df
+    assert "FROM nginx/nginx-unprivileged:" not in web_df
     assert 'ENTRYPOINT ["nginx", "-g", "daemon off;"]' in web_df
 
     nginx_conf = (root / "deploy" / "nginx.conf").read_text(encoding="utf-8")
