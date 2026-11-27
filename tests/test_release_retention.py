@@ -175,8 +175,13 @@ def test_release_compose_template_invariants_and_render_stamps_all_digests():
     assert "name" not in parsed
     services = parsed["services"]
     assert set(services) == {"init", "siyar-api", "web", "backup"}
+    assert list(services)[0] == "web"
     assert "api" not in services
     assert services["init"]["exclude_from_hc"] is True
+    for hc_service in ("web", "siyar-api", "backup"):
+        assert "healthcheck" in services[hc_service]
+    assert services["web"]["healthcheck"]["start_period"] == "15s"
+    assert services["backup"]["healthcheck"]["test"] == ["CMD", "sh", "-c", "test -r /state/library.sqlite3 && test -w /backups"]
     for name, service in services.items():
         assert "build" not in service, f"Release template service {name} must not define build:"
         assert "image" in service
@@ -214,6 +219,22 @@ def test_container_qa_validate_root_compose_accepts_current_and_rejects_coolify_
     assert set(validated["services"]) == {"init", "siyar-api", "web", "backup"}
 
     valid_base = (ROOT / "docker-compose.yml").read_text(encoding="utf-8")
+    parsed_base = yaml.safe_load(valid_base)
+
+    reordered_data = dict(parsed_base)
+    reordered_data["services"] = {
+        "init": parsed_base["services"]["init"],
+        "web": parsed_base["services"]["web"],
+        "siyar-api": parsed_base["services"]["siyar-api"],
+        "backup": parsed_base["services"]["backup"],
+    }
+
+    no_backup_hc = yaml.safe_load(valid_base)
+    no_backup_hc["services"]["backup"].pop("healthcheck", None)
+
+    no_init_exclude = yaml.safe_load(valid_base)
+    no_init_exclude["services"]["init"].pop("exclude_from_hc", None)
+
     cases = [
         (valid_base + "\n# ghcr.io/x/y:unreleased\n", ":unreleased"),
         (valid_base.replace("${SIYAR_ADMIN_PASSWORD}", "${SIYAR_ADMIN_PASSWORD:?missing}"), ":\\?"),
@@ -223,6 +244,9 @@ def test_container_qa_validate_root_compose_accepts_current_and_rejects_coolify_
         (valid_base.replace("    build:\n      context: .\n      dockerfile: deploy/web.Dockerfile\n", ""), "build configuration"),
         (valid_base + "\nservices:\n  init:\n    <<: *common\n", "merge key"),
         (valid_base.replace("  init:\n", "  init: &init_anchor\n"), "anchor/alias"),
+        (yaml.safe_dump(reordered_data, sort_keys=False), "must list 'web' first"),
+        (yaml.safe_dump(no_backup_hc, sort_keys=False), "must define a healthcheck"),
+        (yaml.safe_dump(no_init_exclude, sort_keys=False), "exclude_from_hc"),
     ]
     for index, (content, pattern) in enumerate(cases):
         bad_file = tmp_path / f"bad-{index}.yml"

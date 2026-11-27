@@ -1,47 +1,42 @@
 # Direct Coolify Managed Compose deployment from main (lexical-only unless semantic artifacts exist).
 # For prebuilt GHCR images with offline Arabic semantic search, CI stamps deploy/docker-compose.release.yml onto the production branch.
 services:
-  init:
+  web:
     build:
       context: .
-      dockerfile: deploy/api.Dockerfile
-    command: [python, -m, backend.deployment, init]
-    exclude_from_hc: true
-    environment:
-      SIYAR_MODE: production
-      SIYAR_PUBLIC_ORIGIN: ${SIYAR_PUBLIC_ORIGIN:-https://sear-alaam-anobalaa.jadallah.work}
-      SIYAR_DB: /state/library.sqlite3
-      SIYAR_AUTH_DB: /state/auth.sqlite3
-      SIYAR_BACKUP_DIR: /backups
-      SIYAR_SOURCE: /app/data/source.mARkdown
-      SIYAR_MODEL_DIR: /opt/siyar/models
-      SIYAR_MODEL_PROFILE: arabic-retrieval-v1
-      SIYAR_SEMANTIC_DIR: /opt/siyar/semantic
-      SIYAR_CPU_THREADS: '1'
-      SIYAR_RERANK_BATCH: '1'
-      SIYAR_SEARCH_TIMEOUT: '60'
-      SIYAR_ONNX_TOKENIZER: rust
-      OMP_NUM_THREADS: '1'
-      OPENBLAS_NUM_THREADS: '1'
-      TOKENIZERS_PARALLELISM: 'false'
-      HF_HUB_OFFLINE: '1'
-      TRANSFORMERS_OFFLINE: '1'
-    volumes:
-      - library:/state
-      - backups:/backups
+      dockerfile: deploy/web.Dockerfile
+    depends_on:
+      siyar-api:
+        condition: service_healthy
     networks:
       - private
-    restart: 'no'
-    mem_limit: 512m
-    memswap_limit: 512m
-    cpus: 0.5
+      - coolify
+    expose:
+      - '8080'
+    labels:
+      - traefik.docker.network=coolify
+    restart: unless-stopped
+    mem_limit: 64m
+    memswap_limit: 64m
+    cpus: 0.1
     read_only: true
     tmpfs:
-      - '/tmp:size=32m,mode=1777'
+      - '/tmp:size=16m,mode=1777'
     security_opt:
       - no-new-privileges:true
     cap_drop:
       - ALL
+    healthcheck:
+      test:
+        - CMD
+        - wget
+        - -q
+        - --spider
+        - http://127.0.0.1:8080/healthz
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
     logging:
       driver: json-file
       options:
@@ -110,46 +105,6 @@ services:
       options:
         max-size: 5m
         max-file: '2'
-  web:
-    build:
-      context: .
-      dockerfile: deploy/web.Dockerfile
-    depends_on:
-      siyar-api:
-        condition: service_healthy
-    networks:
-      - private
-      - coolify
-    expose:
-      - '8080'
-    labels:
-      - traefik.docker.network=coolify
-    restart: unless-stopped
-    mem_limit: 64m
-    memswap_limit: 64m
-    cpus: 0.1
-    read_only: true
-    tmpfs:
-      - '/tmp:size=16m,mode=1777'
-    security_opt:
-      - no-new-privileges:true
-    cap_drop:
-      - ALL
-    healthcheck:
-      test:
-        - CMD
-        - wget
-        - -q
-        - --spider
-        - http://127.0.0.1:8080/healthz
-      interval: 30s
-      timeout: 5s
-      retries: 3
-    logging:
-      driver: json-file
-      options:
-        max-size: 5m
-        max-file: '2'
   backup:
     build:
       context: .
@@ -196,6 +151,62 @@ services:
     cap_drop:
       - ALL
     stop_grace_period: 30s
+    healthcheck:
+      test:
+        - CMD
+        - sh
+        - -c
+        - test -r /state/library.sqlite3 && test -w /backups
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: '2'
+  init:
+    build:
+      context: .
+      dockerfile: deploy/api.Dockerfile
+    command: [python, -m, backend.deployment, init]
+    exclude_from_hc: true
+    environment:
+      SIYAR_MODE: production
+      SIYAR_PUBLIC_ORIGIN: ${SIYAR_PUBLIC_ORIGIN:-https://sear-alaam-anobalaa.jadallah.work}
+      SIYAR_DB: /state/library.sqlite3
+      SIYAR_AUTH_DB: /state/auth.sqlite3
+      SIYAR_BACKUP_DIR: /backups
+      SIYAR_SOURCE: /app/data/source.mARkdown
+      SIYAR_MODEL_DIR: /opt/siyar/models
+      SIYAR_MODEL_PROFILE: arabic-retrieval-v1
+      SIYAR_SEMANTIC_DIR: /opt/siyar/semantic
+      SIYAR_CPU_THREADS: '1'
+      SIYAR_RERANK_BATCH: '1'
+      SIYAR_SEARCH_TIMEOUT: '60'
+      SIYAR_ONNX_TOKENIZER: rust
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+    volumes:
+      - library:/state
+      - backups:/backups
+    networks:
+      - private
+    restart: 'no'
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 0.5
+    read_only: true
+    tmpfs:
+      - '/tmp:size=32m,mode=1777'
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
     logging:
       driver: json-file
       options:

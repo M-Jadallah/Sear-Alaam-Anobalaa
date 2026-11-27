@@ -27,12 +27,12 @@ python -m backend.semantic prepare --runtime onnx-portable \
 
 1. تحقق من إشارة سجل A للدومين إلى VPS (وأزل أي سجل AAAA لا يعمل). على VPS بذاكرة 2GB تأكد من وجود ملف swap (≥ 2GiB) لتغطية ذروة بناء `web` (Node/Vite).
 2. في Coolify أنشئ موردًا جديدًا من نوع **Docker Compose** مرتبطًا بالمستودع `M-Jadallah/Sear-Alaam-Anobalaa` على الفرع `main`، مع `Base Directory = /` و`Docker Compose Location = /docker-compose.yml`، وأبقِ **Raw Compose = معطّل (OFF)**.
-3. من إعدادات الخدمة `web` في واجهة Coolify (حقل **Domains for `web`**) عيّن الدومين مع المنفذ الداخلي `:8080` صراحةً (مثل `https://sear-alaam-anobalaa.jadallah.work:8080`) ليوجه Traefik الطلبات إلى منفذ nginx الداخلي `8080` بينما يزور المستخدمون الدومين قياسيًا دون `:8080`.
-4. أضف متغيرات البيئة في Coolify (ولا تضعها في Git أبدًا):
+3. رُتّبت خدمة `web` أولًا في `docker-compose.yml` (و`deploy/docker-compose.release.yml`) ليُسنِد Coolify الدومين تلقائيًا إلى `web` بدل `init`؛ من إعدادات الخدمة `web` (حقل **Domains for `web`**) عيّن الدومين مع المنفذ الداخلي `:8080` صراحةً (مثل `https://sear-alaam-anobalaa.jadallah.work:8080`) ليوجه Traefik الطلبات إلى منفذ nginx الداخلي `8080` بينما يزور المستخدمون الدومين قياسيًا دون `:8080`. **لا تُرفق أي Domains بخدمة `init` مطلقًا** لأنها حاوية تشغيل لمرة واحدة تغلق بعد التهيئة فتسبب خطأ `no available server` في Traefik. وإذا أضفت نطاق `www.<domain>`، ففعّل في Coolify خيار **Domain redirect → Redirect to non-www** ولا تترك `www.` يخدم التطبيق مباشرة دون إعادة توجيه، لأن `__Host-siyar_session` و`SIYAR_PUBLIC_ORIGIN` يفرضان أصلًا قانونيًا واحدًا.
+4. أضف متغيرات البيئة في Coolify وتأكد من تفعيل **Available at Runtime** لها (ولا تضعها في Git أبدًا):
    - `SIYAR_ADMIN_USERNAME`: اسم المدير.
-   - `SIYAR_ADMIN_PASSWORD`: كلمة مرور بين 14 و1024 حرفًا (يرفض التطبيق القيم الناقصة أو النصوص الافتراضية).
+   - `SIYAR_ADMIN_PASSWORD`: كلمة مرور بين 14 و1024 حرفًا (يرفض التطبيق القيم الناقصة أو النصوص الافتراضية). إذا احتوت كلمة المرور على `$` أو `#` ففعّل خيار **Is Literal** (`literal=true`) في Coolify لمنع استبدال المتغيرات أو اقتطاع التعليق عند `#`.
    - `SIYAR_PUBLIC_ORIGIN` *(اختياري إذا طابق الدومين الافتراضي)*: أصل HTTPS الكامل المطابق لدومين Coolify دون شرطة أخيرة، مثل `https://sear-alaam-anobalaa.jadallah.work`. يقرأ فحص صحة `siyar-api` و`nginx` اسم المضيف ديناميكيًا من هذا المتغير.
-5. انشر التطبيق. تفك خدمة `init` حزمة `deploy/seed` إلى وحدة `siyar-library-data` مرة واحدة ثم تبدأ `siyar-api` و`web` و`backup`. افتح `/api/ready` ثم `/login`. في هذا المسار يعيد `/api/ready` الحالة `200` مع `semantic_ready: false` ويعمل البحث اللفظي والمعاينة اللفظية بالكامل دون إنترنت.
+5. انشر التطبيق. تعرف كل خدمة طويلة التشغيل (`web` و`siyar-api` و`backup`) كتلة Docker `healthcheck:` صريحة (إضافةً إلى `HEALTHCHECK` داخل `deploy/web.Dockerfile`)، بينما تستخدم `init` خيار `exclude_from_hc: true`. تفك خدمة `init` حزمة `deploy/seed` إلى وحدة `siyar-library-data` مرة واحدة ثم تبدأ `siyar-api` و`web` و`backup`. افتح `/api/ready` ثم `/login`. في هذا المسار يعيد `/api/ready` الحالة `200` مع `semantic_ready: false` ويعمل البحث اللفظي والمعاينة اللفظية بالكامل دون إنترنت.
 
 ## المسار 2: التهيئة الخاصة لـGHCR ثم النشر الكامل من `production`
 
@@ -50,12 +50,20 @@ python -m backend.semantic prepare --runtime onnx-portable \
 4. شغّل مهمة `Verify, build and publish Coolify release` (`.github/workflows/deploy.yml`) وانتظر نجاحها وإنشاء/تحديث فرع `production` (يقرأ `scripts/publish_release.py` القالب `deploy/docker-compose.release.yml` ويولّد `docker-compose.yml` ببصمات `@sha256:` ثابتة مع `deploy/release.json`).
 5. في Coolify:
    - في **Servers → السيرفر → Registries** سجّل الدخول إلى `ghcr.io` باسم `M-Jadallah` وبرمز PAT كلاسيكي بصلاحية **`read:packages` فقط**.
-   - اربط المورد بفرع `production`، مع `/docker-compose.yml` و**Raw Compose = معطّل (OFF)**، واضبط الدومين لخدمة `web` (منفذ `8080`) ومتغيرات `SIYAR_ADMIN_USERNAME` و`SIYAR_ADMIN_PASSWORD` و`SIYAR_PUBLIC_ORIGIN`، ثم فعّل Auto Deploy لفرع `production`.
+   - اربط المورد بفرع `production`، مع `/docker-compose.yml` و**Raw Compose = معطّل (OFF)**؛ تأكد من إسناد الدومين إلى خدمة `web` فقط (منفذ داخلي `8080`، فهي الأولى في `deploy/docker-compose.release.yml`، ولا تُرفق الدومين بـ`init` أبدًا). وإذا أضفت `www.<domain>` ففعّل **Domain redirect → Redirect to non-www** لأن `__Host-siyar_session` و`SIYAR_PUBLIC_ORIGIN` يفرضان أصلًا قانونيًا واحدًا.
+   - أضف `SIYAR_ADMIN_USERNAME` و`SIYAR_ADMIN_PASSWORD` و`SIYAR_PUBLIC_ORIGIN` مع تفعيل **Available at Runtime**، وفعّل **Is Literal** (`literal=true`) لـ`SIYAR_ADMIN_PASSWORD` إذا احتوت `$` أو `#`، ثم فعّل Auto Deploy لفرع `production`. جميع الخدمات طويلة التشغيل (`web` و`siyar-api` و`backup`) مزوّدة بـ`healthcheck:` (إضافةً إلى `HEALTHCHECK` في `deploy/web.Dockerfile`) وخدمة `init` مضبوطة بـ`exclude_from_hc: true`.
    - بعد التشغيل افتح `/api/ready` ثم `/api/semantic/status` وتأكد من جاهزية الفهرسين الدلاليين، وادخل من `/login`.
 
 تغيير كلمة مرور المدير في Coolify وإعادة تشغيل `siyar-api` يحدث التجزئة ويلغي الجلسات السابقة (مدة الجلسة 8 ساعات، وتسجّل قرارات المراجعة باسم الحساب المصادق عليه).
 
 مراجع: [Coolify Docker Compose](https://coolify.io/docs/applications/builds/docker-compose)، [صلاحيات GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry).
+
+## استكشاف أعطال Coolify الشائعة
+
+- **`no available server` من Traefik:** سببه غالبًا ربط الدومين في Coolify بخدمة `init` بدل `web` (لأن `init` تنتهي وتخرج بعد التهيئة)، أو اختيار منفذ داخلي غير `8080` على `web`. انقل الدومين إلى خدمة `web` بالمنفذ `:8080` وأزل أي دومين عن `init`.
+- **تحذير `No healthcheck is configured` في Coolify:** يجب أن تعرّف كل خدمة طويلة التشغيل (`web` و`siyar-api` و`backup`) كتلة `healthcheck:` في ملفي Compose مع `HEALTHCHECK` في `deploy/web.Dockerfile`، بينما تحمل `init` السطر `exclude_from_hc: true`.
+- **حالة HTTP 400 على نطاق `www.`:** لا تترك `www.<domain>` يخدم التطبيق مباشرة مع تعطيل التحويل، لأن التطبيق يثبّت المضيف على أصل واحد (`SIYAR_PUBLIC_ORIGIN` وكوكي `__Host-siyar_session`). فعّل في Coolify خيار **Domain redirect → Redirect to non-www**.
+- **اقتطاع كلمة مرور `SIYAR_ADMIN_PASSWORD` أو رفضها عند وجود `#` أو `$`:** يفسّر محلل `.env` في Docker/Coolify الرمز `$` كمتغير و`#` كبداية تعليق ما لم يُفعّل خيار **Is Literal** (`literal=true`). فعّل **Is Literal** وتأكد من تفعيل **Available at Runtime** ثم أعد نشر `siyar-api`.
 
 ## البيانات وميزانية الموارد
 

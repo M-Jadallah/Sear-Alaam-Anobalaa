@@ -308,8 +308,16 @@ def test_root_compose_coolify_managed_invariants_and_dynamic_healthcheck():
     assert "name" not in data
     services = data["services"]
     assert set(services) == {"init", "siyar-api", "web", "backup"}
+    assert list(services)[0] == "web"
     assert "api" not in services
     assert services["init"]["exclude_from_hc"] is True
+    for hc_service in ("web", "siyar-api", "backup"):
+        assert "healthcheck" in services[hc_service]
+    assert services["web"]["healthcheck"]["start_period"] == "15s"
+    backup_hc = services["backup"]["healthcheck"]
+    assert backup_hc["test"] == ["CMD", "sh", "-c", "test -r /state/library.sqlite3 && test -w /backups"]
+    assert backup_hc["start_period"] == "15s"
+    assert all("$" not in part for part in backup_hc["test"])
     for name, service in services.items():
         assert "build" in service, f"Root compose service {name} must define build:"
         assert "image" not in service, f"Root compose service {name} must omit image: to avoid Coolify pull-before-build"
@@ -385,6 +393,12 @@ def test_dockerfiles_and_nginx_config_invariants():
 
     assert "FROM nginxinc/nginx-unprivileged:1.28-alpine" in web_df
     assert "FROM nginx/nginx-unprivileged:" not in web_df
+    assert any(
+        line.strip().startswith("HEALTHCHECK ")
+        and "CMD wget -q --spider http://127.0.0.1:8080/healthz || exit 1" in line
+        for line in web_df.splitlines()
+    )
+    assert not re.search(r"^\s*HEALTHCHECK\b.*\bCMD\s*\[", web_df, re.MULTILINE)
     assert 'ENTRYPOINT ["nginx", "-g", "daemon off;"]' in web_df
 
     nginx_conf = (root / "deploy" / "nginx.conf").read_text(encoding="utf-8")
@@ -470,6 +484,10 @@ def test_production_auth_accepts_random_dollar_passwords_and_reports_safe_diagno
     monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "aB9${123!#kL4mN8")
     Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
 
+    # Valid random password >= 14 chars containing `@` and `#`.
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "a9@bc#def12345")
+    Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+
     # Empty username -> actionable diagnostic without leaking secrets.
     monkeypatch.setenv("SIYAR_ADMIN_USERNAME", "")
     monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "valid-synthetic-password-12345")
@@ -487,12 +505,44 @@ def test_production_auth_accepts_random_dollar_passwords_and_reports_safe_diagno
     monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", short_secret)
     with pytest.raises(ValueError, match=r"الطول المستلم: 7") as exc_info:
         Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
-    assert short_secret not in str(exc_info.value)
+    msg = str(exc_info.value)
+    assert short_secret not in msg
+    assert "$" in msg and "#" in msg and "Is Literal" in msg
 
     # Unexpanded ${VAR} -> rejected cleanly as placeholder.
     monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "prefix-${UNEXPANDED}-suffix")
     with pytest.raises(ValueError, match=r"قيمة افتراضية.*\$\{VAR\}.*Coolify"):
         Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+
+
+def test_production_host_pinning_guides_www_redirect_without_bypassing_security(book, monkeypatch):
+    from fastapi.testclient import TestClient
+    from backend.app import create_app
+
+    origin = "https://sear-alaam-anobalaa.jadallah.work"
+    password = "admin@pass#123456"
+    auth_db = book["database"].parent / "auth.sqlite3"
+    monkeypatch.setenv("SIYAR_MODE", "production")
+    monkeypatch.setenv("SIYAR_PUBLIC_ORIGIN", origin)
+    monkeypatch.setenv("SIYAR_ADMIN_USERNAME", "prod-admin")
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", password)
+    monkeypatch.setenv("SIYAR_AUTH_DB", str(auth_db))
+
+    with TestClient(create_app(book["database"], book["source"]), base_url=origin, headers={"Origin": origin}) as client:
+        ok = client.get("/api/live", headers={"Host": "sear-alaam-anobalaa.jadallah.work"})
+        assert ok.status_code == 200
+
+        www = client.get("/api/live", headers={"Host": "www.sear-alaam-anobalaa.jadallah.work"})
+        assert www.status_code == 400
+        www_detail = www.json()["detail"]
+        assert "Domain redirect" in www_detail and "SIYAR_PUBLIC_ORIGIN" in www_detail
+
+        other = client.get("/api/live", headers={"Host": "attacker.invalid"})
+        assert other.status_code == 400
+        assert other.json()["detail"] == "المضيف غير مسموح."
+
+        login = client.post("/api/auth/login", json={"username": "prod-admin", "password": password})
+        assert login.status_code == 200
 
 
 def test_expired_session_logout_clears_cookie_with_valid_origin_and_rejects_bad_origin(book, monkeypatch):

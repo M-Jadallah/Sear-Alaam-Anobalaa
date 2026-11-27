@@ -92,7 +92,7 @@ class Auth:
         if len(password) < 14:
             raise ValueError(
                 f"SIYAR_ADMIN_PASSWORD الواصل للحاوية أقصر من 14 حرفًا (الطول المستلم: {len(password)}). "
-                "تأكّد أن كلمة المرور ≥ 14 حرفًا، وإذا احتوت على رمز $ ففعّل Is Literal في متغيرات Coolify أو تجنّب رمز $."
+                "تأكّد أن كلمة المرور ≥ 14 حرفًا، وإذا احتوت على رمز $ أو # ففعّل Is Literal في متغيرات Coolify حتى لا تُفسَّر أو تُقتطع."
             )
         if len(password) > 1024:
             raise ValueError("SIYAR_ADMIN_PASSWORD يتجاوز 1024 حرفًا في متغيرات Coolify.")
@@ -137,7 +137,13 @@ class Auth:
                     if request.url.hostname not in local or (origin and urlsplit(origin).hostname not in local) or request.headers.get("sec-fetch-site") == "cross-site":
                         return JSONResponse({"detail": "التعديلات متاحة من الواجهة المحلية فقط."}, status_code=403)
                 return await call_next(request)
-            if request.url.hostname != urlsplit(settings.origin).hostname:
+            expected_host = urlsplit(settings.origin).hostname
+            if request.url.hostname != expected_host:
+                if request.url.hostname and (request.url.hostname == f"www.{expected_host}" or expected_host == f"www.{request.url.hostname}"):
+                    return JSONResponse(
+                        {"detail": "المضيف غير مسموح: فعّل تحويل النطاق (Domain redirect: www إلى النطاق الأساسي) في Coolify ليطابق SIYAR_PUBLIC_ORIGIN."},
+                        status_code=400,
+                    )
                 return JSONResponse({"detail": "المضيف غير مسموح."}, status_code=400)
             if write and (request.headers.get("origin") != settings.origin or request.headers.get("sec-fetch-site") == "cross-site"):
                 return JSONResponse({"detail": "مصدر الطلب غير مسموح."}, status_code=403)

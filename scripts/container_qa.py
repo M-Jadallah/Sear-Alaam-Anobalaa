@@ -56,6 +56,14 @@ def validate_root_compose(path=ROOT_COMPOSE_PATH):
         raise ValueError(f"Root docker-compose.yml missing required services: {sorted(missing)}")
     if "api" in services:
         raise ValueError("Root docker-compose.yml must use service name 'siyar-api', not 'api'")
+    if next(iter(services)) != "web":
+        raise ValueError("Root docker-compose.yml must list 'web' first so Coolify defaults domains to 'web', not 'init'")
+    for service in ("web", "siyar-api", "backup"):
+        healthcheck = services[service].get("healthcheck")
+        if not isinstance(healthcheck, dict) or not healthcheck.get("test"):
+            raise ValueError(f"Root docker-compose.yml service {service!r} must define a healthcheck")
+    if services["init"].get("exclude_from_hc") is not True:
+        raise ValueError("Root docker-compose.yml service 'init' must set exclude_from_hc: true")
     for service in ("siyar-api", "web"):
         if "build" not in services[service]:
             raise ValueError(f"Root docker-compose.yml service {service!r} must define a build configuration")
