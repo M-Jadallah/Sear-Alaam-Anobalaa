@@ -6,6 +6,7 @@ import hashlib
 import hmac
 import os
 from pathlib import Path
+import re
 import secrets
 import sqlite3
 import time
@@ -27,11 +28,12 @@ PLACEHOLDER_CREDENTIALS = {
     "your-password-here",
     "admin-password-here",
 }
+_UNEXPANDED_VAR = re.compile(r"\$\{[A-Za-z_][A-Za-z0-9_]*(?:[:?\-+][^}]*)?\}")
 
 
 def _is_placeholder_credential(value: str) -> bool:
     cleaned = value.strip()
-    return "${" in value or cleaned.lower() in PLACEHOLDER_CREDENTIALS
+    return bool(_UNEXPANDED_VAR.search(value)) or cleaned.lower() in PLACEHOLDER_CREDENTIALS
 
 
 def reviewer_name(fallback):
@@ -77,16 +79,23 @@ class Auth:
             return
         username = os.environ.get("SIYAR_ADMIN_USERNAME", "").strip()
         password = os.environ.get("SIYAR_ADMIN_PASSWORD", "")
-        if (
-            not username
-            or len(username) > 100
-            or not password.strip()
-            or len(password) < 14
-            or len(password) > 1024
-            or _is_placeholder_credential(username)
-            or _is_placeholder_credential(password)
-        ):
-            raise ValueError("اضبط اسم المدير وكلمة مرور حقيقية غير افتراضية من 14 إلى 1024 حرفًا في متغيرات Coolify.")
+        if not username:
+            raise ValueError("SIYAR_ADMIN_USERNAME فارغ أو غير متاح وقت التشغيل؛ تأكّد من ضبطه وتفعيل Available at Runtime في متغيرات Coolify.")
+        if len(username) > 100:
+            raise ValueError("SIYAR_ADMIN_USERNAME يتجاوز 100 حرف في متغيرات Coolify.")
+        if _is_placeholder_credential(username):
+            raise ValueError("SIYAR_ADMIN_USERNAME يحمل قيمة افتراضية أو تعبير متغير غير مفسَّر في متغيرات Coolify.")
+        if not password.strip():
+            raise ValueError("SIYAR_ADMIN_PASSWORD فارغ أو غير متاح وقت التشغيل؛ تأكّد من ضبطه وتفعيل Available at Runtime في متغيرات Coolify.")
+        if _is_placeholder_credential(password):
+            raise ValueError("SIYAR_ADMIN_PASSWORD يحمل قيمة افتراضية أو تعبير ${VAR} غير مفسَّر في متغيرات Coolify.")
+        if len(password) < 14:
+            raise ValueError(
+                f"SIYAR_ADMIN_PASSWORD الواصل للحاوية أقصر من 14 حرفًا (الطول المستلم: {len(password)}). "
+                "تأكّد أن كلمة المرور ≥ 14 حرفًا، وإذا احتوت على رمز $ ففعّل Is Literal في متغيرات Coolify أو تجنّب رمز $."
+            )
+        if len(password) > 1024:
+            raise ValueError("SIYAR_ADMIN_PASSWORD يتجاوز 1024 حرفًا في متغيرات Coolify.")
         settings.database.parent.mkdir(parents=True, exist_ok=True)
         with closing(self.connect()) as db, db:
             db.executescript("""

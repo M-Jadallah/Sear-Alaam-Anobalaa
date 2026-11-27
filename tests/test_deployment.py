@@ -455,6 +455,42 @@ def test_production_auth_rejects_placeholder_and_uninterpolated_credentials(tmp_
         Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
 
 
+def test_production_auth_accepts_random_dollar_passwords_and_reports_safe_diagnostics(tmp_path, monkeypatch):
+    from backend.auth import Auth, AuthSettings
+
+    monkeypatch.setenv("SIYAR_MODE", "production")
+    monkeypatch.setenv("SIYAR_AUTH_DB", str(tmp_path / "auth.sqlite3"))
+
+    # Valid random password >= 14 chars containing literal `$` or `${123` (not a `${VAR}` expression).
+    monkeypatch.setenv("SIYAR_ADMIN_USERNAME", "prod-admin")
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "aB9${123!#kL4mN8")
+    Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+
+    # Empty username -> actionable diagnostic without leaking secrets.
+    monkeypatch.setenv("SIYAR_ADMIN_USERNAME", "")
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "valid-synthetic-password-12345")
+    with pytest.raises(ValueError, match="SIYAR_ADMIN_USERNAME.*Available at Runtime.*Coolify"):
+        Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+
+    # Empty password -> actionable diagnostic without leaking secrets.
+    monkeypatch.setenv("SIYAR_ADMIN_USERNAME", "prod-admin")
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "   ")
+    with pytest.raises(ValueError, match="SIYAR_ADMIN_PASSWORD.*Available at Runtime.*Coolify"):
+        Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+
+    # Short password -> reports received length safely without leaking password characters.
+    short_secret = "s3cr3t!"
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", short_secret)
+    with pytest.raises(ValueError, match=r"الطول المستلم: 7") as exc_info:
+        Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+    assert short_secret not in str(exc_info.value)
+
+    # Unexpanded ${VAR} -> rejected cleanly as placeholder.
+    monkeypatch.setenv("SIYAR_ADMIN_PASSWORD", "prefix-${UNEXPANDED}-suffix")
+    with pytest.raises(ValueError, match=r"قيمة افتراضية.*\$\{VAR\}.*Coolify"):
+        Auth(AuthSettings.from_environment(tmp_path / "library.sqlite3"))
+
+
 def test_expired_session_logout_clears_cookie_with_valid_origin_and_rejects_bad_origin(book, monkeypatch):
     from fastapi.testclient import TestClient
     from backend.app import create_app
